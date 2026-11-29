@@ -8,6 +8,7 @@ import android.os.Bundle;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
+import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
@@ -27,6 +28,8 @@ public class MainActivity extends Activity {
     private View customView;
     private WebChromeClient.CustomViewCallback customCallback;
     private WebChromeClient chromeClient;
+    private ValueCallback<Uri[]> fileCallback;
+    private static final int PICK_FILE = 41;
 
     @Override public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -87,6 +90,17 @@ public class MainActivity extends Activity {
                 content.setVisibility(View.GONE);
             }
             @Override public void onHideCustomView() { closeFullscreen(content); }
+            // lets the website's "Open your song PDF" button pick a file on the phone
+            @Override public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> callback, FileChooserParams params) {
+                if (fileCallback != null) fileCallback.onReceiveValue(null);
+                fileCallback = callback;
+                Intent intent;
+                try { intent = params.createIntent(); } catch (Exception e) { intent = new Intent(Intent.ACTION_GET_CONTENT); intent.setType("*/*"); }
+                intent.addCategory(Intent.CATEGORY_OPENABLE);
+                try { startActivityForResult(intent, PICK_FILE); }
+                catch (Exception e) { fileCallback = null; return false; }
+                return true;
+            }
         };
         web.setWebChromeClient(chromeClient);
         content.addView(web,new LinearLayout.LayoutParams(-1,0,1));
@@ -115,6 +129,14 @@ public class MainActivity extends Activity {
         if(customView!=null){chromeClient.onHideCustomView();return;}
         if(web.canGoBack()){web.goBack();return;}
         super.onBackPressed();
+    }
+    @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        if (requestCode == PICK_FILE && fileCallback != null) {
+            fileCallback.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(resultCode, data));
+            fileCallback = null;
+            return;
+        }
+        super.onActivityResult(requestCode, resultCode, data);
     }
     @Override protected void onSaveInstanceState(Bundle out) { web.saveState(out);super.onSaveInstanceState(out); }
     @Override protected void onDestroy(){web.destroy();super.onDestroy();}
