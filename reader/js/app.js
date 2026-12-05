@@ -241,24 +241,28 @@
   const TR_FN = SB_URL + '/functions/v1/coptic-translate';
   const trHash = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0; return h.toString(36) + s.length; };
   async function translateRows(rows) {
-    const lang = S.ui; if (lang === 'en') return rows;
-    const todo = rows.filter(r => r.tr && r.en);
-    if (!todo.length) return rows;
+    // Arabic: fills the Arabic column whenever it is shown; French, Spanish, German, Italian: replace
+    // the English text when the app is in that language
+    const langs = [];
+    if ((S.languageSlots || {}).arabic !== 'off') langs.push('ar');
+    if (['fr', 'es', 'de', 'it'].includes(S.ui)) langs.push(S.ui);
     const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
     const put = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { } };
-    const need = todo.filter(r => get('lr.tr.' + lang + '.' + trHash(r.en)) == null);
-    for (let i = 0; i < need.length; i += 15) {
-      const batch = need.slice(i, i + 15);
-      try {
-        const res = await fetch(TR_FN, { method: 'POST', headers: { 'content-type': 'application/json', apikey: SB_KEY }, body: JSON.stringify({ texts: batch.map(r => r.en), lang }) });
-        const j = await res.json(); if (!res.ok || !j.texts) throw new Error(j.error || res.status);
-        batch.forEach((r, k) => put('lr.tr.' + lang + '.' + trHash(r.en), j.texts[k]));
-      } catch (e) { break; }
-    }
-    for (const r of todo) {
-      const v = get('lr.tr.' + lang + '.' + trHash(r.en)); if (v == null) continue;
-      if (lang === 'ar') { if (!r.ar) r.ar = v; }
-      else { r.en_src = r.en; r.en = v; }
+    for (const lang of langs) {
+      const todo = rows.filter(r => r.tr && (r.en_src || r.en) && !(lang === 'ar' && r.ar));
+      const need = todo.filter(r => get('lr.tr.' + lang + '.' + trHash(r.en_src || r.en)) == null);
+      for (let i = 0; i < need.length; i += 15) {
+        const batch = need.slice(i, i + 15);
+        try {
+          const res = await fetch(TR_FN, { method: 'POST', headers: { 'content-type': 'application/json', apikey: SB_KEY }, body: JSON.stringify({ texts: batch.map(r => r.en_src || r.en), lang }) });
+          const j = await res.json(); if (!res.ok || !j.texts) throw new Error(j.error || res.status);
+          batch.forEach((r, k) => { if (j.texts[k] && j.texts[k] !== (r.en_src || r.en)) put('lr.tr.' + lang + '.' + trHash(r.en_src || r.en), j.texts[k]); });
+        } catch (e) { console.warn('translation unavailable', e); break; }
+      }
+      for (const r of todo) {
+        const v = get('lr.tr.' + lang + '.' + trHash(r.en_src || r.en)); if (v == null) continue;
+        if (lang === 'ar') r.ar = v; else { r.en_src = r.en_src || r.en; r.en = v; }
+      }
     }
     return rows;
   }
