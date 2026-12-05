@@ -352,3 +352,19 @@ main { width: 100%; min-width: 0; }
   .language-reader .row,.language-reader .colhdr { column-gap:18px; }
   .language-reader.stack .row:not(.heading):not(.role) { padding-block:16px; row-gap:14px; }
 }
+
+/* director notes and documents */
+.dnote{margin:4px 0 10px;padding:10px 12px;border-left:3px solid var(--gold,#b78a43);background:rgba(183,138,67,.10);border-radius:6px;font-family:var(--ui,system-ui);font-size:.82em;position:relative}
+.dnote .dn-l{display:block;font-size:.72em;letter-spacing:.08em;text-transform:uppercase;color:var(--gold,#b78a43);font-weight:700;margin-bottom:2px}
+.dnote .dn-b{white-space:pre-line}
+.dnote img{max-width:100%;max-height:420px;border-radius:6px;margin-top:6px}
+.dnote audio{width:100%;margin-top:6px}
+.dnote .dn-f{display:inline-block;margin-top:4px;text-decoration:underline}
+.dnote .dn-e{position:absolute;top:6px;right:8px;font-size:.8em;background:none;border:1px solid currentColor;border-radius:6px;padding:1px 8px;cursor:pointer;color:inherit;opacity:.7}
+.dnotes-top{margin:0 0 8px}
+.dnotes-top .dn-add{margin:4px 0 8px;font-family:var(--ui,system-ui);font-size:.85em;padding:6px 10px;border-radius:8px;border:1px dashed var(--gold,#b78a43);background:none;color:inherit;cursor:pointer}
+.row{position:relative}
+.row .dn-pen{display:none}
+body.director .row .dn-pen{display:block;position:absolute;right:-6px;top:2px;width:26px;height:26px;border-radius:50%;border:1px solid var(--gold,#b78a43);background:var(--bg,#fff);color:var(--gold,#b78a43);font-size:13px;line-height:22px;cursor:pointer;opacity:.55}
+body.director .row .dn-pen:hover{opacity:1}
+#modalCard textarea{width:100%;box-sizing:border-box;font:inherit;padding:8px;border-radius:8px}

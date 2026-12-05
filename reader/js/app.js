@@ -107,6 +107,150 @@
 
 
 
+
+  // ------------------------------------------------------------------ Director notes and documents (shared, Supabase)
+  // Everyone sees the director's notes ("this hymn is in the tune of ...") and attached documents;
+  // only directors who sign in can add, change or remove them.
+  const SB_URL = 'https://jeovbbtpjpgdaruzauee.supabase.co', SB_KEY = 'sb_publishable_nxOCxuA75XAi4x2IdQkRUg_xu0Njzml';
+  const DIR = { client: null, user: null, director: false, notes: new Map(), loading: null };
+  function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement('script'); s.src = src; s.onload = res; s.onerror = () => rej(new Error('offline')); document.head.append(s); }); }
+  async function sb() {
+    if (DIR.client) return DIR.client;
+    if (!window.supabase) await loadScript('js/vendor/supabase.js');
+    DIR.client = window.supabase.createClient(SB_URL, SB_KEY, { auth: { persistSession: true, storageKey: 'lr.director' } });
+    const { data } = await DIR.client.auth.getSession();
+    await setDirector(data.session && data.session.user);
+    DIR.client.auth.onAuthStateChange((_e, sess) => setDirector(sess && sess.user));
+    return DIR.client;
+  }
+  async function setDirector(user) {
+    DIR.user = user || null; DIR.director = false;
+    if (user) { try { const { data } = await DIR.client.rpc('coptic_is_director'); DIR.director = !!data; } catch (e) { } }
+    document.body.classList.toggle('director', DIR.director);
+  }
+  const rowKey = r => { const s = (r.en || r.cop || r.ar || r.kind || '').slice(0, 80); let h = 5381; for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0; return h.toString(36); };
+  async function loadNotes(prefix) {
+    try {
+      const c = await sb();
+      const { data, error } = await c.from('coptic_notes').select('*').or(`target.eq.${prefix},target.like.${prefix}#%`).order('created_at');
+      if (error) throw error;
+      const m = new Map(); for (const n of data) { if (!m.has(n.target)) m.set(n.target, []); m.get(n.target).push(n); }
+      return m;
+    } catch (e) { return new Map(); }
+  }
+  function noteBox(n) {
+    const url = n.file_path ? `${SB_URL}/storage/v1/object/public/coptic-director/${n.file_path.split('/').map(encodeURIComponent).join('/')}` : null;
+    const box = el('div', { class: 'dnote' }, el('span', { class: 'dn-l' }, S.ui === 'ar' ? 'ملاحظة المرتل' : 'Director’s note'),
+      n.body ? el('div', { class: 'dn-b' }, n.body) : null,
+      url ? (/^image\//.test(n.file_type || '') ? el('a', { href: url, target: '_blank', rel: 'noopener' }, el('img', { src: url, alt: n.file_name || '', loading: 'lazy' }))
+        : /^audio\//.test(n.file_type || '') ? el('audio', { controls: true, preload: 'none', src: url })
+        : el('a', { class: 'dn-f', href: url, target: '_blank', rel: 'noopener' }, '📎 ' + (n.file_name || 'Document'))) : null);
+    if (DIR.director) box.append(el('button', { class: 'dn-e', onclick: e => { e.stopPropagation(); editNote(n.target, n); } }, S.ui === 'ar' ? 'تعديل' : 'Edit'));
+    return box;
+  }
+  async function decorateNotes(docId, list, rows, head) {
+    const notes = await loadNotes(docId);
+    if (current.id !== docId) return;
+    const top = el('div', { class: 'dnotes-top' }, (notes.get(docId) || []).map(noteBox));
+    if (DIR.director) top.append(el('button', { class: 'dn-add', onclick: () => editNote(docId) }, S.ui === 'ar' ? '+ ملاحظة أو ملف لهذه الصلاة' : '+ Note or document for this service'));
+    head.after(top);
+    for (const rowEl of list.querySelectorAll('.row')) {
+      const r = rows.find(x => String(x._i) === rowEl.dataset.i);
+      if (!r || r.kind === 'role') continue;
+      const target = docId + '#' + rowKey(r);
+      const ns = notes.get(target) || [];
+      let after = rowEl;
+      for (const n of ns) { const b = noteBox(n); after.after(b); after = b; }
+      if (DIR.director) rowEl.append(el('button', { class: 'dn-pen', title: 'Add a note or document here', onclick: e => { e.stopPropagation(); editNote(target); } }, '✎'));
+    }
+  }
+  function editNote(target, note) {
+    const card = $('#modalCard');
+    const ta = el('textarea', { rows: 4, placeholder: 'e.g. Sung in the tune of …' }); ta.value = note ? note.body : '';
+    const file = el('input', { type: 'file' });
+    const msg = el('p', { class: 'note' });
+    const close = () => { $('#modal').classList.remove('open'); $('#modal').setAttribute('aria-hidden', 'true'); };
+    const save = async () => {
+      msg.textContent = 'Saving…';
+      try {
+        const c = await sb(); let file_path = note ? note.file_path : null, file_name = note ? note.file_name : null, file_type = note ? note.file_type : null;
+        const f = file.files[0];
+        if (f) {
+          file_path = target.replace(/[^A-Za-z0-9_.-]+/g, '_') + '/' + Date.now() + '-' + f.name.replace(/[^A-Za-z0-9_.-]+/g, '_');
+          const up = await c.storage.from('coptic-director').upload(file_path, f, { contentType: f.type || undefined });
+          if (up.error) throw up.error; file_name = f.name; file_type = f.type;
+        }
+        const rec = { target, body: ta.value.trim(), file_path, file_name, file_type, updated_at: new Date().toISOString() };
+        const q = note ? c.from('coptic_notes').update(rec).eq('id', note.id) : c.from('coptic_notes').insert(rec);
+        const { error } = await q; if (error) throw error;
+        close(); rerender();
+      } catch (e) { msg.textContent = 'Could not save: ' + (e.message || e); }
+    };
+    const del = async () => {
+      try { const c = await sb(); if (note.file_path) await c.storage.from('coptic-director').remove([note.file_path]); await c.from('coptic_notes').delete().eq('id', note.id); close(); rerender(); }
+      catch (e) { msg.textContent = 'Could not delete: ' + (e.message || e); }
+    };
+    card.replaceChildren(el('h3', {}, note ? 'Edit note' : 'Add a note'), ta,
+      el('div', { class: 'sr' }, el('div', { class: 'lb' }, 'Attach a document, picture or recording (optional)'), file),
+      note && note.file_name ? el('p', { class: 'note' }, 'Attached: ' + note.file_name) : null, msg,
+      el('div', { class: 'sr' }, el('button', { class: 'btn', onclick: save }, 'Save'), ' ', note ? el('button', { class: 'btn', onclick: del }, 'Delete') : null, ' ', el('button', { class: 'btn', onclick: close }, 'Cancel')));
+    $('#modal').classList.add('open'); $('#modal').setAttribute('aria-hidden', 'false');
+  }
+  function directorSettings(body, row) {
+    const box = el('div');
+    body.append(el('div', { class: 'sh' }, S.ui === 'ar' ? 'المرتل / المسؤول' : 'Director'), box);
+    const draw = () => {
+      if (DIR.user) {
+        box.replaceChildren(row(DIR.user.email, DIR.director ? 'Signed in as director: tap ✎ beside any prayer to add a note or document. Everyone using the app sees them.' : 'Signed in, but this account is not a director.',
+          el('button', { class: 'btn', onclick: async () => { await (await sb()).auth.signOut(); draw(); rerender(); } }, 'Sign out')));
+        return;
+      }
+      const em = el('input', { type: 'email', placeholder: 'Email', autocomplete: 'username' });
+      const pw = el('input', { type: 'password', placeholder: 'Password', autocomplete: 'current-password' });
+      const msg = el('div', { class: 'hn' });
+      const go = async up => {
+        msg.textContent = '…';
+        try {
+          const c = await sb();
+          const r = up ? await c.auth.signUp({ email: em.value.trim(), password: pw.value }) : await c.auth.signInWithPassword({ email: em.value.trim(), password: pw.value });
+          if (r.error) throw r.error;
+          if (up && !r.data.session) { msg.textContent = 'Account created. Check your email to confirm it, then sign in here.'; return; }
+          await setDirector(r.data.user); draw(); rerender();
+        } catch (e) { msg.textContent = e.message || String(e); }
+      };
+      box.replaceChildren(row('Director sign-in', 'Directors can add notes ("this hymn is in the tune of …") and documents that everyone sees.', em, pw,
+        el('div', {}, el('button', { class: 'btn', onclick: () => go(false) }, 'Sign in'), ' ', el('button', { class: 'btn', onclick: () => go(true) }, 'Create account')), msg));
+    };
+    draw();
+  }
+
+  try { if (localStorage.getItem('lr.director')) sb().then(() => rerender()).catch(() => {}); } catch (e) { }
+  // ------------------------------------------------------------------ translation of English-only texts (Synaxarium etc.)
+  const TR_FN = SB_URL + '/functions/v1/coptic-translate';
+  const trHash = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0; return h.toString(36) + s.length; };
+  async function translateRows(rows) {
+    const lang = S.ui; if (lang === 'en') return rows;
+    const todo = rows.filter(r => r.tr && r.en);
+    if (!todo.length) return rows;
+    const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+    const put = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { } };
+    const need = todo.filter(r => get('lr.tr.' + lang + '.' + trHash(r.en)) == null);
+    for (let i = 0; i < need.length; i += 15) {
+      const batch = need.slice(i, i + 15);
+      try {
+        const res = await fetch(TR_FN, { method: 'POST', headers: { 'content-type': 'application/json', apikey: SB_KEY }, body: JSON.stringify({ texts: batch.map(r => r.en), lang }) });
+        const j = await res.json(); if (!res.ok || !j.texts) throw new Error(j.error || res.status);
+        batch.forEach((r, k) => put('lr.tr.' + lang + '.' + trHash(r.en), j.texts[k]));
+      } catch (e) { break; }
+    }
+    for (const r of todo) {
+      const v = get('lr.tr.' + lang + '.' + trHash(r.en)); if (v == null) continue;
+      if (lang === 'ar') { if (!r.ar) r.ar = v; }
+      else { r.en_src = r.en; r.en = v; }
+    }
+    return rows;
+  }
+
   // ------------------------------------------------------------------ My Songs (private, on this device only)
   // The person opens their own song deck (a PDF exported from the slides). It is read in the browser,
   // split into songs, and kept in this device's storage. Nothing is uploaded to the website.
@@ -292,8 +436,44 @@
     return [
       { kind: 'heading', en: r.book + ' ' + r.ref, ar: (AR_BOOK[r.book] || r.book) + ' ' + arNum(r.ref) },
       { en: parts.join('; '), cls: 'bgref' },
-      { kind: 'rubric', en: 'The scripture passage is displayed below its reference when embedding is permitted by the Bible provider.' },
+      { _ar: r },
     ];
+  }
+  // ------------------------------------------------------------------ Arabic reading (Smith-Van Dyck, public domain)
+  const AR_BIBLE = {};
+  const arBibleBook = b => {
+    const name = b === 'Psalm' ? 'Psalms' : b;
+    if (!AR_BIBLE[name]) AR_BIBLE[name] = getJSON('data/bible-ar/' + name.replace(/ /g, '_') + '.json').catch(() => null);
+    return AR_BIBLE[name];
+  };
+  const stripHarakat = s => s.replace(/[\u064B-\u0652\u0670]/g, '');
+  // "13:24-43", "104:4,3", "1:1-14", "8:34-9:1" -> [[chapter, verse], ...] in the order read
+  function verseList(spec) {
+    const out = []; let ch = null;
+    for (const part of spec.split(/\s*,\s*/)) {
+      const m = /^(?:(\d+):)?(\d+)(?:\s*-\s*(?:(\d+):)?(\d+))?$/.exec(part.trim());
+      if (!m) continue;
+      if (m[1]) ch = +m[1];
+      if (ch == null) continue;
+      const v1 = +m[2], c2 = m[3] ? +m[3] : ch, v2 = m[4] ? +m[4] : v1;
+      if (c2 === ch) for (let v = v1; v <= v2; v++) out.push([ch, v]);
+      else { for (let v = v1; v <= 200; v++) out.push([ch, v, true]); for (let v = 1; v <= v2; v++) out.push([c2, v]); ch = c2; }
+    }
+    return out;
+  }
+  async function arabicPassage(r) {
+    const book = await arBibleBook(r.book);
+    if (!book) return [];
+    const rows = [];
+    for (const spec of r.ref.split(/\s*[&;]\s*/)) {
+      for (const [c, v, open] of verseList(spec)) {
+        const t = book.chapters[c - 1] && book.chapters[c - 1][v - 1];
+        if (!t) { if (open) continue; else continue; }
+        const num = String(v).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
+        rows.push({ ar: num + ' ' + stripHarakat(t), ar_lat: v + ' ' + Translit.arabicToLatin(t), cls: 'arverse' });
+      }
+    }
+    return rows;
   }
   // Announcements are placed around the daily passage; the original
   // deacon-book responses remain in their existing order.
@@ -341,7 +521,7 @@
       const e = S2.days[c.m + '-' + c.d];
       rows = await deaconSlice('dc-liturgy-of-st-basil', 'APEKRAN', 'THE TRISAGION');
       const body = e ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
-        ...e.titles.map(x => ({ kind: 'rubric', en: x })), ...e.paras.map(x => ({ en: x }))]
+        ...e.titles.map(x => ({ kind: 'rubric', en: x, tr: true })), ...e.paras.map(x => ({ en: x, tr: true }))]
         : [{ kind: 'rubric', en: 'This day is not in the Synaxarium book.' }];
       rows = [...body, ...rows];
     } else if (def.svc !== 'liturgy') {
@@ -387,6 +567,7 @@
         }
       }
     }
+    rows = (await Promise.all(rows.map(x => x._ar ? arabicPassage(x._ar) : [x]))).flat();
     return { id, title: { en: tt(def.title), ar: def.title.ar }, rows: [...head, ...rows] };
   }
 
@@ -680,6 +861,7 @@
     view.replaceChildren(el('div', { class: 'empty' }, t('loading')));
     const res = await loadDoc(id);
     if (!res) { view.replaceChildren(el('div', { class: 'empty' }, t('noResults'))); return; }
+    await translateRows(res.sec.rows);
     current = { id, title: res.sec.title, rows: prepareRows(res.sec.rows), cols: [], node: nodeOfDoc(id) };
     setBar(tt(res.sec.title), { back: true, doc: true });
     updateBookmarkIcon();
@@ -738,6 +920,7 @@
     if (rows.some(r => r.cls === 'bgref')) notes.push('NKJV passage panels appear inline. Bible Gateway may restrict embedding on other websites.');
     view.replaceChildren(head, container, notes.length ? el('p', { class: 'note' }, notes.join(' ')) : '', pager);
     linkVerses();
+    decorateNotes(current.id, list, vis, head);
     for (const h of list.querySelectorAll('.row.heading')) {
       const r = rows.find(x => String(x._i) === h.dataset.i);
       if (r && /^(?:\\*\\*\\s*)?(?:if a pope, metropolitan or bishop is present|introduction in the presence of the pope, metropolitan or bishop|\\[optional\\])/i.test((r.en || '').trim())) toggleSection(h);
@@ -1032,6 +1215,7 @@
       row(t('selectDate'), (S.fixedJdn ? gregText(S.fixedJdn) : t('live')), el('a', { class: 'btn', href: '#/date', onclick: closeAll }, t('selectOccasion'))),
       row(t('scripture'), null, el('span', { class: 'badge' }, t('nkjv'))),
       el('div', { class: 'sr' }, el('button', { class: 'btn', onclick: () => { S = JSON.parse(JSON.stringify(DEFAULTS)); refresh(); } }, t('reset'))));
+    directorSettings(body, row);
   }
   function rerender() { if (current.id && location.hash.startsWith('#/doc/')) renderDoc(); else route(); }
 
