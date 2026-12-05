@@ -1,0 +1,211 @@
+{
+"saints": [
+{
+"id": "mary",
+"en": "the holy Theotokos Saint Mary",
+"ar": "والدة الإله القديسة مريم",
+"cop": "Ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲁⲣⲓⲁ",
+"doc": "glor-mary",
+"days": [
+"1-21",
+"2-21",
+"3-11",
+"3-21",
+"4-21",
+"5-21",
+"6-21",
+"7-21",
+"7-24",
+"8-21",
+"9-1",
+"9-21",
+"10-21",
+"11-21",
+"12-7",
+"12-16"
+],
+"monthly": 21,
+"arv": "سيدتنا والدة الإله القديسة مريم",
+"fem": true
+},
+{
+"id": "michael",
+"en": "the holy Archangel Michael",
+"ar": "رئيس الملائكة الجليل ميخائيل",
+"cop": "ⲡⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲓⲭⲁⲏⲗ",
+"doc": "glor-mary-michael",
+"days": [
+"2-12",
+"3-12",
+"4-12",
+"5-12",
+"6-12",
+"10-12",
+"11-12",
+"12-12"
+],
+"monthly": 12,
+"arv": "رئيس الملائكة الجليل ميخائيل",
+"fem": false
+},
+{
+"id": "george",
+"en": "Saint George",
+"ar": "الشهيد العظيم مارجرجس",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲅⲉⲱⲣⲅⲓⲟⲥ",
+"doc": "glor-george",
+"days": [
+"3-7",
+"8-23",
+"9-18",
+"10-3",
+"10-19",
+"11-16"
+],
+"monthly": null,
+"arv": "شهيد المسيح مارجرجس",
+"fem": false
+},
+{
+"id": "mark",
+"en": "Saint Mark the Apostle",
+"ar": "مارمرقس الرسول",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲙⲁⲣⲕⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ",
+"doc": "glor-mark",
+"days": [
+"2-30",
+"8-30",
+"10-15"
+],
+"monthly": null,
+"arv": "ناظر الإله الإنجيلي مرقس الرسول",
+"fem": false
+},
+{
+"id": "demiana",
+"en": "Saint Demiana",
+"ar": "القديسة دميانة",
+"cop": "ϯⲁ̀ⲅⲓⲁ Ⲇⲏⲙⲓⲁⲛⲏ",
+"doc": "glor-demiana",
+"days": [
+"5-13",
+"9-12"
+],
+"monthly": null,
+"arv": "عروس المسيح القديسة دميانة",
+"fem": true
+},
+{
+"id": "mina",
+"en": "Saint Mina",
+"ar": "الشهيد مارمينا",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲙⲏⲛⲁ",
+"doc": "glor-mina",
+"days": [
+"3-15",
+"6-17",
+"6-25"
+],
+"monthly": null,
+"arv": "شهيد المسيح مارمينا",
+"fem": false
+},
+{
+"id": "moses",
+"en": "Saint Moses the Black",
+"ar": "القديس موسى الأسود",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲙⲱⲩ̀ⲥⲏⲥ",
+"doc": "glor-moses",
+"days": [
+"10-24"
+],
+"monthly": null,
+"arv": "أبانا القديس الأنبا موسى الأسود",
+"fem": false
+},
+{
+"id": "philopateer",
+"en": "Saint Philopateer Mercurius",
+"ar": "القديس فيلوباتير مرقوريوس (أبي سيفين)",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲫⲓⲗⲟⲡⲁⲧⲏⲣ Ⲙⲉⲣⲕⲟⲩⲣⲓⲟⲥ",
+"doc": "glor-philopateer",
+"days": [
+"2-28",
+"3-25",
+"10-9",
+"11-25",
+"11-30"
+],
+"monthly": null,
+"arv": "شهيد المسيح أبي سيفين",
+"fem": false
+},
+{
+"id": "bishoy",
+"en": "Abba Bishoy",
+"ar": "الأنبا بيشوي",
+"cop": "ⲁⲃⲃⲁ Ⲡⲓϣⲱⲓ",
+"doc": "glor-bishoy-karas",
+"days": [
+"11-8"
+],
+"monthly": null,
+"arv": "أبانا القديس الأنبا بيشوي",
+"fem": false
+},
+{
+"id": "karas",
+"en": "Abba Karas",
+"ar": "الأنبا كاراس",
+"cop": "ⲁⲃⲃⲁ Ⲕⲁⲣⲁⲥ",
+"doc": "glor-bishoy-karas",
+"days": [
+"11-8"
+],
+"monthly": null,
+"arv": "أبانا القديس الأنبا كاراس",
+"fem": false
+},
+{
+"id": "paul-tammoh",
+"en": "Abba Paul of Tammoh",
+"ar": "الأنبا بولا الطموهي",
+"cop": "ⲁⲃⲃⲁ Ⲡⲁⲩⲗⲉ",
+"doc": "glor-bishoy-paul",
+"days": [
+"2-7"
+],
+"monthly": null,
+"arv": "أبانا القديس الأنبا بولا الطموهي",
+"fem": false
+},
+{
+"id": "antony",
+"en": "our holy father Abba Antony",
+"ar": "أبينا القديس الأنبا أنطونيوس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓ",
+"doc": "glor-stephanos",
+"days": [
+"5-22",
+"12-4"
+],
+"monthly": null,
+"arv": "أبانا القديس الأنبا أنطونيوس",
+"fem": false
+},
+{
+"id": "stephen",
+"en": "Saint Stephen the Archdeacon",
+"ar": "القديس اسطفانوس رئيس الشمامسة",
+"cop": "ⲡⲓⲁⲣⲭⲏⲇⲓⲁⲕⲱⲛ Ⲥⲧⲉⲫⲁⲛⲟⲥ",
+"doc": "glor-stephanos",
+"days": [
+"1-15",
+"5-1"
+],
+"monthly": null,
+"arv": "رئيس الشمامسة اسطفانوس",
+"fem": false
+}
+]
+}

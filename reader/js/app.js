@@ -196,6 +196,18 @@
       el('div', { class: 'sr' }, el('button', { class: 'btn', onclick: save }, 'Save'), ' ', note ? el('button', { class: 'btn', onclick: del }, 'Delete') : null, ' ', el('button', { class: 'btn', onclick: close }, 'Cancel')));
     $('#modal').classList.add('open'); $('#modal').setAttribute('aria-hidden', 'false');
   }
+  function saintSettings(body, row) {
+    const box = el('div');
+    body.append(el('div', { class: 'sh' }, S.ui === 'ar' ? 'ألحان القديسين' : "Saints' hymns"), box);
+    getJSON('data/saints.json').then(d => {
+      const opt = [['auto', S.ui === 'ar' ? 'في تذكاره' : 'On their day'], ['on', S.ui === 'ar' ? 'دائماً' : 'Always'], ['off', S.ui === 'ar' ? 'إيقاف' : 'Off']];
+      box.append(row(S.ui === 'ar' ? 'المديحة ومرد الإبركسيس والإنجيل' : 'Melody, Praxis and Gospel responses',
+        S.ui === 'ar' ? 'تظهر تلقائياً في يوم تذكار القديس.' : 'Shown automatically on the saint’s commemoration, or always / never.'));
+      for (const x of d.saints) box.append(row(S.ui === 'ar' ? x.ar : x.en.replace(/^the /, ''), null,
+        el('select', { onchange: e => { S.saints = Object.assign({}, S.saints || {}, { [x.id]: e.target.value }); save(); rerender(); } },
+          opt.map(([v, l]) => el('option', { value: v, selected: ((S.saints || {})[x.id] || 'auto') === v ? true : null }, l)))));
+    }).catch(() => {});
+  }
   function directorSettings(body, row) {
     const box = el('div');
     body.append(el('div', { class: 'sh' }, S.ui === 'ar' ? 'المرتل / المسؤول' : 'Director'), box);
@@ -358,6 +370,37 @@
     const ar = x => /[؀-ۿ]/.test(x) && (x.match(/[؀-ۿ]/g) || []).length > (x.match(/[A-Za-z]/g) || []).length;
     const rows = [{ kind: 'heading', en: s.title }, ...s.slides.map(x => ar(x) ? { ar: x, cls: 'song' } : { en: x, cls: 'song' })];
     return { meta: { title: { en: s.title } }, sec: { id, title: { en: s.title, ar: '' }, rows } };
+  }
+
+
+  // ------------------------------------------------------------------ saints of the day: responses and melodies
+  // A saint's hymns show automatically on their commemoration (from the Synaxarium, plus the monthly
+  // 12th for Archangel Michael and 21st for St Mary), or always / never as set in Settings > Saints.
+  const MELODY_KEY = { mary: /Mary/, michael: /Michael/, george: /George/, mark: /Mark/, demiana: /Demiana/, mina: /Mina/, moses: /Moses/,
+    philopateer: /Philopateer|Mercurius/, bishoy: /Bishoy/, karas: /Karas/, 'paul-tammoh': /Paul/, antony: /Ant(h)?ony/, stephen: /Stephanos|Stephen/ };
+  async function saintsFor(j) {
+    let list; try { list = (await getJSON('data/saints.json')).saints; } catch (e) { return []; }
+    const c = CopticCal.jdnToCoptic(j), key = c.m + '-' + c.d, set = S.saints || {};
+    return list.filter(x => { const m = set[x.id] || 'auto'; return m === 'on' || (m === 'auto' && (x.days.includes(key) || x.monthly === c.d)); });
+  }
+  const saintResponse = (x, kind) => kind === 'praxis'
+    ? [{ kind: 'heading', en: 'Praxis response — ' + x.en, ar: 'مرد الإبركسيس — ' + x.ar },
+       { kind: 'rubric', en: 'The Church’s general response for the saints, with the saint’s name.', ar: 'المرد العام للقديسين باسم القديس.' },
+       { cop: 'Ⲧⲱⲃϩ ⲉ̀ⲡ̀ϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ ⲱ̀ ' + x.cop + ': ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.', en: 'Pray to the Lord on our behalf, O ' + x.en.replace(/^the /, '') + ', that He may forgive us our sins.', ar: (x.fem ? 'اطلبي' : 'اطلب') + ' من الرب عنا يا ' + (x.arv || x.ar) + '، ليغفر لنا خطايانا.' }]
+    : [{ kind: 'heading', en: 'Gospel response — ' + x.en, ar: 'مرد الإنجيل — ' + x.ar },
+       { kind: 'rubric', en: 'The Church’s general response for the saints, with the saint’s name.', ar: 'المرد العام للقديسين باسم القديس.' },
+       { cop: 'Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ' + x.cop + ': Ⲡ̀ϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.', en: 'Through the intercessions of ' + x.en + ', O Lord, grant us the forgiveness of our sins.', ar: 'بشفاعات ' + x.ar + '، يا رب أنعم لنا بمغفرة خطايانا.' }];
+  async function saintMelody(x) {
+    try {
+      const G = await getJSON('data/glorifications.json');
+      const sec = G.sections.find(s => s.id === x.doc); if (!sec) return [];
+      const rows = sec.rows, k = MELODY_KEY[x.id] || /./;
+      let a = rows.findIndex(r => r.kind === 'heading' && /^(Another )?Melody/.test(r.en || '') && k.test(r.en || ''));
+      if (a < 0) a = rows.findIndex(r => r.kind === 'heading' && /^Melody/.test(r.en || ''));
+      if (a < 0) return [];
+      let b = rows.findIndex((r, i) => i > a && r.kind === 'heading');
+      return rows.slice(a, b < 0 ? undefined : b).map(r => Object.assign({}, r));
+    } catch (e) { return []; }
   }
 
   // ------------------------------------------------------------------ daily readings (Katameros)
@@ -523,7 +566,9 @@
       const body = e ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
         ...e.titles.map(x => ({ kind: 'rubric', en: x, tr: true })), ...e.paras.map(x => ({ en: x, tr: true }))]
         : [{ kind: 'rubric', en: 'This day is not in the Synaxarium book.' }];
-      rows = [...body, ...rows];
+      const melodies = [];
+      for (const x of await saintsFor(j)) melodies.push(...await saintMelody(x));
+      rows = [...body, ...melodies, ...rows];
     } else if (def.svc !== 'liturgy') {
       const svc = R[def.svc] || {};
       rows = await deaconSlice('dc-offering-of-incense-vespers-matins', 'LITANY OF THE GOSPEL', '(Concluding Prayer');
@@ -568,6 +613,8 @@
       }
     }
     rows = (await Promise.all(rows.map(x => x._ar ? arabicPassage(x._ar) : [x]))).flat();
+    if (!R.pascha && (def.part === 'acts' || def.part === 'pg'))
+      for (const x of await saintsFor(j)) rows.push(...saintResponse(x, def.part === 'acts' ? 'praxis' : 'gospel'));
     return { id, title: { en: tt(def.title), ar: def.title.ar }, rows: [...head, ...rows] };
   }
 
@@ -1215,6 +1262,7 @@
       row(t('selectDate'), (S.fixedJdn ? gregText(S.fixedJdn) : t('live')), el('a', { class: 'btn', href: '#/date', onclick: closeAll }, t('selectOccasion'))),
       row(t('scripture'), null, el('span', { class: 'badge' }, t('nkjv'))),
       el('div', { class: 'sr' }, el('button', { class: 'btn', onclick: () => { S = JSON.parse(JSON.stringify(DEFAULTS)); refresh(); } }, t('reset'))));
+    saintSettings(body, row);
     directorSettings(body, row);
   }
   function rerender() { if (current.id && location.hash.startsWith('#/doc/')) renderDoc(); else route(); }

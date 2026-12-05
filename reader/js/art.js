@@ -118,6 +118,12 @@
     `<path d="M34 78 C22 60 24 34 38 22 M66 78 C78 60 76 34 62 22" stroke="#e2bd5e" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M30 34 h40" stroke="#e2bd5e" stroke-width="3"/><path d="M32 78 h36" stroke="#e2bd5e" stroke-width="5" stroke-linecap="round"/>
      ${[40, 46, 52, 58].map(x => `<path d="M${x} 35 V77" stroke="#f7e3a0" stroke-width="1.2"/>`).join('')}<circle cx="38" cy="22" r="3" fill="#e2bd5e"/><circle cx="62" cy="22" r="3" fill="#e2bd5e"/>
      <path d="M74 14 v14" stroke="#f7e3a0" stroke-width="2"/><ellipse cx="71" cy="28" rx="4" ry="3" fill="#f7e3a0"/><path d="M74 14 l8 3" stroke="#f7e3a0" stroke-width="2"/>`);
+
+  // saints: a haloed saint holding a cross
+  A.saints = frame(GOLD,
+    `<circle cx="50" cy="36" r="17" fill="#f3d58a" stroke="#7a5418" stroke-width="2"/><circle cx="50" cy="38" r="10" fill="#e9c9a0" stroke="#7a5418"/>
+     <path d="M30 88 q2 -30 20 -36 q18 6 20 36z" fill="#8a2a1a" stroke="#5a1408"/><path d="M42 58 l8 26 l8 -26" fill="#e2bd5e" opacity=".6"/>
+     ${copticCross(68, 70, 12, '#7a5418')}`);
   A.default = A.cross;
   window.TILE_ART = A;
 })();

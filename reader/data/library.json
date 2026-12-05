@@ -11016,6 +11016,1690 @@
      "The Concluding Canon"
     ]
    ]
+  },
+  "glor-george": {
+   "file": "glorifications.json",
+   "title": {
+    "en": "Glorification of St George",
+    "ar": "تمجيد مارجرجس"
+   },
+   "heads": [
+    [
+     0,
+     "Glorification for the Great St. George"
+    ],
+    [
+     2,
+     "Hymn of the Blessing"
+    ],
+    [
+     6,
+     "Hymn “O Kurioc = The Lord is with you” \""
+    ],
+    [
+     45,
+     "Hymn “Pouro = O King of Peace” \""
+    ],
+    [
+     51,
+     "Hymn “Hail To You O Mary the Mother of the Holy” \""
+    ],
+    [
+     53,
+     "Melody for the Great St. George"
+    ],
+    [
+     126,
+     "Hymn “Apekran = Your Name Is So Great” \""
+    ],
+    [
+     128,
+     "Hymn “Qen `vran = In the Name of the Father"
+    ],
+    [
+     132,
+     "Hymn “Let us gather, we, the people” \""
+    ],
+    [
+     136,
+     "Hymn “A crown of gold” \""
+    ],
+    [
+     140,
+     "Hymn “May the peace of God be with you all” \""
+    ],
+    [
+     144,
+     "Hymn O Our Lord Jesus Christ"
+    ],
+    [
+     160,
+     "The Concluding Hymn"
+    ],
+    [
+     167,
+     "Hymn Ak[i `t,aric `mMw`ucyc"
+    ],
+    [
+     169,
+     "وفي حضور الآب البطرك أو المطران أو الأسقف يقال الآتي"
+    ],
+    [
+     179,
+     "The Short Blessing"
+    ],
+    [
+     195,
+     "On Sunday, he adds:"
+    ]
+   ]
+  },
+  "glor-mark": {
+   "file": "glorifications.json",
+   "title": {
+    "en": "Glorification of St Mark",
+    "ar": "تمجيد مارمرقس"
+   },
+   "heads": [
+    [
+     0,
+     "Glorification for the Great Martyr St. Mark the Apostle"
+    ],
+    [
+     2,
+     "Hymn of the Blessing"
+    ],
+    [
+     6,
+     "Hymn “O Kurioc = The Lord is with you” \""
+    ],
+    [
+     45,
+     "Hymn “Pouro = O King of Peace” \""
+    ],
+    [
+     51,
+     "Hymn “Hail To You O Mary the Mother of the Holy” \""
+    ],
+    [
+     53,
+     "Melody for the Great St. Mark the Apostle"
+    ],
+    [
+     182,
+     "Hymn “Apekran = Your Name Is So Great” \""
+    ],
+    [
+     185,
+     "Hymn “Qen `vran = In the Name of the Father"
+    ],
+    [
+     189,
+     "Hymn “Let us gather, we, the people” \""
+    ],
+    [
+     193,
+     "Hymn “A crown of gold” \""
+    ],
+    [
+     197,
+     "Hymn “May the peace of God be with you all” \""
+    ],
+    [
+     201,
+     "Hymn O Our Lord Jesus Christ"
+    ],
+    [
+     217,
+     "The Concluding Hymn"
+    ],
+    [
+     224,
+     "Hymn Ak[i `t,aric `mMw`ucyc"
+    ],
+    [
+     226,
+     "وفي حضور الآب البطرك أو المطران أو الأسقف يقال الآتي"
+    ],
+    [
+     236,
+     "The Short Blessing"
+    ],
+    [
+     252,
+     "On Sunday, he adds:"
+    ]
+   ]
+  },
+  "glor-mary": {
+   "file": "glorifications.json",
+   "title": {
+    "en": "Glorification of St Mary",
+    "ar": "تمجيد العذراء مريم"
+   },
+   "heads": [
+    [
+     0,
+     "Glorification for our Lady the Virgin St. Mary"
+    ],
+    [
+     1,
+     "Table of Contents"
+    ],
+    [
+     3,
+     "Hymn of the Blessing"
+    ],
+    [
+     8,
+     "Hymn “O Kurioc = The Lord is with you” \""
+    ],
+    [
+     47,
+     "Hymn “Ya Meem Reh Yeh Meem = O MARY” \""
+    ],
+    [
+     48,
+     "1. O Mary, Lady of virgins, you Ya meem reh yeh meem, ya set .1"
+    ],
+    [
+     50,
+     "Light. noor el anwar."
+    ],
+    [
+     52,
+     "You were exalted, by The Wa wohebty ta3zeem, men"
+    ],
+    [
+     54,
+     "Lord Himself, you bore the 3endo qad sar, wa 7amalty Al"
+    ],
+    [
+     59,
+     "They give you blessings, in Yo3tonek el tooba, fi kolel"
+    ],
+    [
+     63,
+     "Joachim, exalted above the el Cherubim."
+    ],
+    [
+     65,
+     "2. You attained what no one Man nal ma nolty, ya om el .2"
+    ],
+    [
+     68,
+     "To the Divine you became, a Wa lel lahot serty, hegaban lel"
+    ],
+    [
+     74,
+     " O tabernacle of the covenant, Ya taboot el3ahde, ya "
+    ],
+    [
+     75,
+     "O censer of Aaron, O spirit of magmaret Haroun, ya ro7 el magd,"
+    ],
+    [
+     77,
+     "O the light of eyes, with you Ya noor el3oyoon, beky"
+    ],
+    [
+     84,
+     "Your son has purged death, Beb’nek zalet el neqma, ya"
+    ],
+    [
+     86,
+     "O the intercessor of saints, shafe3at el qedisin, shafe3etna fil"
+    ],
+    [
+     90,
+     " Hail to you, O Lady of Oqadem laky el ta3zeem, ya "
+    ],
+    [
+     93,
+     "Righteous is your Son, He Wel mawlood menky karim,"
+    ],
+    [
+     97,
+     "God, the Creator of ages. 3azeem, khalek el ad har."
+    ],
+    [
+     99,
+     "4. The adornment of virgins, the Ya zen el abkar, ya qods el .4"
+    ],
+    [
+     102,
+     "O treasure of grace, O Ya kanz el ne3ma, ya om el"
+    ],
+    [
+     104,
+     "Mother of Mercy, truly you are ra7ma, anty heyal karma, al"
+    ],
+    [
+     108,
+     "Jerusalem, glorious and al magd wal fakhar. ."
+    ],
+    [
+     111,
+     "You are Zion, O precious maknoon, fakakty el masgoon, min"
+    ],
+    [
+     115,
+     "5. Your son saved Adam, the Ebnek khalas Adam, el khaty .5"
+    ],
+    [
+     118,
+     "The Lord from your Rabek men soghrek, lamma"
+    ],
+    [
+     124,
+     " He sent you Gabriel, the Arsal laky Ghabriel, "
+    ],
+    [
+     125,
+     "Messenger of His words, and bemo7kam el aqwal, wa basharoky"
+    ],
+    [
+     129,
+     "His Holy Spirit, filled and fi a7shaky, ya 3adra toobaky, fi"
+    ],
+    [
+     133,
+     "6. The Unseen and Holy, was En gher el ma7sos, Al Rab el .6"
+    ],
+    [
+     135,
+     "Jesus, for all eyes to see Isous, wa nazarat-ho el absar. ."
+    ],
+    [
+     136,
+     "Moses saw the bush, blazing Mousa raa el3awsag, wal nar"
+    ],
+    [
+     142,
+     " The blazing bush, which En ma raat-ho el3aynan, "
+    ],
+    [
+     143,
+     "Moses had seen, was indeed moltaheban bel niran, fi el3awsag"
+    ],
+    [
+     144,
+     "Mary, the adornment of virgins. wal aghsan, heya Mariam zenat el ."
+    ],
+    [
+     145,
+     "The fire is Jesus, the Holy abkar."
+    ],
+    [
+     147,
+     "Lord, who gave us the Law, Wel nar heya Isous, Al Rab el-"
+    ],
+    [
+     153,
+     "Almighty King. malek el gabar. ."
+    ],
+    [
+     154,
+     "Ezekiel saw a door, through 7azqeyal raa bab, dakhal feeh"
+    ],
+    [
+     160,
+     " Highly exalted are you, and 3alen howa qadrek, le’an "
+    ],
+    [
+     165,
+     "And also Daniel, prophesied qal, ra’ayto el korsy el3al, 3aleyal"
+    ],
+    [
+     169,
+     "8. In the firmaments high I saw, Nazarto fok el arkan, shebh .8"
+    ],
+    [
+     172,
+     "He is The Lord of Hosts, Wa howa Rabo el qowat, wa"
+    ],
+    [
+     178,
+     " O daughter of Joachim, you Ya ebnat Yoakim, fokt el "
+    ],
+    [
+     182,
+     "The Lord was born from Menky gaa el mawlood, al Rab"
+    ],
+    [
+     188,
+     "9. The sound of the first string, El watar el awal, qawlon .9"
+    ],
+    [
+     190,
+     "Virgin will carry, the Almighty malek el gabar."
+    ],
+    [
+     192,
+     "And with the second string, El watar el tany, Dawood fil"
+    ],
+    [
+     194,
+     "David rejoices, chanting with tahany, yoratel bel al7an, ma3 darb"
+    ],
+    [
+     200,
+     "The fourth string is sounded, El watar el rabe3, esghy ya"
+    ],
+    [
+     205,
+     "With the sixth he sung, Wel sades qal fih, qawlan ma"
+    ],
+    [
+     211,
+     " With the seventh string he Wel sabe3 ez qal, ya gabal "
+    ],
+    [
+     213,
+     "God, the High took flesh from mota3al, bela shak wala enkar. ."
+    ],
+    [
+     216,
+     "And with the eighth he sang, Mariam, ekhtarha el mo3azam,"
+    ],
+    [
+     220,
+     "11. With the ninth string he said, Wel tasea qal 3anha, yezhar .11"
+    ],
+    [
+     225,
+     "With the tenth he sang, the El watar el3asher, Allah el"
+    ],
+    [
+     229,
+     " There isn’t in all ages, anyone Lam yowgad fel dahr, methlek "
+    ],
+    [
+     234,
+     "O Lady of the creation, the el eman, ana 3abdek 7ayran,"
+    ],
+    [
+     238,
+     "12. Highly exalted are you, do 3alen howa qadrek, la tatroky .12"
+    ],
+    [
+     240,
+     "Son to save me, from the fire. mel nar. ."
+    ],
+    [
+     241,
+     "For your intercession, is Enek khair man yeshfa3, wa lel"
+    ],
+    [
+     247,
+     " Arise O poor one, and clothe Qom enhad ya meskeen, wa "
+    ],
+    [
+     249,
+     "Amen, for us she intercedes. amin, fa heya tashfa3 fel 7odar. ."
+    ],
+    [
+     251,
+     "The persistent servant, will Wel nazem el meskeen,"
+    ],
+    [
+     257,
+     "Mariam Ya Ebnat Yoakim"
+    ],
+    [
+     258,
+     "1. Mariam, O daughter of 1. Mariam Ya Ebnat Yoakim, .1"
+    ],
+    [
+     259,
+     "Joachim, we bid you all Laky menna kol el ta3zeem"
+    ],
+    [
+     265,
+     "{O Virgin, Mother of Christ, Ya Negmah betedwy fel ferdos"
+    ],
+    [
+     271,
+     "2. You are the joy of Eve and 2. Enty farah omena 7awa, .2"
+    ],
+    [
+     273,
+     "Isaiah. You carried the bearer of 7amalty 7amel el sama"
+    ],
+    [
+     278,
+     "{You have seen your God shelteeh"
+    ],
+    [
+     282,
+     "Him and fed Him milk. How did El Rab Yaso3, ezay 7aweteeh"
+    ],
+    [
+     286,
+     "3. Who can describe your glory, 3. Meen yekdar yowsef magdeek, .3"
+    ],
+    [
+     287,
+     "O you who beholds all virtues. Kol el fadael 3andek"
+    ],
+    [
+     288,
+     "Take me O mother into your Dommeny ya omy le 7odnek"
+    ],
+    [
+     291,
+     "{With your wonders, I am {Be 3agaybek ana, dayman {"
+    ],
+    [
+     298,
+     "4. Mariam, O joy of Jacob. O 4. Mariam ya tahlil Ya3kob .4"
+    ],
+    [
+     300,
+     "Your persistence resembles Job, Thabatek yoshbeh Ayoub"
+    ],
+    [
+     301,
+     "O you who are steadfast against Ya thabtah ded el 7oroob"
+    ],
+    [
+     305,
+     "{Mariam, O Virgin, you are Ya aweya kal nabby Elia"
+    ],
+    [
+     311,
+     "Hymn “Rasi ne = Rejoice O Theotokos” \""
+    ],
+    [
+     342,
+     "Hymn “Deute pentyc = Come All You Nations” \""
+    ],
+    [
+     354,
+     "Hymn “Ari`precbeuin = Intercede on our behalf” \""
+    ],
+    [
+     358,
+     "Hymn “Cena `tso = Many Are All Your Wonders” \""
+    ],
+    [
+     368,
+     "Hymn “Atai par;enoc = Today, This Virgin Received Honor” \""
+    ],
+    [
+     380,
+     "Hymn “Pouro = O King of Peace” \""
+    ],
+    [
+     386,
+     "Hymn “Hail To You O Mary the Mother of the Holy” \""
+    ],
+    [
+     389,
+     "Hymn “Hail to You O Mary”"
+    ],
+    [
+     478,
+     "Hymn “Qen `vran = In the Name of the Father"
+    ],
+    [
+     482,
+     "Hymn “Let us gather, we, the people” \""
+    ],
+    [
+     486,
+     "Hymn “A crown of gold” \""
+    ],
+    [
+     490,
+     "Hymn “May the peace of God be with you all”"
+    ],
+    [
+     494,
+     "Hymn O Our Lord Jesus Christ"
+    ],
+    [
+     510,
+     "The Concluding Hymn"
+    ],
+    [
+     517,
+     "Hymn Ak[i `t,aric `mMw`ucyc"
+    ],
+    [
+     519,
+     "وفي حضور الآب البطرك أو المطران أو الأسقف يقال الآتي"
+    ],
+    [
+     528,
+     "The Short Blessing"
+    ],
+    [
+     545,
+     "On Sunday, he adds:"
+    ]
+   ]
+  },
+  "glor-mary-michael": {
+   "file": "glorifications.json",
+   "title": {
+    "en": "Glorification of St Mary and Archangel Michael",
+    "ar": "تمجيد العذراء والملاك ميخائيل"
+   },
+   "heads": [
+    [
+     0,
+     "Glorification for our Lady the Virgin St. Mary And Archangel Michael"
+    ],
+    [
+     1,
+     "Table of Contents"
+    ],
+    [
+     3,
+     "Hymn of the Blessing"
+    ],
+    [
+     9,
+     "Hymn “O Kurioc = The Lord is with you” \""
+    ],
+    [
+     48,
+     "Hymn “Ya Meem Reh Yeh Meem = O MARY” \""
+    ],
+    [
+     49,
+     "1. O Mary, Lady of virgins, you Ya meem reh yeh meem, ya set .1"
+    ],
+    [
+     51,
+     "Light. noor el anwar."
+    ],
+    [
+     52,
+     "You were exalted, by The Wa wohebty ta3zeem, men"
+    ],
+    [
+     54,
+     "Lord Himself, you bore the 3endo qad sar, wa 7amalty Al"
+    ],
+    [
+     59,
+     "They give you blessings, in Yo3tonek el tooba, fi kolel"
+    ],
+    [
+     63,
+     "Joachim, exalted above the el Cherubim."
+    ],
+    [
+     65,
+     "2. You attained what no one Man nal ma nolty, ya om el .2"
+    ],
+    [
+     68,
+     "To the Divine you became, a Wa lel lahot serty, hegaban lel"
+    ],
+    [
+     72,
+     " O tabernacle of the covenant, Ya taboot el3ahde, ya "
+    ],
+    [
+     73,
+     "O censer of Aaron, O spirit of magmaret Haroun, ya ro7 el magd,"
+    ],
+    [
+     75,
+     "O the light of eyes, with you Ya noor el3oyoon, beky"
+    ],
+    [
+     82,
+     "Your son has purged death, Beb’nek zalet el neqma, ya"
+    ],
+    [
+     84,
+     "O the intercessor of saints, shafe3at el qedisin, shafe3etna fil"
+    ],
+    [
+     88,
+     " Hail to you, O Lady of Oqadem laky el ta3zeem, ya "
+    ],
+    [
+     91,
+     "Righteous is your Son, He Wel mawlood menky karim,"
+    ],
+    [
+     95,
+     "God, the Creator of ages. 3azeem, khalek el ad har."
+    ],
+    [
+     97,
+     "4. The adornment of virgins, the Ya zen el abkar, ya qods el .4"
+    ],
+    [
+     100,
+     "O treasure of grace, O Ya kanz el ne3ma, ya om el"
+    ],
+    [
+     102,
+     "Mother of Mercy, truly you are ra7ma, anty heyal karma, al"
+    ],
+    [
+     106,
+     "Jerusalem, glorious and al magd wal fakhar. ."
+    ],
+    [
+     109,
+     "You are Zion, O precious maknoon, fakakty el masgoon, min"
+    ],
+    [
+     113,
+     "5. Your son saved Adam, the Ebnek khalas Adam, el khaty .5"
+    ],
+    [
+     116,
+     "The Lord from your Rabek men soghrek, lamma"
+    ],
+    [
+     122,
+     " He sent you Gabriel, the Arsal laky Ghabriel, "
+    ],
+    [
+     123,
+     "Messenger of His words, and bemo7kam el aqwal, wa basharoky"
+    ],
+    [
+     132,
+     "Jesus, for all eyes to see Isous, wa nazarat-ho el absar. ."
+    ],
+    [
+     133,
+     "Moses saw the bush, blazing Mousa raa el3awsag, wal nar"
+    ],
+    [
+     139,
+     " The blazing bush, which En ma raat-ho el3aynan, "
+    ],
+    [
+     140,
+     "Moses had seen, was indeed moltaheban bel niran, fi el3awsag"
+    ],
+    [
+     141,
+     "Mary, the adornment of virgins. wal aghsan, heya Mariam zenat el ."
+    ],
+    [
+     142,
+     "The fire is Jesus, the Holy abkar."
+    ],
+    [
+     144,
+     "Lord, who gave us the Law, Wel nar heya Isous, Al Rab el-"
+    ],
+    [
+     150,
+     "Almighty King. malek el gabar. ."
+    ],
+    [
+     151,
+     "Ezekiel saw a door, through 7azqeyal raa bab, dakhal feeh"
+    ],
+    [
+     157,
+     " Highly exalted are you, and 3alen howa qadrek, le’an "
+    ],
+    [
+     162,
+     "And also Daniel, prophesied qal, ra’ayto el korsy el3al, 3aleyal"
+    ],
+    [
+     166,
+     "8. In the firmaments high I saw, Nazarto fok el arkan, shebh .8"
+    ],
+    [
+     169,
+     "He is The Lord of Hosts, Wa howa Rabo el qowat, wa"
+    ],
+    [
+     175,
+     " O daughter of Joachim, you Ya ebnat Yoakim, fokt el "
+    ],
+    [
+     179,
+     "The Lord was born from Menky gaa el mawlood, al Rab"
+    ],
+    [
+     184,
+     "9. The sound of the first string, El watar el awal, qawlon .9"
+    ],
+    [
+     186,
+     "Virgin will carry, the Almighty malek el gabar."
+    ],
+    [
+     188,
+     "And with the second string, El watar el tany, Dawood fil"
+    ],
+    [
+     190,
+     "David rejoices, chanting with tahany, yoratel bel al7an, ma3 darb"
+    ],
+    [
+     196,
+     "The fourth string is sounded, El watar el rabe3, esghy ya"
+    ],
+    [
+     201,
+     "With the sixth he sung, Wel sades qal fih, qawlan ma"
+    ],
+    [
+     207,
+     " With the seventh string he Wel sabe3 ez qal, ya gabal "
+    ],
+    [
+     209,
+     "God, the High took flesh from mota3al, bela shak wala enkar. ."
+    ],
+    [
+     212,
+     "And with the eighth he sang, Mariam, ekhtarha el mo3azam,"
+    ],
+    [
+     216,
+     "11. With the ninth string he said, Wel tasea qal 3anha, yezhar .11"
+    ],
+    [
+     221,
+     "With the tenth he sang, the El watar el3asher, Allah el"
+    ],
+    [
+     225,
+     " There isn’t in all ages, anyone Lam yowgad fel dahr, methlek "
+    ],
+    [
+     235,
+     "12. Highly exalted are you, do 3alen howa qadrek, la tatroky .12"
+    ],
+    [
+     237,
+     "Son to save me, from the fire. mel nar. ."
+    ],
+    [
+     238,
+     "For your intercession, is Enek khair man yeshfa3, wa lel"
+    ],
+    [
+     244,
+     " Arise O poor one, and clothe Qom enhad ya meskeen, wa "
+    ],
+    [
+     246,
+     "Amen, for us she intercedes. amin, fa heya tashfa3 fel 7odar. ."
+    ],
+    [
+     247,
+     "The persistent servant, will Wel nazem el meskeen,"
+    ],
+    [
+     253,
+     "Mariam Ya Ebnat Yoakim"
+    ],
+    [
+     254,
+     "1. Mariam, O daughter of 1. Mariam Ya Ebnat Yoakim, .1"
+    ],
+    [
+     255,
+     "Joachim, we bid you all Laky menna kol el ta3zeem"
+    ],
+    [
+     261,
+     "{O Virgin, Mother of Christ, Ya Negmah betedwy fel ferdos"
+    ],
+    [
+     267,
+     "2. You are the joy of Eve and 2. Enty farah omena 7awa, .2"
+    ],
+    [
+     269,
+     "Isaiah. You carried the bearer of 7amalty 7amel el sama"
+    ],
+    [
+     274,
+     "{You have seen your God shelteeh"
+    ],
+    [
+     278,
+     "Him and fed Him milk. How did El Rab Yaso3, ezay 7aweteeh"
+    ],
+    [
+     281,
+     "3. Who can describe your glory, 3. Meen yekdar yowsef magdeek, .3"
+    ],
+    [
+     282,
+     "O you who beholds all virtues. Kol el fadael 3andek"
+    ],
+    [
+     283,
+     "Take me O mother into your Dommeny ya omy le 7odnek"
+    ],
+    [
+     295,
+     "Your persistence resembles Job, Thabatek yoshbeh Ayoub"
+    ],
+    [
+     297,
+     "O you who are steadfast against Ya thabtah ded el 7oroob"
+    ],
+    [
+     301,
+     "{Mariam, O Virgin, you are Ya aweya kal nabby Elia"
+    ],
+    [
+     307,
+     "Hymn “Rasi ne = Rejoice O Theotokos” \""
+    ],
+    [
+     338,
+     "Hymn “Deute pentyc = Come All You Nations” \""
+    ],
+    [
+     350,
+     "Hymn “Ari`precbeuin = Intercede on our behalf” \""
+    ],
+    [
+     354,
+     "Hymn “Cena `tso = Many Are All Your Wonders” \""
+    ],
+    [
+     364,
+     "Hymn “Atai par;enoc = Today, This Virgin Received Honor” \""
+    ],
+    [
+     376,
+     "Hymn “Pouro = O King of Peace” \""
+    ],
+    [
+     382,
+     "Melody “Hail To You O Mary the Mother of the Holy” \""
+    ],
+    [
+     384,
+     "Melody “Hail to You O Mary”"
+    ],
+    [
+     473,
+     "Melody for the Feast of Archangel Michael (12th of each Coptic month) )"
+    ],
+    [
+     476,
+     "Hymn “Qen `vran = In the Name of the Father"
+    ],
+    [
+     481,
+     "Hymn “Let us gather, we, the people” \""
+    ],
+    [
+     486,
+     "Hymn “A crown of gold” \""
+    ],
+    [
+     491,
+     "Hymn “May the peace of God be with you all”"
+    ],
+    [
+     496,
+     "Hymn O Our Lord Jesus Christ"
+    ],
+    [
+     512,
+     "The Concluding Hymn"
+    ],
+    [
+     519,
+     "Hymn Ak[i `t,aric `mMw`ucyc"
+    ],
+    [
+     521,
+     "وفي حضور الآب البطرك أو المطران أو الأسقف يقال الآتي"
+    ],
+    [
+     531,
+     "The Short Blessing"
+    ],
+    [
+     547,
+     "On Sunday, he adds:"
+    ]
+   ]
+  },
+  "glor-demiana": {
+   "file": "glorifications.json",
+   "title": {
+    "en": "Glorification of St Demiana",
+    "ar": "تمجيد القديسة دميانة"
+   },
+   "heads": [
+    [
+     0,
+     "Glorification for the Great Martyr St. Demiana"
+    ],
+    [
+     2,
+     "Hymn of the Blessing"
+    ],
+    [
+     6,
+     "Hymn “O Kurioc = The Lord is with you” \""
+    ],
+    [
+     45,
+     "Hymn “Pouro = O King of Peace” \""
+    ],
+    [
+     51,
+     "Hymn “Hail To You O Mary the Mother of the Holy” \""
+    ],
+    [
+     53,
+     "Melody for the Great St. Demiana"
+    ],
+    [
+     57,
+     "Hymn “Qen `vran = In the Name of the Father"
+    ],
+    [
+     61,
+     "Hymn “Let us gather, we, the people” \""
+    ],
+    [
+     65,
+     "Hymn “A crown of gold” \""
+    ],
+    [
+     69,
+     "Hymn “May the peace of God be with you all” \""
+    ],
+    [
+     73,
+     "Hymn O Our Lord Jesus Christ"
+    ],
+    [
+     89,
+     "The Concluding Hymn"
+    ],
+    [
+     96,
+     "Hymn Ak[i `t,aric `mMw`ucyc"
+    ],
+    [
+     98,
+     "وفي حضور الآب البطرك أو المطران أو الأسقف يقال الآتي"
+    ],
+    [
+     108,
+     "The Short Blessing"
+    ],
+    [
+     124,
+     "On Sunday, he adds:"
+    ]
+   ]
+  },
+  "glor-mina": {
+   "file": "glorifications.json",
+   "title": {
+    "en": "Glorification of St Mina",
+    "ar": "تمجيد مارمينا"
+   },
+   "heads": [
+    [
+     0,
+     "Glorification for St. Mina"
+    ],
+    [
+     1,
+     "Table of Conetns"
+    ],
+    [
+     3,
+     "Hymn of the Blessing"
+    ],
+    [
+     7,
+     "Hymn “O Kurioc = The Lord is with you” \""
+    ],
+    [
+     46,
+     "Hymn “Pouro = O King of Peace” \""
+    ],
+    [
+     52,
+     "Hymn “Hail To You O Mary the Mother of the Holy” \""
+    ],
+    [
+     54,
+     "Melody for St. Mina, the Wonder Worker (15 Hatour) )"
+    ],
+    [
+     58,
+     "Hymn “Apekran = Your Name Is So Great” \""
+    ],
+    [
+     60,
+     "Hymn “Qen `vran = In the Name of the Father"
+    ],
+    [
+     65,
+     "Hymn “Let us gather, we, the people” \""
+    ],
+    [
+     69,
+     "Hymn “A crown of gold” \""
+    ],
+    [
+     73,
+     "Hymn “May the peace of God be with you all” \""
+    ],
+    [
+     77,
+     "Hymn O Our Lord Jesus Christ"
+    ],
+    [
+     93,
+     "The Concluding Hymn"
+    ],
+    [
+     100,
+     "Hymn Ak[i `t,aric `mMw`ucyc"
+    ],
+    [
+     102,
+     "وفي حضور الآب البطرك أو المطران أو الأسقف يقال الآتي"
+    ],
+    [
+     112,
+     "The Short Blessing"
+    ],
+    [
+     128,
+     "On Sunday, he adds:"
+    ]
+   ]
+  },
+  "glor-moses": {
+   "file": "glorifications.json",
+   "title": {
+    "en": "Glorification of St Moses the Black",
+    "ar": "تمجيد القديس موسى الأسود"
+   },
+   "heads": [
+    [
+     0,
+     "Glorification for the Strong Martyr St. Moses the Black"
+    ],
+    [
+     2,
+     "Hymn of the Blessing"
+    ],
+    [
+     6,
+     "Hymn “O Kurioc = The Lord is with you” \""
+    ],
+    [
+     45,
+     "Hymn “Pouro = O King of Peace” \""
+    ],
+    [
+     51,
+     "Hymn “Hail To You O Mary the Mother of the Holy” \""
+    ],
+    [
+     53,
+     "Melody for the Great St. Moses the Black"
+    ],
+    [
+     234,
+     "Hymn “Apekran = Your Name Is So Great” \""
+    ],
+    [
+     237,
+     "Hymn “Qen `vran = In the Name of the Father"
+    ],
+    [
+     241,
+     "Hymn “Let us gather, we, the people” \""
+    ],
+    [
+     245,
+     "Hymn “A crown of gold” \""
+    ],
+    [
+     249,
+     "Hymn “May the peace of God be with you all” \""
+    ],
+    [
+     253,
+     "Hymn O Our Lord Jesus Christ"
+    ],
+    [
+     269,
+     "The Concluding Hymn"
+    ],
+    [
+     276,
+     "Hymn Ak[i `t,aric `mMw`ucyc"
+    ],
+    [
+     278,
+     "وفي حضور الآب البطرك أو المطران أو الأسقف يقال الآتي"
+    ],
+    [
+     288,
+     "The Short Blessing"
+    ],
+    [
+     304,
+     "On Sunday, he adds:"
+    ]
+   ]
+  },
+  "glor-philopateer": {
+   "file": "glorifications.json",
+   "title": {
+    "en": "Glorification of St Philopateer Mercurius",
+    "ar": "تمجيد أبي سيفين"
+   },
+   "heads": [
+    [
+     0,
+     "Glorification for St. Philopateer Mercurius"
+    ],
+    [
+     1,
+     "Table of Contents"
+    ],
+    [
+     3,
+     "Hymn of the Blessing"
+    ],
+    [
+     7,
+     "Hymn “O Kurioc = The Lord is with you” \""
+    ],
+    [
+     46,
+     "Hymn “Pouro = O King of Peace” \""
+    ],
+    [
+     52,
+     "Hymn “Hail To You O Mary the Mother of the Holy” \""
+    ],
+    [
+     54,
+     "Melody for St. Philopateer Mercurius (25 Hatour) )"
+    ],
+    [
+     60,
+     "Hymn “Apekran = Your Name Is So Great” \""
+    ],
+    [
+     62,
+     "Hymn “Qen `vran = In the Name of the Father"
+    ],
+    [
+     66,
+     "Hymn “Let us gather, we, the people” \""
+    ],
+    [
+     70,
+     "Hymn “A crown of gold” \""
+    ],
+    [
+     74,
+     "Hymn “May the peace of God be with you all” \""
+    ],
+    [
+     78,
+     "Hymn O Our Lord Jesus Christ"
+    ],
+    [
+     94,
+     "The Concluding Hymn"
+    ],
+    [
+     101,
+     "Hymn Ak[i `t,aric `mMw`ucyc"
+    ],
+    [
+     103,
+     "وفي حضور الآب البطرك أو المطران أو الأسقف يقال الآتي"
+    ],
+    [
+     113,
+     "The Short Blessing"
+    ],
+    [
+     130,
+     "On Sunday, he adds:"
+    ]
+   ]
+  },
+  "glor-bishoy-karas": {
+   "file": "glorifications.json",
+   "title": {
+    "en": "Glorification of St Bishoy and St Karas",
+    "ar": "تمجيد الأنبا بيشوي والأنبا كاراس"
+   },
+   "heads": [
+    [
+     0,
+     "Glorification for St. Bishoy and St. Karas"
+    ],
+    [
+     1,
+     "Table of Contents"
+    ],
+    [
+     3,
+     "Hymn of the Blessing “K`cmarwout = Blessed Are You Indeed”"
+    ],
+    [
+     7,
+     "Hymn “O Kurioc = The Lord is with you” \""
+    ],
+    [
+     46,
+     "Hymn “Pouro = O King of Peace” \""
+    ],
+    [
+     52,
+     "Hymn “Hail To You O Mary the Mother of the Holy” \""
+    ],
+    [
+     54,
+     "Melody for St. Bishoy"
+    ],
+    [
+     207,
+     "Melody for St. Karas"
+    ],
+    [
+     210,
+     "Hymn Qen `vran (In the Name of the Father) \""
+    ],
+    [
+     214,
+     "Hymn “Let us gather, we, the people”"
+    ],
+    [
+     218,
+     "Hymn “A crown of gold”"
+    ],
+    [
+     222,
+     "Hymn “May the peace of God be with you all”"
+    ],
+    [
+     226,
+     "Hymn O Our Lord Jesus Christ"
+    ],
+    [
+     242,
+     "The Concluding Hymn"
+    ],
+    [
+     249,
+     "Hymn Ak[i `t,aric `mMw`ucyc"
+    ],
+    [
+     251,
+     "وفي حضور الآب البطرك أو المطران أو الأسقف يقال الآتي"
+    ],
+    [
+     261,
+     "The Short Blessing"
+    ],
+    [
+     277,
+     "On Sunday, he adds:"
+    ]
+   ]
+  },
+  "glor-bishoy-paul": {
+   "file": "glorifications.json",
+   "title": {
+    "en": "Glorification of St Bishoy and St Paul of Tammoh",
+    "ar": "تمجيد الأنبا بيشوي والأنبا بولا الطموهي"
+   },
+   "heads": [
+    [
+     0,
+     "Glorification for St. Bishoy and St. Paul of Tammoh"
+    ],
+    [
+     1,
+     "Table of Contents"
+    ],
+    [
+     3,
+     "Hymn of the Blessing “K`cmarwout = Blessed Are You Indeed”"
+    ],
+    [
+     7,
+     "Hymn “O Kurioc = The Lord is with you” \""
+    ],
+    [
+     46,
+     "Hymn “Pouro = O King of Peace” \""
+    ],
+    [
+     52,
+     "Hymn “Hail To You O Mary the Mother of the Holy” \""
+    ],
+    [
+     54,
+     "Melody for St. Bishoy"
+    ],
+    [
+     207,
+     "Melody for St. Paul of Tammoh"
+    ],
+    [
+     211,
+     "Another Melody for St. Paul of Tammoh"
+    ],
+    [
+     215,
+     "Hymn Qen `vran (In the Name of the Father) \""
+    ],
+    [
+     219,
+     "Hymn “Let us gather, we, the people”"
+    ],
+    [
+     223,
+     "Hymn “A crown of gold”"
+    ],
+    [
+     227,
+     "Hymn “May the peace of God be with you all”"
+    ],
+    [
+     231,
+     "Hymn O Our Lord Jesus Christ"
+    ],
+    [
+     247,
+     "The Concluding Hymn"
+    ],
+    [
+     254,
+     "Hymn Ak[i `t,aric `mMw`ucyc"
+    ],
+    [
+     256,
+     "وفي حضور الآب البطرك أو المطران أو الأسقف يقال الآتي"
+    ],
+    [
+     265,
+     "The Short Blessing"
+    ],
+    [
+     282,
+     "On Sunday, he adds:"
+    ]
+   ]
+  },
+  "glor-stephanos": {
+   "file": "glorifications.json",
+   "title": {
+    "en": "Glorification of St Mary, Michael, George, Philopateer, Mina, Antony, Bishoy and Stephen",
+    "ar": "تمجيد العذراء وميخائيل ومارجرجس وأبي سيفين ومارمينا والأنبا أنطونيوس والأنبا بيشوي واسطفانوس"
+   },
+   "heads": [
+    [
+     1,
+     "Table of Contents"
+    ],
+    [
+     3,
+     "Hymn of the Blessing"
+    ],
+    [
+     11,
+     "Hymn “O Kurioc = The Lord is with you” \""
+    ],
+    [
+     50,
+     "Hymn “Rasi ne = Rejoice” \""
+    ],
+    [
+     81,
+     "Hymn “Pouro = O King of Peace” \""
+    ],
+    [
+     87,
+     "Hymn “Hail To You O Mary the Mother of the Holy” \""
+    ],
+    [
+     89,
+     "Melody for the Feast of Archangel Michael (12th of each Coptic month) )"
+    ],
+    [
+     92,
+     "Melody for St. George (Martyred 23 Baramoda, 307 AD) )"
+    ],
+    [
+     96,
+     "Melody for St. Philopateer Mercurius (Martyred 25 Hatour, 250 AD) )"
+    ],
+    [
+     102,
+     "Melody for St. Mina, the Wonder Worker (Martyred 15 Hatour, 309 AD) )"
+    ],
+    [
+     106,
+     "Melody for St. Anthony (Departed 22 Toba, 355 AD) )"
+    ],
+    [
+     110,
+     "Melody for St. Bishoy (Departed 8 Abeeb, 417 AD) )"
+    ],
+    [
+     263,
+     "Melody for Anba Stephanos"
+    ],
+    [
+     268,
+     "Hymn “Qen `vran = In the name of the Father” \""
+    ],
+    [
+     278,
+     "Hymn O Our Lord Jesus Christ"
+    ],
+    [
+     294,
+     "The Concluding Hymn"
+    ],
+    [
+     301,
+     "Hymn Ak[i `t,aric `mMw`ucyc"
+    ],
+    [
+     303,
+     "وفي حضور الآب البطرك أو المطران أو الأسقف يقال الآتي"
+    ],
+    [
+     312,
+     "The Short Blessing"
+    ],
+    [
+     329,
+     "On Sunday, he adds:"
+    ]
+   ]
+  },
+  "glor-maymar-michael": {
+   "file": "glorifications.json",
+   "title": {
+    "en": "Maymar of Archangel Michael",
+    "ar": "ميمر رئيس الملائكة ميخائيل"
+   },
+   "heads": [
+    [
+     0,
+     "Rites of Maymar of Archangel Michael"
+    ],
+    [
+     1,
+     "Table of Contents"
+    ],
+    [
+     3,
+     "Part 1: The Archangel Michael"
+    ],
+    [
+     4,
+     "1. What is Maymar?"
+    ],
+    [
+     6,
+     "2. The Meaning of the Name “Michael” \""
+    ],
+    [
+     8,
+     "3. The Archangel Michael in the Holy Bible"
+    ],
+    [
+     9,
+     "1. The Book of Daniel .1"
+    ],
+    [
+     11,
+     "The Prince of the Kingdom of Persia"
+    ],
+    [
+     13,
+     "2. Also, the Book of Daniel .2"
+    ],
+    [
+     16,
+     "3. The Book of Joshua .3"
+    ],
+    [
+     18,
+     "4. The Epistle of Jude .4"
+    ],
+    [
+     20,
+     "5. The Book of Revelation .5"
+    ],
+    [
+     22,
+     "6. Church Tradition and Books .6"
+    ],
+    [
+     24,
+     "Part 2: Miracles of Archangel Michael"
+    ],
+    [
+     28,
+     "2. Baba 12: The great miracle with Anba"
+    ],
+    [
+     40,
+     "Ethiopia. .8"
+    ],
+    [
+     41,
+     "8. Baramoudah 12: The great miracle with the"
+    ],
+    [
+     52,
+     "Part 3: Rites of Maymar of Archangel Michael"
+    ],
+    [
+     70,
+     "The Prayer of Thanksgiving"
+    ],
+    [
+     96,
+     "Verses of Cymbals"
+    ],
+    [
+     97,
+     "Adam Verses of Cymbals (Sunday to Tuesday) )"
+    ],
+    [
+     101,
+     "Watos Verses of Cymbals (Wednesday to Saturday) )"
+    ],
+    [
+     104,
+     "Continuation of Verses of Cymbals (in all days)"
+    ],
+    [
+     120,
+     "The Litany of the Sick"
+    ],
+    [
+     145,
+     "Hymn “We worship You, O Christ” \""
+    ],
+    [
+     148,
+     "The Pauline Epistle"
+    ],
+    [
+     171,
+     "Hymn of the Trisagion"
+    ],
+    [
+     177,
+     "The Gospel"
+    ],
+    [
+     186,
+     "The Litany of the Gospel"
+    ],
+    [
+     218,
+     "The Psalm"
+    ],
+    [
+     221,
+     "The Reading of the Gospel"
+    ],
+    [
+     246,
+     "Response to the Gospel"
+    ],
+    [
+     259,
+     "Hymn of the Blessing “Ek Esmaro-ot”"
+    ],
+    [
+     261,
+     "Hymn Pouro (O King of Peace) \""
+    ],
+    [
+     267,
+     "Melody for the Feast of Archangel Michael"
+    ],
+    [
+     271,
+     "Hymn “Qen `vran = In the Name of the Father"
+    ],
+    [
+     273,
+     "Hymn O Our Lord Jesus Christ"
+    ],
+    [
+     289,
+     "Concluding Hymn"
+    ]
+   ]
   }
  },
  "nodes": {
@@ -12581,6 +14265,9 @@
      "node": "baptism"
     },
     {
+     "node": "saints"
+    },
+    {
      "node": "crowning"
     },
     {
@@ -13166,6 +14853,53 @@
     },
     {
      "doc": "pro-4"
+    }
+   ]
+  },
+  "saints": {
+   "id": "saints",
+   "title": {
+    "en": "Saints' Glorifications",
+    "ar": "تماجيد القديسين"
+   },
+   "icon": "saints",
+   "view": "list",
+   "items": [
+    {
+     "doc": "glor-george"
+    },
+    {
+     "doc": "glor-mark"
+    },
+    {
+     "doc": "glor-mary"
+    },
+    {
+     "doc": "glor-mary-michael"
+    },
+    {
+     "doc": "glor-demiana"
+    },
+    {
+     "doc": "glor-mina"
+    },
+    {
+     "doc": "glor-moses"
+    },
+    {
+     "doc": "glor-philopateer"
+    },
+    {
+     "doc": "glor-bishoy-karas"
+    },
+    {
+     "doc": "glor-bishoy-paul"
+    },
+    {
+     "doc": "glor-stephanos"
+    },
+    {
+     "doc": "glor-maymar-michael"
     }
    ]
   }
