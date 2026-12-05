@@ -565,10 +565,17 @@
     else if (R.missing && def.part !== 'synax') rows = [{ kind: 'rubric', en: (R.missing === 'lent' ? 'Great Lent weekday' : 'Holy Fifty Days weekday') + ' readings come from the ' + (R.missing === 'lent' ? 'Katameros of Great Lent' : 'Katameros of the Holy Fifty Days') + ', which is not in the library yet.' }];
     else if (def.part === 'synax') {
       const S2 = await getJSON('data/synaxarium.json');
-      const e = S2.days[c.m + '-' + c.d];
+      const e = S2.days[c.m + '-' + c.d] || null, A = e && e.ar;
       rows = await deaconSlice('dc-liturgy-of-st-basil', 'APEKRAN', 'THE TRISAGION');
-      const body = e ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
-        ...e.titles.map(x => ({ kind: 'rubric', en: x, tr: true })), ...e.paras.map(x => ({ en: x, tr: true }))]
+      // English and Arabic Synaxarium layered side by side; whichever exists is shown. Machine translation
+      // fills the Arabic only when the Arabic book has no entry for the day.
+      const zip = (a, b, f) => Array.from({ length: Math.max(a.length, b.length) }, (_, i) => f(a[i], b[i]));
+      const fifty = (() => { const E = CopticCal.easterJDN(CopticCal.jdnToGreg(j).y); return j > E && j <= E + 49; })();
+      const body = fifty ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
+          { kind: 'rubric', en: 'The Synaxarium is not read during the Holy Fifty Days.', ar: 'لا يقرأ السنكسار في أيام الخماسين المقدسة.' }]
+        : (e && (e.paras.length || (A && A.paras.length))) ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
+          ...zip(e.titles || [], (A && A.titles) || [], (en, ar) => ({ kind: 'rubric', en, ar, tr: !A })),
+          ...zip(e.paras || [], (A && A.paras) || [], (en, ar) => ({ en, ar, tr: !A }))]
         : [{ kind: 'rubric', en: 'This day is not in the Synaxarium book.' }];
       const melodies = [];
       for (const x of await saintsFor(j)) melodies.push(...await saintMelody(x));
