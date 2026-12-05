@@ -368,3 +368,22 @@ main { width: 100%; min-width: 0; }
 body.director .row .dn-pen{display:block;position:absolute;right:-6px;top:2px;width:26px;height:26px;border-radius:50%;border:1px solid var(--gold,#b78a43);background:var(--bg,#fff);color:var(--gold,#b78a43);font-size:13px;line-height:22px;cursor:pointer;opacity:.55}
 body.director .row .dn-pen:hover{opacity:1}
 #modalCard textarea{width:100%;box-sizing:border-box;font:inherit;padding:8px;border-radius:8px}
+
+/* developer mode (directors): rearrange */
+.dv{display:inline-flex;gap:4px;margin-inline-start:8px;vertical-align:middle}
+.tile{position:relative}
+.tile .dv{position:absolute;top:2px;left:50%;transform:translateX(-50%);margin:0;z-index:2}
+.dv-b{min-width:26px;height:26px;border-radius:13px;border:1px solid #b78a43;background:#fff8e8;color:#7a5418;font-size:12px;line-height:22px;cursor:pointer;padding:0 6px}
+.dv-hidden{opacity:.35}
+.row .dv.dv-sec{position:absolute;right:30px;top:4px}
+.dn-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#222;color:#fff;padding:10px 14px;border-radius:10px;z-index:9999;font:14px system-ui}
+/* numbered contents, as in Coptic Reader */
+#tocList a.tocn{display:flex;gap:12px;align-items:flex-start;padding:10px 6px;border-bottom:1px solid rgba(0,0,0,.08)}
+#tocList a.tocn .no{min-width:28px;text-align:center;color:var(--muted,#8a8a8a);font-size:15px;padding-top:2px;border-inline-end:1px solid rgba(0,0,0,.12)}
+#tocList a.tocn .tx{display:flex;flex-direction:column}
+#tocList a.tocn .sub{font-size:.85em;opacity:.75;margin-top:2px}
+#tocList a.tocn .sub.cop{font-family:'Noto Sans Coptic',serif}
+/* Commemorations button */
+a.commem{display:flex;flex-direction:column;align-items:center;margin:18px auto 6px;max-width:320px;padding:8px 14px;border-radius:6px;background:#8b1c1c;color:#fff;text-decoration:none;font-family:var(--serif,Georgia,serif);box-shadow:0 2px 6px rgba(0,0,0,.25)}
+a.commem .l{text-decoration:underline;font-size:1.05em}
+a.commem .n{font-size:.95em;text-align:center}

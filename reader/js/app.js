@@ -157,6 +157,11 @@
     for (const rowEl of list.querySelectorAll('.row')) {
       const r = rows.find(x => String(x._i) === rowEl.dataset.i);
       if (!r || r.kind === 'role') continue;
+      if (r.kind === 'heading' && devOn() && current.blocks && current.blocks.includes(rowKey(r))) {
+        const c = devControls('doc:' + docId, current.blocks, rowKey(r), r._hiddenSec, true);
+        if (c) { c.classList.add('dv-sec'); rowEl.append(c); }
+        if (r._hiddenSec) rowEl.classList.add('dv-hidden');
+      }
       const target = docId + '#' + rowKey(r);
       const ns = notes.get(target) || [];
       let after = rowEl;
@@ -214,7 +219,9 @@
     const draw = () => {
       if (DIR.user) {
         box.replaceChildren(row(DIR.user.email, DIR.director ? 'Signed in as director: tap ✎ beside any prayer to add a note or document. Everyone using the app sees them.' : 'Signed in, but this account is not a director.',
-          el('button', { class: 'btn', onclick: async () => { await (await sb()).auth.signOut(); draw(); rerender(); } }, 'Sign out')));
+          el('button', { class: 'btn', onclick: async () => { await (await sb()).auth.signOut(); draw(); rerender(); } }, 'Sign out')),
+          DIR.director ? row('Developer mode', 'Rearrange: move tiles, list items and sections of a service earlier or later, or hide them (◀ ▶ ▲ ▼ ✕). Everyone sees your arrangement.',
+            el('label', { class: 'sw' }, el('input', { type: 'checkbox', checked: S.devMode ? true : null, onchange: e => { S.devMode = e.target.checked; save(); document.body.classList.toggle('dev', devOn()); route(); } }), el('span'))) : null);
         return;
       }
       const em = el('input', { type: 'email', placeholder: 'Email', autocomplete: 'username' });
@@ -237,6 +244,72 @@
   }
 
   try { if (localStorage.getItem('lr.director')) sb().then(() => rerender()).catch(() => {}); } catch (e) { }
+  loadLayout().then(() => { document.body.classList.toggle('dev', devOn()); route(); }).catch(() => {});
+
+  // ------------------------------------------------------------------ developer mode: rearrange (directors)
+  // The order and visibility of the home tiles, every list or tile page and the sections inside a service.
+  // Stored in Supabase (coptic_layout) so everyone sees the director's arrangement; cached on the device.
+  let LAYOUT = (() => { try { return JSON.parse(localStorage.getItem('lr.layout') || '{}'); } catch (e) { return {}; } })();
+  const devOn = () => DIR.director && S.devMode;
+  async function loadLayout() {
+    try {
+      const c = await sb(); const { data, error } = await c.from('coptic_layout').select('key,value');
+      if (error) throw error;
+      LAYOUT = {}; for (const r of data) LAYOUT[r.key] = r.value;
+      try { localStorage.setItem('lr.layout', JSON.stringify(LAYOUT)); } catch (e) { }
+    } catch (e) { }
+  }
+  async function saveLayout(key) {
+    try { localStorage.setItem('lr.layout', JSON.stringify(LAYOUT)); } catch (e) { }
+    try { const c = await sb(); const { error } = await c.from('coptic_layout').upsert({ key, value: LAYOUT[key], updated_at: new Date().toISOString() }); if (error) throw error; }
+    catch (e) { alertMsg('Could not save the arrangement: ' + (e.message || e)); }
+  }
+  function alertMsg(m) { const b = el('div', { class: 'dn-toast' }, m); document.body.append(b); setTimeout(() => b.remove(), 3500); }
+  const itemKey = it => it.doc ? 'doc:' + it.doc : it.node ? 'node:' + it.node : 'sp:' + it.special;
+  // order + hide a list of items by the saved arrangement (hidden ones kept, flagged, in developer mode)
+  function arrange(key, items, keyOf) {
+    const L = LAYOUT[key]; if (!L) return items;
+    const pos = new Map((L.order || []).map((k, i) => [k, i]));
+    const out = items.map((it, i) => ({ it, i, k: keyOf(it) }))
+      .sort((a, b) => (pos.has(a.k) ? pos.get(a.k) : 1e3 + a.i) - (pos.has(b.k) ? pos.get(b.k) : 1e3 + b.i));
+    const hidden = new Set(L.hidden || []);
+    return out.filter(x => devOn() || !hidden.has(x.k)).map(x => (hidden.has(x.k) ? Object.assign({}, x.it, { _hidden: true }) : x.it));
+  }
+  function devMove(key, keys, k, dir) {
+    const L = LAYOUT[key] = Object.assign({ order: [], hidden: [] }, LAYOUT[key]);
+    const order = keys.slice(); const i = order.indexOf(k), j = i + dir;
+    if (i < 0 || j < 0 || j >= order.length) return;
+    [order[i], order[j]] = [order[j], order[i]]; L.order = order;
+    saveLayout(key).then(() => route());
+  }
+  function devHide(key, k) {
+    const L = LAYOUT[key] = Object.assign({ order: [], hidden: [] }, LAYOUT[key]);
+    L.hidden = L.hidden.includes(k) ? L.hidden.filter(x => x !== k) : [...L.hidden, k];
+    saveLayout(key).then(() => route());
+  }
+  function devControls(key, keys, k, hidden, vertical) {
+    if (!devOn()) return null;
+    const b = (txt, title, f) => el('button', { class: 'dv-b', title, onclick: e => { e.preventDefault(); e.stopPropagation(); f(); } }, txt);
+    return el('span', { class: 'dv' }, b(vertical ? '▲' : '◀', 'Move earlier', () => devMove(key, keys, k, -1)),
+      b(vertical ? '▼' : '▶', 'Move later', () => devMove(key, keys, k, 1)), b(hidden ? '↺' : '✕', hidden ? 'Show again' : 'Hide', () => devHide(key, k)));
+  }
+  // sections of a service: a section is a heading and the rows up to the next heading
+  function arrangeSections(docId, rows) {
+    const key = 'doc:' + docId; const L = LAYOUT[key];
+    const blocks = []; let cur = { k: '_top', rows: [] };
+    for (const r of rows) { if (r.kind === 'heading') { blocks.push(cur); cur = { k: rowKey(r), rows: [r] }; } else cur.rows.push(r); }
+    blocks.push(cur);
+    if (!L) return { rows, blocks };
+    const pos = new Map((L.order || []).map((k, i) => [k, i])), hidden = new Set(L.hidden || []);
+    const sorted = [blocks[0], ...blocks.slice(1).map((b, i) => ({ b, i })).sort((x, y) => (pos.has(x.b.k) ? pos.get(x.b.k) : 1e3 + x.i) - (pos.has(y.b.k) ? pos.get(y.b.k) : 1e3 + y.i)).map(x => x.b)];
+    const out = [];
+    for (const b of sorted) {
+      if (hidden.has(b.k)) { if (devOn()) out.push(Object.assign({}, b.rows[0], { _hiddenSec: true })); continue; }
+      out.push(...b.rows);
+    }
+    return { rows: out, blocks: sorted };
+  }
+
   // ------------------------------------------------------------------ translation of English-only texts (Synaxarium etc.)
   const TR_FN = SB_URL + '/functions/v1/coptic-translate';
   const trHash = s => { let h = 5381; for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0; return h.toString(36) + s.length; };
@@ -709,6 +782,20 @@
       el('h1', {}, t('app')), el('p', {}, t('subtitle')),
       el('button', { class: 'ib gear', 'aria-label': t('settings'), onclick: () => { renderSettings(); openDrawer('settings'); }, html: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>' }));
   }
+  // red Commemorations button (today's saints from the Synaxarium) at the foot of every list page
+  function commemorationsButton() {
+    const btn = el('a', { class: 'commem', href: '#/doc/rd-l-synax' }, el('span', { class: 'l' }, S.ui === 'ar' ? 'التذكارات' : 'Commemorations'), el('span', { class: 'n' }, '…'));
+    (async () => {
+      try {
+        const j = nowJDN(), c = CopticCal.jdnToCoptic(j);
+        const e = (await getJSON('data/synaxarium.json')).days[c.m + '-' + c.d] || {};
+        const list = S.ui === 'ar' && e.ar && e.ar.titles.length ? e.ar.titles : (e.titles || []);
+        const clean = x => x.replace(/^[\d١-٩]+[.\s-ـ]*/, '').replace(/^The (?:Commemoration|Martyrdom|Departure) of (?:the )?/i, '').replace(/\.$/, '');
+        btn.lastChild.textContent = list.length ? list.slice(0, 2).map(clean).join(' · ') : (S.ui === 'ar' ? 'السنكسار' : 'Synaxarium');
+      } catch (err) { btn.lastChild.textContent = 'Synaxarium'; }
+    })();
+    return btn;
+  }
   function navPanel(title, back, ...content) {
     return el('section', { class: 'navpanel' },
       el('div', { class: 'navhead' },
@@ -745,10 +832,13 @@
         el('div', { class: 'gd' }, gregText(j)),
         S.fixedJdn ? el('div', { class: 'gd', style: 'font-size:13px;opacity:.85' }, '⟲ ' + t('selectDate')) : null,
         todayButtons(holy)));
-    const tiles = el('div', { class: 'tiles' }, lib.home.map(it => {
-      if (it.special) return tileFor({ href: '#/' + it.special, title: { en: t('cat_' + it.special), ar: it.title.ar }, icon: it.icon });
-      const n = lib.nodes[it.node];
-      return tileFor({ href: '#/n/' + n.id, title: { en: t('cat_' + n.id), ar: n.title.ar }, icon: n.icon });
+    const homeKeys = lib.home.map(itemKey);
+    const tiles = el('div', { class: 'tiles' }, arrange('home', lib.home, itemKey).map(it => {
+      const tl = it.special ? tileFor({ href: '#/' + it.special, title: { en: t('cat_' + it.special), ar: (it.title || {}).ar }, icon: it.icon })
+        : tileFor({ href: '#/n/' + lib.nodes[it.node].id, title: { en: t('cat_' + it.node), ar: lib.nodes[it.node].title.ar }, icon: lib.nodes[it.node].icon });
+      if (it._hidden) tl.classList.add('dv-hidden');
+      const ctl = devControls('home', arrange('home', lib.home, itemKey).map(itemKey), itemKey(it), it._hidden, false); if (ctl) tl.append(ctl);
+      return tl;
     }));
     const guide = el('details',{class:'libpanel',style:'margin-top:12px;padding:16px'},el('summary',{style:'cursor:pointer;font-weight:bold'},'Liturgical service index'),el('p',{},'Browse traditional service categories. Available texts open in the existing reader; categories without texts are marked unavailable.'));
     const categories = [['Agpeya','agpeya'],['Midnight Praise and Psalmody','praises|psalmody'],['Raising of Incense','incense|vespers|matins'],['Divine Liturgies','liturgy|liturgies'],['Daily Readings','readings'],['Holy Pascha','pascha'],['Melodies','melodies'],['Antiphonary','antiphonary'],['Baptism','baptism'],['Crowning','crowning'],['Funeral services','funeral'],['Consecrations','consecration'],['Clergy prayers','clergy'],['Lakkan','lakkan'],['Unction of the sick','unction'],['Prostration','prostration'],['Veneration','veneration'],['Bible','bible']];
@@ -806,17 +896,19 @@
     const holy = CopticCal.season(nowJDN()).holy;
     let body;
     if (n.view === 'tiles') {
-      body = el('div', { class: 'tiles' }, n.items.map(it => tileFor(itemInfo(it), n.icon)));
+      const items = arrange('node:' + nid, n.items, itemKey), keys = items.map(itemKey);
+      body = el('div', { class: 'tiles' }, items.map(it => { const tl = tileFor(itemInfo(it), n.icon); if (it._hidden) tl.classList.add('dv-hidden'); const c = devControls('node:' + nid, keys, itemKey(it), it._hidden, false); if (c) tl.append(c); return tl; }));
     } else {
-      const links = el('div', { class: 'links' }, n.items.map(it => {
+      const items = arrange('node:' + nid, n.items, itemKey), keys = items.map(itemKey);
+      const links = el('div', { class: 'links' }, items.map(it => {
         const info = itemInfo(it);
         const g = CopticCal.jdnToGreg(nowJDN());
         const weekday = new Date(g.y, g.m - 1, g.d).getDay();
         const adam = weekday <= 2;
         const recommended = nid === 'cymbal-variants' && it.doc === (adam ? 'cymbal-variants-35' : 'cymbal-variants-32');
         const isToday = recommended || (info.holy && holy && info.holy === holy);
-        return el('a', { href: info.href }, tt(info.title), isToday ? el('span', { class: 'tagt' }, t('today')) : null,
-          null);
+        return el('a', { href: info.href, class: it._hidden ? 'dv-hidden' : null }, tt(info.title), isToday ? el('span', { class: 'tagt' }, t('today')) : null,
+          devControls('node:' + nid, keys, itemKey(it), it._hidden, true));
       }));
       body = el('div', { class: 'plist' }, el('div', { class: 'side' }, el('div', { class: 'art', html: iconOf(n.icon) })), links);
     }
@@ -887,7 +979,7 @@
       }
       body=el('div',{},body,seasonal);
     }
-    navPage(masthead(true), navPanel(title, back, body));
+    navPage(masthead(true), navPanel(title, back, body, commemorationsButton()));
   }
 
   const BIBLE_BOOKS = ['Genesis', 'Exodus', 'Leviticus', 'Numbers', 'Deuteronomy', 'Joshua', 'Judges', 'Ruth', '1 Samuel', '2 Samuel', '1 Kings', '2 Kings', '1 Chronicles', '2 Chronicles',
@@ -920,7 +1012,8 @@
     const res = await loadDoc(id);
     if (!res) { view.replaceChildren(el('div', { class: 'empty' }, t('noResults'))); return; }
     await translateRows(res.sec.rows);
-    current = { id, title: res.sec.title, rows: prepareRows(res.sec.rows), cols: [], node: nodeOfDoc(id) };
+    const arr = arrangeSections(id, res.sec.rows);
+    current = { id, title: res.sec.title, rows: prepareRows(arr.rows), cols: [], node: nodeOfDoc(id), blocks: arr.blocks.slice(1).map(b => b.k) };
     setBar(tt(res.sec.title), { back: true, doc: true });
     updateBookmarkIcon();
     try { localStorage.setItem('lr.last', '#/doc/' + id); } catch (e) { /* ignore */ }
@@ -1030,7 +1123,8 @@
     $('#tocTitle').textContent = tt(current.title);
     const list = $('#tocList'); list.replaceChildren();
     const heads = current.rows.filter(r => r.kind === 'heading');
-    for (const h of heads) list.append(el('a', { href: '#', onclick: e => { e.preventDefault(); closeAll(); const r = view.querySelector(`.row[data-i="${h._i}"]`); if (r) { r.scrollIntoView({ block: 'start' }); window.scrollBy(0, -90); r.classList.add('flash'); } } }, h.en || h.ar || ''));
+    heads.forEach((h, n) => list.append(el('a', { class: 'tocn', href: '#', onclick: e => { e.preventDefault(); closeAll(); const r = view.querySelector(`.row[data-i="${h._i}"]`); if (r) { r.scrollIntoView({ block: 'start' }); window.scrollBy(0, -90); r.classList.add('flash'); } } },
+      el('span', { class: 'no' }, String(n + 1)), el('span', { class: 'tx' }, el('span', {}, h.en || h.ar || ''), h.en && h.ar ? el('span', { class: 'sub', dir: 'rtl' }, h.ar) : h.cop && h.en ? el('span', { class: 'sub cop' }, h.cop) : null))));
     if (current.node) {
       list.append(el('div', { class: 'sh', style: 'margin-top:10px' }, tt(current.node.title)));
       for (const d of nodeDocs(current.node)) list.append(el('a', { href: '#/doc/' + d, class: d === current.id ? 'cur' : '', onclick: closeAll }, tt(LIB.docs[d].title)));
