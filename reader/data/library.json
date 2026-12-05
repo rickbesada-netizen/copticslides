@@ -12700,6 +12700,352 @@
      "Concluding Hymn"
     ]
    ]
+  },
+  "mp-1": {
+   "file": "midnight.json",
+   "title": {
+    "en": "Sunday Midnight Praises",
+    "ar": "تسبحة نصف الليل للأحد"
+   },
+   "heads": [
+    [
+     0,
+     "The Arrangement of the Midnight praise for Sundays"
+    ],
+    [
+     6,
+     "Arise O Children of Light"
+    ],
+    [
+     37,
+     "Hymn of the Resurrection"
+    ],
+    [
+     64,
+     "First Canticle"
+    ],
+    [
+     92,
+     "First Canticle Lobsh"
+    ],
+    [
+     93,
+     "Psali Adam"
+    ],
+    [
+     106,
+     "Second Canticle (Psalm 135)"
+    ],
+    [
+     135,
+     "Second Canticle Lobsh"
+    ],
+    [
+     148,
+     "Third Canticle"
+    ],
+    [
+     192,
+     "Aribsalin Greek Batos Psalie for the 3 Saintly Young Youth"
+    ],
+    [
+     218,
+     "Batos Psalie for the 3 Saintly Young Youth"
+    ],
+    [
+     225,
+     "The Commemoration of the Saints"
+    ],
+    [
+     302,
+     "Cyclical Remark"
+    ],
+    [
+     311,
+     "Seasonal Doxologies"
+    ],
+    [
+     313,
+     "Midnight Doxology for St. Mary"
+    ],
+    [
+     321,
+     "The Heavenly’s Doxology"
+    ],
+    [
+     332,
+     "St John the Baptist’s Doxology"
+    ],
+    [
+     343,
+     "The Apostles’ Doxology"
+    ],
+    [
+     350,
+     "St. Mark’s Doxology"
+    ],
+    [
+     367,
+     "St. Stephen’s Doxology"
+    ],
+    [
+     390,
+     "St. George’s Doxology"
+    ],
+    [
+     402,
+     "The Martyr Philopateer Mercurius's Doxology"
+    ],
+    [
+     411,
+     "St. Mina’s Doxology"
+    ],
+    [
+     418,
+     "The Martyr George the Alexandrian’s Doxology"
+    ],
+    [
+     421,
+     "The Martyr Bashnouna the Monk’s Doxology"
+    ],
+    [
+     429,
+     "The Martyrs of Nagraan’s Doxology"
+    ],
+    [
+     432,
+     "The Martyrs of Akhmim's Doxology"
+    ],
+    [
+     437,
+     "St. Antonious Doxology"
+    ],
+    [
+     447,
+     "Conclusion of Doxologies"
+    ],
+    [
+     458,
+     "Fourth Canticle"
+    ],
+    [
+     477,
+     "Psalm 149"
+    ],
+    [
+     489,
+     "Psalm 150"
+    ],
+    [
+     507,
+     "The Adam Psalies for the Feasts and Fasts"
+    ],
+    [
+     509,
+     "The Annual Sunday Adam Psalie for the Virgin"
+    ],
+    [
+     536,
+     "Sunday Psalie for the"
+    ],
+    [
+     538,
+     "LORD Jesus Christ"
+    ],
+    [
+     571,
+     "Conclusion of the Psalies (Leebon)"
+    ],
+    [
+     576,
+     "Sunday Theotokia; Adam Tune"
+    ],
+    [
+     675,
+     "Gospel According to Saint Luke"
+    ],
+    [
+     679,
+     "From the Theotokia"
+    ],
+    [
+     813,
+     "Intro of the Difnar (Adam)"
+    ],
+    [
+     821,
+     "Conclusion of Adam Theotokias"
+    ],
+    [
+     841,
+     "The Introduction to the Creed"
+    ],
+    [
+     845,
+     "The Orthodox Creed"
+    ],
+    [
+     851,
+     "The Litany of the Conclusion of Adam Theotokias"
+    ],
+    [
+     870,
+     "Holy, Holy, Holy"
+    ],
+    [
+     877,
+     "Absolution of the Midnight Prayer"
+    ]
+   ]
+  },
+  "mp-2": {
+   "file": "midnight.json",
+   "title": {
+    "en": "Seasonal Doxologies and Adam Psalis",
+    "ar": "ذكصولوجيات وإبصاليات المناسبات"
+   },
+   "heads": [
+    [
+     0,
+     "In the Name of God the Almighty"
+    ],
+    [
+     1,
+     "Seasonal Doxologies & Adam Psalies"
+    ],
+    [
+     2,
+     "Seasonal Doxologies Nairuz"
+    ],
+    [
+     12,
+     "The Feast of the Cross"
+    ],
+    [
+     30,
+     "Paramoun of the Nativity"
+    ],
+    [
+     41,
+     "Nativity"
+    ],
+    [
+     51,
+     "The Feast of the Circumcision of our LORD"
+    ],
+    [
+     61,
+     "Paramoun of the Theophany"
+    ],
+    [
+     70,
+     "Theophany"
+    ],
+    [
+     84,
+     "The Feast of the Wedding at Cana of Galilee"
+    ],
+    [
+     92,
+     "The Feast of the our Lord’s Entry the Temple"
+    ],
+    [
+     101,
+     "Great Lent (Sundays)"
+    ],
+    [
+     121,
+     "The Feast of the Annunciation"
+    ],
+    [
+     133,
+     "Entry into Jerusalem"
+    ],
+    [
+     145,
+     "Resurrection Feast until 39 Day of Pentecost"
+    ],
+    [
+     156,
+     "Tomas Sunday"
+    ],
+    [
+     165,
+     "Ascension Feast until 49 Day of Pentecost"
+    ],
+    [
+     172,
+     "Pentecost"
+    ],
+    [
+     179,
+     "Our Lord's Entry into Egypt"
+    ],
+    [
+     189,
+     "Transfiguration"
+    ],
+    [
+     199,
+     "Seasonal Adam Psalies Nayrouz Adam Psalie"
+    ],
+    [
+     234,
+     "Cross Feasts Adam Psalie"
+    ],
+    [
+     260,
+     "Feasts of Circumcision and the Entry into the Temple Adam Psalie"
+    ],
+    [
+     286,
+     "Wedding of Cana of Galilee Feast Adam Psalie"
+    ],
+    [
+     314,
+     "Great Lent Adam Psalie"
+    ],
+    [
+     340,
+     "Annunciation Feast Adam Psalie"
+    ],
+    [
+     367,
+     "Commemoration of the Annunciation,"
+    ],
+    [
+     369,
+     "Nativity & Resurrection Adam Psalie for 29 of Each Coptic Month"
+    ],
+    [
+     405,
+     "Resurrection Feast until the 39 Day of the Pentecost Adam Psalie"
+    ],
+    [
+     431,
+     "Ascension Feast until the 49 Day of the Pentecost Adam Psalie"
+    ],
+    [
+     456,
+     "Pentecost Feast Adam Psalie"
+    ],
+    [
+     484,
+     "Flight to Egypt Feast Adam Psalie"
+    ],
+    [
+     511,
+     "Transfiguration Feast Adam Psalie"
+    ],
+    [
+     538,
+     "Apostles Fast Adam Psalie"
+    ],
+    [
+     565,
+     "St. Virgin Mary's Fast Adam Psalie"
+    ]
+   ]
   }
  },
  "nodes": {
@@ -13398,6 +13744,12 @@
    "view": "list",
    "items": [
     {
+     "doc": "mp-1"
+    },
+    {
+     "doc": "mp-2"
+    },
+    {
      "doc": "saturday-517"
     },
     {
@@ -13440,6 +13792,9 @@
    "icon": "psalmody",
    "view": "tiles",
    "items": [
+    {
+     "node": "tasbeha"
+    },
     {
      "node": "doxologies"
     },
@@ -14900,6 +15255,23 @@
     },
     {
      "doc": "glor-maymar-michael"
+    }
+   ]
+  },
+  "tasbeha": {
+   "id": "tasbeha",
+   "title": {
+    "en": "Midnight Praises (Tasbeha)",
+    "ar": "تسبحة نصف الليل"
+   },
+   "icon": "psalmody",
+   "view": "list",
+   "items": [
+    {
+     "doc": "mp-1"
+    },
+    {
+     "doc": "mp-2"
     }
    ]
   }
