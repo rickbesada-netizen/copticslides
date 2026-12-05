@@ -132,6 +132,8 @@ def main(files):
             if letters < 0.6 * len(re.sub(r'\s', '', x)): return False
             words = x.split()
             if len(words) >= 4 and len(set(words)) <= len(words) / 2: return False      # repeated border ornaments
+            orn = [w for w in words if re.fullmatch(r'[ومهدتر]{1,6}', w)]
+            if len(words) >= 5 and len(orn) >= 0.4 * len(words): return False         # the decorative border read as letters
             if re.fullmatch(r'.{0,8}(?:اليوم|ليوم|البوم|ايوم).{3,40}(?:المبارك|مبارك).{0,6}', x): return False   # the day's title
             return True
         for p in re.split(r'\n\s*\n', raw):
