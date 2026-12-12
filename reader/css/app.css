@@ -390,3 +390,7 @@ a.commem .n{font-size:.95em;text-align:center}
 .row.rubric.partno .cell { text-align: center; font-style: normal; font-weight: 700; color: var(--accent, #b3261e); }
 
 .row.note .cell { font-style: italic; color: var(--muted); font-size: calc(var(--fs) * .9); }
+
+.row.litany .cell.en{font-weight:500}
+.row.resp .cell{font-style:italic;color:var(--head)}
+.row.gintro .cell,.row.wc .cell{color:var(--head);font-weight:600}

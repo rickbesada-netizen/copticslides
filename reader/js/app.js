@@ -593,6 +593,32 @@
     return out;
   }
 
+  // "We worship You, O Christ … for You (have come / have risen / were crucified / were born / were baptized) and saved us"
+  // Annual: Sundays risen, weekdays come. From 1 Kiahk until the Resurrection: come every day. Holy Fifty Days: risen.
+  // Feasts of the Cross and the Pascha: crucified. Nativity: born. Theophany: baptized.
+  function worshipVerb(j) {
+    const c = CopticCal.jdnToCoptic(j), se = CopticCal.season(j), d = se.diff, g = CopticCal.jdnToGreg(j);
+    const sunday = new Date(g.y, g.m - 1, g.d).getDay() === 0;
+    const V = { come: ['have come', 'ⲁⲕⲓ̀', 'أتيت'], risen: ['have risen', 'ⲁⲕⲧⲱⲛⲕ', 'قمت'], crucified: ['were crucified', 'ⲁⲩⲁϣⲕ', 'صلبت'],
+      born: ['were born', 'ⲁⲩⲙⲁⲥⲕ', 'ولدت'], baptized: ['were baptized', 'ⲁⲕϭⲓⲱⲙⲥ', 'اعتمدت'] };
+    let k;
+    if (d >= 0 && d <= 49) k = 'risen';
+    else if (d >= -6 && d < 0) k = 'crucified';
+    else if (se.feast === 'nativity') k = 'born';
+    else if (c.m === 5 && c.d === 11) k = 'baptized';
+    else if ((c.m === 1 && c.d >= 17 && c.d <= 19) || (c.m === 7 && c.d === 10)) k = 'crucified';
+    else if (c.m >= 4 && c.m <= 9 && d < 0) k = 'come';
+    else k = sunday ? 'risen' : 'come';
+    return V[k];
+  }
+  function withWorshipVerb(rows) {
+    const [en, cop, ar] = worshipVerb(nowJDN());
+    return rows.map(r => {
+      if (r.kind === 'wc') return { en: r.en.replace('{V}', en), cop: r.cop.replace('{C}', cop), ar: r.ar.replace('{A}', ar), cls: 'wc' };
+      if (r.en && /for You have \((?:come|risen|rose)[^)]*\)/i.test(r.en)) return Object.assign({}, r, { en: r.en.replace(/have \((?:come|risen|rose)[^)]*\)/i, en) });
+      return r;
+    });
+  }
   // Today's saints' melodies (real glorification melodies where we have them, composed otherwise)
   async function saintMelodiesToday() {
     const H = await saintHymns(), out = [];
@@ -1158,7 +1184,7 @@
     view.replaceChildren(el('div', { class: 'empty' }, t('loading')));
     const res = await loadDoc(id);
     if (!res) { view.replaceChildren(el('div', { class: 'empty' }, t('noResults'))); return; }
-    res.sec = Object.assign({}, res.sec, { rows: await withExtras(id, await withAspasmos(id, res.sec.rows)) });
+    res.sec = Object.assign({}, res.sec, { rows: withWorshipVerb(await withExtras(id, await withAspasmos(id, res.sec.rows))) });
     await translateRows(res.sec.rows);
     const arr = arrangeSections(id, res.sec.rows);
     current = { id, title: res.sec.title, rows: prepareRows(arr.rows), cols: [], node: nodeOfDoc(id), blocks: arr.blocks.slice(1).map(b => b.k) };
