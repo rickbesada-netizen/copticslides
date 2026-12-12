@@ -388,3 +388,5 @@ a.commem{display:flex;flex-direction:column;align-items:center;margin:18px auto 
 a.commem .l{text-decoration:underline;font-size:1.05em}
 a.commem .n{font-size:.95em;text-align:center}
 .row.rubric.partno .cell { text-align: center; font-style: normal; font-weight: 700; color: var(--accent, #b3261e); }
+
+.row.note .cell { font-style: italic; color: var(--muted); font-size: calc(var(--fs) * .9); }

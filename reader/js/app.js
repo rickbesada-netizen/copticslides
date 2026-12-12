@@ -77,7 +77,17 @@
   let LIB = null;
   const cache = new Map();
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
-  async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); } return LIB; }
+  async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); } return LIB; }
+  // Month of Kiahk (Koiak, 4th Coptic month): the Midnight Praises open the Annual & Kiahk Psalmody automatically.
+  // The ordinary Sunday order stays reachable as "mp-1-annual"; outside Kiahk that entry is hidden.
+  const isKiahk = () => { try { return CopticCal.jdnToCoptic(nowJDN()).m === 4; } catch (e) { return false; } };
+  function applyKiahk(lib) {
+    const k = lib.docs['mp-kiahk'], a = lib.docs['mp-1-annual'];
+    if (!k || !a) return;
+    const drop = isKiahk() ? 'mp-kiahk' : 'mp-1-annual';
+    for (const n of Object.values(lib.nodes)) if (n.items) n.items = n.items.filter(x => x.doc !== drop);
+    if (isKiahk()) lib.docs['mp-1'] = Object.assign({}, k, { parent: 'mp-kiahk', kiahk: true, title: { en: 'Midnight Praises — Month of Kiahk', ar: 'تسبحة نصف الليل — شهر كيهك' } });
+  }
   async function loadDoc(id) {
     const lib = await library();
     const m = lib.docs[id];
@@ -1221,6 +1231,7 @@
       const m = lib.docs[did];
       for (const [i, h] of m.heads) if (kws.some(k => h.toUpperCase().includes(k))) seasonal.push(el('a', { class: 'li', href: `#/doc/${did}?r=${i}` }, el('span', { class: 't' }, h), el('span', { class: 'a', style: 'direction:ltr' }, tt(m.title))));
     }
+    if (isKiahk() && lib.docs['mp-kiahk']) seasonal.unshift(el('a', { class: 'li', href: '#/doc/mp-1' }, el('span', { class: 't' }, S.ui === 'ar' ? 'التسبحة الكيهكية' : 'Kiahk Midnight Praises'), el('span', { class: 'a' }, tt(lib.docs['mp-1'].title))));
     if (seasonal.length) out.push(el('h2', { class: 'ctitle' }, t('seasonalTexts')), el('div', { class: 'list' }, seasonal));
     out.push(el('div', { class: 'pad' }, el('a', { class: 'btn', href: '#/scripture-index' }, t('scriptureIndex')), ' ', el('a', { class: 'btn', href: '#/date' }, t('selectDate'))));
     view.replaceChildren(...out);

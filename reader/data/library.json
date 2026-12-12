@@ -13046,6 +13046,446 @@
      "St. Virgin Mary's Fast Adam Psalie"
     ]
    ]
+  },
+  "mp-kiahk": {
+   "file": "midnight.json",
+   "title": {
+    "en": "Kiahk Midnight Praises (Annual & Kiahk Psalmody)",
+    "ar": "التسبحة الكيهكية (التسبحة السنوية والكيهكية)"
+   },
+   "heads": [
+    [
+     1,
+     "Arise, O Children of the Light"
+    ],
+    [
+     28,
+     "The Kiahk Ode"
+    ],
+    [
+     65,
+     "Amen Alleluia"
+    ],
+    [
+     114,
+     "The First Hoos (First Canticle)"
+    ],
+    [
+     149,
+     "Hymn after the First Hoos"
+    ],
+    [
+     183,
+     "Hymn before the Monday Theotokia"
+    ],
+    [
+     215,
+     "Hymn before the Tuesday Theotokia"
+    ],
+    [
+     232,
+     "Psali Adam on the Second Hoos"
+    ],
+    [
+     257,
+     "The Second Hoos (Second Canticle)"
+    ],
+    [
+     300,
+     "Hymn after the Second Hoos"
+    ],
+    [
+     327,
+     "Hymn before the Wednesday Theotokia"
+    ],
+    [
+     358,
+     "Hymn before the Thursday Theotokia"
+    ],
+    [
+     415,
+     "Psali Adam on the Third Hoos"
+    ],
+    [
+     434,
+     "The Third Hoos (Third Canticle)"
+    ],
+    [
+     476,
+     "The Praise of the Three Young Men"
+    ],
+    [
+     501,
+     "Hymn after the Praise of the Three Young Men"
+    ],
+    [
+     538,
+     "The Song of the Three Saintly Children"
+    ],
+    [
+     541,
+     "Psali Batos for the Three Saintly Children"
+    ],
+    [
+     548,
+     "The Commemoration of the Saints"
+    ],
+    [
+     620,
+     "Praise for the Saints"
+    ],
+    [
+     621,
+     "Praise for St. Anthony the Great"
+    ],
+    [
+     639,
+     "Praise for Saints Maximos and Domadios"
+    ],
+    [
+     658,
+     "Praise for St. Samuel the Confessor"
+    ],
+    [
+     689,
+     "The Doxologies"
+    ],
+    [
+     691,
+     "Doxology for Kiahk"
+    ],
+    [
+     710,
+     "Doxology of the Archangel Gabriel for Kiahk"
+    ],
+    [
+     763,
+     "The Fourth Hoos (Fourth Canticle)"
+    ],
+    [
+     815,
+     "Hymn after the Fourth Hoos (I praise a virgin)"
+    ],
+    [
+     836,
+     "The Sunday Psali"
+    ],
+    [
+     869,
+     "I Open My Mouth with Praise"
+    ],
+    [
+     922,
+     "Loipon"
+    ],
+    [
+     928,
+     "The Sunday Theotokia — Part 1"
+    ],
+    [
+     944,
+     "The First Explanation"
+    ],
+    [
+     963,
+     "The Sunday Theotokia — Part 2"
+    ],
+    [
+     979,
+     "The Second Explanation"
+    ],
+    [
+     998,
+     "The Sunday Theotokia — Part 3"
+    ],
+    [
+     1010,
+     "The Third Explanation"
+    ],
+    [
+     1029,
+     "The Sunday Theotokia — Part 4"
+    ],
+    [
+     1042,
+     "The Fourth Explanation"
+    ],
+    [
+     1061,
+     "The Sunday Theotokia — Part 5"
+    ],
+    [
+     1077,
+     "The Fifth Explanation"
+    ],
+    [
+     1096,
+     "The Sunday Theotokia — Part 6"
+    ],
+    [
+     1110,
+     "The Sixth Explanation"
+    ],
+    [
+     1128,
+     "The Gospel according to St. Luke"
+    ],
+    [
+     1132,
+     "The Sunday Theotokia — Part 7 (Hail to you, Mary)"
+    ],
+    [
+     1139,
+     "The Sunday Theotokia — Part 7 (Semouti)"
+    ],
+    [
+     1147,
+     "The Seventh Explanation"
+    ],
+    [
+     1162,
+     "A Hymn on “Hail to you, Mary”"
+    ],
+    [
+     1187,
+     "The Sunday Theotokia — Part 8"
+    ],
+    [
+     1211,
+     "O M-A-R-Y (Ya Mem Reh Yeh Mem)"
+    ],
+    [
+     1260,
+     "The Sunday Theotokia — Part 9"
+    ],
+    [
+     1266,
+     "Psali Adam “Ainahos”"
+    ],
+    [
+     1291,
+     "The Hymn “I Praise the Virgin”"
+    ],
+    [
+     1331,
+     "The Sunday Theotokia — Part 10"
+    ],
+    [
+     1387,
+     "Conclusion of the Adam Theotokias"
+    ],
+    [
+     1405,
+     "Your Mercies, O My God"
+    ],
+    [
+     1425,
+     "The Conclusion of the Midnight Praise"
+    ],
+    [
+     1435,
+     "The Morning Doxology"
+    ]
+   ]
+  },
+  "mp-1-annual": {
+   "file": "midnight.json",
+   "parent": "mp-1",
+   "start": 0,
+   "title": {
+    "en": "Sunday Midnight Praises (Annual order)",
+    "ar": "تسبحة نصف الليل للأحد (الترتيب السنوي)"
+   },
+   "heads": [
+    [
+     0,
+     "The Arrangement of the Midnight praise for Sundays"
+    ],
+    [
+     6,
+     "Arise O Children of Light"
+    ],
+    [
+     37,
+     "Hymn of the Resurrection"
+    ],
+    [
+     64,
+     "First Canticle"
+    ],
+    [
+     92,
+     "First Canticle Lobsh"
+    ],
+    [
+     93,
+     "Psali Adam"
+    ],
+    [
+     106,
+     "Second Canticle (Psalm 135)"
+    ],
+    [
+     135,
+     "Second Canticle Lobsh"
+    ],
+    [
+     148,
+     "Third Canticle"
+    ],
+    [
+     192,
+     "Aribsalin Greek Batos Psalie for the 3 Saintly Young Youth"
+    ],
+    [
+     218,
+     "Batos Psalie for the 3 Saintly Young Youth"
+    ],
+    [
+     225,
+     "The Commemoration of the Saints"
+    ],
+    [
+     302,
+     "Cyclical Remark"
+    ],
+    [
+     311,
+     "Seasonal Doxologies"
+    ],
+    [
+     313,
+     "Midnight Doxology for St. Mary"
+    ],
+    [
+     321,
+     "The Heavenly’s Doxology"
+    ],
+    [
+     332,
+     "St John the Baptist’s Doxology"
+    ],
+    [
+     343,
+     "The Apostles’ Doxology"
+    ],
+    [
+     350,
+     "St. Mark’s Doxology"
+    ],
+    [
+     367,
+     "St. Stephen’s Doxology"
+    ],
+    [
+     390,
+     "St. George’s Doxology"
+    ],
+    [
+     402,
+     "The Martyr Philopateer Mercurius's Doxology"
+    ],
+    [
+     411,
+     "St. Mina’s Doxology"
+    ],
+    [
+     418,
+     "The Martyr George the Alexandrian’s Doxology"
+    ],
+    [
+     421,
+     "The Martyr Bashnouna the Monk’s Doxology"
+    ],
+    [
+     429,
+     "The Martyrs of Nagraan’s Doxology"
+    ],
+    [
+     432,
+     "The Martyrs of Akhmim's Doxology"
+    ],
+    [
+     437,
+     "St. Antonious Doxology"
+    ],
+    [
+     447,
+     "Conclusion of Doxologies"
+    ],
+    [
+     458,
+     "Fourth Canticle"
+    ],
+    [
+     477,
+     "Psalm 149"
+    ],
+    [
+     489,
+     "Psalm 150"
+    ],
+    [
+     507,
+     "The Adam Psalies for the Feasts and Fasts"
+    ],
+    [
+     509,
+     "The Annual Sunday Adam Psalie for the Virgin"
+    ],
+    [
+     536,
+     "Sunday Psalie for the"
+    ],
+    [
+     538,
+     "LORD Jesus Christ"
+    ],
+    [
+     571,
+     "Conclusion of the Psalies (Leebon)"
+    ],
+    [
+     576,
+     "Sunday Theotokia; Adam Tune"
+    ],
+    [
+     675,
+     "Gospel According to Saint Luke"
+    ],
+    [
+     679,
+     "From the Theotokia"
+    ],
+    [
+     813,
+     "Intro of the Difnar (Adam)"
+    ],
+    [
+     821,
+     "Conclusion of Adam Theotokias"
+    ],
+    [
+     841,
+     "The Introduction to the Creed"
+    ],
+    [
+     845,
+     "The Orthodox Creed"
+    ],
+    [
+     851,
+     "The Litany of the Conclusion of Adam Theotokias"
+    ],
+    [
+     870,
+     "Holy, Holy, Holy"
+    ],
+    [
+     877,
+     "Absolution of the Midnight Prayer"
+    ]
+   ]
   }
  },
  "nodes": {
@@ -13745,6 +14185,12 @@
    "items": [
     {
      "doc": "mp-1"
+    },
+    {
+     "doc": "mp-1-annual"
+    },
+    {
+     "doc": "mp-kiahk"
     },
     {
      "doc": "mp-2"
@@ -15269,6 +15715,12 @@
    "items": [
     {
      "doc": "mp-1"
+    },
+    {
+     "doc": "mp-1-annual"
+    },
+    {
+     "doc": "mp-kiahk"
     },
     {
      "doc": "mp-2"

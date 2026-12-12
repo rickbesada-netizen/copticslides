@@ -20,3 +20,9 @@ Holy Pascha (scanned PDF)
 7. `build_library.py` – writes data/library.json
 
 Paths inside the scripts point at the original working folders; adjust them before re-running.
+
+Kiahk Psalmody (Annual & Kiahk Holy Psalmody slides, PDF exported from PowerPoint, Athanasius font)
+1. `kiahk/kiahk_extract.py <pdf>` – per slide: English / Coptic / Arabic columns into rows (menu link boxes dropped)
+2. `kiahk/kiahk_assemble.py` – sections from the menu slides' link targets, into one row list with headings
+3. `kiahk/kiahk_fix_split.py` – rejoins Coptic words split at slide line ends, using the app's Coptic vocabulary
+Output goes into data/midnight.json as section `mp-kiahk`. During the month of Kiahk the app opens it for "Midnight Praises" (mp-1).
