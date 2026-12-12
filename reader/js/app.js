@@ -491,7 +491,18 @@
   // whose hymns the app composes from Coptic templates (data/saint-hymns.json).
   const CUR_CAT = { mary: 'saint', michael: 'angel', george: 'martyr', mark: 'apostle', demiana: 'martyr', mina: 'martyr', moses: 'monk',
     philopateer: 'martyr', bishoy: 'monk', karas: 'monk', 'paul-tammoh': 'monk', antony: 'monk', stephen: 'martyr' };
-  async function saintHymns() { try { return await getJSON('data/saint-hymns.json'); } catch (e) { return null; } }
+  async function saintHymns() {
+    try { const H = await getJSON('data/saint-hymns.json'); if (!H.melody) { try { H.melody = await getJSON('data/saint-melody.json'); } catch (e) { } } return H; } catch (e) { return null; }
+  }
+  // Long melody (madeeh) for a saint: four-line stanzas, alternate stanzas marked +, 25 verses.
+  function sxMelody(x, H) {
+    const M = H.melody; if (!M) return null;
+    const gi = x.pl ? 2 : (x.fem ? 1 : 0), E = x.en.replace(/^the /, ''), A = x.arv || x.ar, C = x.cop;
+    const f = v => v && v.replace(/\{([^{}|]*)\|([^{}|]*)\|([^{}|]*)\}/g, (m, a, b, c) => [a, b, c][gi]).replace(/\{CN\}/g, C).replace(/\{EN\}/g, E).replace(/\{AN\}/g, A);
+    const kind = M.kinds[x.cat] || 'monastic';
+    const st = [...M.open, ...M.cat[kind], ...M.mid, ...M.close];
+    return st.map((t, i) => { const p = i % 2 === 1 ? '+ ' : ''; return { cop: p + f(t.cop), en: p + f(t.en), ar: p + f(t.ar), cls: 'stanza' }; });
+  }
   async function saintsFor(j) {
     let list; try { list = (await getJSON('data/saints.json')).saints; } catch (e) { return []; }
     const c = CopticCal.jdnToCoptic(j), key = c.m + '-' + c.d, set = S.saints || {};
@@ -510,7 +521,7 @@
     const cat = (H.cat[x.cat] || H.cat.saint)[g];
     if (kind === 'adam') return [{ kind: 'heading', en: 'Aspasmos Adam — ' + name, ar: 'الأسبسمس الآدام — ' + x.ar, cls: 'asp' }, note, F(cat), F(H.tobh[g]), Object.assign({}, H.hina), Object.assign({}, H.chouab)];
     if (kind === 'watos') return [{ kind: 'heading', en: 'Aspasmos Watos — ' + name, ar: 'الأسبسمس الواطس — ' + x.ar, cls: 'asp' }, note, F(H.ari[g])];
-    if (kind === 'melody') return [{ kind: 'heading', en: 'Melody for ' + name, ar: 'مديح ' + x.ar }, note, F(H.feast), F(cat), F(H.wonder), F(H.tobh[g]), F(H.hiten)];
+    if (kind === 'melody') { const mel = sxMelody(x, H); return [{ kind: 'heading', en: 'Melody for ' + name, ar: 'مديح ' + x.ar }, note, ...(mel || [F(H.feast), F(cat), F(H.wonder), F(H.tobh[g]), F(H.hiten)])]; }
     if (kind === 'praxis') return [{ kind: 'heading', en: 'Praxis response — ' + name, ar: 'مرد الإبركسيس — ' + x.ar }, note, F(H.tobh[g])];
     return [{ kind: 'heading', en: 'Gospel response — ' + name, ar: 'مرد الإنجيل — ' + x.ar }, note, F(H.hiten)];
   }

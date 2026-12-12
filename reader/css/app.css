@@ -394,3 +394,5 @@ a.commem .n{font-size:.95em;text-align:center}
 .row.litany .cell.en{font-weight:500}
 .row.resp .cell{font-style:italic;color:var(--head)}
 .row.gintro .cell,.row.wc .cell{color:var(--head);font-weight:600}
+
+.row.stanza .cell{white-space:pre-line}
