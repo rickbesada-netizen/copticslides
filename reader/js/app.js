@@ -77,7 +77,27 @@
   let LIB = null;
   const cache = new Map();
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
-  async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); } return LIB; }
+  async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
+  // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
+  function addSaintYearNodes(lib) {
+    if (lib.nodes['saints-year']) return;
+    const M = CopticCal.MONTHS, AR = M.ar || [];
+    const ids = M.en.map((m, i) => { const id = 'sxm-' + (i + 1); lib.docs[id] = { virtual: true, title: { en: m + ' — saints’ hymns', ar: (AR[i] || m) + ' — ألحان القديسين' }, heads: [] }; return id; });
+    lib.nodes['saints-year'] = { id: 'saints-year', title: { en: 'Saints of the Year — hymns (composed)', ar: 'قديسو السنة — ألحان (مؤلفة)' }, icon: 'psalmody', view: 'list', items: ids.map(doc => ({ doc })) };
+    const host = lib.nodes['saint-doxologies'] || lib.nodes.psalmody;
+    if (host && !host.items.some(x => x.node === 'saints-year')) host.items.push({ node: 'saints-year' });
+  }
+  async function buildSaintMonth(id) {
+    const n = +id.slice(4), H = await saintHymns(), L = (await getJSON('data/saints-year.json')).saints.filter(x => +x.day.split('-')[0] === n);
+    const rows = [];
+    for (const x of L) {
+      const d = x.day.split('-')[1];
+      rows.push({ kind: 'heading', en: d + ' ' + CopticCal.MONTHS.en[n - 1] + ' — ' + x.en.replace(/^the /, ''), ar: d + ' ' + ((CopticCal.MONTHS.ar || [])[n - 1] || '') + ' — ' + x.ar }, { kind: 'rubric', en: x.title, ar: '' });
+      for (const k of ['adam', 'watos', 'praxis', 'gospel', 'melody']) rows.push(...sxRows(x, H, k).map(r => r.kind === 'heading' ? Object.assign({}, r, { kind: 'rubric', cls: 'sxsub' }) : r).filter(r => r.en !== H.note.en));
+    }
+    rows.splice(0, 0, { kind: 'rubric', en: H.note.en, ar: H.note.ar });
+    return { id, title: LIB.docs[id].title, rows };
+  }
   // Month of Kiahk (Koiak, 4th Coptic month): the Midnight Praises open the Annual & Kiahk Psalmody automatically.
   // The ordinary Sunday order stays reachable as "mp-1-annual"; outside Kiahk that entry is hidden.
   const isKiahk = () => { try { return CopticCal.jdnToCoptic(nowJDN()).m === 4; } catch (e) { return false; } };
@@ -93,6 +113,7 @@
     const m = lib.docs[id];
     if (/^song-\d+$/.test(id)) return songDoc(id);
     if (!m) return null;
+    if (m.virtual && /^sxm-\d+$/.test(id)) return { meta: m, sec: await buildSaintMonth(id) };
     if (m.virtual) return { meta: m, sec: await buildReadingDoc(id) };
     const d = await getJSON('data/' + m.file);
     const sec = d.sections.find(s => s.id === (m.parent || id));
@@ -465,12 +486,34 @@
   // 12th for Archangel Michael and 21st for St Mary), or always / never as set in Settings > Saints.
   const MELODY_KEY = { mary: /Mary/, michael: /Michael/, george: /George/, mark: /Mark/, demiana: /Demiana/, mina: /Mina/, moses: /Moses/,
     philopateer: /Philopateer|Mercurius/, bishoy: /Bishoy/, karas: /Karas/, 'paul-tammoh': /Paul/, antony: /Ant(h)?ony/, stephen: /Stephanos|Stephen/ };
+  // Curated saints (data/saints.json) plus every other saint of the Synaxarium for the day (data/saints-year.json),
+  // whose hymns the app composes from Coptic templates (data/saint-hymns.json).
+  const CUR_CAT = { mary: 'saint', michael: 'angel', george: 'martyr', mark: 'apostle', demiana: 'martyr', mina: 'martyr', moses: 'monk',
+    philopateer: 'martyr', bishoy: 'monk', karas: 'monk', 'paul-tammoh': 'monk', antony: 'monk', stephen: 'martyr' };
+  async function saintHymns() { try { return await getJSON('data/saint-hymns.json'); } catch (e) { return null; } }
   async function saintsFor(j) {
     let list; try { list = (await getJSON('data/saints.json')).saints; } catch (e) { return []; }
     const c = CopticCal.jdnToCoptic(j), key = c.m + '-' + c.d, set = S.saints || {};
-    return list.filter(x => { const m = set[x.id] || 'auto'; return m === 'on' || (m === 'auto' && (x.days.includes(key) || x.monthly === c.d)); });
+    const cur = list.filter(x => { const m = set[x.id] || 'auto'; return m === 'on' || (m === 'auto' && (x.days.includes(key) || x.monthly === c.d)); })
+      .map(x => Object.assign({ cat: CUR_CAT[x.id] || 'saint' }, x));
+    if (S.synaxSaints === false) return cur;
+    let year = []; try { year = (await getJSON('data/saints-year.json')).saints.filter(x => x.day === key); } catch (e) { }
+    const curNames = list.filter(x => x.days.includes(key) || x.monthly === c.d).map(x => (x.en.match(/([A-Z][a-z]+)(?!.*[A-Z][a-z])/) || [])[1]).filter(Boolean);
+    year = year.filter(y => !curNames.some(n => y.en.includes(n)));
+    return [...cur, ...year.map(y => Object.assign({ composed: true }, y))];
   }
-  const saintResponse = (x, kind) => kind === 'praxis'
+  const sxG = x => x.pl ? 'p' : (x.fem ? 'f' : 'm');
+  const sxFill = (t, x) => { const E = x.en.replace(/^the /, ''), A = x.arv || x.ar, C = x.cop; const f = v => v && v.replace(/\{C\}/g, C).replace(/\{E\}/g, E).replace(/\{A\}/g, A); return { cop: f(t.cop), en: f(t.en), ar: f(t.ar) }; };
+  function sxRows(x, H, kind) {
+    const g = sxG(x), F = t => sxFill(t, x), name = x.en.replace(/^the /, ''), note = { kind: 'rubric', en: H.note.en, ar: H.note.ar };
+    const cat = (H.cat[x.cat] || H.cat.saint)[g];
+    if (kind === 'adam') return [{ kind: 'heading', en: 'Aspasmos Adam — ' + name, ar: 'الأسبسمس الآدام — ' + x.ar, cls: 'asp' }, note, F(cat), F(H.tobh[g]), Object.assign({}, H.hina), Object.assign({}, H.chouab)];
+    if (kind === 'watos') return [{ kind: 'heading', en: 'Aspasmos Watos — ' + name, ar: 'الأسبسمس الواطس — ' + x.ar, cls: 'asp' }, note, F(H.ari[g])];
+    if (kind === 'melody') return [{ kind: 'heading', en: 'Melody for ' + name, ar: 'مديح ' + x.ar }, note, F(H.feast), F(cat), F(H.wonder), F(H.tobh[g]), F(H.hiten)];
+    if (kind === 'praxis') return [{ kind: 'heading', en: 'Praxis response — ' + name, ar: 'مرد الإبركسيس — ' + x.ar }, note, F(H.tobh[g])];
+    return [{ kind: 'heading', en: 'Gospel response — ' + name, ar: 'مرد الإنجيل — ' + x.ar }, note, F(H.hiten)];
+  }
+  const saintResponse = (x, kind) => x.composed && x.H ? sxRows(x, x.H, kind === 'praxis' ? 'praxis' : 'gospel') : kind === 'praxis'
     ? [{ kind: 'heading', en: 'Praxis response — ' + x.en, ar: 'مرد الإبركسيس — ' + x.ar },
        { kind: 'rubric', en: 'The Church’s general response for the saints, with the saint’s name.', ar: 'المرد العام للقديسين باسم القديس.' },
        { cop: 'Ⲧⲱⲃϩ ⲉ̀ⲡ̀ϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ ⲱ̀ ' + x.cop + ': ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.', en: 'Pray to the Lord on our behalf, O ' + x.en.replace(/^the /, '') + ', that He may forgive us our sins.', ar: (x.fem ? 'اطلبي' : 'اطلب') + ' من الرب عنا يا ' + (x.arv || x.ar) + '، ليغفر لنا خطايانا.' }]
@@ -519,14 +562,11 @@
     if (seasonKey === 'apostles') return out;
     const md = c.m * 100 + c.d;
     const bless = A.common.bless[(md >= 1012 || md <= 209) ? 'waters' : (md <= 510 ? 'seeds' : 'air')];
+    const H = await saintHymns();
     for (const x of await saintsFor(j)) {
-      const name = x.en.replace(/^the /, ''), hail = x.fem ? 'Ⲭⲉⲣⲉ ⲛⲉ' : 'Ⲭⲉⲣⲉ ⲛⲁⲕ', arv = x.arv || x.ar;
-      out.push({ kind: 'heading', en: 'Aspasmos Watos — ' + name, ar: 'الأسبسمس الواطس — ' + x.ar, cls: 'asp' },
-        { kind: 'rubric', en: 'Composed for the saint in the pattern of the Church’s Aspasmos for the saints (as the Apostles’ Watos). Confirm with your church before use.', ar: 'مؤلف للقديس على نمط أسبسمس القديسين في الكنيسة (مثل واطس الرسل). يرجى المراجعة مع كنيستك قبل الاستخدام.' },
-        { cop: hail + ' ⲱ̀ ' + x.cop + ': ⲁ̀ⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.',
-          en: 'Hail to you, O ' + name + ': intercede on our behalf, that He may forgive us our sins.',
-          ar: 'السلام لك يا ' + arv + '، ' + (x.fem ? 'اشفعي' : 'اشفع') + ' فينا ليغفر لنا خطايانا.' },
-        Object.assign({}, bless), Object.assign({}, A.common.mercy), Object.assign({}, A.common.agios));
+      if (!H) break;
+      const w = sxRows(x, H, 'watos');
+      out.push(...sxRows(x, H, 'adam'), ...w, Object.assign({}, bless), Object.assign({}, A.common.mercy), Object.assign({}, A.common.agios));
     }
     return out;
   }
@@ -709,7 +749,7 @@
           ...zip(e.paras || [], (A && A.paras) || [], (en, ar) => ({ en, ar, tr: !A }))]
         : [{ kind: 'rubric', en: 'This day is not in the Synaxarium book.' }];
       const melodies = [];
-      for (const x of await saintsFor(j)) melodies.push(...await saintMelody(x));
+      { const H = await saintHymns(); for (const x of await saintsFor(j)) { const m = x.composed ? [] : await saintMelody(x); melodies.push(...(m.length || !H ? m : sxRows(x, H, 'melody'))); } }
       rows = [...body, ...melodies, ...rows];
     } else if (def.svc !== 'liturgy') {
       const svc = R[def.svc] || {};
@@ -756,7 +796,7 @@
     }
     rows = (await Promise.all(rows.map(x => x._ar ? arabicPassage(x._ar) : [x]))).flat();
     if (!R.pascha && (def.part === 'acts' || def.part === 'pg'))
-      for (const x of await saintsFor(j)) rows.push(...saintResponse(x, def.part === 'acts' ? 'praxis' : 'gospel'));
+      { const H = await saintHymns(); for (const x of await saintsFor(j)) rows.push(...saintResponse(Object.assign({ H }, x), def.part === 'acts' ? 'praxis' : 'gospel')); }
     return { id, title: { en: tt(def.title), ar: def.title.ar }, rows: [...head, ...rows] };
   }
 

@@ -1,0 +1,203 @@
+{
+"cat": {
+"martyr": {
+"m": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ {C}: ⲫⲏⲉⲧⲁϥϭⲓ ⲙ̀ⲡⲓⲭ̀ⲗⲟⲙ ⲛ̀ⲧⲉ ⲡⲓⲙⲁⲣⲧⲩⲣⲓⲟⲛ ⲉⲑⲃⲉ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+"en": "Hail to you, O {E}, who received the crown of martyrdom for the name of Christ.",
+"ar": "السلام لك يا {A}، الذي نال إكليل الشهادة من أجل اسم المسيح."
+},
+"f": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ {C}: ⲑⲏⲉⲧⲁⲥϭⲓ ⲙ̀ⲡⲓⲭ̀ⲗⲟⲙ ⲛ̀ⲧⲉ ⲡⲓⲙⲁⲣⲧⲩⲣⲓⲟⲛ ⲉⲑⲃⲉ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+"en": "Hail to you, O {E}, who received the crown of martyrdom for the name of Christ.",
+"ar": "السلام لكِ يا {A}، التي نالت إكليل الشهادة من أجل اسم المسيح."
+},
+"p": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲱⲧⲉⲛ ⲱ̀ {C}: ⲛⲏⲉⲧⲁⲩϭⲓ ⲙ̀ⲡⲓⲭ̀ⲗⲟⲙ ⲛ̀ⲧⲉ ⲡⲓⲙⲁⲣⲧⲩⲣⲓⲟⲛ ⲉⲑⲃⲉ ⲫ̀ⲣⲁⲛ ⲙ̀Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+"en": "Hail to you, O {E}, who received the crown of martyrdom for the name of Christ.",
+"ar": "السلام لكم يا {A}، الذين نالوا إكليل الشهادة من أجل اسم المسيح."
+}
+},
+"pope": {
+"m": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ {C}: ⲫⲏⲉⲧⲁϥⲁ̀ⲙⲟⲛⲓ ⲙ̀ⲡⲓⲟ̀ϩⲓ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ.",
+"en": "Hail to you, O {E}, who shepherded the flock of Christ in truth.",
+"ar": "السلام لك يا {A}، الذي رعى رعية المسيح بالحق."
+},
+"f": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ {C}: ⲑⲏⲉⲧⲁⲥⲁ̀ⲙⲟⲛⲓ ⲙ̀ⲡⲓⲟ̀ϩⲓ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ.",
+"en": "Hail to you, O {E}, who shepherded the flock of Christ in truth.",
+"ar": "السلام لكِ يا {A}، التي رعت رعية المسيح بالحق."
+},
+"p": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲱⲧⲉⲛ ⲱ̀ {C}: ⲛⲏⲉⲧⲁⲩⲁ̀ⲙⲟⲛⲓ ⲙ̀ⲡⲓⲟ̀ϩⲓ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ.",
+"en": "Hail to you, O {E}, who shepherded the flock of Christ in truth.",
+"ar": "السلام لكم يا {A}، الذين رعوا رعية المسيح بالحق."
+}
+},
+"bishop": {
+"m": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ {C}: ⲫⲏⲉⲧⲁϥⲁ̀ⲙⲟⲛⲓ ⲙ̀ⲡⲓⲟ̀ϩⲓ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ.",
+"en": "Hail to you, O {E}, who shepherded the flock of Christ in truth.",
+"ar": "السلام لك يا {A}، الذي رعى رعية المسيح بالحق."
+},
+"f": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ {C}: ⲑⲏⲉⲧⲁⲥⲁ̀ⲙⲟⲛⲓ ⲙ̀ⲡⲓⲟ̀ϩⲓ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ.",
+"en": "Hail to you, O {E}, who shepherded the flock of Christ in truth.",
+"ar": "السلام لكِ يا {A}، التي رعت رعية المسيح بالحق."
+},
+"p": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲱⲧⲉⲛ ⲱ̀ {C}: ⲛⲏⲉⲧⲁⲩⲁ̀ⲙⲟⲛⲓ ⲙ̀ⲡⲓⲟ̀ϩⲓ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ.",
+"en": "Hail to you, O {E}, who shepherded the flock of Christ in truth.",
+"ar": "السلام لكم يا {A}، الذين رعوا رعية المسيح بالحق."
+}
+},
+"apostle": {
+"m": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ {C}: ⲫⲏⲉⲧⲁϥϩⲓⲱⲓϣ ϧⲉⲛ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛ̀ⲧⲉ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+"en": "Hail to you, O {E}, who preached the Gospel of Jesus Christ.",
+"ar": "السلام لك يا {A}، الذي كرز بإنجيل يسوع المسيح."
+},
+"f": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ {C}: ⲑⲏⲉⲧⲁⲥϩⲓⲱⲓϣ ϧⲉⲛ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛ̀ⲧⲉ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+"en": "Hail to you, O {E}, who preached the Gospel of Jesus Christ.",
+"ar": "السلام لكِ يا {A}، التي كرزت بإنجيل يسوع المسيح."
+},
+"p": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲱⲧⲉⲛ ⲱ̀ {C}: ⲛⲏⲉⲧⲁⲩϩⲓⲱⲓϣ ϧⲉⲛ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛ̀ⲧⲉ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+"en": "Hail to you, O {E}, who preached the Gospel of Jesus Christ.",
+"ar": "السلام لكم يا {A}، الذين كرزوا بإنجيل يسوع المسيح."
+}
+},
+"prophet": {
+"m": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ {C}: ⲫⲏⲉⲧⲁϥⲥⲁϫⲓ ϧⲉⲛ ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ.",
+"en": "Hail to you, O {E}, who spoke by the Holy Spirit.",
+"ar": "السلام لك يا {A}، الذي تكلم بالروح القدس."
+},
+"f": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ {C}: ⲑⲏⲉⲧⲁⲥⲥⲁϫⲓ ϧⲉⲛ ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ.",
+"en": "Hail to you, O {E}, who spoke by the Holy Spirit.",
+"ar": "السلام لكِ يا {A}، التي تكلمت بالروح القدس."
+},
+"p": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲱⲧⲉⲛ ⲱ̀ {C}: ⲛⲏⲉⲧⲁⲩⲥⲁϫⲓ ϧⲉⲛ ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ.",
+"en": "Hail to you, O {E}, who spoke by the Holy Spirit.",
+"ar": "السلام لكم يا {A}، الذين تكلموا بالروح القدس."
+}
+},
+"monk": {
+"m": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ {C}: ⲫⲏⲉⲧⲁϥϫⲉⲕ ⲡⲓⲇ̀ⲣⲟⲙⲟⲥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲟⲩⲛⲏⲥⲧⲓⲁ ⲛⲉⲙ ⲟⲩⲡ̀ⲣⲟⲥⲉⲩⲭⲏ.",
+"en": "Hail to you, O {E}, who finished the course in fasting and prayer.",
+"ar": "السلام لك يا {A}، الذي أكمل السعي بالصوم والصلاة."
+},
+"f": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ {C}: ⲑⲏⲉⲧⲁⲥϫⲉⲕ ⲡⲓⲇ̀ⲣⲟⲙⲟⲥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲟⲩⲛⲏⲥⲧⲓⲁ ⲛⲉⲙ ⲟⲩⲡ̀ⲣⲟⲥⲉⲩⲭⲏ.",
+"en": "Hail to you, O {E}, who finished the course in fasting and prayer.",
+"ar": "السلام لكِ يا {A}، التي أكملت السعي بالصوم والصلاة."
+},
+"p": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲱⲧⲉⲛ ⲱ̀ {C}: ⲛⲏⲉⲧⲁⲩϫⲉⲕ ⲡⲓⲇ̀ⲣⲟⲙⲟⲥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲟⲩⲛⲏⲥⲧⲓⲁ ⲛⲉⲙ ⲟⲩⲡ̀ⲣⲟⲥⲉⲩⲭⲏ.",
+"en": "Hail to you, O {E}, who finished the course in fasting and prayer.",
+"ar": "السلام لكم يا {A}، الذين أكملوا السعي بالصوم والصلاة."
+}
+},
+"saint": {
+"m": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ {C}: ⲫⲏⲉⲧⲁϥϫⲉⲕ ⲡⲓⲇ̀ⲣⲟⲙⲟⲥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲟⲩⲛⲁϩϯ ⲛⲉⲙ ⲟⲩⲁ̀ⲅⲁⲡⲏ.",
+"en": "Hail to you, O {E}, who finished the course in faith and love.",
+"ar": "السلام لك يا {A}، الذي أكمل السعي بالإيمان والمحبة."
+},
+"f": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ {C}: ⲑⲏⲉⲧⲁⲥϫⲉⲕ ⲡⲓⲇ̀ⲣⲟⲙⲟⲥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲟⲩⲛⲁϩϯ ⲛⲉⲙ ⲟⲩⲁ̀ⲅⲁⲡⲏ.",
+"en": "Hail to you, O {E}, who finished the course in faith and love.",
+"ar": "السلام لكِ يا {A}، التي أكملت السعي بالإيمان والمحبة."
+},
+"p": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲱⲧⲉⲛ ⲱ̀ {C}: ⲛⲏⲉⲧⲁⲩϫⲉⲕ ⲡⲓⲇ̀ⲣⲟⲙⲟⲥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲟⲩⲛⲁϩϯ ⲛⲉⲙ ⲟⲩⲁ̀ⲅⲁⲡⲏ.",
+"en": "Hail to you, O {E}, who finished the course in faith and love.",
+"ar": "السلام لكم يا {A}، الذين أكملوا السعي بالإيمان والمحبة."
+}
+},
+"angel": {
+"m": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ {C}: ⲫⲏⲉⲧⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧϥ ⲙ̀ⲡⲉⲙ̀ⲑⲟ ⲙ̀Ⲫⲛⲟⲩϯ.",
+"en": "Hail to you, O {E}, who stands before God.",
+"ar": "السلام لك يا {A}، القائم أمام الله."
+},
+"f": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ {C}: ⲫⲏⲉⲧⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧϥ ⲙ̀ⲡⲉⲙ̀ⲑⲟ ⲙ̀Ⲫⲛⲟⲩϯ.",
+"en": "Hail to you, O {E}, who stands before God.",
+"ar": "السلام لك يا {A}، القائم أمام الله."
+},
+"p": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲱⲧⲉⲛ ⲱ̀ {C}: ⲛⲏⲉⲧⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧⲟⲩ ⲙ̀ⲡⲉⲙ̀ⲑⲟ ⲙ̀Ⲫⲛⲟⲩϯ.",
+"en": "Hail to you, O {E}, who stand before God.",
+"ar": "السلام لكم يا {A}، القائمين أمام الله."
+}
+}
+},
+"tobh": {
+"m": {
+"cop": "Ⲧⲱⲃϩ ⲉ̀Ⲡ̀ϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ ⲱ̀ {C}: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+"en": "Pray to the Lord on our behalf, O {E}, that He may forgive us our sins.",
+"ar": "اطلب من الرب عنا يا {A}، ليغفر لنا خطايانا."
+},
+"f": {
+"cop": "Ⲧⲱⲃϩ ⲉ̀Ⲡ̀ϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ ⲱ̀ {C}: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+"en": "Pray to the Lord on our behalf, O {E}, that He may forgive us our sins.",
+"ar": "اطلبي من الرب عنا يا {A}، ليغفر لنا خطايانا."
+},
+"p": {
+"cop": "Ⲧⲱⲃϩ ⲉ̀Ⲡ̀ϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ ⲱ̀ {C}: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+"en": "Pray to the Lord on our behalf, O {E}, that He may forgive us our sins.",
+"ar": "اطلبوا من الرب عنا يا {A}، ليغفر لنا خطايانا."
+}
+},
+"ari": {
+"m": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ {C}: ⲁ̀ⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+"en": "Hail to you, O {E}: intercede on our behalf, that He may forgive us our sins.",
+"ar": "السلام لك يا {A}، اشفع فينا ليغفر لنا خطايانا."
+},
+"f": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ {C}: ⲁ̀ⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+"en": "Hail to you, O {E}: intercede on our behalf, that He may forgive us our sins.",
+"ar": "السلام لكِ يا {A}، اشفعي فينا ليغفر لنا خطايانا."
+},
+"p": {
+"cop": "Ⲭⲉⲣⲉ ⲛⲱⲧⲉⲛ ⲱ̀ {C}: ⲁ̀ⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+"en": "Hail to you, O {E}: intercede on our behalf, that He may forgive us our sins.",
+"ar": "السلام لكم يا {A}، اشفعوا فينا ليغفر لنا خطايانا."
+}
+},
+"hiten": {
+"cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ {C}: Ⲡ̀ϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+"en": "Through the intercessions of {E}, O Lord, grant us the forgiveness of our sins.",
+"ar": "بشفاعات {A}، يا رب أنعم لنا بمغفرة خطايانا."
+},
+"feast": {
+"cop": "Ⲙⲁⲣⲉⲛϩⲱⲥ ⲉ̀Ⲫⲛⲟⲩϯ ϧⲉⲛ ⲡⲓⲉ̀ϩⲟⲟⲩ ⲛ̀ϣⲁⲓ ⲛ̀ⲧⲉ {C}.",
+"en": "Let us praise God on the feast of {E}.",
+"ar": "فلنسبح الله في عيد {A}."
+},
+"wonder": {
+"cop": "Ⲟⲩϣ̀ⲫⲏⲣⲓ ⲡⲉ Ⲫⲛⲟⲩϯ ϧⲉⲛ ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲁϥ: Ⲫⲛⲟⲩϯ ⲙ̀Ⲡⲓⲥ̀ⲣⲁⲏⲗ.",
+"en": "God is wonderful in His saints, the God of Israel.",
+"ar": "عجيب هو الله في قديسيه، إله إسرائيل."
+},
+"hina": {
+"cop": "Ϩⲓⲛⲁ ⲛ̀ⲧⲉⲛϩⲱⲥ ⲉ̀ⲣⲟⲕ: ⲛⲉⲙ ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ ⲛⲉⲙ ⲛⲓⲥⲉⲣⲁⲫⲓⲙ: ⲉⲛⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ.",
+"en": "That we may praise You with the Cherubim and the Seraphim, proclaiming and saying:",
+"ar": "لكي نسبحك مع الشاروبيم والسارافيم صارخين قائلين:"
+},
+"chouab": {
+"cop": "Ϫⲉ ⲭ̀ⲟⲩⲁⲃ ⲭ̀ⲟⲩⲁⲃ ⲭ̀ⲟⲩⲁⲃ: Ⲡϭⲟⲓⲥ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ: ⲧ̀ⲫⲉ ⲛⲉⲙ ⲡ̀ⲕⲁϩⲓ ⲙⲉϩ ⲉ̀ⲃⲟⲗ: ϧⲉⲛ ⲡⲉⲕⲱ̀ⲟⲩ ⲛⲉⲙ ⲡⲉⲕⲧⲁⲓⲟ̀.",
+"en": "Holy, holy, holy, O Lord the Pantocrator: heaven and earth are full of Your glory and Your honour.",
+"ar": "قدوس قدوس قدوس، أيها الرب ضابط الكل، السماء والأرض مملوءتان من مجدك وكرامتك."
+},
+"note": {
+"en": "Composed for this saint in the Coptic pattern of the Church’s hymns for the saints (Coptic first, then translated). Not from a service book — review with your church before use.",
+"ar": "مؤلف لهذا القديس بالقبطية على نمط ألحان القديسين في الكنيسة، ثم مترجم. ليس من كتاب طقسي — يرجى المراجعة مع كنيستك قبل الاستخدام."
+}
+}
