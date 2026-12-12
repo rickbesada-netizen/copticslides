@@ -7121,7 +7121,7 @@
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
    "start": 277,
-   "end": 517,
+   "end": 596,
    "title": {
     "en": "Liturgy of the Faithful",
     "ar": "قداس المؤمنين"
@@ -7164,7 +7164,7 @@
   "dc-liturgy-of-st-basil@dist": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 517,
+   "start": 596,
    "end": null,
    "title": {
     "en": "Distribution",
@@ -7331,8 +7331,8 @@
    "start": 306,
    "end": null,
    "title": {
-    "en": "Fraction & Distribution",
-    "ar": "القسمة والتوزيع"
+    "en": "Fraction",
+    "ar": "القسمة"
    },
    "heads": [
     [
@@ -13486,6 +13486,14 @@
      "Absolution of the Midnight Prayer"
     ]
    ]
+  },
+  "saint-melodies-today": {
+   "virtual": true,
+   "title": {
+    "en": "Melodies of today's saints",
+    "ar": "مدائح قديسي اليوم"
+   },
+   "heads": []
   }
  },
  "nodes": {
@@ -14513,9 +14521,6 @@
     },
     {
      "doc": "dc-fractions"
-    },
-    {
-     "doc": "dc-extra-reconciliation-prayers"
     }
    ]
   },
@@ -14573,13 +14578,7 @@
      "node": "vespers"
     },
     {
-     "node": "fractions"
-    },
-    {
-     "node": "feast-liturgies"
-    },
-    {
-     "node": "creation-litanies"
+     "doc": "dc-extra-reconciliation-prayers"
     }
    ]
   },
@@ -14788,6 +14787,9 @@
    "view": "tiles",
    "items": [
     {
+     "doc": "saint-melodies-today"
+    },
+    {
      "node": "communion"
     },
     {
@@ -14798,6 +14800,14 @@
     },
     {
      "node": "res-hymns"
+    },
+    {
+     "special": "songs",
+     "title": {
+      "en": "My Songs",
+      "ar": "ترانيمي"
+     },
+     "icon": "songs"
     }
    ]
   },
@@ -15100,6 +15110,15 @@
     },
     {
      "node": "last-friday"
+    },
+    {
+     "node": "fractions"
+    },
+    {
+     "node": "feast-liturgies"
+    },
+    {
+     "node": "creation-litanies"
     }
    ]
   },
@@ -15761,9 +15780,6 @@
    },
    "icon": "index",
    "cat": true
-  },
-  {
-   "node": "clergy"
   },
   {
    "node": "special"

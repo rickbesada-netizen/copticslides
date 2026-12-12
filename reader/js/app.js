@@ -114,6 +114,7 @@
     if (/^song-\d+$/.test(id)) return songDoc(id);
     if (!m) return null;
     if (m.virtual && /^sxm-\d+$/.test(id)) return { meta: m, sec: await buildSaintMonth(id) };
+    if (id === 'saint-melodies-today') { const rows = await saintMelodiesToday(); return { meta: m, sec: { id, title: m.title, rows: rows.length ? rows : [{ kind: 'rubric', en: 'No saint’s melody for today.', ar: 'لا يوجد مديح لقديس اليوم.' }] } }; }
     if (m.virtual) return { meta: m, sec: await buildReadingDoc(id) };
     const d = await getJSON('data/' + m.file);
     const sec = d.sections.find(s => s.id === (m.parent || id));
@@ -592,6 +593,36 @@
     return out;
   }
 
+  // Today's saints' melodies (real glorification melodies where we have them, composed otherwise)
+  async function saintMelodiesToday() {
+    const H = await saintHymns(), out = [];
+    for (const x of await saintsFor(nowJDN())) { const m = x.composed ? [] : await saintMelody(x); out.push(...(m.length || !H ? m : sxRows(x, H, 'melody'))); }
+    return out;
+  }
+  // My Songs that the user chose to add to this document (kept on this device)
+  const docSongs = id => { try { return JSON.parse(localStorage.getItem('lr.docsongs.' + id) || '[]'); } catch (e) { return []; } };
+  const setDocSongs = (id, v) => { try { localStorage.setItem('lr.docsongs.' + id, JSON.stringify(v)); } catch (e) { } };
+  const SONG_DOCS = id => /^ag-/.test(id) || /@dist$/.test(id) || id === 'saint-melodies-today' || /^dc-holy-communion|^res-385$|^dc-glorification/.test(id) || /^dc-third-hour|^dc-sixth-hour/.test(id);
+  async function withExtras(id, rows) {
+    let out = rows;
+    if (/^dc-liturgy-of-st-basil@dist$/.test(id)) {
+      const mel = await saintMelodiesToday();
+      out = [...out, { kind: 'heading', en: 'Melodies of today’s saints', ar: 'مدائح قديسي اليوم' },
+        ...(mel.length ? mel : [{ kind: 'rubric', en: 'No saint’s melody for today.', ar: 'لا يوجد مديح لقديس اليوم.' }]),
+        { kind: 'link', href: '#/n/melodies', en: 'Open all Melodies', ar: 'افتح كل الألحان' }];
+    }
+    if (SONG_DOCS(id)) {
+      const deck = await songs();
+      const picked = docSongs(id).filter(i => deck && deck.songs[i]);
+      for (const i of picked) {
+        const d = await songDoc('song-' + i);
+        if (d) out = [...out, Object.assign({}, d.sec.rows[0], { songIdx: i }), ...d.sec.rows.slice(1)];
+      }
+      out = [...out, { kind: 'songpick', en: 'My Songs', has: !!deck }];
+    }
+    return out;
+  }
+
   // ------------------------------------------------------------------ daily readings (Katameros)
   // Readings > Vespers / Matins / Liturgy, built for the selected date from the Katameros references
   // (data/katameros.json), the Synaxarium (data/synaxarium.json) and the deacon's responses.
@@ -900,10 +931,14 @@
     (async () => {
       try {
         const j = nowJDN(), c = CopticCal.jdnToCoptic(j);
-        const e = (await getJSON('data/synaxarium.json')).days[c.m + '-' + c.d] || {};
-        const list = S.ui === 'ar' && e.ar && e.ar.titles.length ? e.ar.titles : (e.titles || []);
-        const clean = x => x.replace(/^[\d١-٩]+[.\s-ـ]*/, '').replace(/^The (?:Commemoration|Martyrdom|Departure) of (?:the )?/i, '').replace(/\.$/, '');
-        btn.lastChild.textContent = list.length ? list.slice(0, 2).map(clean).join(' · ') : (S.ui === 'ar' ? 'السنكسار' : 'Synaxarium');
+        // only the names of the day's saints and feasts, never the story
+        const names = (await saintsFor(j)).map(x => S.ui === 'ar' ? x.ar : x.en.replace(/^the /, '').replace(/^./, ch => ch.toUpperCase()));
+        let list = names;
+        if (!list.length) {
+          const e = (await getJSON('data/synaxarium.json')).days[c.m + '-' + c.d] || {};
+          list = (e.titles || []).map(x => x.replace(/\s+On this day[\s\S]*$/, '').replace(/^[\d.\s]+/, '').replace(/^The (?:Commemoration|Martyrdom|Departure) of (?:the )?/i, '').replace(/\.$/, '').slice(0, 70));
+        }
+        btn.lastChild.textContent = list.length ? [...new Set(list)].join(' · ') : (S.ui === 'ar' ? 'السنكسار' : 'Synaxarium');
       } catch (err) { btn.lastChild.textContent = 'Synaxarium'; }
     })();
     return btn;
@@ -1123,7 +1158,7 @@
     view.replaceChildren(el('div', { class: 'empty' }, t('loading')));
     const res = await loadDoc(id);
     if (!res) { view.replaceChildren(el('div', { class: 'empty' }, t('noResults'))); return; }
-    res.sec = Object.assign({}, res.sec, { rows: await withAspasmos(id, res.sec.rows) });
+    res.sec = Object.assign({}, res.sec, { rows: await withExtras(id, await withAspasmos(id, res.sec.rows)) });
     await translateRows(res.sec.rows);
     const arr = arrangeSections(id, res.sec.rows);
     current = { id, title: res.sec.title, rows: prepareRows(arr.rows), cols: [], node: nodeOfDoc(id), blocks: arr.blocks.slice(1).map(b => b.k) };
@@ -1139,6 +1174,19 @@
     if ((S.mode === 'slides' || $('#present').classList.contains('on')) && rowFocus == null) presentOpen(0, false);
   }
 
+  function songPicker(docId, has) {
+    const box = el('div', { class: 'cell', style: 'text-align:center;padding:12px 0' });
+    const chosen = docSongs(docId);
+    if (!has) { box.append(el('a', { class: 'btn', href: '#/songs' }, S.ui === 'ar' ? 'أضف ترانيمك' : 'Add your songs (My Songs)')); return box; }
+    songs().then(deck => {
+      const sel = el('select', {}, el('option', { value: '' }, S.ui === 'ar' ? 'أضف ترنيمة هنا…' : 'Add one of my songs here…'),
+        ...deck.songs.map((x, i) => ({ x, i })).sort((a, b) => a.x.title.localeCompare(b.x.title)).map(({ x, i }) => el('option', { value: i }, x.title)));
+      sel.onchange = () => { if (sel.value === '') return; const v = docSongs(docId); v.push(+sel.value); setDocSongs(docId, v); viewDoc(docId); };
+      box.append(sel);
+      if (chosen.length) box.append(' ', el('button', { class: 'btn', onclick: () => { setDocSongs(docId, []); viewDoc(docId); } }, S.ui === 'ar' ? 'إزالة ترانيمي من هنا' : 'Remove my songs from here'));
+    });
+    return box;
+  }
   function renderDoc() {
     const { rows, title } = current;
     const vis = rows.filter(roleVisible);
@@ -1154,6 +1202,8 @@
       const row = el('div', { class: 'row' + (r.kind ? ' ' + r.kind : '') + (r.cls ? ' ' + r.cls : ''), style: `grid-template-columns:${tpl}`, 'data-i': r._i });
       if (r.img) { if (S.slides) row.append(el('div', { class: 'slideimg' }, el('img', { src: r.img, alt: '', loading: 'lazy' }))); else continue; }
       if (r.kind === 'role') { cols.forEach(c => row.append(cellFor(r, c))); frag.append(row); continue; }
+      if (r.kind === 'link') { row.style.gridTemplateColumns = '1fr'; row.append(el('div', { class: 'cell', style: 'text-align:center' }, el('a', { class: 'btn', href: r.href }, S.ui === 'ar' ? r.ar : r.en))); frag.append(row); continue; }
+      if (r.kind === 'songpick') { row.style.gridTemplateColumns = '1fr'; row.append(songPicker(current.id, r.has)); frag.append(row); continue; }
       if (r.kind === 'heading') {
         row.setAttribute('role', 'button');
         row.setAttribute('tabindex', '0');
