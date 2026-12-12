@@ -537,17 +537,25 @@
   // Shown automatically before the Anaphora (Heavenly Hymn): the season's Aspasmos (Kiahk by Sunday, Nativity,
   // Lent, the Fifty Days, the Apostles) and, for each saint of the day, an Aspasmos Watos. Saints with no
   // book Aspasmos get one composed in the pattern of the Apostles' Watos ("Hail to ...") — marked as such.
+  // Returns { adam, watos }: the Adam rows go after the Reconciliation (before the Anaphora), the Watos rows just before
+  // the people's "The Cherubim worship You" (Holy, holy, holy). The saints of the day are always included, in any season.
   async function aspasmosFor(j) {
-    let A; try { A = await getJSON('data/aspasmos.json'); } catch (e) { return []; }
+    let A; try { A = await getJSON('data/aspasmos.json'); } catch (e) { return { adam: [], watos: [] }; }
     const c = CopticCal.jdnToCoptic(j), se = CopticCal.seasonInfo(j), d = CopticCal.season(j).diff;
-    const out = [], cp = rows => rows.map(r => Object.assign({}, r));
-    const block = (en, ar) => out.push({ kind: 'heading', en: 'Aspasmos for today — ' + en, ar: 'الأسبسمس لليوم — ' + ar, cls: 'asp' });
+    const adam = [], watos = [], cp = rows => rows.map(r => Object.assign({}, r));
+    // split a block of rows at its first "Watos" heading
+    const split = (rows, en, ar) => {
+      const k = rows.findIndex(r => r.kind === 'heading' && /Watos/i.test(r.en || ''));
+      const a = k < 0 ? rows : rows.slice(0, k), w = k < 0 ? [] : rows.slice(k);
+      if (a.some(r => !r.kind || r.kind === 'rubric')) adam.push({ kind: 'heading', en: 'Aspasmos Adam for today — ' + en, ar: 'الأسبسمس الآدام لليوم — ' + ar, cls: 'asp' }, ...a.filter(r => !(r.kind === 'heading' && /Aspasmos Adam/i.test(r.en || ''))));
+      if (w.length) watos.push({ kind: 'heading', en: 'Aspasmos Watos for today — ' + en, ar: 'الأسبسمس الواطس لليوم — ' + ar, cls: 'asp' }, ...w.filter(r => !(r.kind === 'heading' && /Watos/i.test(r.en || ''))));
+    };
     let seasonKey = null;
     if (c.m === 4 && c.d <= 27) {
       let n = 0; for (let x = CopticCal.copticToJDN(c.y, 4, 1); x <= j; x++) { const g = CopticCal.jdnToGreg(x); if (new Date(g.y, g.m - 1, g.d).getDay() === 0) n++; }
       n = Math.min(Math.max(n, 1), 4);
       const ord = ['First', 'Second', 'Third', 'Fourth'][n - 1], aord = ['الأول', 'الثاني', 'الثالث', 'الرابع'][n - 1];
-      block(`Kiahk (${ord} Sunday)`, `كيهك (الأحد ${aord})`); out.push(...cp(A.kiahk[n]));
+      split(cp(A.kiahk[n]), `Kiahk, ${ord} Sunday`, `كيهك، الأحد ${aord}`);
     } else {
       if ((c.m === 4 && c.d >= 28) || (c.m === 5 && c.d <= 6)) seasonKey = 'nativity';
       else if (se.key === 'lent' || (d >= -55 && d < -9)) seasonKey = 'lent';
@@ -557,25 +565,31 @@
       else if (se.key === 'apostles-fast') seasonKey = 'apostles-fast';
       else if (c.m === 11 && c.d === 5) seasonKey = 'apostles';
       const names = { nativity: ['Nativity', 'الميلاد'], lent: ['Great Lent', 'الصوم الكبير'], resurrection: ['the Holy Fifty Days', 'الخماسين المقدسة'], ascension: ['the Ascension', 'الصعود'], pentecost: ['Pentecost', 'العنصرة'], 'apostles-fast': ['the Apostles’ Fast', 'صوم الرسل'], apostles: ['the Feast of the Apostles', 'عيد الرسل'] };
-      if (seasonKey && A.seasons[seasonKey]) { block(...names[seasonKey]); out.push(...cp(A.seasons[seasonKey])); }
+      if (seasonKey && A.seasons[seasonKey]) split(cp(A.seasons[seasonKey]), ...names[seasonKey]);
     }
-    if (seasonKey === 'apostles') return out;
     const md = c.m * 100 + c.d;
     const bless = A.common.bless[(md >= 1012 || md <= 209) ? 'waters' : (md <= 510 ? 'seeds' : 'air')];
     const H = await saintHymns();
-    for (const x of await saintsFor(j)) {
-      if (!H) break;
-      const w = sxRows(x, H, 'watos');
-      out.push(...sxRows(x, H, 'adam'), ...w, Object.assign({}, bless), Object.assign({}, A.common.mercy), Object.assign({}, A.common.agios));
+    if (H) for (const x of await saintsFor(j)) {
+      adam.push(...sxRows(x, H, 'adam'));
+      watos.push(...sxRows(x, H, 'watos'), Object.assign({}, bless), Object.assign({}, A.common.mercy), Object.assign({}, A.common.agios));
     }
-    return out;
+    return { adam, watos };
   }
   async function withAspasmos(id, rows) {
     if (!/^dc-liturgy-of-st-/.test(id)) return rows;
     const at = rows.findIndex(r => r.kind === 'heading' && /HEAVENLY HYMN/i.test(r.en || ''));
     if (at < 0) return rows;
-    const add = await aspasmosFor(nowJDN());
-    return add.length ? [...rows.slice(0, at), ...add, ...rows.slice(at)] : rows;
+    const { adam, watos } = await aspasmosFor(nowJDN());
+    let out = [...rows.slice(0, at), ...adam, ...rows.slice(at)];
+    if (watos.length) {
+      const from = at + adam.length;
+      let w = out.findIndex((r, i) => i > from && !r.kind && /^\s*(The Cherubim worship You|Holy, holy, holy, is the Lord of hosts)/i.test(r.en || ''));
+      if (w < 0) w = from;
+      else if (out[w - 1] && out[w - 1].kind === 'role') w -= 1;   // before the PEOPLE label
+      out = [...out.slice(0, w), ...watos, ...out.slice(w)];
+    }
+    return out;
   }
 
   // ------------------------------------------------------------------ daily readings (Katameros)

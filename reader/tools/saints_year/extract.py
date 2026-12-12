@@ -1,5 +1,5 @@
 import json, re
-exec(open('/home/claude/work/syn/parse.py').read().split("json.dump(res")[0])
+exec(open('/home/claude/copticslides/reader/tools/saints_year/parse.py').read().split("json.dump(res")[0])
 FEM=set('''Sophia Basilissa Matruna Thecla Melitina Theopista Theognosta Justina Anastasia Pelagia Hannah Marina Barbara Juliana Demiana Euphemia Martha Elizabeth Anna Susanna Tosia Rebecca Dulagi Irene Erene Catherine Katherine Febronia Hilaria Christina Apollonia Sarah Theodora Athanasia Euphrosyne Eugenia Matra Mary Mariam Maria Eudoxia Helen Helena Helena Sousanna Arbsima Repsima Agathe Agatha Lucia Iraie Herai Eraee Taiis Thais Paesia Bisada Anysia Theodosia Verena Kyriaki Marcella Salome Mariamne Fabronia Juliet Julitta Dorothea Dorothy Domnina Archelaa Archelia Eupraxia Eumenia Mehraeel Paraskevi Xenia Sylvia Abraxia Tabitha Ruth Deborah Mehrael Rhipsime Shasha Nawna Dimiana Sufia Euphrosina Synclitica Melania Olympia Hripsime Philothea Natalia Kopia Tecla Tegla Basin Kalonia Alexandria'''.split())
 POPE=re.compile(r'\b(Pope|Patriarch)\b',re.I); BISHOP=re.compile(r'\b(Bishop|Archbishop|Metropolitan)\b',re.I)
 APOS=re.compile(r'\b(Apostle|Disciple|Disciples|Evangelist|the Seventy)\b'); PROPH=re.compile(r'\b(Prophet|Prophetess)\b')
@@ -17,6 +17,7 @@ def name_of(p):
 items=[]
 for k,p in res:
     if SKIP.search(p) or CURATED.search(p): continue
+    if re.search(r'Consecration|Re-Opening|Construction',p) and not re.search(r'\b(St\.|Sts\.|Saint|Saints|Mari|Anba|Abba|Archangel|Martyrs)',p): continue
     nm=name_of(p)
     if not nm or len(nm)>60: nm=nm[:60]
     plural=bool(re.search(r'\bSts\.|\bSaints\b|\band\b|\bMartyrs\b|\bCompanions\b|\bChildren\b|\bSons\b|\bBrothers\b|\bSisters\b',p))

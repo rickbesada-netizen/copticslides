@@ -794,6 +794,17 @@
 "cop": "ⲛⲉⲛⲓⲟϯ ⲉⲑⲟⲩⲁⲃ Ⲁⲡⲟⲗⲗⲱ ⲛⲉⲙ Ⲁⲡⲓⲃ"
 },
 {
+"id": "sx-2-25-2",
+"day": "2-25",
+"title": "The Commemoration of the Consecration of the Church of Saint Julius El-Akfahsee (Aqfahs)",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Julius",
+"ar": "القديس يوليوس",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲟⲩⲗⲓⲟⲥ"
+},
+{
 "id": "sx-2-26-1",
 "day": "2-26",
 "title": "The Martyrdom of Saint Timon the Apostle",
@@ -1060,6 +1071,17 @@
 {
 "id": "sx-3-16-1",
 "day": "3-16",
+"title": "The Consecration of the Church of St. Abu-Nofer (Onuphrius)",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Abu-Nofer",
+"ar": "القديس أبونوفر",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲁⲃⲟⲩⲛⲟⲫⲉⲣ"
+},
+{
+"id": "sx-3-16-2",
+"day": "3-16",
 "title": "The Martyrdom of Saint Yostus, the Bishop",
 "cat": "bishop",
 "pl": false,
@@ -1103,6 +1125,17 @@
 },
 {
 "id": "sx-3-19-1",
+"day": "3-19",
+"title": "The Consecration of the Church of St. Sergius and St. Bacchus",
+"cat": "saint",
+"pl": true,
+"fem": false,
+"en": "the saints Sergius and Bacchus",
+"ar": "القديسين سرجيوس وواخس",
+"cop": "ⲛⲏⲉⲑⲟⲩⲁⲃ Ⲥⲉⲣⲅⲓⲟⲥ ⲛⲉⲙ Ⲃⲁⲕⲭⲟⲥ"
+},
+{
+"id": "sx-3-19-2",
 "day": "3-19",
 "title": "The Commemoration of the Preaching of St. Bartholomew, the Apostle",
 "cat": "apostle",
@@ -1177,6 +1210,17 @@
 "en": "our holy father Abba Cornelius",
 "ar": "القديس الأنبا كرنيليوس",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲕⲟⲣⲛⲏⲗⲓⲟⲥ"
+},
+{
+"id": "sx-3-23-2",
+"day": "3-23",
+"title": "The Consecration of the Church of St. Marina",
+"cat": "saint",
+"pl": false,
+"fem": true,
+"en": "Saint Marina",
+"ar": "القديسة مارينا",
+"cop": "ϯⲁ̀ⲅⲓⲁ Ⲙⲁⲣⲓⲛⲁ"
 },
 {
 "id": "sx-3-26-1",
@@ -1267,6 +1311,17 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲁⲕⲁⲣⲓⲟⲥ"
 },
 {
+"id": "sx-3-30-3",
+"day": "3-30",
+"title": "The Consecration of the Church of Saints Cosmas, Damian, Their Brothers and Their Mother",
+"cat": "saint",
+"pl": true,
+"fem": false,
+"en": "the saints Cosmas and Damian and their companions",
+"ar": "القديسين قزمان ودميان",
+"cop": "ⲛⲏⲉⲑⲟⲩⲁⲃ Ⲕⲟⲥⲙⲁⲥ ⲛⲉⲙ Ⲇⲁⲙⲓⲁⲛⲟⲥ"
+},
+{
 "id": "sx-4-1-1",
 "day": "4-1",
 "title": "The Departure of St. Peter Elrahawy, Bishop of Gaza",
@@ -1276,6 +1331,17 @@
 "en": "our holy father Abba Peter the Bishop",
 "ar": "الأنبا بطرس الأسقف",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲡⲉⲧⲣⲟⲥ"
+},
+{
+"id": "sx-4-1-2",
+"day": "4-1",
+"title": "The Consecration of the Church of the Saint Abba Shenouda",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Shenouda",
+"ar": "القديس شنودة",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ϣⲉⲛⲟⲩϯ"
 },
 {
 "id": "sx-4-2-1",
@@ -1509,6 +1575,17 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲃⲣⲁⲕⲓⲟⲥ"
 },
 {
+"id": "sx-4-13-3",
+"day": "4-13",
+"title": "The Consecration of the Church of St. Misaeal (Misayil), the Anchorite",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Misaeal",
+"ar": "القديس الأنبا ميسال",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲙⲓⲥⲁⲉⲁⲗ"
+},
+{
 "id": "sx-4-14-1",
 "day": "4-14",
 "title": "The Martyrdom of Saints Behnam and Sarah, His Sister",
@@ -1584,6 +1661,17 @@
 "en": "the holy martyrs Harouadi, Ananias and Khouzi",
 "ar": "الشهداء هاروادي وحنانيا وخوزي",
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ϩⲁⲣⲟⲩⲁⲇⲓ ⲛⲉⲙ Ⲁⲛⲁⲛⲓⲁⲥ ⲛⲉⲙ Ⲭⲟⲩⲍⲓ"
+},
+{
+"id": "sx-4-16-3",
+"day": "4-16",
+"title": "The Consecration of the Church of St. James, the Persian",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint James",
+"ar": "القديس يعقوب",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲁⲕⲱⲃⲟⲥ"
 },
 {
 "id": "sx-4-17-1",
@@ -1874,6 +1962,17 @@
 {
 "id": "sx-5-8-1",
 "day": "5-8",
+"title": "The Consecration of St. Macarius' Church",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Macarius",
+"ar": "القديس مقاريوس",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲙⲁⲕⲁⲣⲓⲟⲥ"
+},
+{
+"id": "sx-5-8-2",
+"day": "5-8",
 "title": "The Departure of St. Andronicus, 37th Pope of Alexandria",
 "cat": "pope",
 "pl": false,
@@ -1883,7 +1982,7 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲁⲛⲇⲣⲟⲛⲓⲕⲟⲥ"
 },
 {
-"id": "sx-5-8-2",
+"id": "sx-5-8-3",
 "day": "5-8",
 "title": "The Departure of St. Benjamin, 38th Pope of Alexandria",
 "cat": "pope",
@@ -2035,6 +2134,17 @@
 "en": "Saint Prochorus the Apostle",
 "ar": "القديس بروخورس الرسول",
 "cop": "ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲡⲣⲟⲭⲟⲣⲟⲥ"
+},
+{
+"id": "sx-5-20-2",
+"day": "5-20",
+"title": "The Commemoration of the Consecration of the Church of St. John, the Owner of the Golden Gospel, and the Transfer of His Relics to It. Also, the Commemoration of the Mart",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint John",
+"ar": "القديس يوحنا",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲱⲁⲛⲛⲏⲥ"
 },
 {
 "id": "sx-5-23-1",
@@ -3568,6 +3678,28 @@
 {
 "id": "sx-8-15-1",
 "day": "8-15",
+"title": "The Commemoration of the Consecration of the first altar for St. Nicholas, Bishop of Mora for the Jacobite Christians",
+"cat": "bishop",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Nicholas the Bishop",
+"ar": "الأنبا نيقولاوس الأسقف",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲛⲓⲕⲟⲗⲁⲟⲥ"
+},
+{
+"id": "sx-8-15-2",
+"day": "8-15",
+"title": "The Commemoration of the Consecration of the church of St. Agabus, the Apostle",
+"cat": "apostle",
+"pl": false,
+"fem": false,
+"en": "Saint Agabus the Apostle",
+"ar": "القديس أغابوس الرسول",
+"cop": "ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲅⲁⲃⲟⲥ"
+},
+{
+"id": "sx-8-15-3",
+"day": "8-15",
 "title": "The Departure of St. Alexandra, the Empress",
 "cat": "monk",
 "pl": false,
@@ -3577,7 +3709,7 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲗⲉⲝⲁⲛⲇⲣⲁ"
 },
 {
-"id": "sx-8-15-2",
+"id": "sx-8-15-4",
 "day": "8-15",
 "title": "The Departure of Pope Mark (Marcus) VI, the 101st. Patriarch",
 "cat": "pope",
@@ -4316,6 +4448,17 @@
 {
 "id": "sx-10-1-1",
 "day": "10-1",
+"title": "The Consecration of the church of St. Leontius of Tripoli",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Leontius",
+"ar": "القديس لونتيوس",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲗⲉⲟⲛⲧⲓⲟⲥ"
+},
+{
+"id": "sx-10-1-2",
+"day": "10-1",
 "title": "The Martyrdom of St. Qozman El-Tahawy and his companions",
 "cat": "martyr",
 "pl": false,
@@ -4323,6 +4466,17 @@
 "en": "the holy martyr Qozman",
 "ar": "الشهيد قوزمان",
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲕⲟⲍⲙⲁⲛ"
+},
+{
+"id": "sx-10-1-3",
+"day": "10-1",
+"title": "The Consecration of the church of St. Abe-Fam (Epipham) the soldier",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Abe-Fam",
+"ar": "القديس أبفام",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲁⲃⲉⲫⲁⲙ"
 },
 {
 "id": "sx-10-2-1",
@@ -4466,6 +4620,17 @@
 "en": "the holy martyrs Bshay and Botros",
 "ar": "الشهداء بشاي وبوتروس",
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲃϣⲁⲓ ⲛⲉⲙ Ⲃⲟⲧⲣⲟⲥ"
+},
+{
+"id": "sx-10-5-3",
+"day": "10-5",
+"title": "The Commemoration of the Consecration of the church of St. Boctor (Victor) in the region of Sho",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Boctor",
+"ar": "القديس بقطر",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲃⲓⲕⲧⲱⲣ"
 },
 {
 "id": "sx-10-6-1",
@@ -4721,6 +4886,17 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲕⲉⲇⲣⲟⲛ"
 },
 {
+"id": "sx-10-22-1",
+"day": "10-22",
+"title": "The Consecration of the Church of Sts. Cosmas, Damian, Their Mother, and Brothers",
+"cat": "saint",
+"pl": true,
+"fem": false,
+"en": "the saints Cosmas and Damian and their companions",
+"ar": "القديسين قزمان ودميان",
+"cop": "ⲛⲏⲉⲑⲟⲩⲁⲃ Ⲕⲟⲥⲙⲁⲥ ⲛⲉⲙ Ⲇⲁⲙⲓⲁⲛⲟⲥ"
+},
+{
 "id": "sx-10-23-1",
 "day": "10-23",
 "title": "The Departure of St. Abba Noub the Confessor",
@@ -4765,6 +4941,17 @@
 "cop": "ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲉⲑⲟⲩⲁⲃ Ⲓⲏⲥⲟⲩ"
 },
 {
+"id": "sx-10-26-2",
+"day": "10-26",
+"title": "The Consecration of the Church of Archangel Gabriel",
+"cat": "angel",
+"pl": false,
+"fem": false,
+"en": "the Archangel Gabriel",
+"ar": "رئيس الملائكة غبريال",
+"cop": "ⲡⲓⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲅⲁⲃⲣⲓⲏⲗ"
+},
+{
 "id": "sx-10-27-1",
 "day": "10-27",
 "title": "The Martyrdom of St. Ananias, the Apostle",
@@ -4796,6 +4983,17 @@
 "en": "our holy father Pope Theodosius",
 "ar": "البابا ثودوسيوس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲑⲉⲟⲇⲟⲥⲓⲟⲥ"
+},
+{
+"id": "sx-10-28-2",
+"day": "10-28",
+"title": "The Commemoration of the Consecration of the Church of Anba Sarabamoun, Bishop of Nikios",
+"cat": "bishop",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Sarabamoun the Bishop",
+"ar": "الأنبا سارابامون الأسقف",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲥⲁⲣⲁⲃⲁⲙⲟⲩⲛ"
 },
 {
 "id": "sx-10-29-1",
@@ -5382,6 +5580,17 @@
 },
 {
 "id": "sx-11-27-1",
+"day": "11-27",
+"title": "The Consecration of the Church of St. Abba Fam",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Fam",
+"ar": "القديس فام",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲫⲁⲙ"
+},
+{
+"id": "sx-11-27-2",
 "day": "11-27",
 "title": "The Martyrdom of St. Apamon (Abba Amoun)",
 "cat": "martyr",

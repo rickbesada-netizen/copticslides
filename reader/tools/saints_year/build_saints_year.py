@@ -1,11 +1,11 @@
 import json, re, sys
-sys.path.insert(0,'/home/claude/work/syn')
+sys.path.insert(0,'/home/claude/copticslides/reader/tools/saints_year')
 from names import N, STOP, name_pair
-exec(open('/home/claude/work/syn/extract.py').read().split("json.dump(items")[0])
+exec(open('/home/claude/copticslides/reader/tools/saints_year/extract.py').read().split("json.dump(items")[0])
 def subject(t):
     s=re.sub(r'\([^)]*\)','',t); s=re.sub(r'"','',s)
     s=re.sub(r'^\d+\.\s*','',s)
-    s=re.sub(r'^(The\s+)?((Commemoration|Departure|Martyrdom|Translocation|Translation|Transfer|Relocation|Discovery|Appearance|Return|Birth|Dormition|Preaching|Coming|Miracle)\s+(of\s+)?(the\s+)?(Relics\s+of\s+|Body\s+of\s+|Head\s+of\s+|Martyrdom\s+of\s+|Departure\s+of\s+)?(the\s+)?)+','',s,flags=re.I)
+    s=re.sub(r'^(The\s+)?((Commemoration|Consecration|Construction|Departure|Martyrdom|Translocation|Translation|Transfer|Relocation|Discovery|Appearance|Return|Birth|Dormition|Preaching|Coming|Miracle)\s+(of\s+)?(the\s+)?(?:first\s+)?(?:Church(?:es)?\s+(?:of|for)\s+|church\s+of\s+|[Aa]ltar\s+(?:of|for)\s+(?:the\s+)?)?(Relics\s+of\s+|Body\s+of\s+|Head\s+of\s+|Martyrdom\s+of\s+|Departure\s+of\s+)?(the\s+)?)+','',s,flags=re.I)
     s=re.sub(r'\s+(?:in|at|from|to)\s+[A-Z][\w-]*(?:\s+[A-Z][\w-]*)*\s*$','',s)
     return re.sub(r'\s+',' ',s).strip(' .,')
 def names_in(subj):

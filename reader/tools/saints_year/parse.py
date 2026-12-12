@@ -1,6 +1,6 @@
 import json, re, collections
 d=json.load(open('/home/claude/copticslides/reader/data/synaxarium.json'))['days']
-SKIP=re.compile(r'\b(Feast|Council|Earthquake|Eclipse|Consecration|Consecrat|Assembly|Nayrouz|Synod|Annunciation of|Appearance of the Cross|church of|Church of|Building|Nativity|Circumcision|Baptism|Theophany|Entrance|Ascension|Pentecost|Transfiguration|Resurrection|Wedding|Flight|Entry|Presentation|Fast|Lent|Covenant|Revelation|Massacre|Return of the Head|Hezekiah\'s|Recapture|Coming of the|Lamp)\b')
+SKIP=re.compile(r'\b(Feast|Council|Earthquake|Eclipse|Assembly|Nayrouz|Synod|Annunciation of|Appearance of the Cross|Building|Nativity|Circumcision|Baptism|Theophany|Entrance|Ascension|Pentecost|Transfiguration|Resurrection|Wedding|Flight|Entry|Presentation|Fast|Lent|Covenant|Revelation|Massacre|Return of the Head|Hezekiah\'s|Recapture|Coming of the|Lamp)\b')
 out=[]
 def split(t):
     t=re.sub(r'\s+On this day.*','',t); t=re.sub(r'\s+(In the name of|The church celebrates|On this).*','',t)
