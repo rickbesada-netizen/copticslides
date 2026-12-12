@@ -490,6 +490,54 @@
     } catch (e) { return []; }
   }
 
+  // ------------------------------------------------------------------ seasonal and saints' Aspasmos in the liturgies
+  // Shown automatically before the Anaphora (Heavenly Hymn): the season's Aspasmos (Kiahk by Sunday, Nativity,
+  // Lent, the Fifty Days, the Apostles) and, for each saint of the day, an Aspasmos Watos. Saints with no
+  // book Aspasmos get one composed in the pattern of the Apostles' Watos ("Hail to ...") — marked as such.
+  async function aspasmosFor(j) {
+    let A; try { A = await getJSON('data/aspasmos.json'); } catch (e) { return []; }
+    const c = CopticCal.jdnToCoptic(j), se = CopticCal.seasonInfo(j), d = CopticCal.season(j).diff;
+    const out = [], cp = rows => rows.map(r => Object.assign({}, r));
+    const block = (en, ar) => out.push({ kind: 'heading', en: 'Aspasmos for today — ' + en, ar: 'الأسبسمس لليوم — ' + ar, cls: 'asp' });
+    let seasonKey = null;
+    if (c.m === 4 && c.d <= 27) {
+      let n = 0; for (let x = CopticCal.copticToJDN(c.y, 4, 1); x <= j; x++) { const g = CopticCal.jdnToGreg(x); if (new Date(g.y, g.m - 1, g.d).getDay() === 0) n++; }
+      n = Math.min(Math.max(n, 1), 4);
+      const ord = ['First', 'Second', 'Third', 'Fourth'][n - 1], aord = ['الأول', 'الثاني', 'الثالث', 'الرابع'][n - 1];
+      block(`Kiahk (${ord} Sunday)`, `كيهك (الأحد ${aord})`); out.push(...cp(A.kiahk[n]));
+    } else {
+      if ((c.m === 4 && c.d >= 28) || (c.m === 5 && c.d <= 6)) seasonKey = 'nativity';
+      else if (se.key === 'lent' || (d >= -55 && d < -9)) seasonKey = 'lent';
+      else if (d >= 0 && d < 39) seasonKey = 'resurrection';
+      else if (d >= 39 && d < 49) seasonKey = 'ascension';
+      else if (d === 49) seasonKey = 'pentecost';
+      else if (se.key === 'apostles-fast') seasonKey = 'apostles-fast';
+      else if (c.m === 11 && c.d === 5) seasonKey = 'apostles';
+      const names = { nativity: ['Nativity', 'الميلاد'], lent: ['Great Lent', 'الصوم الكبير'], resurrection: ['the Holy Fifty Days', 'الخماسين المقدسة'], ascension: ['the Ascension', 'الصعود'], pentecost: ['Pentecost', 'العنصرة'], 'apostles-fast': ['the Apostles’ Fast', 'صوم الرسل'], apostles: ['the Feast of the Apostles', 'عيد الرسل'] };
+      if (seasonKey && A.seasons[seasonKey]) { block(...names[seasonKey]); out.push(...cp(A.seasons[seasonKey])); }
+    }
+    if (seasonKey === 'apostles') return out;
+    const md = c.m * 100 + c.d;
+    const bless = A.common.bless[(md >= 1012 || md <= 209) ? 'waters' : (md <= 510 ? 'seeds' : 'air')];
+    for (const x of await saintsFor(j)) {
+      const name = x.en.replace(/^the /, ''), hail = x.fem ? 'Ⲭⲉⲣⲉ ⲛⲉ' : 'Ⲭⲉⲣⲉ ⲛⲁⲕ', arv = x.arv || x.ar;
+      out.push({ kind: 'heading', en: 'Aspasmos Watos — ' + name, ar: 'الأسبسمس الواطس — ' + x.ar, cls: 'asp' },
+        { kind: 'rubric', en: 'Composed for the saint in the pattern of the Church’s Aspasmos for the saints (as the Apostles’ Watos). Confirm with your church before use.', ar: 'مؤلف للقديس على نمط أسبسمس القديسين في الكنيسة (مثل واطس الرسل). يرجى المراجعة مع كنيستك قبل الاستخدام.' },
+        { cop: hail + ' ⲱ̀ ' + x.cop + ': ⲁ̀ⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.',
+          en: 'Hail to you, O ' + name + ': intercede on our behalf, that He may forgive us our sins.',
+          ar: 'السلام لك يا ' + arv + '، ' + (x.fem ? 'اشفعي' : 'اشفع') + ' فينا ليغفر لنا خطايانا.' },
+        Object.assign({}, bless), Object.assign({}, A.common.mercy), Object.assign({}, A.common.agios));
+    }
+    return out;
+  }
+  async function withAspasmos(id, rows) {
+    if (!/^dc-liturgy-of-st-/.test(id)) return rows;
+    const at = rows.findIndex(r => r.kind === 'heading' && /HEAVENLY HYMN/i.test(r.en || ''));
+    if (at < 0) return rows;
+    const add = await aspasmosFor(nowJDN());
+    return add.length ? [...rows.slice(0, at), ...add, ...rows.slice(at)] : rows;
+  }
+
   // ------------------------------------------------------------------ daily readings (Katameros)
   // Readings > Vespers / Matins / Liturgy, built for the selected date from the Katameros references
   // (data/katameros.json), the Synaxarium (data/synaxarium.json) and the deacon's responses.
@@ -1021,6 +1069,7 @@
     view.replaceChildren(el('div', { class: 'empty' }, t('loading')));
     const res = await loadDoc(id);
     if (!res) { view.replaceChildren(el('div', { class: 'empty' }, t('noResults'))); return; }
+    res.sec = Object.assign({}, res.sec, { rows: await withAspasmos(id, res.sec.rows) });
     await translateRows(res.sec.rows);
     const arr = arrangeSections(id, res.sec.rows);
     current = { id, title: res.sec.title, rows: prepareRows(arr.rows), cols: [], node: nodeOfDoc(id), blocks: arr.blocks.slice(1).map(b => b.k) };
