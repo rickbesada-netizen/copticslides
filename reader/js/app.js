@@ -590,7 +590,8 @@
   }
   async function withAspasmos(id, rows) {
     if (!/^dc-liturgy-of-st-/.test(id)) return rows;
-    const at = rows.findIndex(r => r.kind === 'heading' && /HEAVENLY HYMN/i.test(r.en || ''));
+    let at = rows.findIndex(r => r.kind === 'heading' && /^Greet One Another$/i.test(r.en || ''));   // book layout: right after the book's own Aspasmos Adam
+    if (at < 0) at = rows.findIndex(r => r.kind === 'heading' && /HEAVENLY HYMN|^The Anaphora$/i.test(r.en || ''));
     if (at < 0) return rows;
     const { adam, watos } = await aspasmosFor(nowJDN());
     let out = [...rows.slice(0, at), ...adam, ...rows.slice(at)];

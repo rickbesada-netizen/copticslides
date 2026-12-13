@@ -2183,54 +2183,86 @@
     ],
     [
      439,
-     "- THE THREE MAJOR LITANIES -"
+     "The Liturgy of the Faithful"
     ],
     [
-     493,
-     "- [3] PRAYER OF RECONCILIATION -"
+     441,
+     "The Prayer of the Veil"
     ],
     [
-     529,
-     "- [4] HEAVENLY HYMN -"
+     456,
+     "The Three Long Litanies"
     ],
     [
-     530,
-     "[Gregorian Mass Page : 282] [Cyril Mass Page : 324]"
+     465,
+     "The Litany for the Peace"
     ],
     [
-     576,
+     484,
+     "The Litany for the Fathers"
+    ],
+    [
+     512,
+     "The Litany for the Assemblies"
+    ],
+    [
+     548,
+     "The Orthodox Creed"
+    ],
+    [
+     579,
+     "The Prayer of Reconciliation"
+    ],
+    [
+     595,
+     "The Aspasmos Adam"
+    ],
+    [
+     611,
+     "Greet One Another"
+    ],
+    [
+     625,
+     "Another Prayer of Reconciliation to the Father"
+    ],
+    [
+     648,
+     "The Anaphora"
+    ],
+    [
+     724,
      "- [5] ANAMNESIS -"
     ],
     [
-     644,
+     792,
      "- [6] THE SEVEN MINOR LITANIES -"
     ],
     [
-     703,
+     851,
      "(Other saints may be recited) (Other saints may be recited) (Other saints may be recited)"
     ],
     [
-     707,
+     855,
      "PRAYER OF THE DEPARTED"
     ],
     [
-     708,
+     856,
      "[Optional]"
     ],
     [
-     733,
+     881,
      "- [7] FRACTION & COMMUNION -"
     ],
     [
-     757,
+     905,
      "PRIEST : (Fractions – See Page : 209)"
     ],
     [
-     758,
+     906,
      "{General Fraction}"
     ],
     [
-     812,
+     960,
      "- PSALM 150 -"
     ]
    ]
@@ -7045,7 +7077,7 @@
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
    "start": 204,
-   "end": 493,
+   "end": 439,
    "title": {
     "en": "Liturgy of the Word",
     "ar": "قداس الكلمة"
@@ -7094,18 +7126,14 @@
     [
      166,
      "The Gospel"
-    ],
-    [
-     235,
-     "- THE THREE MAJOR LITANIES -"
     ]
    ]
   },
   "dc-liturgy-of-st-basil@faithful": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 493,
-   "end": 812,
+   "start": 439,
+   "end": 960,
    "title": {
     "en": "Liturgy of the Faithful",
     "ar": "قداس المؤمنين"
@@ -7113,46 +7141,82 @@
    "heads": [
     [
      0,
-     "- [3] PRAYER OF RECONCILIATION -"
+     "The Liturgy of the Faithful"
     ],
     [
-     36,
-     "- [4] HEAVENLY HYMN -"
+     2,
+     "The Prayer of the Veil"
     ],
     [
-     37,
-     "[Gregorian Mass Page : 282] [Cyril Mass Page : 324]"
+     17,
+     "The Three Long Litanies"
     ],
     [
-     83,
+     26,
+     "The Litany for the Peace"
+    ],
+    [
+     45,
+     "The Litany for the Fathers"
+    ],
+    [
+     73,
+     "The Litany for the Assemblies"
+    ],
+    [
+     109,
+     "The Orthodox Creed"
+    ],
+    [
+     140,
+     "The Prayer of Reconciliation"
+    ],
+    [
+     156,
+     "The Aspasmos Adam"
+    ],
+    [
+     172,
+     "Greet One Another"
+    ],
+    [
+     186,
+     "Another Prayer of Reconciliation to the Father"
+    ],
+    [
+     209,
+     "The Anaphora"
+    ],
+    [
+     285,
      "- [5] ANAMNESIS -"
     ],
     [
-     151,
+     353,
      "- [6] THE SEVEN MINOR LITANIES -"
     ],
     [
-     210,
+     412,
      "(Other saints may be recited) (Other saints may be recited) (Other saints may be recited)"
     ],
     [
-     214,
+     416,
      "PRAYER OF THE DEPARTED"
     ],
     [
-     215,
+     417,
      "[Optional]"
     ],
     [
-     240,
+     442,
      "- [7] FRACTION & COMMUNION -"
     ],
     [
-     264,
+     466,
      "PRIEST : (Fractions – See Page : 209)"
     ],
     [
-     265,
+     467,
      "{General Fraction}"
     ]
    ]
@@ -7160,7 +7224,7 @@
   "dc-liturgy-of-st-basil@dist": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 812,
+   "start": 960,
    "end": null,
    "title": {
     "en": "Distribution",
@@ -8049,8 +8113,8 @@
   "basil-reading-sections-428": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 644,
-   "end": 707,
+   "start": 792,
+   "end": 855,
    "title": {
     "en": "Seven Minor Litanies and Commemoration",
     "ar": "الأواشي السبع والتذكار"
@@ -8069,8 +8133,8 @@
   "basil-reading-sections-491": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 707,
-   "end": 733,
+   "start": 855,
+   "end": 881,
    "title": {
     "en": "Prayer of the Departed",
     "ar": "صلاة الراقدين"
@@ -8298,8 +8362,8 @@
   "creation-litany-basil": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 677,
-   "end": 687,
+   "start": 825,
+   "end": 835,
    "title": {
     "en": "Litany of creation — St Basil",
     "ar": "أوشية الخليقة — القداس الباسيلي"
