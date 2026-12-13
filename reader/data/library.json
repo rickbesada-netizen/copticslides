@@ -2138,131 +2138,99 @@
      "The Absolution of the Servants"
     ],
     [
-     209,
-     "THE INTERCESSIONS"
+     204,
+     "The Liturgy of the Word"
     ],
     [
-     223,
-     "- [2] THE READINGS -"
+     205,
+     "The Prayer of Incense For the Pauline Epistle"
     ],
     [
-     224,
-     "THE PAULINE EPISTLE"
+     220,
+     "The Hymn of the Virgin (The Censer)"
     ],
     [
-     225,
-     "Introduction :"
+     228,
+     "The Hymn of the Intercessions"
     ],
     [
-     229,
-     "Response :"
+     241,
+     "The Pauline Epistle"
     ],
     [
-     231,
-     "Introduction in the presence of the Pope, Metropolitan or Bishop:"
+     272,
+     "The Catholic Epistle"
     ],
     [
-     235,
-     "APETJEEK"
+     315,
+     "The Praxis"
     ],
     [
-     244,
-     "THE CATHOLIC EPISTLE"
+     336,
+     "The Synaxarion"
     ],
     [
-     245,
-     "Introduction :"
+     339,
+     "The Trisagion"
     ],
     [
-     250,
-     "Catholic Epistle Response:"
+     355,
+     "The Litany for the Gospel to the Son"
     ],
     [
-     254,
-     "THE ACTS"
+     370,
+     "The Gospel"
     ],
     [
-     255,
-     "Introduction :"
-    ],
-    [
-     259,
-     "Response :"
-    ],
-    [
-     262,
-     "APEKRAN"
-    ],
-    [
-     266,
-     "The following Saints/Popes and their titles may be used :"
-    ],
-    [
-     279,
-     "THE TRISAGION"
-    ],
-    [
-     284,
-     "LITANY OF THE GOSPEL"
-    ],
-    [
-     310,
-     "THE GOSPEL"
-    ],
-    [
-     331,
-     "GOSPEL RESPONSE"
-    ],
-    [
-     341,
+     439,
      "- THE THREE MAJOR LITANIES -"
     ],
     [
-     395,
+     493,
      "- [3] PRAYER OF RECONCILIATION -"
     ],
     [
-     431,
+     529,
      "- [4] HEAVENLY HYMN -"
     ],
     [
-     432,
+     530,
      "[Gregorian Mass Page : 282] [Cyril Mass Page : 324]"
     ],
     [
-     478,
+     576,
      "- [5] ANAMNESIS -"
     ],
     [
-     546,
+     644,
      "- [6] THE SEVEN MINOR LITANIES -"
     ],
     [
-     605,
+     703,
      "(Other saints may be recited) (Other saints may be recited) (Other saints may be recited)"
     ],
     [
-     609,
+     707,
      "PRAYER OF THE DEPARTED"
     ],
     [
-     610,
+     708,
      "[Optional]"
     ],
     [
-     635,
+     733,
      "- [7] FRACTION & COMMUNION -"
     ],
     [
-     659,
+     757,
      "PRIEST : (Fractions – See Page : 209)"
     ],
     [
-     660,
+     758,
      "{General Fraction}"
     ],
     [
-     714,
+     812,
      "- PSALM 150 -"
     ]
    ]
@@ -7025,7 +6993,7 @@
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
    "start": 0,
-   "end": 223,
+   "end": 204,
    "title": {
     "en": "Offering of the Lamb",
     "ar": "تقديم الحمل"
@@ -7070,18 +7038,14 @@
     [
      195,
      "The Absolution of the Servants"
-    ],
-    [
-     209,
-     "THE INTERCESSIONS"
     ]
    ]
   },
   "dc-liturgy-of-st-basil@word": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 223,
-   "end": 395,
+   "start": 204,
+   "end": 493,
    "title": {
     "en": "Liturgy of the Word",
     "ar": "قداس الكلمة"
@@ -7089,78 +7053,50 @@
    "heads": [
     [
      0,
-     "- [2] THE READINGS -"
+     "The Liturgy of the Word"
     ],
     [
      1,
-     "THE PAULINE EPISTLE"
+     "The Prayer of Incense For the Pauline Epistle"
     ],
     [
-     2,
-     "Introduction :"
+     16,
+     "The Hymn of the Virgin (The Censer)"
     ],
     [
-     6,
-     "Response :"
+     24,
+     "The Hymn of the Intercessions"
     ],
     [
-     8,
-     "Introduction in the presence of the Pope, Metropolitan or Bishop:"
+     37,
+     "The Pauline Epistle"
     ],
     [
-     12,
-     "APETJEEK"
+     68,
+     "The Catholic Epistle"
     ],
     [
-     21,
-     "THE CATHOLIC EPISTLE"
+     111,
+     "The Praxis"
     ],
     [
-     22,
-     "Introduction :"
+     132,
+     "The Synaxarion"
     ],
     [
-     27,
-     "Catholic Epistle Response:"
+     135,
+     "The Trisagion"
     ],
     [
-     31,
-     "THE ACTS"
+     151,
+     "The Litany for the Gospel to the Son"
     ],
     [
-     32,
-     "Introduction :"
+     166,
+     "The Gospel"
     ],
     [
-     36,
-     "Response :"
-    ],
-    [
-     39,
-     "APEKRAN"
-    ],
-    [
-     43,
-     "The following Saints/Popes and their titles may be used :"
-    ],
-    [
-     56,
-     "THE TRISAGION"
-    ],
-    [
-     61,
-     "LITANY OF THE GOSPEL"
-    ],
-    [
-     87,
-     "THE GOSPEL"
-    ],
-    [
-     108,
-     "GOSPEL RESPONSE"
-    ],
-    [
-     118,
+     235,
      "- THE THREE MAJOR LITANIES -"
     ]
    ]
@@ -7168,8 +7104,8 @@
   "dc-liturgy-of-st-basil@faithful": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 395,
-   "end": 714,
+   "start": 493,
+   "end": 812,
    "title": {
     "en": "Liturgy of the Faithful",
     "ar": "قداس المؤمنين"
@@ -7224,7 +7160,7 @@
   "dc-liturgy-of-st-basil@dist": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 714,
+   "start": 812,
    "end": null,
    "title": {
     "en": "Distribution",
@@ -8024,181 +7960,97 @@
   },
   "basil-reading-sections-91": {
    "file": "deacon.json",
-   "parent": "dc-liturgy-of-st-basil",
-   "start": 209,
-   "end": 223,
+   "parent": "dc-basil-deacon",
+   "start": 91,
+   "end": 105,
    "title": {
     "en": "Intercessions",
     "ar": "الشفاعات"
    },
-   "heads": [
-    [
-     0,
-     "THE INTERCESSIONS"
-    ]
-   ]
+   "heads": []
   },
   "basil-reading-sections-106": {
    "file": "deacon.json",
-   "parent": "dc-liturgy-of-st-basil",
-   "start": 224,
-   "end": 244,
+   "parent": "dc-basil-deacon",
+   "start": 106,
+   "end": 126,
    "title": {
     "en": "Pauline Epistle and Responses",
     "ar": "البولس ومرداته"
    },
-   "heads": [
-    [
-     0,
-     "THE PAULINE EPISTLE"
-    ],
-    [
-     1,
-     "Introduction :"
-    ],
-    [
-     5,
-     "Response :"
-    ],
-    [
-     7,
-     "Introduction in the presence of the Pope, Metropolitan or Bishop:"
-    ],
-    [
-     11,
-     "APETJEEK"
-    ]
-   ]
+   "heads": []
   },
   "basil-reading-sections-126": {
    "file": "deacon.json",
-   "parent": "dc-liturgy-of-st-basil",
-   "start": 244,
-   "end": 254,
+   "parent": "dc-basil-deacon",
+   "start": 126,
+   "end": 136,
    "title": {
     "en": "Catholic Epistle",
     "ar": "الكاثوليكون"
    },
-   "heads": [
-    [
-     0,
-     "THE CATHOLIC EPISTLE"
-    ],
-    [
-     1,
-     "Introduction :"
-    ],
-    [
-     6,
-     "Catholic Epistle Response:"
-    ]
-   ]
+   "heads": []
   },
   "basil-reading-sections-136": {
    "file": "deacon.json",
-   "parent": "dc-liturgy-of-st-basil",
-   "start": 254,
-   "end": 279,
+   "parent": "dc-basil-deacon",
+   "start": 136,
+   "end": 161,
    "title": {
     "en": "Acts and Saint Commemorations",
     "ar": "الإبركسيس وتذكارات القديسين"
    },
-   "heads": [
-    [
-     0,
-     "THE ACTS"
-    ],
-    [
-     1,
-     "Introduction :"
-    ],
-    [
-     5,
-     "Response :"
-    ],
-    [
-     8,
-     "APEKRAN"
-    ],
-    [
-     12,
-     "The following Saints/Popes and their titles may be used :"
-    ]
-   ]
+   "heads": []
   },
   "basil-reading-sections-161": {
    "file": "deacon.json",
-   "parent": "dc-liturgy-of-st-basil",
-   "start": 279,
-   "end": 284,
+   "parent": "dc-basil-deacon",
+   "start": 161,
+   "end": 166,
    "title": {
     "en": "Trisagion",
     "ar": "الثلاث تقديسات"
    },
-   "heads": [
-    [
-     0,
-     "THE TRISAGION"
-    ]
-   ]
+   "heads": []
   },
   "basil-reading-sections-166": {
    "file": "deacon.json",
-   "parent": "dc-liturgy-of-st-basil",
-   "start": 284,
-   "end": 310,
+   "parent": "dc-basil-deacon",
+   "start": 166,
+   "end": 192,
    "title": {
     "en": "Litany of the Gospel",
     "ar": "أوشية الإنجيل"
    },
-   "heads": [
-    [
-     0,
-     "LITANY OF THE GOSPEL"
-    ]
-   ]
+   "heads": []
   },
   "basil-reading-sections-192": {
    "file": "deacon.json",
-   "parent": "dc-liturgy-of-st-basil",
-   "start": 310,
-   "end": 341,
+   "parent": "dc-basil-deacon",
+   "start": 192,
+   "end": 223,
    "title": {
     "en": "Gospel and Response",
     "ar": "الإنجيل والمرد"
    },
-   "heads": [
-    [
-     0,
-     "THE GOSPEL"
-    ],
-    [
-     21,
-     "GOSPEL RESPONSE"
-    ]
-   ]
+   "heads": []
   },
   "basil-reading-sections-223": {
    "file": "deacon.json",
-   "parent": "dc-liturgy-of-st-basil",
-   "start": 341,
-   "end": 395,
+   "parent": "dc-basil-deacon",
+   "start": 223,
+   "end": 277,
    "title": {
     "en": "Three Major Litanies",
     "ar": "الأواشي الثلاث الكبار"
    },
-   "heads": [
-    [
-     0,
-     "- THE THREE MAJOR LITANIES -"
-    ]
-   ]
+   "heads": []
   },
   "basil-reading-sections-428": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 546,
-   "end": 609,
+   "start": 644,
+   "end": 707,
    "title": {
     "en": "Seven Minor Litanies and Commemoration",
     "ar": "الأواشي السبع والتذكار"
@@ -8217,8 +8069,8 @@
   "basil-reading-sections-491": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 609,
-   "end": 635,
+   "start": 707,
+   "end": 733,
    "title": {
     "en": "Prayer of the Departed",
     "ar": "صلاة الراقدين"
@@ -8401,59 +8253,36 @@
   },
   "pauline-variants-106": {
    "file": "deacon.json",
-   "parent": "dc-liturgy-of-st-basil",
-   "start": 224,
-   "end": 231,
+   "parent": "dc-basil-deacon",
+   "start": 106,
+   "end": 113,
    "title": {
     "en": "Standard introduction and response",
     "ar": "المقدمة والمرد المعتاد"
    },
-   "heads": [
-    [
-     0,
-     "THE PAULINE EPISTLE"
-    ],
-    [
-     1,
-     "Introduction :"
-    ],
-    [
-     5,
-     "Response :"
-    ]
-   ]
+   "heads": []
   },
   "pauline-variants-113": {
    "file": "deacon.json",
-   "parent": "dc-liturgy-of-st-basil",
-   "start": 231,
-   "end": 235,
+   "parent": "dc-basil-deacon",
+   "start": 113,
+   "end": 117,
    "title": {
     "en": "Introduction in the presence of a hierarch",
     "ar": "المقدمة بحضور رئيس كهنة"
    },
-   "heads": [
-    [
-     0,
-     "Introduction in the presence of the Pope, Metropolitan or Bishop:"
-    ]
-   ]
+   "heads": []
   },
   "pauline-variants-117": {
    "file": "deacon.json",
-   "parent": "dc-liturgy-of-st-basil",
-   "start": 235,
-   "end": 244,
+   "parent": "dc-basil-deacon",
+   "start": 117,
+   "end": 126,
    "title": {
     "en": "Apetjeek",
     "ar": "أبيتك"
    },
-   "heads": [
-    [
-     0,
-     "APETJEEK"
-    ]
-   ]
+   "heads": []
   },
   "creation-litany-incense": {
    "file": "deacon.json",
@@ -8469,8 +8298,8 @@
   "creation-litany-basil": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 579,
-   "end": 589,
+   "start": 677,
+   "end": 687,
    "title": {
     "en": "Litany of creation — St Basil",
     "ar": "أوشية الخليقة — القداس الباسيلي"

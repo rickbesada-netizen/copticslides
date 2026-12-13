@@ -618,7 +618,7 @@
     else if (se.feast === 'nativity') k = 'born';
     else if (c.m === 5 && c.d === 11) k = 'baptized';
     else if ((c.m === 1 && c.d >= 17 && c.d <= 19) || (c.m === 7 && c.d === 10)) k = 'crucified';
-    else if (c.m >= 4 && c.m <= 9 && d < 0) k = 'come';
+    else if (c.m >= 4 && c.m <= 9 && (() => { let E = CopticCal.easterJDN(g.y); if (E < j) E = CopticCal.easterJDN(g.y + 1); return j < E; })()) k = 'come'; // 1 Kiahk → Easter, Sundays included
     else k = sunday ? 'risen' : 'come';
     return V[k];
   }
@@ -819,7 +819,7 @@
     else if (def.part === 'synax') {
       const S2 = await getJSON('data/synaxarium.json');
       const e = S2.days[c.m + '-' + c.d] || null, A = e && e.ar;
-      rows = await deaconSlice('dc-liturgy-of-st-basil', 'APEKRAN', 'THE TRISAGION');
+      rows = await deaconSlice('dc-basil-deacon', 'APEKRAN', 'THE TRISAGION');
       // English and Arabic Synaxarium layered side by side; whichever exists is shown. Machine translation
       // fills the Arabic only when the Arabic book has no entry for the day.
       const zip = (a, b, f) => Array.from({ length: Math.max(a.length, b.length) }, (_, i) => f(a[i], b[i]));
@@ -842,7 +842,7 @@
       const L = R.liturgy || {};
       const cut = { pauline: ['THE PAULINE EPISTLE', 'THE CATHOLIC EPISTLE', 'Response'], catholic: ['THE CATHOLIC EPISTLE', 'THE ACTS', 'Catholic Epistle Response'],
         acts: ['THE ACTS', 'APEKRAN', 'Response'], pg: ['THE TRISAGION', '- THE THREE MAJOR LITANIES', null] }[def.part];
-      rows = (await deaconSlice('dc-liturgy-of-st-basil', cut[0], cut[1])).filter(r => !/^\+\s*The Acts & Sinaxarium/i.test(r.en || ''));
+      rows = (await deaconSlice('dc-basil-deacon', cut[0], cut[1])).filter(r => !/^\+\s*The Acts & Sinaxarium/i.test(r.en || ''));
       if (def.part === 'pg') rows = rows.flatMap(r => /^\(The Psalm\)/.test(r.en || '') ? readingRows('Psalm', L.psalm) : /^\(The Gospel\)/.test(r.en || '') ? readingRows('Gospel', L.gospel) : [r]);
       else {
         const label = def.title.en, passage = L[def.part];

@@ -16,7 +16,9 @@ def main(sec, a, b, p0, p1, tx):
     a, b, p0, p1 = int(a), int(b), int(p0), int(p1)
     rows = []
     for p in range(p0, p1 + 1):
-        for r in load(os.path.join(tx, 'p%03d.json' % p)):
+        f = os.path.join(tx, 'p%03d.json' % p)
+        if not os.path.exists(f): continue
+        for r in load(f):
             r = {k: v for k, v in r.items() if v not in (None, '')}
             r['pg'] = p
             rows.append(r)
@@ -39,7 +41,7 @@ def main(sec, a, b, p0, p1, tx):
         elif s > a: s = a
         if e is not None:
             if e >= b: e += delta
-            elif e > a: e = a + len(rows)
+            elif e > a: e = a  # a slice ending inside the replaced range now ends where the new pages begin
         d['start'], d['end'] = s, e
         d['heads'] = heads(s, e)
     json.dump(L, open(lpath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
