@@ -2231,39 +2231,83 @@
     ],
     [
      724,
-     "- [5] ANAMNESIS -"
+     "The Institution Narrative"
     ],
     [
-     792,
-     "- [6] THE SEVEN MINOR LITANIES -"
+     810,
+     "The Epiclesis"
     ],
     [
-     851,
-     "(Other saints may be recited) (Other saints may be recited) (Other saints may be recited)"
+     842,
+     "The Seven Short Litanies"
     ],
     [
-     855,
-     "PRAYER OF THE DEPARTED"
+     931,
+     "The Commemoration of the Saints"
     ],
     [
-     856,
-     "[Optional]"
+     950,
+     "The Commemoration of the Departed"
     ],
     [
-     881,
-     "- [7] FRACTION & COMMUNION -"
+     981,
+     "Through the Prayers"
     ],
     [
-     905,
-     "PRIEST : (Fractions – See Page : 209)"
+     1011,
+     "Preface to the Fraction"
     ],
     [
-     906,
-     "{General Fraction}"
+     1039,
+     "The Prayer of the Fraction"
     ],
     [
-     960,
-     "- PSALM 150 -"
+     1057,
+     "The Prayer after “Our Father” Addressed to the Father"
+    ],
+    [
+     1068,
+     "The Prayer of Submission Addressed to the Father"
+    ],
+    [
+     1082,
+     "The Prayer of Absolution Addressed to the Father"
+    ],
+    [
+     1121,
+     "The Confession"
+    ],
+    [
+     1149,
+     "Prayers before the Distribution of the Holy Mysteries"
+    ],
+    [
+     1172,
+     "The Distribution of the Holy Mysteries"
+    ],
+    [
+     1187,
+     "Psalm 150"
+    ],
+    [
+     1222,
+     "A Prayer of Thanksgiving"
+    ],
+    [
+     1233,
+     "The Prayer of the Laying-on of the Hands After the Distribution of the Holy Mysteries"
+    ],
+    [
+     1246,
+     "The Dismissal"
+    ],
+    [
+     1248,
+     "The General Canon"
+    ],
+    [
+     1255,
+     "The Short Blessing"
     ]
    ]
   },
@@ -7133,7 +7177,7 @@
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
    "start": 439,
-   "end": 960,
+   "end": 1172,
    "title": {
     "en": "Liturgy of the Faithful",
     "ar": "قداس المؤمنين"
@@ -7189,42 +7233,62 @@
     ],
     [
      285,
-     "- [5] ANAMNESIS -"
+     "The Institution Narrative"
     ],
     [
-     353,
-     "- [6] THE SEVEN MINOR LITANIES -"
+     371,
+     "The Epiclesis"
     ],
     [
-     412,
-     "(Other saints may be recited) (Other saints may be recited) (Other saints may be recited)"
+     403,
+     "The Seven Short Litanies"
     ],
     [
-     416,
-     "PRAYER OF THE DEPARTED"
+     492,
+     "The Commemoration of the Saints"
     ],
     [
-     417,
-     "[Optional]"
+     511,
+     "The Commemoration of the Departed"
     ],
     [
-     442,
-     "- [7] FRACTION & COMMUNION -"
+     542,
+     "Through the Prayers"
     ],
     [
-     466,
-     "PRIEST : (Fractions – See Page : 209)"
+     572,
+     "Preface to the Fraction"
     ],
     [
-     467,
-     "{General Fraction}"
+     600,
+     "The Prayer of the Fraction"
+    ],
+    [
+     618,
+     "The Prayer after “Our Father” Addressed to the Father"
+    ],
+    [
+     629,
+     "The Prayer of Submission Addressed to the Father"
+    ],
+    [
+     643,
+     "The Prayer of Absolution Addressed to the Father"
+    ],
+    [
+     682,
+     "The Confession"
+    ],
+    [
+     710,
+     "Prayers before the Distribution of the Holy Mysteries"
     ]
    ]
   },
   "dc-liturgy-of-st-basil@dist": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 960,
+   "start": 1172,
    "end": null,
    "title": {
     "en": "Distribution",
@@ -7233,7 +7297,31 @@
    "heads": [
     [
      0,
-     "- PSALM 150 -"
+     "The Distribution of the Holy Mysteries"
+    ],
+    [
+     15,
+     "Psalm 150"
+    ],
+    [
+     50,
+     "A Prayer of Thanksgiving"
+    ],
+    [
+     61,
+     "The Prayer of the Laying-on of the Hands After the Distribution of the Holy Mysteries"
+    ],
+    [
+     74,
+     "The Dismissal"
+    ],
+    [
+     76,
+     "The General Canon"
+    ],
+    [
+     83,
+     "The Short Blessing"
     ]
    ]
   },
@@ -8113,8 +8201,8 @@
   "basil-reading-sections-428": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 792,
-   "end": 855,
+   "start": 842,
+   "end": 931,
    "title": {
     "en": "Seven Minor Litanies and Commemoration",
     "ar": "الأواشي السبع والتذكار"
@@ -8122,31 +8210,27 @@
    "heads": [
     [
      0,
-     "- [6] THE SEVEN MINOR LITANIES -"
-    ],
-    [
-     59,
-     "(Other saints may be recited) (Other saints may be recited) (Other saints may be recited)"
+     "The Seven Short Litanies"
     ]
    ]
   },
   "basil-reading-sections-491": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 855,
-   "end": 881,
+   "start": 949,
+   "end": 1011,
    "title": {
     "en": "Prayer of the Departed",
     "ar": "صلاة الراقدين"
    },
    "heads": [
     [
-     0,
-     "PRAYER OF THE DEPARTED"
+     1,
+     "The Commemoration of the Departed"
     ],
     [
-     1,
-     "[Optional]"
+     32,
+     "Through the Prayers"
     ]
    ]
   },
@@ -8362,8 +8446,8 @@
   "creation-litany-basil": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-basil",
-   "start": 825,
-   "end": 835,
+   "start": 885,
+   "end": 924,
    "title": {
     "en": "Litany of creation — St Basil",
     "ar": "أوشية الخليقة — القداس الباسيلي"
