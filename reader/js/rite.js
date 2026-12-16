@@ -84,6 +84,7 @@
       case 'cAnnual': return alt(D.censer, 'annual');
       case 'cFast': return alt(D.censer, 'fast');
       case 'prelate': return !!o.prelate;
+      case 'notPrelate': return !o.prelate;
       case 'saints': return !!o.saints;
       case 'waters': case 'seeds': case 'air': return D.creation === w;
       case 'covenant': return D.covenant;

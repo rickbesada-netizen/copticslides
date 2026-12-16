@@ -2807,47 +2807,111 @@
     ],
     [
      108,
-     "-THE ANAPHORA- (HEAVENLY HYMN)]"
+     "The Anaphora"
     ],
     [
-     109,
-     "[Basilian Mass Page : 166]"
+     145,
+     "The Litany for the Peace"
     ],
     [
-     122,
-     "PRIEST : [Basilian Mass Page : 170]"
+     163,
+     "The Litany for the Sick"
     ],
     [
-     147,
-     "-THE CONSECRATION- (ANAMNESIS)"
+     185,
+     "The Litany for the Travelers"
     ],
     [
-     148,
-     "[Basilian Mass Page : 173]"
+     200,
+     "The Litanies for the Three Seasons of the Year"
     ],
     [
-     247,
-     "-THE LITANIES-"
+     241,
+     "The Litany for the Leader"
     ],
     [
-     248,
-     "[Basilian Mass Page : 181]"
+     256,
+     "The Commemoration of the Saints"
     ],
     [
-     390,
-     "-COMMEMORATION OF THE SAINTS-"
+     278,
+     "The Litany for the Departed"
     ],
     [
-     391,
-     "[Basilian Mass Page : 188]"
+     308,
+     "The Litany for the Oblations"
     ],
     [
-     406,
-     "PRIEST : [Basilian Mass Page : 194]"
+     329,
+     "The Litany for the Patriarch"
     ],
     [
-     418,
-     "+ Continue with Saint Basil Mass - Fraction & Communion, Page 196"
+     348,
+     "The Litany for the Bishops"
+    ],
+    [
+     367,
+     "The Litany for the Rest of the Orthodox"
+    ],
+    [
+     374,
+     "The Litany for the Place"
+    ],
+    [
+     384,
+     "The Litany for Those Who Are Standing in This Place"
+    ],
+    [
+     396,
+     "The Litany for Those Who Have Asked Us for Prayer"
+    ],
+    [
+     410,
+     "The Litany for the Servant Priest"
+    ],
+    [
+     424,
+     "The Litany for the Priesthood"
+    ],
+    [
+     435,
+     "The Litany for the Assemblies"
+    ],
+    [
+     519,
+     "The Institution Narrative"
+    ],
+    [
+     652,
+     "The Prayer of the Preface to the Fraction"
+    ],
+    [
+     670,
+     "The Prayer of the Fraction Addressed to the Father"
+    ],
+    [
+     699,
+     "A Prayer after “Our Father” Addressed to the Father"
+    ],
+    [
+     719,
+     "The Prayer of Submission Addressed to the Father"
+    ],
+    [
+     741,
+     "The Prayer of Absolution Addressed to the Father"
+    ],
+    [
+     784,
+     "The Confession"
+    ],
+    [
+     816,
+     "A Prayer of Thanksgiving to the Father After the Distribution of the Holy Mysteries"
+    ],
+    [
+     827,
+     "The Prayer of Submission to the Father"
     ]
    ]
   },
@@ -7509,7 +7573,7 @@
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
    "start": 108,
-   "end": 147,
+   "end": 145,
    "title": {
     "en": "The Anaphora",
     "ar": "الأنافورا"
@@ -7517,63 +7581,111 @@
    "heads": [
     [
      0,
-     "-THE ANAPHORA- (HEAVENLY HYMN)]"
-    ],
-    [
-     1,
-     "[Basilian Mass Page : 166]"
-    ],
-    [
-     14,
-     "PRIEST : [Basilian Mass Page : 170]"
+     "The Anaphora"
     ]
    ]
   },
   "dc-liturgy-of-st-cyril@consecration": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 147,
-   "end": 247,
+   "start": 469,
+   "end": 652,
    "title": {
     "en": "The Consecration",
     "ar": "التقديس"
    },
    "heads": [
     [
-     0,
-     "-THE CONSECRATION- (ANAMNESIS)"
-    ],
-    [
-     1,
-     "[Basilian Mass Page : 173]"
+     50,
+     "The Institution Narrative"
     ]
    ]
   },
   "dc-liturgy-of-st-cyril@litanies": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 247,
-   "end": 390,
+   "start": 145,
+   "end": 469,
    "title": {
-    "en": "The Litanies",
-    "ar": "الأواشي"
+    "en": "The Litanies & Commemoration",
+    "ar": "الأواشي والمجمع"
    },
    "heads": [
     [
      0,
-     "-THE LITANIES-"
+     "The Litany for the Peace"
     ],
     [
-     1,
-     "[Basilian Mass Page : 181]"
+     18,
+     "The Litany for the Sick"
+    ],
+    [
+     40,
+     "The Litany for the Travelers"
+    ],
+    [
+     55,
+     "The Litanies for the Three Seasons of the Year"
+    ],
+    [
+     96,
+     "The Litany for the Leader"
+    ],
+    [
+     111,
+     "The Commemoration of the Saints"
+    ],
+    [
+     133,
+     "The Litany for the Departed"
+    ],
+    [
+     163,
+     "The Litany for the Oblations"
+    ],
+    [
+     184,
+     "The Litany for the Patriarch"
+    ],
+    [
+     203,
+     "The Litany for the Bishops"
+    ],
+    [
+     222,
+     "The Litany for the Rest of the Orthodox"
+    ],
+    [
+     229,
+     "The Litany for the Place"
+    ],
+    [
+     239,
+     "The Litany for Those Who Are Standing in This Place"
+    ],
+    [
+     251,
+     "The Litany for Those Who Have Asked Us for Prayer"
+    ],
+    [
+     265,
+     "The Litany for the Servant Priest"
+    ],
+    [
+     279,
+     "The Litany for the Priesthood"
+    ],
+    [
+     290,
+     "The Litany for the Assemblies"
     ]
    ]
   },
   "dc-liturgy-of-st-cyril@commemoration": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 390,
-   "end": null,
+   "start": 256,
+   "end": 278,
    "title": {
     "en": "Commemoration of the Saints",
     "ar": "المجمع"
@@ -7581,19 +7693,7 @@
    "heads": [
     [
      0,
-     "-COMMEMORATION OF THE SAINTS-"
-    ],
-    [
-     1,
-     "[Basilian Mass Page : 188]"
-    ],
-    [
-     16,
-     "PRIEST : [Basilian Mass Page : 194]"
-    ],
-    [
-     28,
-     "+ Continue with Saint Basil Mass - Fraction & Communion, Page 196"
+     "The Commemoration of the Saints"
     ]
    ]
   },
@@ -8709,8 +8809,8 @@
   "creation-litany-cyril": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 359,
-   "end": 373,
+   "start": 200,
+   "end": 241,
    "title": {
     "en": "Litany of creation — St Cyril",
     "ar": "أوشية الخليقة — القداس الكيرلسي"
@@ -9413,87 +9513,123 @@
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
    "start": 108,
-   "end": 147,
+   "end": 145,
    "title": {
     "en": "Anaphora"
    },
    "heads": [
     [
      0,
-     "-THE ANAPHORA- (HEAVENLY HYMN)]"
-    ],
-    [
-     1,
-     "[Basilian Mass Page : 166]"
-    ],
-    [
-     14,
-     "PRIEST : [Basilian Mass Page : 170]"
+     "The Anaphora"
     ]
    ]
   },
   "cyril-individual-prayers-77": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 147,
-   "end": 247,
+   "start": 469,
+   "end": 652,
    "title": {
     "en": "Consecration"
    },
    "heads": [
     [
-     0,
-     "-THE CONSECRATION- (ANAMNESIS)"
-    ],
-    [
-     1,
-     "[Basilian Mass Page : 173]"
+     50,
+     "The Institution Narrative"
     ]
    ]
   },
   "cyril-individual-prayers-170": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 247,
-   "end": 390,
+   "start": 145,
+   "end": 469,
    "title": {
     "en": "Litanies"
    },
    "heads": [
     [
      0,
-     "-THE LITANIES-"
+     "The Litany for the Peace"
     ],
     [
-     1,
-     "[Basilian Mass Page : 181]"
+     18,
+     "The Litany for the Sick"
+    ],
+    [
+     40,
+     "The Litany for the Travelers"
+    ],
+    [
+     55,
+     "The Litanies for the Three Seasons of the Year"
+    ],
+    [
+     96,
+     "The Litany for the Leader"
+    ],
+    [
+     111,
+     "The Commemoration of the Saints"
+    ],
+    [
+     133,
+     "The Litany for the Departed"
+    ],
+    [
+     163,
+     "The Litany for the Oblations"
+    ],
+    [
+     184,
+     "The Litany for the Patriarch"
+    ],
+    [
+     203,
+     "The Litany for the Bishops"
+    ],
+    [
+     222,
+     "The Litany for the Rest of the Orthodox"
+    ],
+    [
+     229,
+     "The Litany for the Place"
+    ],
+    [
+     239,
+     "The Litany for Those Who Are Standing in This Place"
+    ],
+    [
+     251,
+     "The Litany for Those Who Have Asked Us for Prayer"
+    ],
+    [
+     265,
+     "The Litany for the Servant Priest"
+    ],
+    [
+     279,
+     "The Litany for the Priesthood"
+    ],
+    [
+     290,
+     "The Litany for the Assemblies"
     ]
    ]
   },
   "cyril-individual-prayers-299": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 390,
-   "end": 419,
+   "start": 256,
+   "end": 278,
    "title": {
     "en": "Commemoration of the Saints"
    },
    "heads": [
     [
      0,
-     "-COMMEMORATION OF THE SAINTS-"
-    ],
-    [
-     1,
-     "[Basilian Mass Page : 188]"
-    ],
-    [
-     16,
-     "PRIEST : [Basilian Mass Page : 194]"
-    ],
-    [
-     28,
-     "+ Continue with Saint Basil Mass - Fraction & Communion, Page 196"
+     "The Commemoration of the Saints"
     ]
    ]
   },
@@ -14045,6 +14181,93 @@
     "ar": "مدائح قديسي اليوم"
    },
    "heads": []
+  },
+  "dc-liturgy-of-st-cyril@dist": {
+   "file": "deacon.json",
+   "parent": "dc-liturgy-of-st-cyril",
+   "start": 652,
+   "end": null,
+   "heads": [
+    [
+     0,
+     "The Prayer of the Preface to the Fraction"
+    ],
+    [
+     18,
+     "The Prayer of the Fraction Addressed to the Father"
+    ],
+    [
+     47,
+     "A Prayer after “Our Father” Addressed to the Father"
+    ],
+    [
+     67,
+     "The Prayer of Submission Addressed to the Father"
+    ],
+    [
+     89,
+     "The Prayer of Absolution Addressed to the Father"
+    ],
+    [
+     132,
+     "The Confession"
+    ],
+    [
+     164,
+     "A Prayer of Thanksgiving to the Father After the Distribution of the Holy Mysteries"
+    ],
+    [
+     175,
+     "The Prayer of Submission to the Father"
+    ]
+   ],
+   "title": {
+    "en": "Fraction & Communion",
+    "ar": "القسمة والتناول"
+   }
+  },
+  "cyril-individual-prayers-fraction": {
+   "file": "deacon.json",
+   "parent": "dc-liturgy-of-st-cyril",
+   "start": 652,
+   "end": null,
+   "heads": [
+    [
+     0,
+     "The Prayer of the Preface to the Fraction"
+    ],
+    [
+     18,
+     "The Prayer of the Fraction Addressed to the Father"
+    ],
+    [
+     47,
+     "A Prayer after “Our Father” Addressed to the Father"
+    ],
+    [
+     67,
+     "The Prayer of Submission Addressed to the Father"
+    ],
+    [
+     89,
+     "The Prayer of Absolution Addressed to the Father"
+    ],
+    [
+     132,
+     "The Confession"
+    ],
+    [
+     164,
+     "A Prayer of Thanksgiving to the Father After the Distribution of the Holy Mysteries"
+    ],
+    [
+     175,
+     "The Prayer of Submission to the Father"
+    ]
+   ],
+   "title": {
+    "en": "Fraction & Communion"
+   }
   }
  },
  "nodes": {
@@ -14888,13 +15111,13 @@
      "doc": "dc-liturgy-of-st-cyril@anaphora"
     },
     {
-     "doc": "dc-liturgy-of-st-cyril@consecration"
-    },
-    {
      "doc": "dc-liturgy-of-st-cyril@litanies"
     },
     {
-     "doc": "dc-liturgy-of-st-cyril@commemoration"
+     "doc": "dc-liturgy-of-st-cyril@consecration"
+    },
+    {
+     "doc": "dc-liturgy-of-st-cyril@dist"
     },
     {
      "doc": "creation-litany-cyril"
@@ -16099,13 +16322,16 @@
      "doc": "cyril-individual-prayers-38"
     },
     {
-     "doc": "cyril-individual-prayers-77"
-    },
-    {
      "doc": "cyril-individual-prayers-170"
     },
     {
      "doc": "cyril-individual-prayers-299"
+    },
+    {
+     "doc": "cyril-individual-prayers-77"
+    },
+    {
+     "doc": "cyril-individual-prayers-fraction"
     }
    ]
   },
