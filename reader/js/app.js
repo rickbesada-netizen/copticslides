@@ -26,7 +26,7 @@
   const DEFAULTS = {
     ui: (navigator.language || 'en').slice(0, 2) === 'ar' ? 'ar' : 'en', theme: 'book', mode: 'scroll', fs: 20, layout: 'auto',
     languageSlots: { english:'en', coptic:'cop', arabic:'ar' }, roles: { PRIEST: true, DEACON: true, PEOPLE: true, READER: true, ALL: true, BISHOP: true },
-    comments: true, bookPhon: true, copScan: true, slides: true, dayStart: 0, fixedJdn: null
+    comments: true, smart: true, saintVerses: false, prelate: false, bookPhon: true, copScan: true, slides: true, dayStart: 0, fixedJdn: null
   };
   let S;
   function loadSettings() {
@@ -582,18 +582,19 @@
     const md = c.m * 100 + c.d;
     const bless = A.common.bless[(md >= 1012 || md <= 209) ? 'waters' : (md <= 510 ? 'seeds' : 'air')];
     const H = await saintHymns();
-    if (H) for (const x of await saintsFor(j)) {
+    if (H && S.saintVerses) for (const x of await saintsFor(j)) {
       adam.push(...sxRows(x, H, 'adam'));
       watos.push(...sxRows(x, H, 'watos'), Object.assign({}, bless), Object.assign({}, A.common.mercy), Object.assign({}, A.common.agios));
     }
     return { adam, watos };
   }
-  async function withAspasmos(id, rows) {
+  async function withAspasmos(id, rows, given) {
     if (!/^dc-liturgy-of-st-/.test(id)) return rows;
     let at = rows.findIndex(r => r.kind === 'heading' && /^Greet One Another$/i.test(r.en || ''));   // book layout: right after the book's own Aspasmos Adam
     if (at < 0) at = rows.findIndex(r => r.kind === 'heading' && /HEAVENLY HYMN|^The Anaphora$/i.test(r.en || ''));
     if (at < 0) return rows;
-    const { adam, watos } = await aspasmosFor(nowJDN());
+    const { adam: adam0, watos } = given || await aspasmosFor(nowJDN());
+    const adam = given ? [] : adam0;
     let out = [...rows.slice(0, at), ...adam, ...rows.slice(at)];
     if (watos.length) {
       const from = at + adam.length;
@@ -627,6 +628,7 @@
     const [en, cop, ar] = worshipVerb(nowJDN());
     return rows.map(r => {
       if (r.kind === 'wc') return { en: r.en.replace('{V}', en), cop: r.cop.replace('{C}', cop), ar: r.ar.replace('{A}', ar), cls: 'wc' };
+      if (!r.kind && r.cop && /(?:for )?You have come\*? and saved us/i.test(r.en || '') && /ⲁ̀?ⲕⲓ̀?\*?\s+(?=ⲁⲕⲥⲱϯ)/.test(r.cop)) return Object.assign({}, r, { en: r.en.replace(/have come\*?/i, en), cop: r.cop.replace(/ⲁ̀?ⲕⲓ̀?\*?\s+(?=ⲁⲕⲥⲱϯ)/, cop + ' '), ar: (r.ar || '').replace(/(لأنك\S*\s+)(?:أتيت|اتيت)/, '$1' + ar) });
       if (r.en && /for You have \((?:come|risen|rose)[^)]*\)/i.test(r.en)) return Object.assign({}, r, { en: r.en.replace(/have \((?:come|risen|rose)[^)]*\)/i, en) });
       return r;
     });
@@ -832,7 +834,7 @@
           ...zip(e.paras || [], (A && A.paras) || [], (en, ar) => ({ en, ar, tr: !A }))]
         : [{ kind: 'rubric', en: 'This day is not in the Synaxarium book.' }];
       const melodies = [];
-      { const H = await saintHymns(); for (const x of await saintsFor(j)) { const m = x.composed ? [] : await saintMelody(x); melodies.push(...(m.length || !H ? m : sxRows(x, H, 'melody'))); } }
+      if (S.saintVerses) { const H = await saintHymns(); for (const x of await saintsFor(j)) { const m = x.composed ? [] : await saintMelody(x); melodies.push(...(m.length || !H ? m : sxRows(x, H, 'melody'))); } }
       rows = [...body, ...melodies, ...rows];
     } else if (def.svc !== 'liturgy') {
       const svc = R[def.svc] || {};
@@ -878,9 +880,44 @@
       }
     }
     rows = (await Promise.all(rows.map(x => x._ar ? arabicPassage(x._ar) : [x]))).flat();
-    if (!R.pascha && (def.part === 'acts' || def.part === 'pg'))
+    if (!R.pascha && S.saintVerses && (def.part === 'acts' || def.part === 'pg'))
       { const H = await saintHymns(); for (const x of await saintsFor(j)) rows.push(...saintResponse(Object.assign({ H }, x), def.part === 'acts' ? 'praxis' : 'gospel')); }
     return { id, title: { en: tt(def.title), ar: def.title.ar }, rows: [...head, ...rows] };
+  }
+
+  // ------------------------------------------------------------------ the day's order of service (js/rite.js)
+  // Chooses, for the selected date, which of the book's alternatives is said, and puts in the season's responses.
+  const SMART_DOC = id => /^(dc-liturgy-of-st-|dc-basil-deacon|dc-offering-of-incense|dc-seasonal-doxologies|basil-|incense-|cymbal-|hierarch-|pauline-|creation-|gregory-|cyril-|rd-)/.test(id);
+  async function forToday(id, rows) {
+    rows = rows.map((r, i) => Object.assign({ _r: i }, r));
+    const has = SMART_DOC(id) && rows.some(r => r.w || r.kind === 'slot' || r.sub) || (/^rd-l-(acts|pg|synax)$/.test(id));
+    const info = { on: has, hiddenSaints: 0 };
+    if (!has || !S.smart) { rows = await withAspasmos(id, rows.filter(r => r.kind !== 'slot')); return { rows, info }; }
+    const D = Rite.day(nowJDN()), book = await getJSON('data/rite.json');
+    const ctx = (nodeOfDoc(id) || {}).id;
+    let asp = { adam: [], watos: [] };
+    if (rows.some(r => r.slot === 'adam')) asp = await aspasmosFor(nowJDN());
+    const adamRows = asp.adam.filter(r => !/^Then: “That we may praise/.test(r.en || ''));
+    const seasonal = asp.adam.some(r => /for today —/.test(r.en || ''));
+    const res = Rite.apply(rows, D, book, { prelate: S.prelate, saints: S.saintVerses, ctx, adamRows, adam: seasonal, adamFull: asp.adam.some(r => /^That we may praise You/i.test(r.en || '')), watos: asp.watos.some(r => /for today —/.test(r.en || '')) });
+    rows = res.rows;
+    if (/^dc-liturgy-of-st-/.test(id)) rows = await withAspasmos(id, rows, asp);
+    const real = rows.filter(r => r.kind !== 'slot');
+    if (!real.some(r => !r.kind)) real.push({ kind: 'rubric', cls: 'pick', en: 'Nothing here is said on the selected day. Use “Show every option” to read the whole text.', ar: 'لا يقال شيء من هذا النص في اليوم المختار. اختر «إظهار كل الخيارات» لقراءة النص كاملاً.' });
+    Object.assign(info, { D, hiddenSaints: res.hiddenSaints });
+    return { rows: real, info };
+  }
+  function dayBar(info) {
+    if (!info || !info.on) return null;
+    const ar = S.ui === 'ar', j = nowJDN();
+    const sw = (on, label, f) => el('button', { class: on ? 'on' : '', 'aria-pressed': String(on), onclick: () => { f(); save(); viewDoc(current.id); } }, label);
+    const season = CopticCal.seasonInfo(j);
+    return el('div', { class: 'daybar' },
+      el('a', { href: '#/date', class: 'dayname' }, el('strong', {}, copText(j) + (ar ? '، ' : ', ') + (ar ? season.ar : season.en)), el('span', {}, S.smart ? (ar ? 'الألحان مختارة لهذا اليوم' : 'Hymns chosen for this day') : (ar ? 'كل الخيارات ظاهرة' : 'Every option is shown'))),
+      el('div', { class: 'seg' },
+        sw(!S.smart, ar ? 'إظهار كل الخيارات' : 'Show every option', () => { S.smart = !S.smart; }),
+        sw(S.saintVerses, ar ? 'أرباع القديسين' : 'Saints’ verses', () => { S.saintVerses = !S.saintVerses; }),
+        S.smart ? sw(S.prelate, ar ? 'بحضور الأسقف' : 'Bishop present', () => { S.prelate = !S.prelate; }) : null));
   }
 
   // ------------------------------------------------------------------ columns
@@ -915,7 +952,7 @@
     return (I18N.en['role_' + role] || role) + ':';
   }
   function cellFor(row, c) {
-    const d = el('div', { class: 'cell ' + c, 'data-label': t('col_' + c), dir: RTL_COLS.has(c) ? 'rtl' : null });
+    const d = el('div', { class: 'cell ' + c, 'data-label': t('col_' + c), lang: c === 'cop' ? 'cop' : RTL_COLS.has(c) ? 'ar' : 'en', dir: RTL_COLS.has(c) ? 'rtl' : null });
     if (row.kind === 'role') { d.textContent = roleLabel(row.role, c); return d; }
     if (c === 'cop' && row.cop_img && row.cop_img.length && (S.copScan || !row.cop)) {
       for (const src of row.cop_img) d.append(el('img', { class: 'copimg', src, alt: 'Coptic text', loading: 'lazy' }));
@@ -925,13 +962,16 @@
     return d;
   }
   const gridTemplate = cols => cols.map(c => c === 'cop' ? 'minmax(0,1.05fr)' : 'minmax(0,1fr)').join(' ');
+  // Languages stand side by side on every screen (English, Coptic, Arabic), portrait phones included,
+  // unless "One below the other" is chosen in Settings or there are too many columns to read.
   function useStack(cols) {
     if (S.layout === 'stack') return true;
-    const w = window.innerWidth;
-    if (w < 600 && cols.length > 1) return true;
-    if (w < 1000 && cols.length > 3) return true;
-    if (S.layout === 'side') return false;
-    return w < 820 && cols.length > 2;
+    return window.innerWidth < 600 && cols.length > 3;
+  }
+  // text size that keeps the columns readable: S.fs is the size on a wide screen
+  function colFont(n) {
+    const w = window.innerWidth, phone = w <= 760, usable = w - (phone ? 10 + 16 : 56 + 72) - (n - 1) * (phone ? 9 : 40);
+    return Math.round(S.fs / 20 * Math.min(20, Math.max(12.5, usable / n / 7.7)) * 10) / 10;
   }
   // attach the current role to every row, and decide visibility
   function prepareRows(rows) {
@@ -1198,17 +1238,19 @@
     view.replaceChildren(el('div', { class: 'empty' }, t('loading')));
     const res = await loadDoc(id);
     if (!res) { view.replaceChildren(el('div', { class: 'empty' }, t('noResults'))); return; }
-    res.sec = Object.assign({}, res.sec, { rows: withWorshipVerb(await withExtras(id, await withAspasmos(id, res.sec.rows))) });
+    const today = await forToday(id, res.sec.rows);
+    res.sec = Object.assign({}, res.sec, { rows: withWorshipVerb(await withExtras(id, today.rows)) });
     await translateRows(res.sec.rows);
     const arr = arrangeSections(id, res.sec.rows);
-    current = { id, title: res.sec.title, rows: prepareRows(arr.rows), cols: [], node: nodeOfDoc(id), blocks: arr.blocks.slice(1).map(b => b.k) };
+    current = { id, title: res.sec.title, rows: prepareRows(arr.rows), cols: [], node: nodeOfDoc(id), today: today.info, blocks: arr.blocks.slice(1).map(b => b.k) };
     setBar(tt(res.sec.title), { back: true, doc: true });
     updateBookmarkIcon();
     try { localStorage.setItem('lr.last', '#/doc/' + id); } catch (e) { /* ignore */ }
     renderDoc();
     buildToc();
     if (rowFocus != null) {
-      const r = view.querySelector(`.row[data-i="${rowFocus}"]`);
+      const hit = current.rows.find(x => x._r != null && x._r >= rowFocus) || { _i: rowFocus };
+      const r = view.querySelector(`.row[data-i="${hit._i}"]`);
       if (r) { r.scrollIntoView({ block: 'center' }); r.classList.add('flash'); }
     }
     if ((S.mode === 'slides' || $('#present').classList.contains('on')) && rowFocus == null) presentOpen(0, false);
@@ -1252,15 +1294,22 @@
         row.onclick = () => toggleSection(row);
         row.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleSection(row); } };
       }
-      const has = cols.some(c => hasCol(r, c));
-      if (has) {
-        const cells = cols.map(c => cellFor(r, c));
-        cells.forEach(d => row.append(d));
+      // a language with no text in this row gives its space to the others
+      const own = cols.filter(c => hasCol(r, c));
+      if (own.length) {
+        // ... but Coptic always keeps its own column, so the three languages never change places
+        const fixed = own.length < cols.length && own.includes('cop') && !stack;
+        if (own.length < cols.length && !fixed) { row.style.gridTemplateColumns = gridTemplate(own); row.classList.add('partial'); }
+        own.forEach(c => {
+          const d = cellFor(r, c);
+          if (fixed) { const k = cols.indexOf(c); let e = k + 1; while (c === 'cop' && e < cols.length && !own.includes(cols[e])) e++; d.style.gridColumn = `${k + 1} / ${e + 1}`; }
+          row.append(d);
+        });
       } else if (!r.img) continue;
       frag.append(row);
     }
     list.append(frag);
-    const container = el('div', { class: 'language-reader' + (stack ? ' stack' : ''), dir:'ltr' }, hdr, list);
+    const container = el('div', { class: 'language-reader' + (stack ? ' stack' : cols.length > 1 ? ' side' : ''), dir: 'ltr', lang: 'en', style: stack ? '' : `--fs:${colFont(cols.length)}px` }, hdr, list);
     const order = nodeDocs(current.node);
     const k = order.indexOf(current.id);
     const prev = order[k - 1], next = order[k + 1];
@@ -1272,7 +1321,8 @@
     if (cols.some(c => ['cop_lat', 'cop_ar', 'ar_lat', 'en_ar'].includes(c))) notes.push(t('phonApprox'));
     if (cols.includes('cop') && rows.some(r => r.cop_img && r.cop_img.length)) notes.push(S.copScan ? t('copticImg') : t('copOcrNote'));
     if (rows.some(r => r.cls === 'bgref')) notes.push('NKJV passage panels appear inline. Bible Gateway may restrict embedding on other websites.');
-    view.replaceChildren(head, container, notes.length ? el('p', { class: 'note' }, notes.join(' ')) : '', pager);
+    const db = dayBar(current.today);
+    view.replaceChildren(head, ...(db ? [db] : []), container, notes.length ? el('p', { class: 'note' }, notes.join(' ')) : '', pager);
     linkVerses();
     decorateNotes(current.id, list, vis, head);
     for (const h of list.querySelectorAll('.row.heading')) {
@@ -1537,6 +1587,10 @@
     const row = (label, hint, ...ctrl) => el('div', { class: 'sr' }, el('div', { class: 'lb' }, label), hint ? el('div', { class: 'hn' }, hint) : null, ...ctrl);
     const chk = (label, val, set) => el('label', { class: 'chk' }, el('input', { type: 'checkbox', checked: !!val, onchange: e => { set(e.target.checked); save(); applyTheme(); rerender(); } }), label);
     body.append(el('div', { class: 'sh' }, t('appLang')), row(t('appLang'), null, seg(UI_LANGS, S.ui, v => S.ui = v)));
+    body.append(el('div', { class: 'sh' }, S.ui === 'ar' ? 'ألحان اليوم' : 'Hymns for the day'),
+      row(S.ui === 'ar' ? 'اختيار الألحان حسب اليوم' : 'Choose hymns by the date', S.ui === 'ar' ? 'يختار التطبيق ما يقال في التاريخ والمناسبة، مثل لحن المجمرة ومردات الموسم.' : 'Shows only what is said on the selected date: the right Hymn of the Censer, the season’s responses, the litany of the waters, seeds or air.',
+        ...[['smart', S.ui === 'ar' ? 'اختر ألحان اليوم' : 'Choose for me'], ['saintVerses', S.ui === 'ar' ? 'أظهر أرباع القديسين في المردات والأسبسمس' : 'Add saints’ verses to the Praxis and Gospel responses and the Aspasmos'], ['prelate', S.ui === 'ar' ? 'بحضور الأب الأسقف أو المطران أو البابا' : 'A bishop, metropolitan or the Pope is present']]
+          .map(([k, label]) => el('label', { class: 'chk' }, el('input', { type: 'checkbox', checked: !!S[k], onchange: e => { S[k] = e.target.checked; save(); if (current.id && location.hash.startsWith('#/doc/')) viewDoc(current.id); } }), label))));
     body.append(el('div', { class: 'sh' }, t('presentMode')), row(t('presentMode'), t('pmHint'), seg([['scroll', t('pm_scroll')], ['slides', t('pm_slides')]], S.mode, v => S.mode = v)));
     body.append(el('div', { class: 'sh' }, t('scrollOpts')),
       row(t('docTheme'), null, seg([['book', t('th_book')], ['night', t('th_night')], ['light', t('th_light')], ['sepia', t('th_sepia')]], S.theme, v => S.theme = v)),
@@ -1631,18 +1685,20 @@
     else if (r.kind === 'heading') { const h = el('div', { class: 'p-head' }); cols.forEach(c => { const d = cellFor(r, c); if (d.textContent.trim()) h.append(d); }); stage.append(h); }
     else {
       const wrap = r.kind === 'rubric' ? el('div', { class: 'p-rubric', style: 'display:contents' }) : null;
-      cols.forEach(c => { const d = cellFor(r, c); (wrap || stage).append(d); });
+      const own = cols.filter(c => hasCol(r, c));
+      stage.style.gridTemplateColumns = gridTemplate(own); stage.dataset.columns = String(own.length);
+      own.forEach(c => { const d = cellFor(r, c); (wrap || stage).append(d); });
       if (wrap) stage.append(wrap);
     }
     $('#pCount').textContent = `${pIdx + 1} / ${pRows.length}`;
     fitStage(stage);
   }
   function fitStage(stage) {
-    let size = Math.min(56, stage.clientWidth / ((window.innerWidth <= 600 ? 1 : Math.max(1, Number(stage.dataset.columns)||1)) * 12), stage.clientHeight / 7);
+    let size = Math.min(56, stage.clientWidth / (Math.max(1, Number(stage.dataset.columns)||1) * (window.innerWidth <= 600 ? 7.4 : 12)), stage.clientHeight / 7);
     const cells = stage.querySelectorAll('.cell');
     for (let k = 0; k < 45; k++) {
       cells.forEach(c => { c.style.fontSize = (c.classList.contains('ar') || c.classList.contains('cop_ar') || c.classList.contains('en_ar') ? size * 1.08 : size) + 'px'; });
-      if (stage.scrollHeight <= stage.clientHeight + 2 || size < 13) break;
+      if (stage.scrollHeight <= stage.clientHeight + 2 || size < (window.innerWidth <= 600 ? 12.5 : 13)) break;
       size *= 0.93;
     }
   }
