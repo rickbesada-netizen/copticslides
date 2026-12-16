@@ -7,9 +7,10 @@ Photos: the folder "Liturgy pdf" on Patrick's PC (`20261213_*.jpg`; `_med*.tar` 
 - St Gregory: pp. 253-324, complete except pp. 322-323 (not photographed: the priest's prayer at the laying-on of hands).
 - St Cyril: pp. 325-412, complete.
 - The Fractions: pp. 413-474, complete. Six that the book does not have are kept from the deacon's book in English only.
+- Standard and Seasonal Chants: pp. 475-513 (cymbals order, Nayrouz, Cross, Koiahk, Nativity, Theophany), one page per season under Melodies > Seasonal Chants. `../rite/chants.py` builds them and also copies their Arabic to the same verses in the services (`rite.json`) and the deacon's book.
 
 ## Next
-1. Standard and Seasonal Chants, pp. 475-604: p. 475 is photo `20261213_071449.jpg`. Photos of pp. 449-485 are sideways; turn them clockwise. 2. Offering of Incense, pp. 1-100 (the first photos).
+1. The rest of the chants, pp. 514-604: Jonah 514, Great Fast 516, Resurrection 540, Ascension 553, Pentecost 560, Apostles' Fast 567, St Mary 571, Veneration 579, Pope or bishop 596. Type the pages, add a line per season to SEASONS in `../rite/chants.py`, and run it again (safe to rerun; `-v` lists every Arabic match to check). 2. Offering of Incense, pp. 1-100 (the first photos).
 
 ## How
 - Photo order: left-hand (even) pages lose the start of each Arabic line in the spine; the next photo shows those words on its left edge. Read the two together, never guess.
