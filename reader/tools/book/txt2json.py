@@ -15,6 +15,8 @@ role = lambda r, en, cop, ar: dict(T((en, cop, ar)), kind='role', role=r)
 S = {'P': role('PRIEST', 'Priest:', 'Ⲡⲓⲡ̀ⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ:', 'يقول الكاهن:'), 'D': role('DEACON', 'Deacon:', 'Ⲡⲓⲇⲓⲁ̀ⲕⲱⲛ:', 'يقول الشماس:'), 'L': role('PEOPLE', 'People:', 'Ⲡⲓⲗⲁⲟⲥ:', 'يقول الشعب:'),
      'K': T(('Lord have mercy.', KE + '.', 'يارب ارحم.')), 'K3': T((' '.join(['Lord have mercy.'] * 3), ': '.join([KE] * 3) + '.', 'يارب ارحم. يارب ارحم. يارب ارحم.')),
      'A': T(('Amen.', 'Ⲁ̀ⲙⲏⲛ.', 'آمين.')), 'S': T(('And with your spirit.', 'Ⲕⲉ ⲧⲱ ⲡ̀ⲛⲉⲩⲙⲁⲧⲓ ⲥⲟⲩ.', 'ولروحِك [أيضاً].')), 'n': T(NOW), 'N': T(NOW, q=1)}
+# the people's "We worship You, O Christ ...", whose verb follows the season: the row St Basil uses
+S['WC'] = next({k: v for k, v in r.items() if k in ('kind', 'en', 'cop', 'ar')} for x in json.load(open(os.path.join(HERE, '..', '..', 'data', 'deacon.json'), encoding='utf-8'))['sections'] if x['id'] == 'dc-liturgy-of-st-basil' for r in x['rows'] if r.get('kind') == 'wc' and r['en'].startswith('We worship You'))
 S['Pq'] = dict(S['P'], ar='يقول الكاهن (سراً):', q=1)
 for n, line in enumerate(open(sys.argv[1], encoding='utf-8'), 1):
     line = line.strip()
