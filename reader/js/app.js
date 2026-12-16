@@ -998,9 +998,11 @@
   }
   function tileFor(info, fallbackIcon) {
     return el('a', { class: 'tile', href: info.href, style: 'text-decoration:none' },
-      el('span', { class: 'sq art', html: iconOf(info.icon || fallbackIcon) }), el('span', { class: 'nm' }, tt(info.title)));
+      el('span', { class: 'nm' }, tt(info.title)), S.ui !== 'ar' && info.title && info.title.ar ? el('span', { class: 'na', lang: 'ar', dir: 'rtl' }, info.title.ar) : null);
   }
 
+  // day of the Coptic month in Coptic numerals
+  const copNum = d => (d > 9 ? 'ⲓⲕⲗ'[Math.floor(d / 10) - 1] : '') + (d % 10 ? 'ⲁⲃⲅⲇⲉⲋⲍⲏⲑ'[d % 10 - 1] : '');
   async function viewHome() {
     setBar('', {});
     const lib = await library();
@@ -1008,7 +1010,7 @@
     const se = CopticCal.seasonInfo(j);
     const holy = CopticCal.season(j).holy;
     const card = el('div', { class: 'season', onclick: () => go('#/date'), role: 'button', tabindex: 0 },
-      el('div', { class: 'ico', html: iconOf(holy === 'easter' ? 'resurrection' : holy ? 'pascha' : (se.key === 'lent' ? 'cross' : 'feast')), style: 'padding:0;overflow:hidden' }),
+      el('div', { class: 'ico', 'aria-hidden': 'true' }, copNum(CopticCal.jdnToCoptic(j).d)),
       el('div', { class: 'txt' },
         el('div', { class: 'lbl' }, t('churchSeason')),
         el('div', { class: 'nm' }, S.ui === 'ar' ? se.ar : se.en),
@@ -1025,7 +1027,7 @@
       const ctl = devControls('home', arrange('home', lib.home, itemKey).map(itemKey), itemKey(it), it._hidden, false); if (ctl) tl.append(ctl);
       return tl;
     }));
-    const guide = el('details',{class:'libpanel',style:'margin-top:12px;padding:16px'},el('summary',{style:'cursor:pointer;font-weight:bold'},'Liturgical service index'),el('p',{},'Browse traditional service categories. Available texts open in the existing reader; categories without texts are marked unavailable.'));
+    const guide = el('details',{class:'infopanel guide'},el('summary',{style:'cursor:pointer;font-weight:bold'},'Liturgical service index'),el('p',{},'Browse traditional service categories. Available texts open in the existing reader; categories without texts are marked unavailable.'));
     const categories = [['Agpeya','agpeya'],['Midnight Praise and Psalmody','praises|psalmody'],['Raising of Incense','incense|vespers|matins'],['Divine Liturgies','liturgy|liturgies'],['Daily Readings','readings'],['Holy Pascha','pascha'],['Melodies','melodies'],['Antiphonary','antiphonary'],['Baptism','baptism'],['Crowning','crowning'],['Funeral services','funeral'],['Consecrations','consecration'],['Clergy prayers','clergy'],['Lakkan','lakkan'],['Unction of the sick','unction'],['Prostration','prostration'],['Veneration','veneration'],['Bible','bible']];
     for(const [label,pattern] of categories){
       const rx=new RegExp(pattern,'i');
@@ -1102,7 +1104,7 @@
       const selected = Array.isArray(S.commemorations) ? S.commemorations : [];
       const available = selected.filter(n=>map[n] && lib.docs['saint-doxologies-'+map[n]]);
       const missing = selected.filter(n=>!available.includes(n));
-      const panel = el('section',{class:'libpanel',style:'padding:16px;margin-bottom:12px'},el('h3',{},S.ui==='ar'?'تذكارات كنيستك':'Your church commemorations'),
+      const panel = el('section',{class:'infopanel'},el('h3',{},S.ui==='ar'?'تذكارات كنيستك':'Your church commemorations'),
         available.length?el('div',{class:'links'},available.map(n=>el('a',{href:'#/doc/saint-doxologies-'+map[n]},tt(lib.docs['saint-doxologies-'+map[n]].title)))):el('p',{},'Select church intercessors in Settings to see available prayers here.'),
         missing.length?el('p',{class:'note'},'No individual verified text linked for: '+missing.join(', ')):null);
       body=el('div',{},panel,body);
@@ -1112,7 +1114,7 @@
       const map = {'nayrouz':[2], 'cross':[12], 'kiahk':[32,46], 'nativity':[56], 'theophany':[68], 'lent':[new Date(g.y,g.m-1,g.d).getDay()===0?90:82], 'jonah':[163], 'circumcision':[160], 'transfiguration':[168]};
       const picks = d===-7?[110]:d===39?[141]:d===49?[151]:d>=0&&d<50?[121,131]:(map[se.key]||[]);
       const links = picks.map(n=>'seasonal-doxology-list-'+n).filter(id=>lib.docs[id]).map(id=>el('a',{href:'#/doc/'+id},tt(lib.docs[id].title)));
-      body = el('div',{},el('section',{class:'libpanel',style:'padding:16px;margin-bottom:12px'},el('strong',{},gregText(j)),el('p',{},S.ui==='ar'?se.ar:se.en),el('h3',{},S.ui==='ar'?'اقتراحات موسمية':'Seasonal suggestions'),links.length?el('div',{class:'links'},links):el('p',{},S.ui==='ar'?'اختر من القائمة أدناه.':'Choose from the full list below.')),body);
+      body = el('div',{},el('section',{class:'infopanel'},el('strong',{},gregText(j)),el('p',{},S.ui==='ar'?se.ar:se.en),el('h3',{},S.ui==='ar'?'اقتراحات موسمية':'Seasonal suggestions'),links.length?el('div',{class:'links'},links):el('p',{},S.ui==='ar'?'اختر من القائمة أدناه.':'Choose from the full list below.')),body);
     }
     if (nid === 'creation-litanies') {
       const j = nowJDN(), c = CopticCal.jdnToCoptic(j);
@@ -1121,7 +1123,7 @@
       const fruits = md >= 510 && md < 1012;
       const en = seeds ? 'Seeds and herbs' : fruits ? 'Fruits and air of heaven' : 'Waters of the rivers';
       const ar = seeds ? 'الزروع والعشب' : fruits ? 'الثمار وأهوية السماء' : 'مياه الأنهار';
-      body = el('div',{},el('section',{class:'libpanel',style:'padding:16px;margin-bottom:12px'},
+      body = el('div',{},el('section',{class:'infopanel'},
         el('strong',{},gregText(j)),el('p',{},copText(j)),
         el('h3',{},S.ui === 'ar' ? ar : en),
         el('p',{class:'note'},S.ui === 'ar' ? 'إرشاد موسمي؛ النصوص أدناه تشمل الطلبات مجتمعة.' : 'Seasonal guidance; the available texts below contain the combined petitions. Confirm local liturgical practice.')),body);
@@ -1140,7 +1142,7 @@
       else if (season.key === 'nativity-fast' || season.key === 'nativity' || season.key === 'kiahk' || season.key === 'nativity-paramoun') add(79);
       else if (season.key === 'theophany') { add(82); add(86); }
       if (c.d === 29 && c.m <= 12) add(66);
-      const panel = el('section', {class:'libpanel',style:'padding:16px;margin-bottom:12px'},
+      const panel = el('section',{class:'infopanel'},
         el('strong', {}, gregText(j)), el('p', {}, S.ui === 'ar' ? season.ar : season.en),
         el('h3', {}, S.ui === 'ar' ? 'قسمات مناسبة للمناسبة' : 'Seasonal fraction suggestions'),
         el('p', {class:'note'}, S.ui === 'ar' ? 'اختيارات مقترحة وليست تحديداً إلزامياً للطقس.' : 'Suggestions only; confirm the applicable rite and feast with the service leader.'),
@@ -1151,14 +1153,14 @@
       const g = CopticCal.jdnToGreg(nowJDN());
       const adam = new Date(g.y, g.m - 1, g.d).getDay() <= 2;
       const intro = adam ? 'cymbal-variants-35' : 'cymbal-variants-32';
-      body = el('div', {}, el('section', {class:'libpanel',style:'padding:16px;margin-bottom:12px'},
+      body = el('div', {}, el('section',{class:'infopanel'},
         el('strong', {}, gregText(nowJDN())),
         el('p', {}, S.ui === 'ar' ? (adam ? 'اللحن الآدمي' : 'اللحن الواطس') : (adam ? 'Adam introduction for selected day' : 'Watos introduction for selected day')),
         el('a', {href:'#/doc/'+intro}, S.ui === 'ar' ? 'افتح المقدمة' : 'Open recommended introduction'),
         el('p', {}, el('a', {href:'#/doc/cymbal-variants-40'}, S.ui === 'ar' ? 'التكملة المشتركة' : 'Open common continuation'))), body);
     }
     if(nid==='praises'){
-      const seasonal=el('section',{class:'libpanel',style:'padding:16px;margin-top:12px'},el('h2',{},'Seasonal Psalis'));
+      const seasonal=el('section',{class:'infopanel'},el('h2',{},'Seasonal Psalis'));
       for(const name of ['Adam Nativity Paramoun Psali on the Sunday Theotokia','Adam Psali for Thomas Sunday']){
         seasonal.append(el('div',{style:'padding:12px 0;border-bottom:1px solid #8884'},el('strong',{},name),el('div',{class:'note'},'Prayer text awaiting verified transcription.')));
       }
@@ -1454,9 +1456,9 @@
     const inp = el('input', { type: 'search', placeholder: t('filter') });
     const entries = [];
     for (const [id, m] of Object.entries(lib.docs)) {
-      if (m.parent) { entries.push({ k: tt(m.title), href: '#/doc/' + id, sub: tt(lib.docs[m.parent].title) }); continue; }
+      if (m.parent) { entries.push({ k: tt(m.title), href: '#/doc/' + id, sub: lib.docs[m.parent] ? tt(lib.docs[m.parent].title) : '' }); continue; }
       entries.push({ k: tt(m.title), href: '#/doc/' + id, sub: '' });
-      for (const [i, h0] of m.heads) {
+      for (const [i, h0] of m.heads || []) {
         const h = h0.replace(/^[^A-Za-z\u0600-\u06ff\u2c80-\u2cff]+/, '').replace(/[\s\-:]+$/, '').trim();
         if ((h.match(/[A-Za-z\u0600-\u06ff]/g) || []).length < 4) continue;
         if ((h.match(/[A-Za-z\u0600-\u06ff\s,'’()&.]/g) || []).length / h.length < 0.85) continue;
@@ -1636,7 +1638,7 @@
     fitStage(stage);
   }
   function fitStage(stage) {
-    let size = Math.min(56, stage.clientWidth / (Math.max(1, Number(stage.dataset.columns)||1) * 12), stage.clientHeight / 7);
+    let size = Math.min(56, stage.clientWidth / ((window.innerWidth <= 600 ? 1 : Math.max(1, Number(stage.dataset.columns)||1)) * 12), stage.clientHeight / 7);
     const cells = stage.querySelectorAll('.cell');
     for (let k = 0; k < 45; k++) {
       cells.forEach(c => { c.style.fontSize = (c.classList.contains('ar') || c.classList.contains('cop_ar') || c.classList.contains('en_ar') ? size * 1.08 : size) + 'px'; });
