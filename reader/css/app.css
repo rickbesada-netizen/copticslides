@@ -22,9 +22,9 @@
 :root {
   /* Book (default) */
   --bg: #e8e3d3; --bg2: #ded8c4; --panel: #f4f0e4; --line: #c9c0a6; --ink: #1f1a14; --ink2: #3c342a; --muted: #6f6550;
-  --accent: #2b3d5c; --navy: #2b3d5c; --crimson: #7d1a1a; --rubric: #8a2a12; --head: #2b3d5c; --role: #2b3d5c; --chip: #e3dcc8;
+  --accent: #1b3467; --navy: #1b3467; --crimson: #7a1420; --rubric: #8f2413; --head: #1b3467; --role: #1b3467; --chip: #e3dcc8;
   --imgfilter: multiply; --imgmode: multiply; --hi: #f6e7a7;
-  --pattern: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23cfc6ab%22%20stroke-width%3D%221.1%22%20opacity%3D%22.75%22%3E%3Cpath%20d%3D%22M32%2014%20L37%2027%20L50%2032%20L37%2037%20L32%2050%20L27%2037%20L14%2032%20L27%2027%20Z%22/%3E%3Cpath%20d%3D%22M19.3%2019.3%20L32%2023%20L44.7%2019.3%20L41%2032%20L44.7%2044.7%20L32%2041%20L19.3%2044.7%20L23%2032%20Z%22/%3E%3Cpath%20d%3D%22M0%20-4%20v8%20M-4%200%20h8%20M64%20-4%20v8%20M60%200%20h8%20M0%2060%20v8%20M-4%2064%20h8%20M64%2060%20v8%20M60%2064%20h8%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%220%22%20r%3D%222.2%22/%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%220%22%20r%3D%222.2%22/%3E%3Ccircle%20cx%3D%220%22%20cy%3D%2264%22%20r%3D%222.2%22/%3E%3Ccircle%20cx%3D%2264%22%20cy%3D%2264%22%20r%3D%222.2%22/%3E%3C/g%3E%3Cg%20fill%3D%22%23f3efe2%22%20opacity%3D%22.55%22%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%223%22/%3E%3C/g%3E%3C/svg%3E");
+  --pattern: url(../theme/parchment.svg);
   --fs: 20px; --en: 'Garamond', Georgia, 'Times New Roman', serif; --ar: 'Amiri', 'Noto Naskh Arabic', 'Traditional Arabic', serif;
   --cop: 'Traditional Bohairic', 'FreeSerifAvvaShenouda', 'Antinoou Web', 'Antinoou', 'CopticFont', serif; --ui: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   color-scheme: light;
@@ -396,3 +396,69 @@ a.commem .n{font-size:.95em;text-align:center}
 .row.gintro .cell,.row.wc .cell{color:var(--head);font-weight:600}
 
 .row.stanza .cell{white-space:pre-line}
+
+
+/* ==== Coptic theme: haikal screen, madder curtain, manuscript braid (see ../theme/) ==== */
+@font-face { font-family: 'Unicase'; src: url(../fonts/unicase-600.woff2) format('woff2'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Unicase'; src: url(../fonts/unicase-700.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+:root { --display: 'Unicase', 'Garamond', 'Amiri', Georgia, serif; --gold: #d3a54a; --walnut: #2a1610; --madder: #7a1420; }
+body { background-size: 96px 96px; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+.bar, :root[data-theme="night"] .bar { background: var(--walnut); border-bottom: 0; box-shadow: inset 0 -2px 0 var(--gold); color: #f3e8cf; }
+.drawer-head { background: var(--walnut); color: #f3e8cf; box-shadow: inset 0 -2px 0 var(--gold); font-family: var(--display); font-size: 21px; }
+
+.masthead, .masthead.small { background: #1c0f0b url(../theme/lattice.svg) right top; padding: 0 0 16px; }
+.masthead::after { content: ''; position: absolute; inset: auto 0 0; height: 16px; background: url(../theme/braid.svg) center/32px 16px repeat-x; }
+.masthead::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, #2a1610 0 56%, rgba(42,22,16,.12)); }
+.masthead h1, .masthead p { position: relative; padding-inline: 92px 60px; }
+.masthead h1 { padding-top: 24px; font-family: var(--display); font-weight: 700; color: #f6dd97; line-height: 1; }
+.masthead p { padding-bottom: 22px; margin-top: 4px; color: #f0e2c4; }
+.masthead.small h1 { padding-top: 16px; } .masthead.small p { padding-bottom: 15px; }
+.masthead .emb { opacity: 1; left: 18px; right: auto; top: calc(50% - 8px); width: 60px; height: 60px; transform: translateY(-50%); background: url(../theme/cross.svg) center/contain no-repeat; z-index: 1; }
+.masthead .emb svg { display: none; }
+.masthead .gear { bottom: 26px; background: var(--walnut); border-radius: 3px; box-shadow: 0 0 0 1px var(--gold); }
+@media (min-width: 900px) { .masthead h1, .masthead p { padding-left: 132px; } .masthead .emb { left: 26px; width: 88px; height: 88px; } .masthead.small .emb { width: 72px; height: 72px; } }
+
+.season { border-radius: 0; color: #f8ecd2; padding: 28px 24px;
+  background: repeating-linear-gradient(90deg, rgba(0,0,0,.2) 0 2px, transparent 2px 15px, rgba(255,220,180,.05) 15px 23px, transparent 23px 38px), linear-gradient(#7a1420, #560b15);
+  box-shadow: inset 0 0 0 6px #560b15, inset 0 0 0 8px var(--gold), 0 4px 12px rgba(42,22,16,.3); }
+.season .ico { border: 3px solid var(--gold); }
+.season .lbl { font-size: 19px; text-decoration-color: var(--gold); }
+.season .nm { font-family: var(--display); font-weight: 700; font-size: 29px; line-height: 1.08; color: #f6dd97; }
+.libpanel, .navpanel { background: var(--panel); border-color: var(--line); box-shadow: 0 2px 8px rgba(42,22,16,.12); }
+.libhead, .navhead { border-bottom: 2px solid var(--gold); }
+.libhead h2, .navhead h2, .ctitle, .mhead { font-family: var(--display); font-weight: 700; line-height: 1.05; }
+.tiles { gap: 22px 14px; }
+.tile .sq, .plist .side .art { border-radius: 0; border: 4px solid var(--walnut); outline: 2px solid var(--gold); outline-offset: -5px; box-shadow: 0 4px 10px rgba(42,22,16,.34); }
+.tile .sq.art svg { display: block; }
+.tile .nm { text-align: center; line-height: 1.12; margin-top: 4px; font-size: clamp(17px, 2.4vw, 22px); }
+.tile:hover .sq { transform: none; outline-width: 4px; outline-offset: -7px; }
+a.commem { border-radius: 0; font-family: var(--en); font-size: 18px; padding: 14px 18px; background: linear-gradient(#7a1420, #560b15); box-shadow: inset 0 0 0 4px #560b15, inset 0 0 0 5px var(--gold); }
+
+/* prayers sit on a clean leaf; the screen pattern stays in the margins */
+.dhead { background: var(--panel); padding: 30px 16px 34px; border-bottom: 0; position: relative; max-width: 1480px; margin: 0 auto; }
+.dhead::after { content: ''; position: absolute; inset: auto 0 0; height: 16px; background: url(../theme/braid.svg) center/32px 16px repeat-x; }
+.dhead .t { font-family: var(--display); font-weight: 700; font-size: calc(var(--fs) * 1.7); line-height: 1.08; }
+.language-reader { background: var(--panel); max-width: 1480px; margin: 0 auto; padding-bottom: 28px; }
+.colhdr { background: var(--panel); }
+.colhdr span { font: 600 16px/1.3 var(--en); text-transform: none; letter-spacing: 0; }
+.stack .cell::before { font: 600 14px/1.3 var(--en); text-transform: none; letter-spacing: 0; }
+.row.heading { border: 0; border-left: 6px solid var(--madder); border-radius: 0; padding-inline: 14px 10px; }
+.seg button.on, .sh { background: var(--madder); border-color: var(--madder); }
+:root[data-theme="night"] .seg button.on { color: #fff; }
+.modal-card { border-radius: 3px; box-shadow: 0 0 0 2px var(--gold), 0 10px 40px rgba(0,0,0,.4); }
+.btn, .seg button, .chk, select, input[type=date], input[type=search], input[type=text] { border-radius: 3px; }
+.pager a:hover { border-color: var(--madder); }
+.present-stage .p-role { text-transform: none; letter-spacing: 0; font-family: var(--en); }
+@media (max-width: 640px) {
+  .masthead h1, .masthead p { padding-inline: 84px 58px; } .masthead .emb { left: 14px; width: 58px; height: 58px; }
+  .masthead h1 { font-size: clamp(25px, 7.8vw, 35px); } .masthead.small h1 { font-size: clamp(24px, 7vw, 29px); } .masthead p, .masthead.small p { font-size: 16px; line-height: 1.2; }
+  .season .nm { font-size: 24px; } .season .lbl { font-size: 17px; }
+  .navpanel { margin-inline: 10px; padding-inline: 12px; } .home-grid { padding: 12px 10px; }
+}
+[dir="rtl"] .masthead::before { transform: scaleX(-1); }
+[dir="rtl"] .masthead { background-position: left top; }
+[dir="rtl"] .masthead .emb { left: auto; right: 18px; }
+[dir="rtl"] .masthead .gear { right: auto; left: 10px; }
+[dir="rtl"] .masthead h1, [dir="rtl"] .masthead p { font-family: var(--ar); }

@@ -1,0 +1,137 @@
+/* Coptic Slides: shared theme for every page outside the reader.
+   Haikal screen (walnut, ebony, ivory), madder curtain, lapis and gold from illuminated Gospels. */
+@font-face{font-family:'Unicase';src:url(../fonts/unicase-600.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Unicase';src:url(../fonts/unicase-700.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Garamond';src:url(../fonts/garamond-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Garamond';src:url(../fonts/garamond-600.woff2) format('woff2');font-weight:600 700;font-display:swap}
+@font-face{font-family:'Garamond';src:url(../fonts/garamond-400i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Amiri';src:url(../fonts/amiri-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'CopticFont';src:url(../fonts/coptic.woff2) format('woff2');font-display:swap}
+:root{--walnut:#2a1610;--walnut2:#3b2015;--madder:#7a1420;--madder2:#560b15;--lapis:#1b3467;--gold:#d3a54a;--gold-ink:#80591a;--ivory:#f3e8cf;
+  --page:#e9e1cc;--leaf:#f8f2e2;--rule:#cdbd94;--ink:#22150f;--ink2:#5c4a38;
+  --display:'Unicase','Garamond','Amiri',Georgia,serif;--text:'Garamond','CopticFont','Amiri',Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body.cs{margin:0;font:19px/1.55 var(--text)}
+.cs :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.cs h1,.cs h2,.cs h3{font-family:var(--display);font-weight:700;text-wrap:balance}
+
+/* header on every page */
+.cs header.cs-head{display:flex;align-items:center;justify-content:space-between;gap:10px 28px;flex-wrap:wrap;background:var(--walnut);color:var(--ivory);border:0;
+  padding:14px max(20px,calc((100% - 1120px)/2)) 28px;background-image:url(braid.svg);background-repeat:repeat-x;background-position:center bottom;background-size:32px 16px}
+.cs .cs-logo{display:flex;align-items:center;gap:11px;font:700 25px/1 var(--display);color:var(--ivory);text-decoration:none;white-space:nowrap}
+.cs .cs-logo img{width:38px;height:38px;display:block}
+.cs .cs-head nav{display:flex;flex-wrap:wrap;gap:2px 22px;opacity:1;font:18px/1.3 var(--text)}
+.cs .cs-head nav a{color:#e8d9b8;text-decoration:none;padding:7px 0;border-bottom:2px solid transparent}
+.cs .cs-head nav a:hover,.cs .cs-head nav a[aria-current]{color:#fff;border-color:var(--gold)}
+
+/* light pages */
+body.cs-light{background:var(--page) url(parchment.svg);color:var(--ink)}
+.cs-light a{color:inherit}
+.cs-light main{max-width:1200px;margin:auto;padding:1px 40px 80px;background:var(--page)}
+.cs-light h2{color:var(--lapis);font-size:clamp(29px,4.4vw,40px);line-height:1.08;margin:0}
+.cs-light .section-head{margin:64px 0 20px}
+.cs-light .section-head p{margin:7px 0 0;color:var(--ink2)}
+.cs-light .note{font-size:17px;line-height:1.5;color:var(--ink2);max-width:68ch;margin:16px 0 0}
+
+/* the sanctuary door */
+.haikal{background:#1c0f0b url(lattice.svg) center top;display:grid;justify-items:center;padding:34px 20px 0}
+.door{width:min(660px,100%);padding:56px 36px 50px;text-align:center;color:var(--ivory);border-radius:340px 340px 0 0;
+  background:repeating-linear-gradient(90deg,rgba(0,0,0,.2) 0 2px,transparent 2px 15px,rgba(255,220,180,.05) 15px 23px,transparent 23px 38px),linear-gradient(var(--madder),var(--madder2));
+  box-shadow:0 0 0 3px var(--gold),0 0 0 13px var(--walnut),0 0 0 15px #a98a5c,0 0 0 25px var(--walnut2),0 0 0 27px var(--gold)}
+.crossbox{position:relative;width:206px;height:206px;margin:0 auto 20px}
+.crossbox img{width:100%;height:100%;display:block}
+.crossbox span{position:absolute;font:21px/1 'CopticFont',serif;color:#f0cf85;text-decoration:overline;text-decoration-thickness:1px;width:46px;text-align:center}
+.crossbox span:nth-of-type(1){left:26px;top:48px}.crossbox span:nth-of-type(2){right:26px;top:48px}
+.crossbox span:nth-of-type(3){left:26px;bottom:46px}.crossbox span:nth-of-type(4){right:26px;bottom:46px}
+.door h1{font-size:clamp(25px,7.2vw,55px);line-height:1.02;margin:0}
+.door p{font-size:21px;line-height:1.42;margin:16px auto 0;max-width:31em;color:#f0dfc0}
+.cs .btn{display:inline-block;margin-top:24px;padding:13px 26px 14px;background:var(--gold);color:#2a120c;font:600 20px/1.2 var(--text);text-decoration:none;border-radius:3px;box-shadow:inset 0 0 0 2px var(--gold),inset 0 0 0 3px rgba(60,20,10,.55)}
+.cs .btn:hover{background:#e6bd68}
+.threshold{background:var(--lapis);color:var(--ivory);border-top:3px solid var(--gold);padding:24px 20px 38px;text-align:center;position:relative}
+.threshold::after{content:'';position:absolute;inset:auto 0 0;height:16px;background:url(braid.svg) center/32px 16px repeat-x}
+.threshold strong{display:block;font:700 clamp(32px,5.4vw,48px)/1.1 var(--display);margin:2px 0 4px}
+.threshold small{display:block;font-size:20px;color:#dfe3ee}
+.threshold a{display:inline-block;margin-top:8px;color:#f3cf85;text-underline-offset:4px}
+
+/* icon panels */
+.cs-light .grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px 20px}
+.cs-light .tile{display:block;text-decoration:none;text-align:center}
+.cs-light .symbol{display:block;aspect-ratio:1;border:4px solid var(--walnut);outline:2px solid var(--gold);outline-offset:-5px;box-shadow:0 5px 12px rgba(42,22,16,.32);overflow:hidden}
+.cs-light .symbol svg{display:block;width:100%;height:100%}
+.cs-light .tile:hover .symbol{outline-width:4px;outline-offset:-7px}
+.cs-light .tile h3{font-size:22px;line-height:1.08;margin:13px 0 3px;color:var(--lapis)}
+.cs-light .tile p{font-size:17px;line-height:1.28;margin:0;color:var(--ink2)}
+
+/* leaves of the book */
+.cs-light .datecard{background:var(--leaf);border:1px solid var(--rule);border-left:6px solid var(--madder);padding:22px 24px;display:flex;flex-wrap:wrap;gap:18px 34px;align-items:center;justify-content:space-between}
+.cs-light .datecard strong{display:block;font:700 27px/1.15 var(--display);color:var(--ink)}
+.cs-light .datecard small,.cs-light .datecard label{display:block;font-size:17px;color:var(--ink2)}
+.cs-light .datecard a,.sources a{color:var(--madder);font-weight:600;text-underline-offset:4px}
+.cs-light #synaxarium{margin-top:-1px}
+#synItems{margin-top:8px}#synItems ul{margin:0;padding:0;list-style:none}
+#synItems li{padding:7px 0 7px 30px;background:url(cross.svg) 0 12px/18px 18px no-repeat}
+.cs-light .search{width:100%;font:20px var(--text);color:var(--ink);background:var(--leaf);border:2px solid var(--lapis);border-radius:3px;padding:13px 16px}
+.cs-light .search::placeholder{color:#75634c}
+.cs-light .results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin-top:8px}
+.cs-light .result{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 2px;border-bottom:1px solid var(--rule);text-decoration:none;font-size:20px;line-height:1.25}
+.cs-light .result:hover{color:var(--madder);border-color:var(--madder)}
+.cs-light .result small{font:19px/1.4 'Amiri',serif;color:var(--ink2);direction:rtl;text-align:right}
+.sources{display:flex;flex-wrap:wrap;gap:10px 30px;padding:0;margin:0;list-style:none}
+.cs footer{background:var(--walnut) url(braid.svg) center top/32px 16px repeat-x;color:#e0cfac;text-align:center;border:0;padding:44px 20px 32px;font:18px/1.4 var(--text)}
+
+/* daily readings */
+.cs-light .day{background:repeating-linear-gradient(90deg,rgba(0,0,0,.2) 0 2px,transparent 2px 38px),linear-gradient(var(--madder),var(--madder2));border-radius:0;box-shadow:inset 0 0 0 6px var(--madder2),inset 0 0 0 8px var(--gold);padding:38px 34px;margin-top:32px;color:var(--ivory)}
+.cs-light .day .eyebrow{font:19px var(--text);letter-spacing:0;text-transform:none;color:#f0cf85}
+.cs-light .day h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:6px 0}
+.cs-light .day p{font:19px/1.45 var(--text);color:#f0dfc0}
+.cs-light .reading{background:var(--leaf);border:1px solid var(--rule);border-left:6px solid var(--madder);border-radius:0}
+.cs-light .reading .kind{font:600 18px var(--text);letter-spacing:0;text-transform:none;color:var(--gold-ink)}
+.cs-light .reading .ref a{color:var(--lapis)}
+.cs-light h2 small{font:21px 'CopticFont',serif;color:var(--gold-ink)}
+.cs-light .tap{font:17px var(--text);color:var(--ink2)}
+.readings main{max-width:900px}.readings h2{margin:40px 0 14px}
+
+/* dark pages: songs and Bible, quiet enough for projection */
+body.cs-dark{color-scheme:dark;background:#1a0e0a;color:var(--ivory)}
+.cs-dark main{max-width:1120px;margin:auto;padding:38px 20px 90px}
+.cs-dark main a{color:#f0cf85;text-underline-offset:4px}
+.cs-dark h1{font-size:clamp(35px,6vw,56px)!important;line-height:1.04;margin:0 0 18px;color:#f3cf85}
+.cs-dark h2{font:700 30px/1.12 var(--display)!important;color:#f3cf85}
+.cs-dark h3{font-size:22px;line-height:1.15}
+.cs-dark p{color:#dccbaa;max-width:72ch}
+.cs-dark button,.cs-dark input,.cs-dark select,.cs-dark textarea{font:19px/1.3 var(--text);background:#2c1811;color:var(--ivory);border:1px solid #8d6c3a;border-radius:3px;padding:11px 15px}
+.cs-dark input,.cs-dark select,.cs-dark textarea{max-width:100%}
+.cs-dark button{cursor:pointer}
+.cs-dark button:hover{background:var(--madder);border-color:var(--gold)}
+.cs-dark input::placeholder,.cs-dark textarea::placeholder{color:#bda780}
+.cs-dark .filters button.active{background:var(--gold);border-color:var(--gold);color:#2a120c}
+.cs-dark .item,.cs-dark .song,.cs-dark .book,.cs-dark .panel,.cs-dark #local-pdf{background:#28150f!important;border:1px solid #5d4126!important;border-radius:3px!important}
+.cs-dark .book:hover{background:var(--madder)!important;border-color:var(--gold)!important}
+.cs-dark .item strong,.cs-dark .song h3{font:600 21px/1.2 var(--text);color:var(--ivory)}
+.cs-dark small{color:#cbb58d;font-size:16px}
+.cs-dark .notice{border-left:6px solid var(--madder);background:#28150f;padding:14px 18px}
+.cs-dark main p>a[style]{background:var(--madder)!important;border:1px solid var(--gold)!important;border-radius:3px!important;color:#fff3d8!important;text-decoration:none}
+.cs-dark #present,.cs-dark #stage{background:#0d0604}
+.cs-dark #present h2,.cs-dark #stage h2{font-size:clamp(28px,5vw,64px)!important}
+.cs-dark #words{font-family:var(--text)}
+
+@media(max-width:900px){.cs-light .grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){
+  .cs header.cs-head{padding:13px 18px 26px}
+  .cs .cs-head nav{gap:0 18px;font-size:17px}
+  .cs .cs-head nav a{padding:5px 0}
+  .haikal{padding:30px 26px 0}
+  .door{padding:36px 20px 38px;border-radius:200px 200px 0 0;box-shadow:0 0 0 2px var(--gold),0 0 0 8px var(--walnut),0 0 0 9px #a98a5c,0 0 0 15px var(--walnut2),0 0 0 17px var(--gold)}
+  .crossbox{width:168px;height:168px;margin-bottom:16px}.crossbox span{font-size:17px;width:40px}
+  .crossbox span:nth-of-type(1){left:19px;top:40px}.crossbox span:nth-of-type(2){right:19px;top:40px}
+  .crossbox span:nth-of-type(3){left:19px;bottom:38px}.crossbox span:nth-of-type(4){right:19px;bottom:38px}
+  .door p{font-size:20px}
+  .cs-light main{padding-inline:20px}
+  .cs-light .section-head{margin-top:50px}
+  .cs-light .grid{gap:24px 14px}
+  .cs-light .tile h3{font-size:19px}.cs-light .tile p{display:none}
+  .cs-light .results{grid-template-columns:minmax(0,1fr)}
+  .cs-light .datecard{padding:18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
