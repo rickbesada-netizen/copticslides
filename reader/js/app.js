@@ -1462,7 +1462,7 @@
     circumcision: ['CIRCUMCISION'], presentation: ['TEMPLE'] };
   // the printed book's chants for the season of day j
   function chantsToday(lib, j) {
-    const keys = Rite.day(j).keys, map = { natparamoun: ['kiahk', 'nativity'] };
+    const keys = Rite.day(j).keys, map = { natparamoun: ['kiahk', 'nativity'], jonah: ['jonah', 'lent'], lentss: ['lent'], lentwk: ['lent'], maryfast: ['mary'] };
     return [...new Set(keys.flatMap(k => map[k] || [k]))].map(k => 'book-chants-' + k).filter(id => lib.docs[id]);
   }
   async function viewOccasion() {
