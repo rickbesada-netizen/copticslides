@@ -15,6 +15,8 @@ SEASONS = [
  ('pentecost', 560, 566, 'The Feast of Pentecost', 'عيد العنصرة', ('pentecost',)),
  ('apostlesfast', 567, 570, 'The Apostles’ Fast', 'صوم الرسل', ('apostlesfast',)),
  ('mary', 571, 578, 'St Mary’s Fast and Feasts', 'صوم وأعياد السيدة العذراء', ('maryfast',)),
+ ('veneration', 579, 595, 'The Veneration (Tamgeed)', 'التمجيد', ('dc-glorification-tamgeed',)),
+ ('prelate', 596, 604, 'In the Presence of the Pope or a Bishop', 'في وجود الأب البطريرك أو الأسقف', ()),
 ]
 D = json.load(open('reader/data/deacon.json')); L = json.load(open('reader/data/library.json')); T = json.load(open('reader/data/rite.json'))
 rows, docs, book = [], [], []
@@ -40,6 +42,10 @@ for n, before in (('melodies', 'responses'), ('matins', 'seasonal-doxology-list'
     it = L['nodes'][n]['items']
     if not any(i.get('node') == 'book-chants' for i in it): it.insert(next(i for i, x in enumerate(it) if x.get('node') == before), {'node': 'book-chants'})
 
+for n, d in (('tamgeed', 'book-chants-veneration'), ('hierarch-responses', 'book-chants-prelate')):
+    it = L['nodes'][n]['items']
+    if not any(i.get('doc') == d for i in it): it.insert(0, {'doc': d})
+
 # ---- Arabic for the same verses in the services and the deacon's book
 def norm(s):
     s = unicodedata.normalize('NFD', s or '').lower(); s = re.sub('[̀-ͯ︤-︦]', '', s)
@@ -59,7 +65,7 @@ def walk(o, path=()):
         for i, b in enumerate(o): yield from walk(b, path + (str(i),))
 todo = [(('S',) + p, r) for p, r in walk(T['seasons'])] + [(('K',) + p, r) for p, r in walk(T.get('kiahkWeeks', {}))]
 for s in D['sections']:
-    if s['id'] in ('dc-seasonal-responses', 'dc-seasonal-doxologies', 'dc-holy-communion-seasonal-hymns'): todo += [((s['id'],) + p, r) for p, r in walk(s['rows'])]
+    if s['id'] in ('dc-seasonal-responses', 'dc-seasonal-doxologies', 'dc-holy-communion-seasonal-hymns', 'dc-glorification-tamgeed'): todo += [((s['id'],) + p, r) for p, r in walk(s['rows'])]
 done = 0
 x = next(s for s in D['sections'] if s['id'] == 'dc-seasonal-doxologies')['rows'][29]  # its Coptic words were out of order
 if x['en'].startswith('The Cross is our sword') and x['cop'].startswith('Ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲥ ⲡⲉⲛϩⲟⲗⲡⲟⲛ ⲧⲉⲛ'): x['cop'] = next(r['cop'] for _, _, r in book if r['en'].startswith('The Cross is our weapon'))
