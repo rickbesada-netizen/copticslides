@@ -6,14 +6,15 @@ Photos: the folder "Liturgy pdf" on Patrick's PC (`20261213_*.jpg`; `_med*.tar` 
 - St Basil: pp. 101-252 (pp. 156-157 not photographed).
 - St Gregory: pp. 253-324, complete except pp. 322-323 (not photographed: the priest's prayer at the laying-on of hands).
 - St Cyril: pp. 325-412, complete.
+- The Fractions: pp. 413-474, complete. Six that the book does not have are kept from the deacon's book in English only.
 
 ## Next
-1. The Fractions, pp. 413-475: p. 413 is photo `20261213_071141.jpg`. 2. Standard and Seasonal Chants, pp. 476-604. 3. Offering of Incense, pp. 1-100 (the first photos).
+1. Standard and Seasonal Chants, pp. 475-604: p. 475 is photo `20261213_071449.jpg`. Photos of pp. 449-485 are sideways; turn them clockwise. 2. Offering of Incense, pp. 1-100 (the first photos).
 
 ## How
 - Photo order: left-hand (even) pages lose the start of each Arabic line in the spine; the next photo shows those words on its left edge. Read the two together, never guess.
 - Pages 318, 355 and 372 were photographed twice and 322-323 skipped, so always go by the printed page number, not the photo count.
 - Type pages in the compact format described in `txt2json.py`; it writes `tx/pNNN.json` and rejects anything that is not Coptic in the Coptic column.
 - Splice like `../rite/gregory_end.py` / `cyril_begin.py`: replace the rows, then shift `library.json` slices and `scripture.json` rows. `q: 1` = said inaudibly (hidden unless "Silent prayers" is on); `w` = said only on certain days (see `reader/js/rite.js`).
-- Do not rerun `build_rite.py`, `gregory_end.py`, `cyril_begin.py` or `cyril_end.py`: they are one-shot.
+- Do not rerun `build_rite.py`, `gregory_end.py`, `cyril_begin.py`, `cyril_end.py` or `fractions.py`: they are one-shot.
 - Bump the cache version in `reader/sw.js`, then merge to `main`; Netlify publishes it.

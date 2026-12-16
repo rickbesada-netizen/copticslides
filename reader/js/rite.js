@@ -34,7 +34,7 @@
       else if (D.jonah) keys.push('jonah');
       else if (c.m === 4) keys.push('kiahk');
       else if (c.m === 1 && c.d <= 16) keys.push('nayrouz');
-      else if (diff >= 50 && (c.m < 11 || (c.m === 11 && c.d <= 5))) keys.push('apostlesfast');
+      else if (diff >= 50 && c.m >= 8 && (c.m < 11 || (c.m === 11 && c.d <= 5))) keys.push('apostlesfast');
       else if (c.m === 12 && c.d <= 15) keys.push('maryfast');
       else if (c.d === 29 && ![5, 6, 4, 7].includes(c.m)) keys.push('m29');
     }

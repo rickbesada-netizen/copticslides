@@ -1192,16 +1192,22 @@
       const j = nowJDN(), c = CopticCal.jdnToCoptic(j), season = CopticCal.seasonInfo(j), d = CopticCal.season(j).diff;
       const choices = [];
       const add = n => { const id = 'fraction-choice-' + n; if (lib.docs[id] && !choices.includes(id)) choices.push(id); };
-      if (d === -7) add(94);
-      else if (d >= 0 && d <= 49) add(99);
-      else if (season.key === 'lent') add(89);
-      else if (season.key === 'apostles-fast' || season.key === 'apostles') add(111);
-      else if (season.key === 'transfiguration') add(117);
+      const keys = Rite.day(j).keys, is = (...k) => k.some(x => keys.includes(x));
+      if (d === -3) add(433);
+      else if (d === -1) add(437);
+      else if (is('palm')) add(94);
+      else if (is('cross')) add(472);
+      else if (d >= 0 && d <= 49) { add(99); add(440); }
+      else if (season.key === 'lent') { add(427); add(89); }
+      else if (is('theophany')) { add(82); add(86); }
+      else if (is('transfiguration')) add(117);
+      else if (is('apostlesfast') || season.key === 'apostles-fast' || season.key === 'apostles') { add(111); add(448); }
       else if (season.key === 'mary-fast' || season.key === 'assumption') { add(122); add(130); }
       else if (season.key === 'nayrouz') add(73);
-      else if (season.key === 'nativity-fast' || season.key === 'nativity' || season.key === 'kiahk' || season.key === 'nativity-paramoun') add(79);
-      else if (season.key === 'theophany') { add(82); add(86); }
+      else if (is('nativity', 'natparamoun') || season.key === 'nativity-fast' || season.key === 'kiahk') add(79);
+      if (d === 0 || d === 39 || d === 49 || is('nativity', 'theophany', 'circumcision', 'cana', 'temple', 'annunciation', 'egypt', 'transfiguration', 'palm')) add(7);
       if (c.d === 29 && c.m <= 12) add(66);
+      if (!choices.length) { add('basil'); add(46); add(472); }
       const panel = el('section',{class:'infopanel'},
         el('strong', {}, gregText(j)), el('p', {}, S.ui === 'ar' ? season.ar : season.en),
         el('h3', {}, S.ui === 'ar' ? 'قسمات مناسبة للمناسبة' : 'Seasonal fraction suggestions'),

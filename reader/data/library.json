@@ -2320,123 +2320,127 @@
    "heads": [
     [
      0,
-     "FRACTIONS INDEX"
+     "The Fraction of the Liturgy of St Basil"
     ],
     [
-     5,
-     "After Fraction :"
+     12,
+     "The Fraction of the Liturgy of St Gregory"
     ],
     [
-     6,
-     "Return to Page : 199"
+     25,
+     "The Fraction of the Liturgy of St Cyril"
     ],
     [
-     7,
-     "FEASTS OF OUR LORD"
-    ],
-    [
-     13,
-     "FOR THE FATHER"
-    ],
-    [
-     16,
-     "FOR THE FATHER - 2"
-    ],
-    [
-     19,
-     "FOR THE ONLY SON"
-    ],
-    [
-     28,
-     "FOR THE FATHER BY SAINT GREGORY"
-    ],
-    [
-     29,
-     "[For the Gregorian Liturgy]"
-    ],
-    [
-     37,
-     "FOR THE SON"
-    ],
-    [
-     38,
-     "[For the Gregorian Liturgy]"
-    ],
-    [
-     42,
-     "A FRACTION BY SAINT ATHANASIUS"
-    ],
-    [
-     46,
-     "SHORT FRACTION"
-    ],
-    [
-     48,
-     "FOR THE FATHER BY SAINT CYRIL"
-    ],
-    [
-     49,
-     "[For the Saint Cyril Liturgy]"
+     50,
+     "A Short Fraction to the Father"
     ],
     [
      56,
-     "FOR THE SON BY SAINT CYRIL"
+     "A Fraction to the Father for the Feasts of the Virgin and the Angels"
     ],
     [
-     57,
-     "[For the Saint Cyril Liturgy]"
+     76,
+     "A Fraction to the Son for the Feasts of Our Lord"
     ],
     [
-     66,
-     "29 th DAY OF COPTIC MONTH"
+     96,
+     "A Fraction to the Father for Advent and the Nativity"
     ],
     [
-     73,
-     "COPTIC NEW YEAR"
+     104,
+     "A Fraction to the Father for Theophany"
     ],
     [
-     79,
-     "NATIVITY FAST & NATIVITY FEAST"
+     112,
+     "A Fraction to the Father for Theophany and the Feasts of Saint John the Baptist"
     ],
     [
-     82,
-     "EPIPHANY"
+     125,
+     "A Fraction to the Son for the Holy Fast of the Forty Days"
     ],
     [
-     86,
-     "EPIPHANY & THE FEAST OF SAINT JOHN THE BAPTIST"
+     135,
+     "Another Fraction for the Holy Fast of the Forty Days, to the Father"
     ],
     [
-     89,
-     "LENT"
+     149,
+     "A Fraction to the Father for Hosanna Sunday"
     ],
     [
-     94,
-     "PALM SUNDAY"
+     156,
+     "A Fraction to the Father for Covenant Thursday on the Slaughter of Isaac"
     ],
     [
-     99,
-     "RESURRECTION TO PENTECOST"
+     175,
+     "A Fraction to the Son for Joyous Saturday"
     ],
     [
-     103,
-     "Truly He has risen from the dead. (Alithos anesty, eknekron.)"
+     190,
+     "A Fraction to the Son for the Resurrection"
     ],
     [
-     111,
-     "APOSTLES FASTING"
+     200,
+     "A Fraction to the Father for the Resurrection and Eastertide"
     ],
     [
-     117,
-     "FEAST OF THE TRANSFIGURATION"
+     216,
+     "A Fraction to the Son for the Apostles’ Fast"
     ],
     [
-     122,
-     "SAINT MARY’S FASTING & FEASTS OF THE HEAVENLY HOSTS"
+     233,
+     "Another Fraction to the Son for the Apostles’ Fast"
     ],
     [
-     130,
-     "SAINT MARY’S FEAST & FASTING"
+     252,
+     "A Fraction to the Father: “O God, Begetter of the Light”"
+    ],
+    [
+     264,
+     "A Fraction to the Father: “O Lord our God, the Great”"
+    ],
+    [
+     272,
+     "A Fraction to the Son: “You are the Logos of the Father”"
+    ],
+    [
+     284,
+     "A Fraction to the Son: “O Lamb of God”"
+    ],
+    [
+     313,
+     "A Fraction to the Son: “O You, THE BEING”"
+    ],
+    [
+     345,
+     "A Fraction to the Son: “O Only-begotten Son”"
+    ],
+    [
+     368,
+     "The Syrian Fraction for the Feasts of the Cross and Standard Days"
+    ],
+    [
+     383,
+     "29th of the Coptic month"
+    ],
+    [
+     391,
+     "Coptic New Year"
+    ],
+    [
+     398,
+     "Transfiguration"
+    ],
+    [
+     404,
+     "St Mary’s Fast & Feast"
+    ],
+    [
+     416,
+     "St Gregory (to the Father)"
+    ],
+    [
+     425,
+     "St Athanasius"
     ]
    ]
   },
@@ -7885,216 +7889,6 @@
     ]
    ]
   },
-  "fraction-choice-7": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 7,
-   "end": 13,
-   "title": {
-    "en": "FEASTS OF OUR LORD"
-   },
-   "heads": []
-  },
-  "fraction-choice-13": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 13,
-   "end": 16,
-   "title": {
-    "en": "FOR THE FATHER"
-   },
-   "heads": []
-  },
-  "fraction-choice-16": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 16,
-   "end": 19,
-   "title": {
-    "en": "FOR THE FATHER - 2"
-   },
-   "heads": []
-  },
-  "fraction-choice-19": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 19,
-   "end": 28,
-   "title": {
-    "en": "FOR THE ONLY SON"
-   },
-   "heads": []
-  },
-  "fraction-choice-28": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 28,
-   "end": 37,
-   "title": {
-    "en": "FOR THE FATHER BY SAINT GREGORY"
-   },
-   "heads": []
-  },
-  "fraction-choice-37": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 37,
-   "end": 42,
-   "title": {
-    "en": "FOR THE SON"
-   },
-   "heads": []
-  },
-  "fraction-choice-42": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 42,
-   "end": 46,
-   "title": {
-    "en": "A FRACTION BY SAINT ATHANASIUS"
-   },
-   "heads": []
-  },
-  "fraction-choice-46": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 46,
-   "end": 48,
-   "title": {
-    "en": "SHORT FRACTION"
-   },
-   "heads": []
-  },
-  "fraction-choice-48": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 48,
-   "end": 56,
-   "title": {
-    "en": "FOR THE FATHER BY SAINT CYRIL"
-   },
-   "heads": []
-  },
-  "fraction-choice-56": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 56,
-   "end": 66,
-   "title": {
-    "en": "FOR THE SON BY SAINT CYRIL"
-   },
-   "heads": []
-  },
-  "fraction-choice-73": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 73,
-   "end": 79,
-   "title": {
-    "en": "COPTIC NEW YEAR"
-   },
-   "heads": []
-  },
-  "fraction-choice-79": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 79,
-   "end": 82,
-   "title": {
-    "en": "NATIVITY FAST & NATIVITY FEAST"
-   },
-   "heads": []
-  },
-  "fraction-choice-82": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 82,
-   "end": 86,
-   "title": {
-    "en": "EPIPHANY"
-   },
-   "heads": []
-  },
-  "fraction-choice-86": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 86,
-   "end": 89,
-   "title": {
-    "en": "EPIPHANY & THE FEAST OF SAINT JOHN THE BAPTIST"
-   },
-   "heads": []
-  },
-  "fraction-choice-89": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 89,
-   "end": 94,
-   "title": {
-    "en": "LENT"
-   },
-   "heads": []
-  },
-  "fraction-choice-94": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 94,
-   "end": 99,
-   "title": {
-    "en": "PALM SUNDAY"
-   },
-   "heads": []
-  },
-  "fraction-choice-99": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 99,
-   "end": 111,
-   "title": {
-    "en": "RESURRECTION TO PENTECOST"
-   },
-   "heads": []
-  },
-  "fraction-choice-111": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 111,
-   "end": 117,
-   "title": {
-    "en": "APOSTLES FASTING"
-   },
-   "heads": []
-  },
-  "fraction-choice-117": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 117,
-   "end": 122,
-   "title": {
-    "en": "FEAST OF THE TRANSFIGURATION"
-   },
-   "heads": []
-  },
-  "fraction-choice-122": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 122,
-   "end": 130,
-   "title": {
-    "en": "SAINT MARY’S FASTING & FEASTS OF THE HEAVENLY HOSTS"
-   },
-   "heads": []
-  },
-  "fraction-choice-130": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 130,
-   "end": null,
-   "title": {
-    "en": "SAINT MARY’S FEAST & FASTING"
-   },
-   "heads": []
-  },
   "matrimony-section-0": {
    "file": "deacon.json",
    "parent": "dc-rite-of-matrimony",
@@ -8180,17 +7974,6 @@
    "title": {
     "en": "Conclusion and Exit",
     "ar": "الختام"
-   },
-   "heads": []
-  },
-  "fraction-choice-66": {
-   "file": "deacon.json",
-   "parent": "dc-fractions",
-   "start": 66,
-   "end": 73,
-   "title": {
-    "en": "29th Day of the Coptic Month",
-    "ar": "اليوم التاسع والعشرون من الشهر القبطي"
    },
    "heads": []
   },
@@ -14268,6 +14051,347 @@
    "title": {
     "en": "Fraction & Communion"
    }
+  },
+  "fraction-choice-basil": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 0,
+   "end": 12,
+   "title": {
+    "en": "St Basil’s Liturgy",
+    "ar": "قسمة القداس الباسيلي"
+   },
+   "heads": []
+  },
+  "fraction-choice-37": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 12,
+   "end": 25,
+   "title": {
+    "en": "St Gregory’s Liturgy (to the Son)",
+    "ar": "قسمة القداس الغريغوري"
+   },
+   "heads": []
+  },
+  "fraction-choice-48": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 25,
+   "end": 50,
+   "title": {
+    "en": "St Cyril’s Liturgy (to the Father)",
+    "ar": "قسمة القداس الكيرلسي"
+   },
+   "heads": []
+  },
+  "fraction-choice-46": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 50,
+   "end": 56,
+   "title": {
+    "en": "Short Fraction (to the Father)",
+    "ar": "قسمة وجيزة للآب"
+   },
+   "heads": []
+  },
+  "fraction-choice-122": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 56,
+   "end": 76,
+   "title": {
+    "en": "St Mary & the Angels",
+    "ar": "أعياد العذراء والملائكة"
+   },
+   "heads": []
+  },
+  "fraction-choice-7": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 76,
+   "end": 96,
+   "title": {
+    "en": "Feasts of our Lord",
+    "ar": "الأعياد السيدية"
+   },
+   "heads": []
+  },
+  "fraction-choice-79": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 96,
+   "end": 104,
+   "title": {
+    "en": "Nativity Fast & Nativity",
+    "ar": "صوم وعيد الميلاد"
+   },
+   "heads": []
+  },
+  "fraction-choice-82": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 104,
+   "end": 112,
+   "title": {
+    "en": "Theophany",
+    "ar": "عيد الغطاس"
+   },
+   "heads": []
+  },
+  "fraction-choice-86": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 112,
+   "end": 125,
+   "title": {
+    "en": "Theophany & St John the Baptist",
+    "ar": "الغطاس ويوحنا المعمدان"
+   },
+   "heads": []
+  },
+  "fraction-choice-427": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 125,
+   "end": 135,
+   "title": {
+    "en": "Great Lent (to the Son)",
+    "ar": "الصوم الكبير للابن"
+   },
+   "heads": []
+  },
+  "fraction-choice-89": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 135,
+   "end": 149,
+   "title": {
+    "en": "Great Lent (fasting and prayer)",
+    "ar": "الصوم الكبير للآب"
+   },
+   "heads": []
+  },
+  "fraction-choice-94": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 149,
+   "end": 156,
+   "title": {
+    "en": "Palm Sunday",
+    "ar": "أحد الشعانين"
+   },
+   "heads": []
+  },
+  "fraction-choice-433": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 156,
+   "end": 175,
+   "title": {
+    "en": "Covenant Thursday (Isaac)",
+    "ar": "خميس العهد (ذبح إسحق)"
+   },
+   "heads": []
+  },
+  "fraction-choice-437": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 175,
+   "end": 190,
+   "title": {
+    "en": "Joyous Saturday",
+    "ar": "سبت الفرح"
+   },
+   "heads": []
+  },
+  "fraction-choice-440": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 190,
+   "end": 200,
+   "title": {
+    "en": "Resurrection (to the Son)",
+    "ar": "القيامة للابن"
+   },
+   "heads": []
+  },
+  "fraction-choice-99": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 200,
+   "end": 216,
+   "title": {
+    "en": "Resurrection to Pentecost (to the Father)",
+    "ar": "القيامة والخمسين للآب"
+   },
+   "heads": []
+  },
+  "fraction-choice-111": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 216,
+   "end": 233,
+   "title": {
+    "en": "Apostles’ Fast",
+    "ar": "صوم الرسل"
+   },
+   "heads": []
+  },
+  "fraction-choice-448": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 233,
+   "end": 252,
+   "title": {
+    "en": "Apostles’ Fast (Peter and Paul)",
+    "ar": "صوم الرسل (بطرس وبولس)"
+   },
+   "heads": []
+  },
+  "fraction-choice-13": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 252,
+   "end": 264,
+   "title": {
+    "en": "O God, Begetter of the Light",
+    "ar": "اللهم والد النور"
+   },
+   "heads": []
+  },
+  "fraction-choice-16": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 264,
+   "end": 272,
+   "title": {
+    "en": "O Lord our God, the Great",
+    "ar": "أيها الرب إلهنا العظيم"
+   },
+   "heads": []
+  },
+  "fraction-choice-455": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 272,
+   "end": 284,
+   "title": {
+    "en": "You are the Logos of the Father",
+    "ar": "أنت هو كلمة الآب"
+   },
+   "heads": []
+  },
+  "fraction-choice-56": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 284,
+   "end": 313,
+   "title": {
+    "en": "O Lamb of God",
+    "ar": "يا حمل الله"
+   },
+   "heads": []
+  },
+  "fraction-choice-462": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 313,
+   "end": 345,
+   "title": {
+    "en": "O You, THE BEING",
+    "ar": "أيها الكائن"
+   },
+   "heads": []
+  },
+  "fraction-choice-19": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 345,
+   "end": 368,
+   "title": {
+    "en": "O Only-begotten Son",
+    "ar": "أيها الابن الوحيد"
+   },
+   "heads": []
+  },
+  "fraction-choice-472": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 368,
+   "end": 383,
+   "title": {
+    "en": "The Syrian Fraction (Cross & standard days)",
+    "ar": "القسمة السريانية"
+   },
+   "heads": []
+  },
+  "fraction-choice-66": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 383,
+   "end": 391,
+   "title": {
+    "en": "29th of the Coptic month",
+    "ar": "اليوم التاسع والعشرون من الشهر القبطي"
+   },
+   "heads": []
+  },
+  "fraction-choice-73": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 391,
+   "end": 398,
+   "title": {
+    "en": "Coptic New Year",
+    "ar": "عيد النيروز"
+   },
+   "heads": []
+  },
+  "fraction-choice-117": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 398,
+   "end": 404,
+   "title": {
+    "en": "Transfiguration",
+    "ar": "عيد التجلي"
+   },
+   "heads": []
+  },
+  "fraction-choice-130": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 404,
+   "end": 416,
+   "title": {
+    "en": "St Mary’s Fast & Feast",
+    "ar": "صوم وعيد العذراء"
+   },
+   "heads": []
+  },
+  "fraction-choice-28": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 416,
+   "end": 425,
+   "title": {
+    "en": "St Gregory (to the Father)",
+    "ar": "قسمة للآب للقديس غريغوريوس"
+   },
+   "heads": []
+  },
+  "fraction-choice-42": {
+   "file": "deacon.json",
+   "parent": "dc-fractions",
+   "start": 425,
+   "end": 430,
+   "title": {
+    "en": "St Athanasius",
+    "ar": "قسمة للقديس أثناسيوس"
+   },
+   "heads": []
   }
  },
  "nodes": {
@@ -15228,40 +15352,22 @@
    "view": "list",
    "items": [
     {
-     "doc": "fraction-choice-7"
-    },
-    {
-     "doc": "fraction-choice-13"
-    },
-    {
-     "doc": "fraction-choice-16"
-    },
-    {
-     "doc": "fraction-choice-19"
-    },
-    {
-     "doc": "fraction-choice-28"
+     "doc": "fraction-choice-basil"
     },
     {
      "doc": "fraction-choice-37"
     },
     {
-     "doc": "fraction-choice-42"
+     "doc": "fraction-choice-48"
     },
     {
      "doc": "fraction-choice-46"
     },
     {
-     "doc": "fraction-choice-48"
+     "doc": "fraction-choice-122"
     },
     {
-     "doc": "fraction-choice-56"
-    },
-    {
-     "doc": "fraction-choice-66"
-    },
-    {
-     "doc": "fraction-choice-73"
+     "doc": "fraction-choice-7"
     },
     {
      "doc": "fraction-choice-79"
@@ -15273,10 +15379,22 @@
      "doc": "fraction-choice-86"
     },
     {
+     "doc": "fraction-choice-427"
+    },
+    {
      "doc": "fraction-choice-89"
     },
     {
      "doc": "fraction-choice-94"
+    },
+    {
+     "doc": "fraction-choice-433"
+    },
+    {
+     "doc": "fraction-choice-437"
+    },
+    {
+     "doc": "fraction-choice-440"
     },
     {
      "doc": "fraction-choice-99"
@@ -15285,13 +15403,46 @@
      "doc": "fraction-choice-111"
     },
     {
+     "doc": "fraction-choice-448"
+    },
+    {
+     "doc": "fraction-choice-13"
+    },
+    {
+     "doc": "fraction-choice-16"
+    },
+    {
+     "doc": "fraction-choice-455"
+    },
+    {
+     "doc": "fraction-choice-56"
+    },
+    {
+     "doc": "fraction-choice-462"
+    },
+    {
+     "doc": "fraction-choice-19"
+    },
+    {
+     "doc": "fraction-choice-472"
+    },
+    {
+     "doc": "fraction-choice-66"
+    },
+    {
+     "doc": "fraction-choice-73"
+    },
+    {
      "doc": "fraction-choice-117"
     },
     {
-     "doc": "fraction-choice-122"
+     "doc": "fraction-choice-130"
     },
     {
-     "doc": "fraction-choice-130"
+     "doc": "fraction-choice-28"
+    },
+    {
+     "doc": "fraction-choice-42"
     },
     {
      "doc": "dc-fractions"
