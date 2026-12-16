@@ -14739,6 +14739,414 @@
      "The Refrain for Psalm 150"
     ]
    ]
+  },
+  "book-chants-jonah": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 285,
+   "end": 295,
+   "title": {
+    "en": "Jonah’s Fast",
+    "ar": "صوم يونان"
+   },
+   "heads": [
+    [
+     0,
+     "The Doxology for Jonah the Prophet"
+    ]
+   ]
+  },
+  "book-chants-lent": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 295,
+   "end": 523,
+   "title": {
+    "en": "The Great Fast",
+    "ar": "الصوم الكبير"
+   },
+   "heads": [
+    [
+     0,
+     "The Verses of the Cymbals"
+    ],
+    [
+     4,
+     "The Doxology of the Great Fast"
+    ],
+    [
+     23,
+     "Another Doxology of the Great Fast"
+    ],
+    [
+     31,
+     "A Supplication for the Offering of Morning Incense during the Days of the Great Fast and Jonah’s Fast"
+    ],
+    [
+     147,
+     "Concluding Hymn"
+    ],
+    [
+     149,
+     "His Foundations (Ⲛⲉϥⲥⲉⲛϯ)"
+    ],
+    [
+     154,
+     "You Are the Censer (Ⲛ̀ⲑⲟ ⲧⲉ ϯϣⲟⲩⲣⲏ)"
+    ],
+    [
+     158,
+     "Response to the Praxis: During Weekdays"
+    ],
+    [
+     161,
+     "Response to the Praxis: On Saturdays and Sundays"
+    ],
+    [
+     164,
+     "The Great High Priest (Ⲙⲉⲅⲁⲗⲟⲩ)"
+    ],
+    [
+     169,
+     "Our Lord Jesus Christ Fasted (Ⲁ Ⲡⲉⲛϭⲟⲓⲥ)"
+    ],
+    [
+     175,
+     "Response to the Gospel: During Weekdays"
+    ],
+    [
+     180,
+     "Response to the Gospel: On Saturdays and Sundays"
+    ],
+    [
+     183,
+     "Adam Aspasmos"
+    ],
+    [
+     186,
+     "Batos Aspasmos"
+    ],
+    [
+     190,
+     "The Refrain for Psalm 150"
+    ],
+    [
+     193,
+     "O Good One and Lover of Mankind (Ⲡⲓⲙⲁⲓⲣⲱⲙⲓ)"
+    ],
+    [
+     203,
+     "A Great Mystery (Ⲟⲩⲛⲓϣϯ ⲙ̀ⲙⲩⲥⲧⲏⲣⲓⲟⲛ)"
+    ],
+    [
+     221,
+     "Concluding Hymn: During Weekdays"
+    ]
+   ]
+  },
+  "book-chants-resurrection": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 523,
+   "end": 616,
+   "title": {
+    "en": "The Feast of the Resurrection",
+    "ar": "عيد القيامة"
+   },
+   "heads": [
+    [
+     0,
+     "The Verses of the Cymbals"
+    ],
+    [
+     7,
+     "The Doxology of the Feast of the Resurrection"
+    ],
+    [
+     16,
+     "The Doxology of Archangel Michael for the Resurrection"
+    ],
+    [
+     25,
+     "Response to the Psalm"
+    ],
+    [
+     27,
+     "Response to the Gospel: During Matins"
+    ],
+    [
+     31,
+     "The Hymn of the Intercessions"
+    ],
+    [
+     36,
+     "Response to the Praxis"
+    ],
+    [
+     38,
+     "All the Choirs (Ⲕⲁⲧⲁ ⲛⲓⲭⲟⲣⲟⲥ)"
+    ],
+    [
+     42,
+     "All You Heavenly Orders"
+    ],
+    [
+     47,
+     "The Enactment of the Resurrection"
+    ],
+    [
+     60,
+     "Christ Is Risen (Ⲭⲣⲓⲥⲧⲟⲥ ⲁ̀ⲛⲉⲥⲧⲏ)"
+    ],
+    [
+     63,
+     "The Logos without Beginning (Ⲧⲟⲛ ⲥⲩⲛⲁⲛⲁⲣⲭⲟⲛ)"
+    ],
+    [
+     65,
+     "When the Stone (Ⲧⲟⲩ ⲗⲓⲑⲟⲩⲥ)"
+    ],
+    [
+     67,
+     "Christ Is Risen (Ⲡⲓⲭⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ)"
+    ],
+    [
+     69,
+     "My Lord (Ⲡⲁϭⲟⲓⲥ)"
+    ],
+    [
+     73,
+     "Response to the Gospel: During the Liturgy"
+    ],
+    [
+     77,
+     "Adam Aspasmos"
+    ],
+    [
+     80,
+     "Batos Aspasmos"
+    ],
+    [
+     84,
+     "The Refrain for Psalm 150"
+    ],
+    [
+     87,
+     "All the Choirs (Ⲕⲁⲧⲁ ⲛⲓⲭⲟⲣⲟⲥ)"
+    ],
+    [
+     91,
+     "Concluding Hymn"
+    ]
+   ]
+  },
+  "book-chants-ascension": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 616,
+   "end": 663,
+   "title": {
+    "en": "The Feast of the Ascension",
+    "ar": "عيد الصعود"
+   },
+   "heads": [
+    [
+     0,
+     "The Verses of the Cymbals"
+    ],
+    [
+     4,
+     "The Doxology of the Feast of the Ascension"
+    ],
+    [
+     14,
+     "Response to the Psalm"
+    ],
+    [
+     16,
+     "Response to the Gospel"
+    ],
+    [
+     19,
+     "Concluding Hymn"
+    ],
+    [
+     21,
+     "Response to the Praxis"
+    ],
+    [
+     23,
+     "He Bowed Heaven Down (Ⲁϥⲣⲉⲕ ⲧ̀ⲫⲉ)"
+    ],
+    [
+     28,
+     "Christ Has Ascended (Ⲭⲣⲓⲥⲧⲟⲥ ⲁ̀ⲛⲁⲗⲩⲙⲯⲓⲥ)"
+    ],
+    [
+     32,
+     "Christ Is Risen (Ⲡⲓⲭⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ)"
+    ],
+    [
+     34,
+     "My Lord (Ⲡⲁϭⲟⲓⲥ)"
+    ],
+    [
+     38,
+     "Adam Aspasmos"
+    ],
+    [
+     40,
+     "Batos Aspasmos"
+    ],
+    [
+     44,
+     "The Refrain for Psalm 150"
+    ]
+   ]
+  },
+  "book-chants-pentecost": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 663,
+   "end": 719,
+   "title": {
+    "en": "The Feast of Pentecost",
+    "ar": "عيد العنصرة"
+   },
+   "heads": [
+    [
+     0,
+     "The Verses of the Cymbals"
+    ],
+    [
+     4,
+     "The Doxology of the Feast of Pentecost"
+    ],
+    [
+     12,
+     "Christ Is Risen (Ⲡⲓⲭⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ)"
+    ],
+    [
+     16,
+     "Response to the Psalm"
+    ],
+    [
+     18,
+     "Response to the Gospel"
+    ],
+    [
+     21,
+     "Concluding Hymn"
+    ],
+    [
+     23,
+     "Response to the Praxis"
+    ],
+    [
+     25,
+     "The Spirit of Comfort (Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ)"
+    ],
+    [
+     29,
+     "My Lord (Ⲡⲁϭⲟⲓⲥ)"
+    ],
+    [
+     33,
+     "Adam Aspasmos"
+    ],
+    [
+     36,
+     "Batos Aspasmos"
+    ],
+    [
+     40,
+     "The Refrain for Psalm 150"
+    ],
+    [
+     43,
+     "Let Us Praise (Ⲁⲥⲱⲙⲉⲛ)"
+    ]
+   ]
+  },
+  "book-chants-apostlesfast": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 719,
+   "end": 742,
+   "title": {
+    "en": "The Apostles’ Fast",
+    "ar": "صوم الرسل"
+   },
+   "heads": [
+    [
+     0,
+     "Response to the Catholic Epistle"
+    ],
+    [
+     11,
+     "Response to the Praxis"
+    ],
+    [
+     13,
+     "Response to the Gospel"
+    ],
+    [
+     15,
+     "Adam Aspasmos"
+    ],
+    [
+     18,
+     "Batos Aspasmos"
+    ]
+   ]
+  },
+  "book-chants-mary": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 742,
+   "end": 791,
+   "title": {
+    "en": "St Mary’s Fast and Feasts",
+    "ar": "صوم وأعياد السيدة العذراء"
+   },
+   "heads": [
+    [
+     0,
+     "Response to the Gospel: During Vespers"
+    ],
+    [
+     3,
+     "Response to the Gospel: During Matins"
+    ],
+    [
+     6,
+     "Response to the Gospel: During the Liturgy"
+    ],
+    [
+     9,
+     "Adam Aspasmos"
+    ],
+    [
+     11,
+     "Another Adam Aspasmos"
+    ],
+    [
+     13,
+     "Batos Aspasmos"
+    ],
+    [
+     15,
+     "Who Am I (Ⲁⲛⲟⲕ ⲛⲓⲙ)"
+    ],
+    [
+     27,
+     "O Mother of Light"
+    ],
+    [
+     36,
+     "Today, the Virgin (Ⲁ ⲧⲁⲓⲡⲁⲣⲑⲉⲛⲟⲥ)"
+    ]
+   ]
   }
  },
  "nodes": {
@@ -17056,6 +17464,27 @@
     },
     {
      "doc": "book-chants-theophany"
+    },
+    {
+     "doc": "book-chants-jonah"
+    },
+    {
+     "doc": "book-chants-lent"
+    },
+    {
+     "doc": "book-chants-resurrection"
+    },
+    {
+     "doc": "book-chants-ascension"
+    },
+    {
+     "doc": "book-chants-pentecost"
+    },
+    {
+     "doc": "book-chants-apostlesfast"
+    },
+    {
+     "doc": "book-chants-mary"
     }
    ]
   }

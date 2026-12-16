@@ -8,6 +8,13 @@ SEASONS = [
  ('kiahk', 487, 498, 'The Month of Koiahk', 'شهر كيهك', ('kiahk', 'K', 'natparamoun', 'annunciation')),
  ('nativity', 499, 506, 'The Feast of the Nativity', 'عيد الميلاد', ('nativity', 'natparamoun', 'm29')),
  ('theophany', 507, 513, 'The Feast of the Theophany', 'عيد الغطاس', ('theophany',)),
+ ('jonah', 514, 515, 'Jonah’s Fast', 'صوم يونان', ('jonah',)),
+ ('lent', 516, 539, 'The Great Fast', 'الصوم الكبير', ('lentss', 'lentwk')),
+ ('resurrection', 540, 552, 'The Feast of the Resurrection', 'عيد القيامة', ('resurrection', 'm29')),
+ ('ascension', 553, 559, 'The Feast of the Ascension', 'عيد الصعود', ('ascension',)),
+ ('pentecost', 560, 566, 'The Feast of Pentecost', 'عيد العنصرة', ('pentecost',)),
+ ('apostlesfast', 567, 570, 'The Apostles’ Fast', 'صوم الرسل', ('apostlesfast',)),
+ ('mary', 571, 578, 'St Mary’s Fast and Feasts', 'صوم وأعياد السيدة العذراء', ('maryfast',)),
 ]
 D = json.load(open('reader/data/deacon.json')); L = json.load(open('reader/data/library.json')); T = json.load(open('reader/data/rite.json'))
 rows, docs, book = [], [], []
@@ -59,13 +66,20 @@ if x['en'].startswith('The Cross is our sword') and x['cop'].startswith('Ⲡⲓ�
 for path, r in todo:
     n, c = norm(r['cop'])
     if len(c) < 12: continue
-    best = max(((difflib.SequenceMatcher(None, c, bc, autojunk=False).ratio() - .06 * (bn != n) + .005 * (path[0] == 'K' and 'K' in near or len(path) > 1 and path[1] in near), i) for i, (k, near, b, bn, bc) in enumerate(B)), default=(0, 0))
+    al = 'lleluia' in (r.get('en') or '')
+    best = max(((difflib.SequenceMatcher(None, c, bc, autojunk=False).ratio() - .06 * (bn != n) + .005 * (path[0] == 'K' and 'K' in near or len(path) > 1 and path[1] in near), i) for i, (k, near, b, bn, bc) in enumerate(B) if al == ('الليلويا' in b['ar'])), default=(0, 0))
     b, bn = B[best[1]][2], B[best[1]][3]
-    if best[0] < .9 or bn != n: 
+    en = r.get('en') or ''; x4 = re.search(r'\(x(\d)\)', en)
+    if x4 and x4[1] == '4' or 'lleluia alleluia : alleluia alleluia' in en: ok = bn == 4                                   # its Coptic writes the four Alleluias in different ways
+    else: ok = bn == n
+    floor = .845 if re.match(r'\+? ?(Pray|Intercede|Alleluia)', en) and not re.search('ⲣⲁ[ⲫϥ]ⲁⲏⲗ|ⲥⲟⲩⲣⲓⲏⲗ', c) else .9
+    if best[0] < floor or not ok:
         if best[0] > .84 and '-v' in sys.argv: print('  no %.2f %s | %s | p%s %s' % (best[0], '/'.join(path), r.get('en', '')[:70], b['pg'], b['en'][:70]))
         continue
     ar = b['ar']
     if not re.search('ⲥⲱϯ', r['cop']): ar = re.sub(r'[\s.،]*خلصنا\.*$', '.', ar)
+    if 'scend' not in en: ar = re.sub(r'، صعد\.+$', '.', ar)
+    if not re.search(r'3', en): ar = ar.replace(' (٣)', '')
     r['ar'] = ar; done += 1
     if '+' in r['cop']: r['cop'] = b['cop']  # the deacon's book prints a small cross for the word ⲡⲓⲥⲧⲁⲩⲣⲟⲥ
     if '-v' in sys.argv: print('%.2f %s | %s | %s' % (best[0], '/'.join(path), r.get('en', '')[:90], ar[:110]))

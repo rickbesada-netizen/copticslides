@@ -7,7 +7,7 @@ K K3 A S N n     Lord have mercy / x3 / Amen / And with your spirit / now and at
 w=seeds / w=     what follows is said only in that season / end
 h| en | ar       heading      hq| = belongs to a silent prayer
 r| en | ar       rubric       rq| = belongs to a silent prayer
-[q ]en | cop | ar     a spoken row; a leading "q " marks a prayer said inaudibly"""
+[q ]en | cop | ar     a spoken row; a leading "q " marks a prayer said inaudibly; "-" = the book prints no Coptic"""
 import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); pages = {}; p = None
 KE = 'Ⲕⲩⲣⲓⲉ̀ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ'
@@ -43,8 +43,8 @@ for n, line in enumerate(open(sys.argv[1], encoding='utf-8'), 1):
         assert len(f) == 3, (n, line); r = {'kind': 'heading' if f[0][0] == 'h' else 'rubric', 'en': f[1], 'ar': f[2]}
         if f[0].endswith('q'): r['q'] = 1
     else:
-        assert len(f) == 3 and f[1] and f[2], (n, line); q = f[0].startswith('q '); r = T((f[0][2:] if q else f[0], f[1], f[2]))
-        assert all(0x2c80 <= ord(c) < 0x2d00 or 0x3e2 <= ord(c) <= 0x3ef or c in ' :.…[]()*̀' for c in f[1]), (n, f[1])
+        assert len(f) == 3 and f[1] and f[2], (n, line); q = f[0].startswith('q '); r = T((f[0][2:] if q else f[0], '' if f[1] == '-' else f[1], f[2]))
+        assert all(0x2c80 <= ord(c) < 0x2d00 or 0x3e2 <= ord(c) <= 0x3ef or c in ' :.…[]()*̀' for c in r['cop']), (n, f[1])
         if q: r['q'] = 1
     put({k: v for k, v in r.items() if v})
 for k, rows in pages.items(): json.dump(rows, open(os.path.join(HERE, 'tx', 'p%03d.json' % k), 'w', encoding='utf-8'), ensure_ascii=False)
