@@ -1176,6 +1176,10 @@
       const links = picks.map(n=>'seasonal-doxology-list-'+n).filter(id=>lib.docs[id]).map(id=>el('a',{href:'#/doc/'+id},tt(lib.docs[id].title)));
       body = el('div',{},el('section',{class:'infopanel'},el('strong',{},gregText(j)),el('p',{},S.ui==='ar'?se.ar:se.en),el('h3',{},S.ui==='ar'?'اقتراحات موسمية':'Seasonal suggestions'),links.length?el('div',{class:'links'},links):el('p',{},S.ui==='ar'?'اختر من القائمة أدناه.':'Choose from the full list below.')),body);
     }
+    if (nid === 'book-chants') {
+      const j = nowJDN(), se = CopticCal.seasonInfo(j), links = chantsToday(lib, j).map(id => el('a', { href: '#/doc/' + id }, tt(lib.docs[id].title)));
+      if (links.length) body = el('div', {}, el('section', { class: 'infopanel' }, el('strong', {}, gregText(j)), el('p', {}, S.ui === 'ar' ? se.ar : se.en), el('h3', {}, S.ui === 'ar' ? 'ألحان اليوم' : 'For this day'), el('div', { class: 'links' }, links)), body);
+    }
     if (nid === 'creation-litanies') {
       const j = nowJDN(), c = CopticCal.jdnToCoptic(j);
       const md = c.m * 100 + c.d;
@@ -1456,6 +1460,11 @@
     lent: ['LENT'], jonah: ['JONAH'], palm: ['PALM'], holy: [], easter: ['RESURRECTION'], pentecost50: ['RESURRECTION'], ascension: ['ASCENSION'], pentecost: ['PENTECOST'],
     cross: ['CROSS'], nayrouz: ['NEW YEAR'], 'apostles-fast': ['APOSTLES'], apostles: ['APOSTLES'], 'mary-fast': ['SAINT MARY'], transfiguration: ['TRANSFIGURATION'], cana: ['CANA'],
     circumcision: ['CIRCUMCISION'], presentation: ['TEMPLE'] };
+  // the printed book's chants for the season of day j
+  function chantsToday(lib, j) {
+    const keys = Rite.day(j).keys, map = { natparamoun: ['kiahk', 'nativity'] };
+    return [...new Set(keys.flatMap(k => map[k] || [k]))].map(k => 'book-chants-' + k).filter(id => lib.docs[id]);
+  }
   async function viewOccasion() {
     const lib = await library();
     setBar(t('occReadings'), { back: true, keep: true });
@@ -1502,6 +1511,7 @@
       const m = lib.docs[did];
       for (const [i, h] of m.heads) if (kws.some(k => h.toUpperCase().includes(k))) seasonal.push(el('a', { class: 'li', href: `#/doc/${did}?r=${i}` }, el('span', { class: 't' }, h), el('span', { class: 'a', style: 'direction:ltr' }, tt(m.title))));
     }
+    for (const id of chantsToday(lib, j).reverse()) seasonal.unshift(el('a', { class: 'li', href: '#/doc/' + id }, el('span', { class: 't' }, tt(lib.docs[id].title)), el('span', { class: 'a', style: 'direction:ltr' }, tt(lib.nodes['book-chants'].title))));
     if (isKiahk() && lib.docs['mp-kiahk']) seasonal.unshift(el('a', { class: 'li', href: '#/doc/mp-1' }, el('span', { class: 't' }, S.ui === 'ar' ? 'التسبحة الكيهكية' : 'Kiahk Midnight Praises'), el('span', { class: 'a' }, tt(lib.docs['mp-1'].title))));
     if (seasonal.length) out.push(el('h2', { class: 'ctitle' }, t('seasonalTexts')), el('div', { class: 'list' }, seasonal));
     out.push(el('div', { class: 'pad' }, el('a', { class: 'btn', href: '#/scripture-index' }, t('scriptureIndex')), ' ', el('a', { class: 'btn', href: '#/date' }, t('selectDate'))));

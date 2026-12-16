@@ -14392,6 +14392,353 @@
     "ar": "قسمة للقديس أثناسيوس"
    },
    "heads": []
+  },
+  "book-chants-cymbals": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 0,
+   "end": 9,
+   "title": {
+    "en": "Order of the Joyful Cymbals",
+    "ar": "ترتيب أرباع الناقوس الفرايحي"
+   },
+   "heads": []
+  },
+  "book-chants-nayrouz": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 9,
+   "end": 39,
+   "title": {
+    "en": "The Feast of Nayrouz",
+    "ar": "عيد النيروز"
+   },
+   "heads": [
+    [
+     0,
+     "The Verses of the Cymbals"
+    ],
+    [
+     2,
+     "The Doxology of the Feast of Nayrouz"
+    ],
+    [
+     11,
+     "Response to the Psalm"
+    ],
+    [
+     13,
+     "Response to the Gospel"
+    ],
+    [
+     16,
+     "Concluding Hymn"
+    ],
+    [
+     18,
+     "Response to the Praxis"
+    ],
+    [
+     20,
+     "Adam Aspasmos"
+    ],
+    [
+     23,
+     "Batos Aspasmos"
+    ],
+    [
+     27,
+     "The Refrain for Psalm 150"
+    ]
+   ]
+  },
+  "book-chants-cross": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 39,
+   "end": 81,
+   "title": {
+    "en": "The Feast of the Cross",
+    "ar": "عيد الصليب"
+   },
+   "heads": [
+    [
+     0,
+     "The Verses of the Cymbals"
+    ],
+    [
+     3,
+     "The Doxology of the Feast of the Cross"
+    ],
+    [
+     22,
+     "Response to the Psalm"
+    ],
+    [
+     24,
+     "Response to the Gospel"
+    ],
+    [
+     27,
+     "Concluding Hymn"
+    ],
+    [
+     29,
+     "The Hymn of the Intercessions"
+    ],
+    [
+     31,
+     "Response to the Acts"
+    ],
+    [
+     33,
+     "Adam Aspasmos"
+    ],
+    [
+     35,
+     "Batos Aspasmos"
+    ],
+    [
+     39,
+     "The Refrain for Psalm 150"
+    ]
+   ]
+  },
+  "book-chants-kiahk": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 81,
+   "end": 171,
+   "title": {
+    "en": "The Month of Koiahk",
+    "ar": "شهر كيهك"
+   },
+   "heads": [
+    [
+     0,
+     "The Verses of the Cymbals"
+    ],
+    [
+     3,
+     "The Doxologies During the Month of Koiahk: 1. For the Virgin"
+    ],
+    [
+     16,
+     "2. Another Doxology for the Virgin"
+    ],
+    [
+     25,
+     "3. For the Archangel Gabriel"
+    ],
+    [
+     32,
+     "Response to the Gospel: First and Second Sundays"
+    ],
+    [
+     36,
+     "Response to the Gospel: Third and Fourth Sundays"
+    ],
+    [
+     40,
+     "Concluding Hymn"
+    ],
+    [
+     42,
+     "The Hymn of the Intercessions"
+    ],
+    [
+     50,
+     "Response to the Praxis: First and Third Sundays"
+    ],
+    [
+     53,
+     "Response to the Praxis: Second Sunday"
+    ],
+    [
+     56,
+     "Response to the Praxis: Fourth Sunday"
+    ],
+    [
+     59,
+     "Adam Aspasmos: First Sunday"
+    ],
+    [
+     62,
+     "Adam Aspasmos: Second Sunday"
+    ],
+    [
+     65,
+     "Adam Aspasmos: Third Sunday"
+    ],
+    [
+     67,
+     "Adam Aspasmos: Fourth Sunday"
+    ],
+    [
+     70,
+     "Batos Aspasmos"
+    ],
+    [
+     74,
+     "Another Batos Aspasmos"
+    ],
+    [
+     78,
+     "A Third Batos Aspasmos"
+    ],
+    [
+     82,
+     "For Truly (Ϥⲉⲙⲡ̀ϣⲁ)"
+    ]
+   ]
+  },
+  "book-chants-nativity": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 171,
+   "end": 232,
+   "title": {
+    "en": "The Feast of the Nativity",
+    "ar": "عيد الميلاد"
+   },
+   "heads": [
+    [
+     0,
+     "The Verses of the Cymbals"
+    ],
+    [
+     3,
+     "The Doxology"
+    ],
+    [
+     14,
+     "Response to the Psalm"
+    ],
+    [
+     16,
+     "Response to the Gospel: During Matins"
+    ],
+    [
+     20,
+     "End of Service Hymn"
+    ],
+    [
+     22,
+     "The Hymn of the Intercessions"
+    ],
+    [
+     25,
+     "Response to the Praxis"
+    ],
+    [
+     27,
+     "The Virgin (Ⲏ Ⲡⲁⲣⲑⲉⲛⲟⲥ)"
+    ],
+    [
+     30,
+     "The Virginal Birth (Ⲡⲓϫⲓⲛⲙⲓⲥⲓ)"
+    ],
+    [
+     32,
+     "Our Lord (Ⲁ Ⲡⲉⲛϭⲟⲓⲥ)"
+    ],
+    [
+     36,
+     "Response to the Gospel: During the Liturgy"
+    ],
+    [
+     40,
+     "Adam Aspasmos"
+    ],
+    [
+     43,
+     "Another Adam Aspasmos"
+    ],
+    [
+     46,
+     "A Third Adam Aspasmos"
+    ],
+    [
+     48,
+     "A Fourth Adam Aspasmos"
+    ],
+    [
+     50,
+     "Batos Aspasmos"
+    ],
+    [
+     54,
+     "Another Batos Aspasmos"
+    ],
+    [
+     58,
+     "The Refrain for Psalm 150"
+    ]
+   ]
+  },
+  "book-chants-theophany": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 232,
+   "end": 285,
+   "title": {
+    "en": "The Feast of the Theophany",
+    "ar": "عيد الغطاس"
+   },
+   "heads": [
+    [
+     0,
+     "The Verses of the Cymbals"
+    ],
+    [
+     6,
+     "The Doxology"
+    ],
+    [
+     19,
+     "Response to the Psalm"
+    ],
+    [
+     21,
+     "Response to the Gospel"
+    ],
+    [
+     25,
+     "End of Service Hymn"
+    ],
+    [
+     27,
+     "The Hymn of the Intercessions"
+    ],
+    [
+     30,
+     "Response to the Praxis"
+    ],
+    [
+     32,
+     "Another Response to the Praxis"
+    ],
+    [
+     34,
+     "A Proud Name (Ⲟⲩⲣⲁⲛ ⲛ̀ϣⲟⲩϣⲟⲩ)"
+    ],
+    [
+     39,
+     "My Lord (Ⲡⲁϭⲟⲓⲥ)"
+    ],
+    [
+     43,
+     "Adam Aspasmos"
+    ],
+    [
+     46,
+     "Batos Aspasmos"
+    ],
+    [
+     50,
+     "The Refrain for Psalm 150"
+    ]
+   ]
   }
  },
  "nodes": {
@@ -15294,6 +15641,9 @@
      "node": "saint-doxologies"
     },
     {
+     "node": "book-chants"
+    },
+    {
      "node": "seasonal-doxology-list"
     }
    ]
@@ -15336,6 +15686,9 @@
     },
     {
      "node": "saint-doxologies"
+    },
+    {
+     "node": "book-chants"
     },
     {
      "node": "seasonal-doxology-list"
@@ -15716,6 +16069,9 @@
     },
     {
      "node": "communion"
+    },
+    {
+     "node": "book-chants"
     },
     {
      "node": "responses"
@@ -16671,6 +17027,35 @@
     },
     {
      "doc": "mp-2"
+    }
+   ]
+  },
+  "book-chants": {
+   "id": "book-chants",
+   "title": {
+    "en": "Seasonal Chants",
+    "ar": "الألحان الموسمية"
+   },
+   "icon": "cymbals",
+   "view": "list",
+   "items": [
+    {
+     "doc": "book-chants-cymbals"
+    },
+    {
+     "doc": "book-chants-nayrouz"
+    },
+    {
+     "doc": "book-chants-cross"
+    },
+    {
+     "doc": "book-chants-kiahk"
+    },
+    {
+     "doc": "book-chants-nativity"
+    },
+    {
+     "doc": "book-chants-theophany"
     }
    ]
   }
