@@ -733,13 +733,13 @@
     const a = find(fromHead), b = toHead ? find(toHead, a + 1) : rows.length;
     return rows.slice(a, b < 0 ? undefined : b).map(r => Object.assign({}, r));
   }
-  function readingRows(label, r) {
-    if (!r) return [{ kind: 'rubric', en: label + ': not listed in the Katameros for this day.' }];
-    const parts = refParts(r);
+  // the day's passage, with its full text in English and Arabic, verse beside verse
+  function readingRows(label, r, title) {
+    if (!r) return [{ kind: 'rubric', cls: 'spoken', en: label + ': not listed in the Katameros for this day.', ar: 'لا توجد قراءة لهذا اليوم في القطمارس.' }];
     return [
-      { kind: 'heading', en: r.book + ' ' + r.ref, ar: (AR_BOOK[r.book] || r.book) + ' ' + arNum(r.ref) },
-      { en: parts.join('; '), cls: 'bgref' },
+      { kind: 'heading', en: (title && title.en !== r.book ? title.en + ': ' : '') + r.book + ' ' + r.ref, ar: (title && title.ar !== 'المزمور' ? title.ar + ': ' : '') + (r.book === 'Psalm' ? 'المزمور' : AR_BOOK[r.book] || r.book) + ' ' + arNum(r.ref) },
       { _ar: r },
+      ...refParts(r).map(ref => ({ kind: 'link', cls: 'nkjv', href: 'https://www.biblegateway.com/passage/?search=' + encodeURIComponent(ref) + '&version=NKJV', en: 'Open ' + ref + ' in the NKJV', ar: 'افتح النص بترجمة NKJV' })),
     ];
   }
   // ------------------------------------------------------------------ Arabic reading (Smith-Van Dyck, public domain)
@@ -748,6 +748,13 @@
     const name = b === 'Psalm' ? 'Psalms' : b;
     if (!AR_BIBLE[name]) AR_BIBLE[name] = getJSON('data/bible-ar/' + name.replace(/ /g, '_') + '.json').catch(() => null);
     return AR_BIBLE[name];
+  };
+  // English reading (World English Bible, public domain)
+  const EN_BIBLE = {};
+  const enBibleBook = b => {
+    const name = b === 'Psalm' ? 'Psalms' : b;
+    if (!EN_BIBLE[name]) EN_BIBLE[name] = getJSON('data/bible-en/' + name.replace(/ /g, '_') + '.json').catch(() => null);
+    return EN_BIBLE[name];
   };
   const stripHarakat = s => s.replace(/[\u064B-\u0652\u0670]/g, '');
   // "13:24-43", "104:4,3", "1:1-14", "8:34-9:1" -> [[chapter, verse], ...] in the order read
@@ -764,16 +771,18 @@
     }
     return out;
   }
-  async function arabicPassage(r) {
-    const book = await arBibleBook(r.book);
-    if (!book) return [];
+  async function passageRows(r) {
+    const [A, E] = await Promise.all([arBibleBook(r.book), enBibleBook(r.book)]);
+    const at = (B, c, v) => (B && B.chapters[c - 1] && B.chapters[c - 1][v - 1]) || '';
     const rows = [];
     for (const spec of r.ref.split(/\s*[&;]\s*/)) {
-      for (const [c, v, open] of verseList(spec)) {
-        const t = book.chapters[c - 1] && book.chapters[c - 1][v - 1];
-        if (!t) { if (open) continue; else continue; }
-        const num = String(v).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]);
-        rows.push({ ar: num + ' ' + stripHarakat(t), ar_lat: v + ' ' + Translit.arabicToLatin(t), cls: 'arverse' });
+      for (const [c, v] of verseList(spec)) {
+        const ar = at(A, c, v), en = at(E, c, v);
+        if (!ar && !en) continue;
+        const row = { cls: 'verse' };
+        if (en) row.en = v + ' ' + en;
+        if (ar) { row.ar = arNum(String(v)) + ' ' + stripHarakat(ar); row.ar_lat = v + ' ' + Translit.arabicToLatin(ar); }
+        rows.push(row);
       }
     }
     return rows;
@@ -879,10 +888,79 @@
         }
       }
     }
-    rows = (await Promise.all(rows.map(x => x._ar ? arabicPassage(x._ar) : [x]))).flat();
+    rows = await fillPassages(rows);
     if (!R.pascha && S.saintVerses && (def.part === 'acts' || def.part === 'pg'))
       { const H = await saintHymns(); for (const x of await saintsFor(j)) rows.push(...saintResponse(Object.assign({ H }, x), def.part === 'acts' ? 'praxis' : 'gospel')); }
     return { id, title: { en: tt(def.title), ar: def.title.ar }, rows: [...head, ...rows] };
+  }
+
+  const fillPassages = async rows => (await Promise.all(rows.map(x => x._ar ? passageRows(x._ar) : [x]))).flat();
+  // The books leave the readings out of the service ("The Pauline Epistle is read"). This puts the selected day's
+  // readings in their places, and the name of the book into the deacon's announcement.
+  const READ_AT = [
+    [/^A reading from the \(first\/second\) Epistle of our teacher Paul/, 'pauline'],
+    [/^A reading from the \(first\/second\/third\) Epistle/, 'catholic'],
+    [/^\+ The Catholic Epistle is now read/, 'catholic'],
+    [/^A reading from the Acts of our fathers/, 'acts'], [/^\+\s*The Acts & Sinaxarium are now read/, 'acts'],
+    [/^Today is the \(\.\.\.\) day of the blessed month/, 'synax'],
+    [/^A psalm of David\. Alleluia/, 'psalm'], [/^\(The Psalm\)/, 'psalm'],
+    [/^The Gospel is read, concluded/, 'gospel'], [/^\(The Gospel\)/, 'gospel'],
+  ];
+  const READ_TITLE = { pauline: { en: 'Pauline Epistle', ar: 'البولس' }, catholic: { en: 'Catholic Epistle', ar: 'الكاثوليكون' }, acts: { en: 'Praxis', ar: 'الإبركسيس' }, psalm: { en: 'Psalm', ar: 'المزمور' }, gospel: { en: 'Gospel', ar: 'الإنجيل' } };
+  function nameReading(r, part, p) {
+    const m = /^([123]) (.*)$/.exec(p.book), base = m ? m[2] : p.book, n = m ? +m[1] : 0;
+    const arBase = (AR_BOOK[p.book] || p.book).replace(/ (الأولى|الثانية|الثالثة)$/, ''), arN = ['', 'الأولى', 'الثانية', 'الثالثة'][n], nth = ['', 'first', 'second', 'third'][n];
+    let en = r.en || '', ar = r.ar || '';
+    if (part === 'pauline' || part === 'catholic') {
+      const person = /^(Timothy|Titus|Philemon)$/.test(base);
+      en = en.replace(/\(first\/second(\/third)?\) /, nth ? nth + ' ' : '').replace(part === 'pauline' ? 'to the (...)' : '(...)', part === 'pauline' ? 'to ' + (person ? '' : 'the ') + base : base);
+      ar = ar.replace(/\s*\(الأولى\/الثانية(\/الثالثة)?\)/, arN ? ' ' + arN : '').replace('(...)', (part === 'pauline' && !person && base !== 'Hebrews' ? 'أهل ' : '') + arBase);
+    } else if (part === 'gospel') {
+      en = en.replace(/(St\.|Saint) \(\.\.\.\)/, '$1 ' + base);
+      ar = ar.replace(/لـ \(\.\.\.\)/, 'لـ' + arBase).replace(/\(متى أو مرقس أو لوقا أو يوحنا\)|متى \(أو مرقس أو لوقا أو يوحنا\)/, arBase);
+    }
+    return Object.assign({}, r, { en, ar });
+  }
+  async function withReadings(id, rows) {
+    const partOf = r => r.kind && r.kind !== 'rubric' ? null : (READ_AT.find(([re]) => re.test((r.en || '').trim())) || [])[1];
+    if (/^rd-/.test(id) || !rows.some(partOf)) return rows;
+    const j = nowJDN(), R = await readingsFor(j), c = CopticCal.jdnToCoptic(j);
+    const incense = /^dc-offering-of-incense/.test(id), nid = (nodeOfDoc(id) || {}).id;
+    const sets = !incense ? [['liturgy', null]] : [['vespers', { en: 'Vespers', ar: 'عشية' }], ['matins', { en: 'Matins', ar: 'باكر' }]].filter(([k]) => !/^(vespers|matins)$/.test(nid || '') || k === nid);
+    const none = R.pascha ? { en: 'In Holy Week the readings of each hour are in the Holy Pascha book.', ar: 'قراءات أسبوع الآلام في كتاب البصخة المقدسة.' }
+      : R.missing === 'lent' ? { en: 'The weekday readings of Great Lent are not in the app yet.', ar: 'قراءات أيام الصوم الكبير غير متوفرة بعد.' }
+      : R.missing ? { en: 'The weekday readings of the Holy Fifty Days are not in the app yet.', ar: 'قراءات أيام الخماسين المقدسة غير متوفرة بعد.' } : null;
+    const reading = part => none ? [Object.assign({ kind: 'rubric', cls: 'spoken' }, none)] : sets.flatMap(([k, t]) => {
+      const p = (R[k] || {})[part], T = READ_TITLE[part];
+      return readingRows(T.en, p, t ? (part === 'psalm' ? t : { en: t.en + ' ' + T.en, ar: T.ar + ' (' + t.ar + ')' }) : T);
+    });
+    const L = none ? {} : R.liturgy || {};
+    const out = [];
+    for (const r0 of rows) {
+      const part = partOf(r0), en = (r0.en || '').trim(); let r = r0;
+      if (!incense && L.gospel && /^(Blessed is He who comes.*according to St\. \(\.\.\.\)|.*teacher Saint \(\.\.\.\) the Evangelist)/.test(en)) r = nameReading(r, 'gospel', L.gospel);
+      if (!part) { out.push(r); continue; }
+      if (part === 'synax') {
+        const easter = CopticCal.easterJDN(CopticCal.jdnToGreg(j).y);
+        const e = (await getJSON('data/synaxarium.json')).days[c.m + '-' + c.d], at = (e && e.ar && e.ar.titles) || [], et = (e && e.titles) || [];
+        const dn = l => CopticCal.formatCoptic(j, l).replace(/[,،]/g, '').split(/\s+/).slice(0, 2), de = dn('en'), da = dn('ar');
+        const day = de.find(x => /\d/.test(x)) || String(c.d), mon = en => (en ? de : da).find(x => !/[\d٠-٩]/.test(x)) || '';
+        const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+        out.push(Object.assign({}, r, { en: r.en.replace('the (...) day', 'the ' + nth(+day) + ' day').replace('of (...)', 'of ' + mon(true)), ar: (r.ar || '').replace('اليوم (...)', 'اليوم ' + arNum(day)).replace('شهر (...)', 'شهر ' + mon(false)) }));
+        if (j > easter && j <= easter + 49) out.push({ kind: 'rubric', cls: 'spoken', en: 'The Synaxarium is not read during the Holy Fifty Days.', ar: 'لا يقرأ السنكسار في أيام الخماسين المقدسة.' });
+        else if (e) {
+          out.push({ kind: 'heading', en: 'Synaxarium: ' + copText(j), ar: 'السنكسار' });
+          (et.length ? et.map(x => ({ en: x })) : at.map(x => ({ ar: x }))).forEach(x => out.push(x));   // the two books list different saints, so they are not put side by side
+          out.push({ kind: 'link', href: '#/doc/rd-l-synax', en: 'Read the full Synaxarium', ar: 'اقرأ السنكسار كاملاً' });
+        }
+        continue;
+      }
+      const marker = /^(\(|\+)/.test(en);             // a note that stands for the reading itself
+      if (part === 'gospel' && !/^\(/.test(en)) { out.push(...reading(part), r); continue; }
+      if (!marker) out.push(L[part] ? nameReading(r, part, L[part]) : r);
+      out.push(...reading(part));
+    }
+    return fillPassages(out);
   }
 
   // ------------------------------------------------------------------ the day's order of service (js/rite.js)
@@ -1269,6 +1347,7 @@
     const res = await loadDoc(id);
     if (!res) { view.replaceChildren(el('div', { class: 'empty' }, t('noResults'))); return; }
     const today = await forToday(id, res.sec.rows);
+    today.rows = await withReadings(id, today.rows);
     const found = rowFocus != null && (res.sec.rows[rowFocus] || {}).q;      // a search result inside a silent prayer opens with it
     today.rows = leaveQuiet(today.rows, today.info, found).map(r => r.kind === 'rubric' && SPOKEN.test(r.en || '') ? Object.assign({}, r, { cls: ((r.cls || '') + ' spoken').trim() }) : r);
     res.sec = Object.assign({}, res.sec, { rows: withWorshipVerb(await withExtras(id, today.rows)) });
@@ -1316,7 +1395,7 @@
       const row = el('div', { class: 'row' + (r.kind ? ' ' + r.kind : '') + (r.cls ? ' ' + r.cls : ''), style: `grid-template-columns:${tpl}`, 'data-i': r._i });
       if (r.img) { if (S.slides) row.append(el('div', { class: 'slideimg' }, el('img', { src: r.img, alt: '', loading: 'lazy' }))); else continue; }
       if (r.kind === 'role') { cols.forEach(c => row.append(cellFor(r, c))); frag.append(row); continue; }
-      if (r.kind === 'link') { row.style.gridTemplateColumns = '1fr'; row.append(el('div', { class: 'cell', style: 'text-align:center' }, el('a', { class: 'btn', href: r.href }, S.ui === 'ar' ? r.ar : r.en))); frag.append(row); continue; }
+      if (r.kind === 'link') { row.style.gridTemplateColumns = '1fr'; row.append(el('div', { class: 'cell', style: 'text-align:center' }, el('a', Object.assign({ class: 'btn', href: r.href }, /^https:/.test(r.href) ? { target: '_blank', rel: 'noopener' } : {}), S.ui === 'ar' ? r.ar : r.en))); frag.append(row); continue; }
       if (r.kind === 'songpick') { row.style.gridTemplateColumns = '1fr'; row.append(songPicker(current.id, r.has)); frag.append(row); continue; }
       if (r.kind === 'heading') {
         row.setAttribute('role', 'button');
@@ -1352,51 +1431,15 @@
     for (const c of cols) if (!rows.some(r=>r.kind!=='role'&&hasCol(r,c))) notes.push(t('col_'+c)+': text unavailable in this document.');
     if (cols.some(c => ['cop_lat', 'cop_ar', 'ar_lat', 'en_ar'].includes(c))) notes.push(t('phonApprox'));
     if (cols.includes('cop') && rows.some(r => r.cop_img && r.cop_img.length)) notes.push(S.copScan ? t('copticImg') : t('copOcrNote'));
-    if (rows.some(r => r.cls === 'bgref')) notes.push('NKJV passage panels appear inline. Bible Gateway may restrict embedding on other websites.');
+    if (rows.some(r => r.cls === 'verse' && r.en)) notes.push('English readings: World English Bible (public domain), with “the Lord” for the divine name. Arabic readings: Smith and Van Dyck.');
     const db = dayBar(current.today);
     view.replaceChildren(head, ...(db ? [db] : []), container, notes.length ? el('p', { class: 'note' }, notes.join(' ')) : '', pager);
-    linkVerses();
     decorateNotes(current.id, list, vis, head);
     for (const h of list.querySelectorAll('.row.heading')) {
       const r = rows.find(x => String(x._i) === h.dataset.i);
       if (r && /^(?:\\*\\*\\s*)?(?:if a pope, metropolitan or bishop is present|introduction in the presence of the pope, metropolitan or bishop|\\[optional\\])/i.test((r.en || '').trim())) toggleSection(h);
     }
     window.scrollTo(0, 0);
-  }
-  // Scripture stays within the liturgy flow. Bible Gateway can block
-  // third-party framing; never claim that an unavailable passage has loaded.
-  function linkVerses() {
-    document.querySelectorAll('.row.bgref').forEach(row => {
-      if (row.dataset.scriptureInline) return;
-      row.dataset.scriptureInline = '1';
-      // Normalize *every* reading reference before sending it to Bible Gateway.
-      // The old regular expression was double-escaped and left "(NKJV)" in search.
-      const raw = (row.textContent || '').trim();
-      const label = raw
-        .replace(/\s*\(\s*NKJV\s*\)/gi, '')
-        .replace(/\s*[—–-]\s*NKJV\b/gi, '')
-        .replace(/\s+/g, ' ')
-        .trim();
-      if (!label) return;
-      row.textContent = label + ' (NKJV)';
-      const section = document.createElement('section');
-      section.className = 'scripture-inline';
-      section.style.cssText = 'display:block;margin:8px 0 22px;padding:14px;background:#080808;color:#f3d58f;border-left:2px solid #92743b';
-      const title = document.createElement('div');
-      title.textContent = label;
-      title.style.cssText = 'font-size:1.1em;font-weight:bold;margin-bottom:10px';
-      const iframe = document.createElement('iframe');
-      iframe.title = 'Bible Gateway NKJV passage: ' + label;
-      iframe.loading = 'lazy';
-      iframe.referrerPolicy = 'no-referrer-when-downgrade';
-      iframe.src = 'https://www.biblegateway.com/passage/?search=' + encodeURIComponent(label) + '&version=NKJV';
-      iframe.style.cssText = 'width:100%;height:460px;border:1px solid #554629;background:white;color:black';
-      const warning = document.createElement('p');
-      warning.textContent = 'If Bible Gateway blocks embedded reading, the passage cannot be displayed here through an iframe. The reference above is still correct; an authorised embeddable Bible source is needed for reliable inline NKJV text.';
-      warning.style.cssText = 'font-size:0.8em;opacity:.8;margin:8px 0 0';
-      section.append(title, iframe, warning);
-      row.insertAdjacentElement('afterend', section);
-    });
   }
   function toggleSection(hrow) {
     const closed = hrow.classList.toggle('closed');
@@ -1661,7 +1704,7 @@
     body.append(el('div', { class: 'sh' }, t('general')),
       row(t('dayStart'), t('dayStartHint'), el('select', { onchange: e => { S.dayStart = +e.target.value; save(); rerender(); } }, hours.map(([v, l]) => el('option', { value: v, selected: S.dayStart === v ? true : null }, l)))),
       row(t('selectDate'), (S.fixedJdn ? gregText(S.fixedJdn) : t('live')), el('a', { class: 'btn', href: '#/date', onclick: closeAll }, t('selectOccasion'))),
-      row(t('scripture'), null, el('span', { class: 'badge' }, t('nkjv'))),
+      row(t('scripture'), null, el('span', { class: 'badge' }, 'World English Bible')),
       el('div', { class: 'sr' }, el('button', { class: 'btn', onclick: () => { S = JSON.parse(JSON.stringify(DEFAULTS)); refresh(); } }, t('reset'))));
     saintSettings(body, row);
     directorSettings(body, row);
@@ -1682,7 +1725,7 @@
     pRows = current.rows.filter(r => !collapsed.has(r._i) && roleVisible(r) && !(r.kind === 'rubric' && ((!S.comments && isNote(r)) || /scripture passage is displayed below its reference/i.test(r.en || ''))) && (r.img || r.kind === 'role' || r.kind === 'heading' || current.cols.some(c => hasCol(r, c))));
     // Role markers are already carried by prepareRows on each prayer.
     // Excluding standalone markers prevents duplicate slides and incorrect counts.
-    pRows = pRows.filter(r => r.kind !== 'role');
+    pRows = pRows.filter(r => r.kind !== 'role' && r.kind !== 'link');
 
     pIdx = Math.max(0, pRows.findIndex(r => r._i >= startRow));
     $('#present').classList.add('on');
@@ -1701,24 +1744,6 @@
     if (r.kind === 'role' && pRows[pIdx + 1]) { roleRow = r; }
     if (roleRow) { stage.append(el('div', { class: 'p-role' }, roleLabel(roleRow.role, 'en') + '  ' + roleLabel(roleRow.role, 'cop') + '  ' + roleLabel(roleRow.role, 'ar'))); r = pRows[pIdx + 1]; }
     else if (r._role && r.kind !== 'heading') stage.append(el('div', { class: 'p-role' }, roleLabel(r._role, 'en') + '  ' + roleLabel(r._role, 'cop') + '  ' + roleLabel(r._role, 'ar')));
-    if (r.cls === 'bgref') {
-      // Scripture slides must contain the passage viewer, not a reference-only
-      // slide or the explanatory rubric from the scrolling document.
-      const ref = (r.en || '').replace(/\\s*\\(\\s*NKJV\\s*\\)/gi, '').trim();
-      stage.style.gridTemplateColumns = 'minmax(0,1fr)';
-      const frame = el('iframe', {
-        title: 'Scripture: ' + ref,
-        src: 'https://www.biblegateway.com/passage/?search=' + encodeURIComponent(ref) + '&version=NKJV',
-        loading: 'eager',
-        style: 'width:100%;height:100%;min-height:65vh;max-height:85vh;border:1px solid #6b542a;background:#fff;border-radius:4px;'
-      });
-      const container = el('div', { style: 'grid-column:1/-1;display:flex;flex-direction:column;width:100%;height:80vh;min-height:0;gap:8px;padding:8px 12px;box-sizing:border-box;' },
-        el('div', { style: 'color:#f3d58f;font-size:clamp(16px,2vw,28px);font-weight:bold;text-align:center;' }, ref + ' (NKJV)'),
-        frame);
-      stage.append(container);
-      $('#pCount').textContent = `${pIdx + 1} / ${pRows.length}`;
-      return;
-    }
     if (r.img) stage.append(el('div', { class: 'slideimg', style: 'grid-column:1/-1;text-align:center' }, el('img', { src: r.img, alt: '' })));
     else if (r.kind === 'heading') { const h = el('div', { class: 'p-head' }); cols.forEach(c => { const d = cellFor(r, c); if (d.textContent.trim()) h.append(d); }); stage.append(h); }
     else {
