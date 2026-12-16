@@ -155,6 +155,8 @@
         for (let k = 0; k < times; k++) for (const x of v.rows) out.push(Object.assign({}, x, { en: (x.en || '').replace(/\s*\(x3\)\s*$/, ''), cls: 'forseason' }));
         continue;
       }
+      // the Paralex (Mohayar) of the season: after the Synaxarium, before the Trisagion
+      if (o.paralex && slots.paralex && r0.kind === 'heading' && /^The Trisagion$/i.test(r0.en || '')) out.push(...slots.paralex.rows.map(x => Object.assign({}, x, { cls: 'forseason' })));
       if (!said(r0.w, D, o)) { if (r0.w === 'saints' && !r0.kind) hiddenSaints++; continue; }
       if (r0.g && (r0.g === 'offertory' || r0.g === 'censer') && !noted.has(r0.g)) {
         noted.add(r0.g);
