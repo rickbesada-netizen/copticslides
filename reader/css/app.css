@@ -165,7 +165,7 @@ details.gr .inner { padding-inline-start: 24px; }
 .row.resp .cell { font-style: italic; }
 .row.gintro .cell, .row.wc .cell { color: var(--head); font-weight: 600; }
 .row.stanza .cell { white-space: pre-line; }
-.hide-comments .row.rubric { display: none; }
+.hide-comments .row.rubric:not(.spoken) { display: none; }
 .row.collapsed { display: none !important; }
 .slideimg { grid-column: 1 / -1; } .slideimg img { width: 100%; max-width: 960px; display: block; margin: 0 auto; }
 .stack .row { grid-template-columns: minmax(0, 1fr) !important; row-gap: 14px; }

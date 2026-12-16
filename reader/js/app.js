@@ -26,7 +26,7 @@
   const DEFAULTS = {
     ui: (navigator.language || 'en').slice(0, 2) === 'ar' ? 'ar' : 'en', theme: 'book', mode: 'scroll', fs: 20, layout: 'auto',
     languageSlots: { english:'en', coptic:'cop', arabic:'ar' }, roles: { PRIEST: true, DEACON: true, PEOPLE: true, READER: true, ALL: true, BISHOP: true },
-    comments: true, smart: true, saintVerses: false, prelate: false, bookPhon: true, copScan: true, slides: true, dayStart: 0, fixedJdn: null
+    comments: true, smart: true, saintVerses: false, prelate: false, silent: false, bookPhon: true, copScan: true, slides: true, dayStart: 0, fixedJdn: null
   };
   let S;
   function loadSettings() {
@@ -903,21 +903,41 @@
     rows = res.rows;
     if (/^dc-liturgy-of-st-/.test(id)) rows = await withAspasmos(id, rows, asp);
     const real = rows.filter(r => r.kind !== 'slot');
-    if (!real.some(r => !r.kind)) real.push({ kind: 'rubric', cls: 'pick', en: 'Nothing here is said on the selected day. Use “Show every option” to read the whole text.', ar: 'لا يقال شيء من هذا النص في اليوم المختار. اختر «إظهار كل الخيارات» لقراءة النص كاملاً.' });
+    if (!real.some(r => !r.kind)) real.push({ kind: 'rubric', cls: 'pick spoken', en: 'Nothing here is said on the selected day. Use “Show every option” to read the whole text.', ar: 'لا يقال شيء من هذا النص في اليوم المختار. اختر «إظهار كل الخيارات» لقراءة النص كاملاً.' });
     Object.assign(info, { D, hiddenSaints: res.hiddenSaints });
     return { rows: real, info };
   }
+  // Lines the books print as notes although they are spoken in the service; "Instructions" never hides these.
+  const SPOKEN = /^\W*(glory be to|the grace of god the father|do not love the world|the word of the lord shall|a reading from|also, a reading|blessed is he who comes)/i;
+  const isNote = r => r.kind === 'rubric' && !/\bspoken\b/.test(r.cls || '');
+  // What the priest says inaudibly (q) is left out unless asked for. A page that holds nothing else is shown whole.
+  function leaveQuiet(rows, info, all) {
+    info.quiet = rows.some(r => r.q);
+    if (!info.quiet || S.silent || all) return rows;
+    const out = []; let role = null;
+    for (const r of rows) {
+      if (r.q) { if (r.kind === 'role') role = r; continue; }
+      if (r.kind === 'role' || r.kind === 'heading' || r.cls === 'forseason') role = null;
+      else if (!r.kind && role) { out.push(Object.assign({}, role, { q: 0, ar: (role.ar || '').replace(/\s*\(سر[^)]*\)/, '') })); role = null; }   // the priest goes on aloud
+      out.push(r);
+    }
+    if (out.some(r => !r.kind)) return out;
+    info.quietOnly = true;
+    return rows;
+  }
   function dayBar(info) {
-    if (!info || !info.on) return null;
+    if (!info || !(info.on || info.quiet)) return null;
     const ar = S.ui === 'ar', j = nowJDN();
     const sw = (on, label, f) => el('button', { class: on ? 'on' : '', 'aria-pressed': String(on), onclick: () => { f(); save(); viewDoc(current.id); } }, label);
     const season = CopticCal.seasonInfo(j);
     return el('div', { class: 'daybar' },
-      el('a', { href: '#/date', class: 'dayname' }, el('strong', {}, copText(j) + (ar ? '، ' : ', ') + (ar ? season.ar : season.en)), el('span', {}, S.smart ? (ar ? 'الألحان مختارة لهذا اليوم' : 'Hymns chosen for this day') : (ar ? 'كل الخيارات ظاهرة' : 'Every option is shown'))),
+      !info.on ? null : el('a', { href: '#/date', class: 'dayname' }, el('strong', {}, copText(j) + (ar ? '، ' : ', ') + (ar ? season.ar : season.en)), el('span', {}, S.smart ? (ar ? 'الألحان مختارة لهذا اليوم' : 'Hymns chosen for this day') : (ar ? 'كل الخيارات ظاهرة' : 'Every option is shown'))),
       el('div', { class: 'seg' },
-        sw(!S.smart, ar ? 'إظهار كل الخيارات' : 'Show every option', () => { S.smart = !S.smart; }),
-        sw(S.saintVerses, ar ? 'أرباع القديسين' : 'Saints’ verses', () => { S.saintVerses = !S.saintVerses; }),
-        S.smart ? sw(S.prelate, ar ? 'بحضور الأسقف' : 'Bishop present', () => { S.prelate = !S.prelate; }) : null));
+        !info.on ? null : sw(!S.smart, ar ? 'إظهار كل الخيارات' : 'Show every option', () => { S.smart = !S.smart; }),
+        !info.on ? null : sw(S.saintVerses, ar ? 'أرباع القديسين' : 'Saints’ verses', () => { S.saintVerses = !S.saintVerses; }),
+        info.on && S.smart ? sw(S.prelate, ar ? 'بحضور الأسقف' : 'Bishop present', () => { S.prelate = !S.prelate; }) : null,
+        info.quiet && !info.quietOnly ? sw(S.silent, ar ? 'صلوات الكاهن السرية' : 'Silent prayers', () => { S.silent = !S.silent; }) : null,
+        sw(S.comments, ar ? 'الإرشادات' : 'Instructions', () => { S.comments = !S.comments; applyTheme(); })));
   }
 
   // ------------------------------------------------------------------ columns
@@ -1239,6 +1259,8 @@
     const res = await loadDoc(id);
     if (!res) { view.replaceChildren(el('div', { class: 'empty' }, t('noResults'))); return; }
     const today = await forToday(id, res.sec.rows);
+    const found = rowFocus != null && (res.sec.rows[rowFocus] || {}).q;      // a search result inside a silent prayer opens with it
+    today.rows = leaveQuiet(today.rows, today.info, found).map(r => r.kind === 'rubric' && SPOKEN.test(r.en || '') ? Object.assign({}, r, { cls: ((r.cls || '') + ' spoken').trim() }) : r);
     res.sec = Object.assign({}, res.sec, { rows: withWorshipVerb(await withExtras(id, today.rows)) });
     await translateRows(res.sec.rows);
     const arr = arrangeSections(id, res.sec.rows);
@@ -1589,7 +1611,7 @@
     body.append(el('div', { class: 'sh' }, t('appLang')), row(t('appLang'), null, seg(UI_LANGS, S.ui, v => S.ui = v)));
     body.append(el('div', { class: 'sh' }, S.ui === 'ar' ? 'ألحان اليوم' : 'Hymns for the day'),
       row(S.ui === 'ar' ? 'اختيار الألحان حسب اليوم' : 'Choose hymns by the date', S.ui === 'ar' ? 'يختار التطبيق ما يقال في التاريخ والمناسبة، مثل لحن المجمرة ومردات الموسم.' : 'Shows only what is said on the selected date: the right Hymn of the Censer, the season’s responses, the litany of the waters, seeds or air.',
-        ...[['smart', S.ui === 'ar' ? 'اختر ألحان اليوم' : 'Choose for me'], ['saintVerses', S.ui === 'ar' ? 'أظهر أرباع القديسين في المردات والأسبسمس' : 'Add saints’ verses to the Praxis and Gospel responses and the Aspasmos'], ['prelate', S.ui === 'ar' ? 'بحضور الأب الأسقف أو المطران أو البابا' : 'A bishop, metropolitan or the Pope is present']]
+        ...[['smart', S.ui === 'ar' ? 'اختر ألحان اليوم' : 'Choose for me'], ['saintVerses', S.ui === 'ar' ? 'أظهر أرباع القديسين في المردات والأسبسمس' : 'Add saints’ verses to the Praxis and Gospel responses and the Aspasmos'], ['prelate', S.ui === 'ar' ? 'بحضور الأب الأسقف أو المطران أو البابا' : 'A bishop, metropolitan or the Pope is present'], ['silent', S.ui === 'ar' ? 'أظهر صلوات الكاهن السرية' : 'Show the prayers the priest says silently']]
           .map(([k, label]) => el('label', { class: 'chk' }, el('input', { type: 'checkbox', checked: !!S[k], onchange: e => { S[k] = e.target.checked; save(); if (current.id && location.hash.startsWith('#/doc/')) viewDoc(current.id); } }), label))));
     body.append(el('div', { class: 'sh' }, t('presentMode')), row(t('presentMode'), t('pmHint'), seg([['scroll', t('pm_scroll')], ['slides', t('pm_slides')]], S.mode, v => S.mode = v)));
     body.append(el('div', { class: 'sh' }, t('scrollOpts')),
@@ -1641,7 +1663,7 @@
   let pIdx = 0, pRows = [];
   function presentOpen(startRow = 0, full = true) {
     const collapsed = new Set(Array.from(view.querySelectorAll('.row.collapsed, .row.heading.closed'), n => Number(n.dataset.i)));
-    pRows = current.rows.filter(r => !collapsed.has(r._i) && roleVisible(r) && !(r.kind === 'rubric' && (!S.comments || /scripture passage is displayed below its reference/i.test(r.en || ''))) && (r.img || r.kind === 'role' || r.kind === 'heading' || current.cols.some(c => hasCol(r, c))));
+    pRows = current.rows.filter(r => !collapsed.has(r._i) && roleVisible(r) && !(r.kind === 'rubric' && ((!S.comments && isNote(r)) || /scripture passage is displayed below its reference/i.test(r.en || ''))) && (r.img || r.kind === 'role' || r.kind === 'heading' || current.cols.some(c => hasCol(r, c))));
     // Role markers are already carried by prepareRows on each prayer.
     // Excluding standalone markers prevents duplicate slides and incorrect counts.
     pRows = pRows.filter(r => r.kind !== 'role');
