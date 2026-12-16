@@ -977,8 +977,9 @@
     if (rows.some(r => r.slot === 'adam')) asp = await aspasmosFor(nowJDN());
     const adamRows = asp.adam.filter(r => !/^Then: “That we may praise/.test(r.en || ''));
     const seasonal = asp.adam.some(r => /for today —/.test(r.en || ''));
-    const res = Rite.apply(rows, D, book, { prelate: S.prelate, saints: S.saintVerses, ctx, adamRows, adam: seasonal, adamFull: asp.adam.some(r => /^That we may praise You/i.test(r.en || '')), watos: asp.watos.some(r => /for today —/.test(r.en || '')) });
-    rows = res.rows;
+    if (id === 'rd-l-synax') rows = [...rows, { kind: 'heading', en: 'The Trisagion', _end: true }];       // the hymn that follows the Synaxarium, on its own page too
+    const res = Rite.apply(rows, D, book, { paralex: /^(dc-liturgy-of-st-|rd-l-synax)/.test(id), prelate: S.prelate, saints: S.saintVerses, ctx, adamRows, adam: seasonal, adamFull: asp.adam.some(r => /^That we may praise You/i.test(r.en || '')), watos: asp.watos.some(r => /for today —/.test(r.en || '')) });
+    rows = res.rows.filter(r => !r._end);
     if (/^dc-liturgy-of-st-/.test(id)) rows = await withAspasmos(id, rows, asp);
     const real = rows.filter(r => r.kind !== 'slot');
     if (!real.some(r => !r.kind)) real.push({ kind: 'rubric', cls: 'pick spoken', en: 'Nothing here is said on the selected day. Use “Show every option” to read the whole text.', ar: 'لا يقال شيء من هذا النص في اليوم المختار. اختر «إظهار كل الخيارات» لقراءة النص كاملاً.' });
