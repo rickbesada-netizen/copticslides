@@ -2783,66 +2783,70 @@
    "heads": [
     [
      0,
-     "-PRAYER OF RECONCILIATION- (BY SAINT SEVERUS)"
+     "The Anaphora of Saint Cyril the Great"
     ],
     [
-     1,
-     "[Basilian Mass Page : 160]"
+     4,
+     "The Prayer of the Veil"
     ],
     [
-     20,
-     "-PRAYER OF RECONCILIATION- (BY SAINT JOHN THE TRIPLE BLESSED)"
+     15,
+     "Another Prayer of the Veil to the Father"
     ],
     [
-     21,
-     "[Basilian Mass Page : 160]"
+     30,
+     "The Prayer of Reconciliation"
     ],
     [
-     31,
+     76,
+     "Another Prayer of Reconciliation"
+    ],
+    [
+     98,
      "Aspasmos Adam: (Optional)"
     ],
     [
-     41,
+     108,
      "-THE ANAPHORA- (HEAVENLY HYMN)]"
     ],
     [
-     42,
+     109,
      "[Basilian Mass Page : 166]"
     ],
     [
-     55,
+     122,
      "PRIEST : [Basilian Mass Page : 170]"
     ],
     [
-     80,
+     147,
      "-THE CONSECRATION- (ANAMNESIS)"
     ],
     [
-     81,
+     148,
      "[Basilian Mass Page : 173]"
     ],
     [
-     180,
+     247,
      "-THE LITANIES-"
     ],
     [
-     181,
+     248,
      "[Basilian Mass Page : 181]"
     ],
     [
-     323,
+     390,
      "-COMMEMORATION OF THE SAINTS-"
     ],
     [
-     324,
+     391,
      "[Basilian Mass Page : 188]"
     ],
     [
-     339,
+     406,
      "PRIEST : [Basilian Mass Page : 194]"
     ],
     [
-     351,
+     418,
      "+ Continue with Saint Basil Mass - Fraction & Communion, Page 196"
     ]
    ]
@@ -7469,30 +7473,34 @@
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
    "start": 0,
-   "end": 41,
+   "end": 108,
    "title": {
-    "en": "Prayers of Reconciliation",
-    "ar": "صلوات الصلح"
+    "en": "Prayers of the Veil & Reconciliation",
+    "ar": "صلوات الحجاب والصلح"
    },
    "heads": [
     [
      0,
-     "-PRAYER OF RECONCILIATION- (BY SAINT SEVERUS)"
+     "The Anaphora of Saint Cyril the Great"
     ],
     [
-     1,
-     "[Basilian Mass Page : 160]"
+     4,
+     "The Prayer of the Veil"
     ],
     [
-     20,
-     "-PRAYER OF RECONCILIATION- (BY SAINT JOHN THE TRIPLE BLESSED)"
+     15,
+     "Another Prayer of the Veil to the Father"
     ],
     [
-     21,
-     "[Basilian Mass Page : 160]"
+     30,
+     "The Prayer of Reconciliation"
     ],
     [
-     31,
+     76,
+     "Another Prayer of Reconciliation"
+    ],
+    [
+     98,
      "Aspasmos Adam: (Optional)"
     ]
    ]
@@ -7500,8 +7508,8 @@
   "dc-liturgy-of-st-cyril@anaphora": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 41,
-   "end": 80,
+   "start": 108,
+   "end": 147,
    "title": {
     "en": "The Anaphora",
     "ar": "الأنافورا"
@@ -7524,8 +7532,8 @@
   "dc-liturgy-of-st-cyril@consecration": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 80,
-   "end": 180,
+   "start": 147,
+   "end": 247,
    "title": {
     "en": "The Consecration",
     "ar": "التقديس"
@@ -7544,8 +7552,8 @@
   "dc-liturgy-of-st-cyril@litanies": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 180,
-   "end": 323,
+   "start": 247,
+   "end": 390,
    "title": {
     "en": "The Litanies",
     "ar": "الأواشي"
@@ -7564,7 +7572,7 @@
   "dc-liturgy-of-st-cyril@commemoration": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 323,
+   "start": 390,
    "end": null,
    "title": {
     "en": "Commemoration of the Saints",
@@ -8701,8 +8709,8 @@
   "creation-litany-cyril": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 292,
-   "end": 306,
+   "start": 359,
+   "end": 373,
    "title": {
     "en": "Litany of creation — St Cyril",
     "ar": "أوشية الخليقة — القداس الكيرلسي"
@@ -9370,41 +9378,33 @@
   "cyril-individual-prayers-0": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 0,
-   "end": 20,
+   "start": 30,
+   "end": 76,
    "title": {
     "en": "Reconciliation — St Severus"
    },
    "heads": [
     [
      0,
-     "-PRAYER OF RECONCILIATION- (BY SAINT SEVERUS)"
-    ],
-    [
-     1,
-     "[Basilian Mass Page : 160]"
+     "The Prayer of Reconciliation"
     ]
    ]
   },
   "cyril-individual-prayers-20": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 20,
-   "end": 41,
+   "start": 76,
+   "end": 108,
    "title": {
     "en": "Reconciliation — St John the Triple Blessed"
    },
    "heads": [
     [
      0,
-     "-PRAYER OF RECONCILIATION- (BY SAINT JOHN THE TRIPLE BLESSED)"
+     "Another Prayer of Reconciliation"
     ],
     [
-     1,
-     "[Basilian Mass Page : 160]"
-    ],
-    [
-     11,
+     22,
      "Aspasmos Adam: (Optional)"
     ]
    ]
@@ -9412,8 +9412,8 @@
   "cyril-individual-prayers-38": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 41,
-   "end": 80,
+   "start": 108,
+   "end": 147,
    "title": {
     "en": "Anaphora"
    },
@@ -9435,8 +9435,8 @@
   "cyril-individual-prayers-77": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 80,
-   "end": 180,
+   "start": 147,
+   "end": 247,
    "title": {
     "en": "Consecration"
    },
@@ -9454,8 +9454,8 @@
   "cyril-individual-prayers-170": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 180,
-   "end": 323,
+   "start": 247,
+   "end": 390,
    "title": {
     "en": "Litanies"
    },
@@ -9473,8 +9473,8 @@
   "cyril-individual-prayers-299": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-cyril",
-   "start": 323,
-   "end": 352,
+   "start": 390,
+   "end": 419,
    "title": {
     "en": "Commemoration of the Saints"
    },
