@@ -291,3 +291,5 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 @media print { .bar, .drawer, .scrim, .pager, .colhdr { display: none !important; } body { background: none; padding: 0; } }
+.infopanel .links { display: grid; }
+.infopanel .links a { padding: 12px 0; border-top: 1px solid var(--line); font-size: 19px; font-weight: 600; text-decoration: none; color: var(--accent); }
