@@ -1,7 +1,7 @@
 /* Original icon-style tile artwork (SVG), drawn for this app in a Coptic iconographic manner. */
 (function () {
   const W = 100;
-  const frame = (bg, inner) => `<svg viewBox="0 0 ${W} ${W}" xmlns="http://www.w3.org/2000/svg"><defs>${bg.defs || ''}</defs><rect width="100" height="100" fill="${bg.fill}"/>${inner}<rect x="1.5" y="1.5" width="97" height="97" rx="20" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="3"/></svg>`;
+  const frame = (bg, inner) => `<svg viewBox="0 0 ${W} ${W}" xmlns="http://www.w3.org/2000/svg"><defs>${bg.defs || ''}</defs><rect width="100" height="100" fill="${bg.fill}"/>${inner}<rect x="1.5" y="1.5" width="97" height="97" rx="0" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="3"/></svg>`;
   const grad = (id, stops, x2 = 0, y2 = 1) => `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}">${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;
   const rgrad = (id, stops) => `<radialGradient id="${id}" cx="50%" cy="40%" r="70%">${stops.map(([o, c]) => `<stop offset="${o}" stop-color="${c}"/>`).join('')}</radialGradient>`;
   const GOLD = { defs: rgrad('gd', [[0, '#f7e3a0'], [0.6, '#d9b158'], [1, '#a77a2a']]), fill: 'url(#gd)' };
