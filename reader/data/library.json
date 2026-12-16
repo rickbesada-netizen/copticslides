@@ -15147,6 +15147,126 @@
      "Today, the Virgin (Ⲁ ⲧⲁⲓⲡⲁⲣⲑⲉⲛⲟⲥ)"
     ]
    ]
+  },
+  "book-chants-veneration": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 791,
+   "end": 913,
+   "title": {
+    "en": "The Veneration (Tamgeed)",
+    "ar": "التمجيد"
+   },
+   "heads": [
+    [
+     0,
+     "Blessed Are You (Ⲕ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ)"
+    ],
+    [
+     2,
+     "Rejoice, O Theotokos (Ⲭⲉⲣⲉ ⲑⲉⲟ̀ⲧⲟⲕⲉ)"
+    ],
+    [
+     5,
+     "The Lord (Ⲟ Ⲕⲩⲣⲓⲟⲥ)"
+    ],
+    [
+     14,
+     "Seven Times a Day (Ϣⲁϣϥ ⲛ̀ⲥⲟⲡ ⲙ̀ⲙⲏⲛⲓ)"
+    ],
+    [
+     44,
+     "O Come (Ⲇⲉⲩⲧⲉ ⲡⲉⲛⲧⲏⲥ)"
+    ],
+    [
+     56,
+     "Intercede (Ⲁⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ)"
+    ],
+    [
+     58,
+     "O King (Ⲡⲟⲩⲣⲟ)"
+    ],
+    [
+     64,
+     "Rejoice (Ⲣⲁϣⲓ ⲛⲉ)"
+    ],
+    [
+     73,
+     "Many Are All Your Wonders (Ⲥⲉⲛⲁⲧ̀ϣⲟ ⲛ̀ⲛⲉϣ̀ⲫⲏⲣⲓ ⲧⲏⲣⲟⲩ)"
+    ],
+    [
+     79,
+     "You Are Our Boasting (Ⲫⲁⲓ ⲡⲉ ⲫ̀ⲗⲩⲙⲉⲛ)"
+    ],
+    [
+     89,
+     "You Are the Mother of the Light (Ⲛ̀ⲑⲟ ⲑ̀ⲙⲁⲩ ⲙ̀ⲡⲓⲟⲩⲱⲓⲛⲓ)"
+    ],
+    [
+     102,
+     "Your Name (Ⲁ ⲡⲉⲕⲣⲁⲛ)"
+    ],
+    [
+     108,
+     "In the Name (Ϧⲉⲛ ⲫ̀ⲣⲁⲛ)"
+    ],
+    [
+     113,
+     "A Crown of Gold (Ⲟⲩⲭ̀ⲗⲟⲙ ⲛ̀ⲛⲟⲩⲃ)"
+    ],
+    [
+     116,
+     "Conclusion"
+    ]
+   ]
+  },
+  "book-chants-prelate": {
+   "file": "deacon.json",
+   "parent": "book-chants",
+   "start": 913,
+   "end": 989,
+   "title": {
+    "en": "In the Presence of the Pope or a Bishop",
+    "ar": "في وجود الأب البطريرك أو الأسقف"
+   },
+   "heads": [
+    [
+     0,
+     "Blessed Are You (Ⲕ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ)"
+    ],
+    [
+     3,
+     "Blessed Is He (Ⲉⲩⲗⲟⲅⲓⲙⲉⲛⲟⲥ)"
+    ],
+    [
+     12,
+     "Pray (Ⲧⲱⲃϩ ϩⲓⲛⲁ)"
+    ],
+    [
+     21,
+     "The Grace (Ⲡⲓϩ̀ⲙⲟⲧ ⲅⲁⲣ)"
+    ],
+    [
+     30,
+     "The Love (Ⲏ ⲁ̀ⲅⲁⲡⲏ)"
+    ],
+    [
+     42,
+     "The Twelve Virtues (Ϯⲙⲉⲧⲥ̀ⲛⲟⲩϯ ⲛ̀ⲁ̀ⲣⲉⲧⲏ)"
+    ],
+    [
+     58,
+     "The Blessed … (… ⲧⲟⲩ ⲙⲁⲕⲁⲣⲓⲱ)"
+    ],
+    [
+     64,
+     "To the End of the Ages (Ϣⲁ ⲛⲓⲣⲟⲙⲡⲓ)"
+    ],
+    [
+     66,
+     "You Have Received the Grace (Ⲁⲕϭⲓ ⲧ̀ⲭⲁⲣⲓⲥ)"
+    ]
+   ]
   }
  },
  "nodes": {
@@ -16433,6 +16553,9 @@
    "view": "list",
    "items": [
     {
+     "doc": "book-chants-veneration"
+    },
+    {
      "doc": "dc-glorification-tamgeed"
     }
    ]
@@ -16964,6 +17087,9 @@
    "view": "list",
    "items": [
     {
+     "doc": "book-chants-prelate"
+    },
+    {
      "doc": "hierarch-responses-308"
     },
     {
@@ -17485,6 +17611,12 @@
     },
     {
      "doc": "book-chants-mary"
+    },
+    {
+     "doc": "book-chants-veneration"
+    },
+    {
+     "doc": "book-chants-prelate"
     }
    ]
   }
