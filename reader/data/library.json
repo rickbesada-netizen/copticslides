@@ -2737,20 +2737,40 @@
      "Verse 3:"
     ],
     [
-     477,
-     "- THE SEVEN MINOR LITANIES -"
+     500,
+     "The Commemoration of the Saints"
     ],
     [
-     543,
-     "- FRACTION & COMMUNION -"
+     547,
+     "Introduction to the Fraction"
     ],
     [
-     570,
-     "FRACTIONS"
+     582,
+     "The Prayer of the Fraction"
     ],
     [
-     572,
-     "Continue with Saint Basil Liturgy from The Lords Prayer, Page 199"
+     601,
+     "The Prayer after “Our Father”"
+    ],
+    [
+     612,
+     "The Prayer of Submission to the Son"
+    ],
+    [
+     630,
+     "The Prayer of Absolution to the Son"
+    ],
+    [
+     680,
+     "The Confession"
+    ],
+    [
+     703,
+     "A Prayer of Thanksgiving to the Son After the Distribution of the Holy Mysteries"
+    ],
+    [
+     713,
+     "The Prayer of the Laying-on of the Hands After the Distribution of the Holy Mysteries"
     ]
    ]
   },
@@ -7365,7 +7385,7 @@
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-gregory",
    "start": 351,
-   "end": 543,
+   "end": 547,
    "title": {
     "en": "Litanies & Commemoration",
     "ar": "الأواشي والمجمع"
@@ -7396,32 +7416,52 @@
      "Verse 3:"
     ],
     [
-     126,
-     "- THE SEVEN MINOR LITANIES -"
+     149,
+     "The Commemoration of the Saints"
     ]
    ]
   },
   "dc-liturgy-of-st-gregory@dist": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-gregory",
-   "start": 543,
+   "start": 547,
    "end": null,
    "title": {
-    "en": "Fraction",
-    "ar": "القسمة"
+    "en": "Fraction & Communion",
+    "ar": "القسمة والتناول"
    },
    "heads": [
     [
      0,
-     "- FRACTION & COMMUNION -"
+     "Introduction to the Fraction"
     ],
     [
-     27,
-     "FRACTIONS"
+     35,
+     "The Prayer of the Fraction"
     ],
     [
-     29,
-     "Continue with Saint Basil Liturgy from The Lords Prayer, Page 199"
+     54,
+     "The Prayer after “Our Father”"
+    ],
+    [
+     65,
+     "The Prayer of Submission to the Son"
+    ],
+    [
+     83,
+     "The Prayer of Absolution to the Son"
+    ],
+    [
+     133,
+     "The Confession"
+    ],
+    [
+     156,
+     "A Prayer of Thanksgiving to the Son After the Distribution of the Holy Mysteries"
+    ],
+    [
+     166,
+     "The Prayer of the Laying-on of the Hands After the Distribution of the Holy Mysteries"
     ]
    ]
   },
@@ -9273,37 +9313,57 @@
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-gregory",
    "start": 477,
-   "end": 543,
+   "end": 547,
    "title": {
     "en": "Seven Minor Litanies"
    },
    "heads": [
     [
-     0,
-     "- THE SEVEN MINOR LITANIES -"
+     23,
+     "The Commemoration of the Saints"
     ]
    ]
   },
   "gregory-individual-prayers-306": {
    "file": "deacon.json",
    "parent": "dc-liturgy-of-st-gregory",
-   "start": 543,
-   "end": 573,
+   "start": 547,
+   "end": 726,
    "title": {
     "en": "Fraction and Communion"
    },
    "heads": [
     [
      0,
-     "- FRACTION & COMMUNION -"
+     "Introduction to the Fraction"
     ],
     [
-     27,
-     "FRACTIONS"
+     35,
+     "The Prayer of the Fraction"
     ],
     [
-     29,
-     "Continue with Saint Basil Liturgy from The Lords Prayer, Page 199"
+     54,
+     "The Prayer after “Our Father”"
+    ],
+    [
+     65,
+     "The Prayer of Submission to the Son"
+    ],
+    [
+     83,
+     "The Prayer of Absolution to the Son"
+    ],
+    [
+     133,
+     "The Confession"
+    ],
+    [
+     156,
+     "A Prayer of Thanksgiving to the Son After the Distribution of the Holy Mysteries"
+    ],
+    [
+     166,
+     "The Prayer of the Laying-on of the Hands After the Distribution of the Holy Mysteries"
     ]
    ]
   },
