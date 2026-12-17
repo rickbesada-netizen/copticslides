@@ -26,7 +26,7 @@
   const DEFAULTS = {
     ui: (navigator.language || 'en').slice(0, 2) === 'ar' ? 'ar' : 'en', theme: 'book', mode: 'scroll', fs: 20, layout: 'auto',
     languageSlots: { english:'en', coptic:'cop', arabic:'ar' }, roles: { PRIEST: true, DEACON: true, PEOPLE: true, READER: true, ALL: true, BISHOP: true },
-    comments: true, smart: true, saintVerses: false, prelate: false, silent: false, bookPhon: true, copScan: true, slides: true, dayStart: 0, fixedJdn: null
+    comments: true, smart: true, saintVerses: false, saintAsp: true, prelate: false, silent: false, bookPhon: true, copScan: true, slides: true, dayStart: 0, fixedJdn: null
   };
   let S;
   function loadSettings() {
@@ -582,7 +582,7 @@
     const md = c.m * 100 + c.d;
     const bless = A.common.bless[(md >= 1012 || md <= 209) ? 'waters' : (md <= 510 ? 'seeds' : 'air')];
     const H = await saintHymns();
-    if (H && S.saintVerses) for (const x of await saintsFor(j)) {
+    if (H && S.saintAsp) for (const x of await saintsFor(j)) {
       adam.push(...sxRows(x, H, 'adam'));
       watos.push(...sxRows(x, H, 'watos'), Object.assign({}, bless), Object.assign({}, A.common.mercy), Object.assign({}, A.common.agios));
     }
@@ -590,6 +590,13 @@
   }
   async function withAspasmos(id, rows, given) {
     if (!/^dc-liturgy-of-st-/.test(id)) return rows;
+    if (!/^dc-liturgy-of-st-basil/.test(id)) {                     // St Gregory, St Cyril: where the book's own note calls for each Aspasmos
+      const isA = r => r.kind === 'rubric' && /may (chant|sing) the Aspasmos Adam/i.test(r.en || ''), isW = r => r.kind === 'rubric' && /may chant .*Aspasmos (Watos|Batos)/i.test(r.en || '');
+      const a = rows.findIndex(isA), w = rows.findIndex(isW);
+      if (a < 0 && w < 0) return rows;
+      const A = await aspasmosFor(nowJDN());
+      return rows.flatMap((r, i) => i === a && A.adam.length ? [r, ...A.adam, { kind: 'heading', en: 'Greet One Another', ar: 'قبلوا بعضكم بعضاً' }] : i === w ? [r, ...A.watos] : [r]);
+    }
     let at = rows.findIndex(r => r.kind === 'heading' && /^Greet One Another$/i.test(r.en || ''));   // book layout: right after the book's own Aspasmos Adam
     if (at < 0) at = rows.findIndex(r => r.kind === 'heading' && /HEAVENLY HYMN|^The Anaphora$/i.test(r.en || ''));
     if (at < 0) return rows;
@@ -980,7 +987,7 @@
     if (id === 'rd-l-synax') rows = [...rows, { kind: 'heading', en: 'The Trisagion', _end: true }];       // the hymn that follows the Synaxarium, on its own page too
     const res = Rite.apply(rows, D, book, { paralex: /^(dc-liturgy-of-st-|rd-l-synax)/.test(id), prelate: S.prelate, saints: S.saintVerses, ctx, adamRows, adam: seasonal, adamFull: asp.adam.some(r => /^That we may praise You/i.test(r.en || '')), watos: asp.watos.some(r => /for today —/.test(r.en || '')) });
     rows = res.rows.filter(r => !r._end);
-    if (/^dc-liturgy-of-st-/.test(id)) rows = await withAspasmos(id, rows, asp);
+    if (/^dc-liturgy-of-st-/.test(id)) rows = await withAspasmos(id, rows, /^dc-liturgy-of-st-basil/.test(id) ? asp : null);
     const real = rows.filter(r => r.kind !== 'slot');
     if (!real.some(r => !r.kind)) real.push({ kind: 'rubric', cls: 'pick spoken', en: 'Nothing here is said on the selected day. Use “Show every option” to read the whole text.', ar: 'لا يقال شيء من هذا النص في اليوم المختار. اختر «إظهار كل الخيارات» لقراءة النص كاملاً.' });
     Object.assign(info, { D, hiddenSaints: res.hiddenSaints });
@@ -1014,6 +1021,7 @@
       el('div', { class: 'seg' },
         !info.on ? null : sw(!S.smart, ar ? 'إظهار كل الخيارات' : 'Show every option', () => { S.smart = !S.smart; }),
         !info.on ? null : sw(S.saintVerses, ar ? 'أرباع القديسين' : 'Saints’ verses', () => { S.saintVerses = !S.saintVerses; }),
+        /^dc-liturgy-of-st-/.test(current.id || '') ? sw(S.saintAsp, ar ? 'أسبسمس قديس اليوم' : 'Today’s saint in the Aspasmos', () => { S.saintAsp = !S.saintAsp; }) : null,
         info.on && S.smart ? sw(S.prelate, ar ? 'بحضور الأسقف' : 'Bishop present', () => { S.prelate = !S.prelate; }) : null,
         info.quiet && !info.quietOnly ? sw(S.silent, ar ? 'صلوات الكاهن السرية' : 'Silent prayers', () => { S.silent = !S.silent; }) : null,
         sw(S.comments, ar ? 'الإرشادات' : 'Instructions', () => { S.comments = !S.comments; applyTheme(); })));
@@ -1671,7 +1679,7 @@
     body.append(el('div', { class: 'sh' }, t('appLang')), row(t('appLang'), null, seg(UI_LANGS, S.ui, v => S.ui = v)));
     body.append(el('div', { class: 'sh' }, S.ui === 'ar' ? 'ألحان اليوم' : 'Hymns for the day'),
       row(S.ui === 'ar' ? 'اختيار الألحان حسب اليوم' : 'Choose hymns by the date', S.ui === 'ar' ? 'يختار التطبيق ما يقال في التاريخ والمناسبة، مثل لحن المجمرة ومردات الموسم.' : 'Shows only what is said on the selected date: the right Hymn of the Censer, the season’s responses, the litany of the waters, seeds or air.',
-        ...[['smart', S.ui === 'ar' ? 'اختر ألحان اليوم' : 'Choose for me'], ['saintVerses', S.ui === 'ar' ? 'أظهر أرباع القديسين في المردات والأسبسمس' : 'Add saints’ verses to the Praxis and Gospel responses and the Aspasmos'], ['prelate', S.ui === 'ar' ? 'بحضور الأب الأسقف أو المطران أو البابا' : 'A bishop, metropolitan or the Pope is present'], ['silent', S.ui === 'ar' ? 'أظهر صلوات الكاهن السرية' : 'Show the prayers the priest says silently']]
+        ...[['smart', S.ui === 'ar' ? 'اختر ألحان اليوم' : 'Choose for me'], ['saintVerses', S.ui === 'ar' ? 'أظهر أرباع القديسين في المردات' : 'Add saints’ verses to the Praxis and Gospel responses'], ['saintAsp', S.ui === 'ar' ? 'أظهر قديس اليوم في الأسبسمس الآدام والواطس' : 'Show today’s saint in the Aspasmos Adam and Watos'], ['prelate', S.ui === 'ar' ? 'بحضور الأب الأسقف أو المطران أو البابا' : 'A bishop, metropolitan or the Pope is present'], ['silent', S.ui === 'ar' ? 'أظهر صلوات الكاهن السرية' : 'Show the prayers the priest says silently']]
           .map(([k, label]) => el('label', { class: 'chk' }, el('input', { type: 'checkbox', checked: !!S[k], onchange: e => { S[k] = e.target.checked; save(); if (current.id && location.hash.startsWith('#/doc/')) viewDoc(current.id); } }), label))));
     body.append(el('div', { class: 'sh' }, t('presentMode')), row(t('presentMode'), t('pmHint'), seg([['scroll', t('pm_scroll')], ['slides', t('pm_slides')]], S.mode, v => S.mode = v)));
     body.append(el('div', { class: 'sh' }, t('scrollOpts')),
@@ -1719,8 +1727,44 @@
     $('#modal').classList.remove('on'); $('#scrim').classList.remove('on');
   }
 
+  // Drag from the left side of the page towards the middle: the contents menu follows the finger. Drag it back to close it.
+  function swipeMenu() {
+    const d = $('#toc'), scrim = $('#scrim'); let g = null;
+    const usable = () => !$('#btnToc').hidden && !$('#present').classList.contains('on') && !$('#settings').classList.contains('open') && !$('#modal').classList.contains('on');
+    const place = x => { d.style.transform = `translateX(${x}px)`; };
+    const free = () => { d.style.transition = d.style.transform = d.style.visibility = ''; };
+    document.addEventListener('touchstart', e => {
+      g = null;
+      if (e.touches.length !== 1 || !usable() || e.target.closest('input, select, textarea')) return;
+      const p = e.touches[0], open = d.classList.contains('open');
+      if (!open && p.clientX > window.innerWidth * 0.45) return;
+      g = { x: p.clientX, y: p.clientY, open, w: d.offsetWidth, on: false, last: p.clientX, t: e.timeStamp, v: 0 };
+    }, { passive: true });
+    document.addEventListener('touchmove', e => {
+      if (!g) return;
+      const p = e.touches[0], dx = p.clientX - g.x, dy = p.clientY - g.y;
+      if (!g.on) {
+        if (e.touches.length > 1 || Math.abs(dy) > 12 && Math.abs(dy) > Math.abs(dx)) { g = null; return; }   // reading up and down the page
+        if (Math.abs(dx) < 12 || Math.abs(dx) < Math.abs(dy) * 1.3) return;
+        if (g.open ? dx > 0 : dx < 0) { g = null; return; }
+        g.on = true; d.style.transition = 'none'; d.style.visibility = 'visible'; scrim.classList.add('on');
+      }
+      if (e.cancelable) e.preventDefault();
+      g.v = (p.clientX - g.last) / Math.max(1, e.timeStamp - g.t); g.last = p.clientX; g.t = e.timeStamp;
+      g.pos = Math.min(0, Math.max(-g.w, (g.open ? 0 : -g.w) + dx * (g.open ? 1 : 1.6)));                      // reaches fully open near the middle of the screen
+      place(g.pos);
+    }, { passive: false });
+    const end = e => {
+      if (!g || !g.on) { g = null; return; }
+      const open = e.type === 'touchcancel' ? g.open : Math.abs(g.v) > 0.4 ? g.v > 0 : g.pos > -g.w * 0.55;
+      g = null; d.style.transition = ''; void d.offsetWidth; free();
+      if (open) openDrawer('toc'); else closeAll();
+    };
+    document.addEventListener('touchend', end); document.addEventListener('touchcancel', end);
+  }
+
   // ------------------------------------------------------------------ slide show
-  let pIdx = 0, pRows = [];
+  let pIdx = 0, pRows = [], slideHash = '';
   function presentOpen(startRow = 0, full = true) {
     const collapsed = new Set(Array.from(view.querySelectorAll('.row.collapsed, .row.heading.closed'), n => Number(n.dataset.i)));
     pRows = current.rows.filter(r => !collapsed.has(r._i) && roleVisible(r) && !(r.kind === 'rubric' && ((!S.comments && isNote(r)) || /scripture passage is displayed below its reference/i.test(r.en || ''))) && (r.img || r.kind === 'role' || r.kind === 'heading' || current.cols.some(c => hasCol(r, c))));
@@ -1731,13 +1775,22 @@
     pIdx = Math.max(0, pRows.findIndex(r => r._i >= startRow));
     $('#present').classList.add('on');
     if (full) { const pe = $('#present'); if (pe.requestFullscreen) pe.requestFullscreen().catch(() => {}); }
-    presentShow();
+    // nothing is drawn over the slide, so the phone's Back button closes the slides
+    slideHash = location.hash;
+    if (!(history.state && history.state.slides)) history.pushState({ slides: true }, '', location.href);
+    presentShow(); presentHint();
+  }
+  // the very first time only: how to move and how to leave
+  function presentHint() {
+    try { if (localStorage.getItem('lr.slidehint')) return; localStorage.setItem('lr.slidehint', '1'); } catch (e) { return; }
+    const h = el('div', { class: 'p-hint' }, S.ui === 'ar' ? 'اضغط للتالي، واضغط يسار الشاشة للرجوع. اسحب لأسفل للخروج.' : 'Tap for the next slide. Tap the left side to go back. Swipe down to close.');
+    $('#present').append(h); setTimeout(() => h.remove(), 4500);
   }
   function presentShow() {
     const stage = $('#presentStage');
     stage.replaceChildren();
     let r = pRows[pIdx];
-    if (!r) { stage.append(el('div', {class:'p-head'}, 'No visible prayer rows. Expand a section or change display settings.')); $('#pCount').textContent = '0 / 0'; return; }
+    if (!r) { stage.append(el('div', {class:'p-head'}, 'No visible prayer rows. Expand a section or change display settings.')); return; }
     const cols = current.cols.slice();
     stage.style.gridTemplateColumns = gridTemplate(cols);
     stage.dataset.columns = String(cols.length);
@@ -1754,7 +1807,6 @@
       own.forEach(c => { const d = cellFor(r, c); (wrap || stage).append(d); });
       if (wrap) stage.append(wrap);
     }
-    $('#pCount').textContent = `${pIdx + 1} / ${pRows.length}`;
     fitStage(stage);
   }
   function fitStage(stage) {
@@ -1775,9 +1827,14 @@
     const order = nodeDocs(current.node);
     const next = order[order.indexOf(current.id) + 1];
     const stage = $('#presentStage');
-    stage.replaceChildren(el('div', { class: 'p-head', style: 'font: 4vh var(--en)' }, t('endOfDoc'), next ? el('div', { style: 'margin-top:3vh' }, el('a', { href: '#/doc/' + next, style: 'color:#f6d860', onclick: () => { /* viewDoc resumes presentation after loading the next document */ } }, t('nextDoc') + ': ' + tt(LIB.docs[next].title) + ' ›')) : null));
+    stage.replaceChildren(el('div', { class: 'p-head', style: 'font: 4vh var(--en)' }, t('endOfDoc'), next ? el('div', { style: 'margin-top:3vh' }, el('a', { href: '#/doc/' + next, style: 'color:#f6d860', onclick: e => { e.preventDefault(); location.replace('#/doc/' + next); /* viewDoc resumes the slides in the next document */ } }, t('nextDoc') + ': ' + tt(LIB.docs[next].title) + ' ›')) : null));
   }
-  function presentClose() { $('#present').classList.remove('on'); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); }
+  function presentClose() {
+    if (!$('#present').classList.contains('on')) return;
+    $('#present').classList.remove('on');
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    if (history.state && history.state.slides) history.back();                  // take out the step that presentOpen added
+  }
 
   // ------------------------------------------------------------------ routing
   function go(h) { if (location.hash === h) route(); else location.hash = h; }
@@ -1824,14 +1881,23 @@
     $('#scrim').onclick = closeAll;
     document.querySelectorAll('[data-close]').forEach(b => b.onclick = closeAll);
     $('#modal').onclick = e => { if (e.target.id === 'modal') closeAll(); };
-    $('#pPrev').onclick = () => presentStep(-1);
-    $('#pNext').onclick = () => presentStep(1);
-    $('#pExit').onclick = presentClose;
-    $('#pFull').onclick = () => { const pe = $('#present'); if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else if (pe.requestFullscreen) pe.requestFullscreen().catch(() => {}); };
     $('#presentStage').onclick = e => { if (e.target.closest('a')) return; (e.clientX < window.innerWidth / 3) ? presentStep(-1) : presentStep(1); };
-    let tx = null;
-    $('#present').addEventListener('touchstart', e => { tx = e.touches[0].clientX; }, { passive: true });
-    $('#present').addEventListener('touchend', e => { if (tx === null) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) presentStep(dx < 0 ? 1 : -1); tx = null; });
+    let t0 = null;
+    $('#present').addEventListener('touchstart', e => { t0 = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, top: $('#presentStage').scrollTop <= 0 } : null; }, { passive: true });
+    $('#present').addEventListener('touchend', e => {
+      if (!t0) return;
+      const dx = e.changedTouches[0].clientX - t0.x, dy = e.changedTouches[0].clientY - t0.y;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) presentStep(dx < 0 ? 1 : -1);
+      else if (dy > 90 && t0.top) presentClose();
+      t0 = null;
+    });
+    window.addEventListener('popstate', () => { if (location.hash === slideHash && !(history.state && history.state.slides)) presentClose(); });
+    let wasFull = false;
+    document.addEventListener('fullscreenchange', () => { const f = !!document.fullscreenElement; if (wasFull && !f && document.visibilityState === 'visible') presentClose(); wasFull = f; });
+    swipeMenu();
+    // the column names stay just under the bar, however tall the phone makes it
+    const bar = $('.bar'), barH = () => document.documentElement.style.setProperty('--barh', bar.offsetHeight + 'px');
+    barH(); if (window.ResizeObserver) new ResizeObserver(barH).observe(bar);
     document.addEventListener('keydown', e => {
       if ($('#present').classList.contains('on')) {
         if (['ArrowRight', 'ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); presentStep(1); }
