@@ -1727,38 +1727,71 @@
     $('#modal').classList.remove('on'); $('#scrim').classList.remove('on');
   }
 
-  // Drag from the left side of the page towards the middle: the contents menu follows the finger. Drag it back to close it.
+  // The panel that comes down from the top: the day, its choices, and the buttons of the bar with their names.
+  function renderTop() {
+    const ar = S.ui === 'ar', doc = !$('#btnToc').hidden && current.id, j = nowJDN(), db = doc ? dayBar(current.today) : null;
+    const icon = id => $('#' + id + ' svg').outerHTML, HOME = '<svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7M6 10v10h12V10"/></svg>';
+    const CAL = '<svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M4 10h16M8 3v4M16 3v4"/></svg>';
+    const b = (svg, label, f) => el('button', { onclick: () => { closeAll(); f(); } }, el('span', { class: 'ic', html: svg }), el('span', {}, label));
+    const saved = doc && getBM().some(x => x.id === current.id);
+    const day = db && db.querySelector('.dayname') ? null : el('a', { href: '#/date', class: 'dayname' }, el('strong', {}, copText(j)), el('span', {}, gregText(j)));
+    if (db) db.addEventListener('click', e => { if (e.target.closest('button')) closeAll(); });
+    $('#topBody').replaceChildren(...[day ? el('div', { class: 'daybar' }, day) : null, db, el('div', { class: 'quick' + (doc ? '' : ' four') },
+      b(HOME, ar ? 'الرئيسية' : 'Home', () => go('#/')),
+      b(icon('btnSearch'), ar ? 'بحث' : 'Search', () => go('#/search/')),
+      b(CAL, ar ? 'تغيير التاريخ' : 'Change date', () => go('#/date')),
+      doc ? b(icon('btnPresent'), ar ? 'عرض الشرائح' : 'Slides', () => $('#btnPresent').click()) : null,
+      doc ? b(icon('btnBookmark'), saved ? (ar ? 'إزالة الحفظ' : 'Remove bookmark') : (ar ? 'حفظ الصفحة' : 'Bookmark this'), toggleBookmark) : null,
+      b(icon('btnBookmark'), t('bookmarks'), openBookmarks))].filter(Boolean));
+    const d = $('#top'); d.scrollTop = 0; d.style.touchAction = d.scrollHeight - d.clientHeight > 2 ? 'pan-y' : 'none';   // only a panel too tall for the screen scrolls
+  }
+  // The menus follow the finger: contents from the left, settings from the right, the top panel down from the top.
+  // Dragging an open menu back the way it came closes it.
   function swipeMenu() {
-    const d = $('#toc'), scrim = $('#scrim'); let g = null;
-    const usable = () => !$('#btnToc').hidden && !$('#present').classList.contains('on') && !$('#settings').classList.contains('open') && !$('#modal').classList.contains('on');
-    const place = x => { d.style.transform = `translateX(${x}px)`; };
-    const free = () => { d.style.transition = d.style.transform = d.style.visibility = ''; };
+    const scrim = $('#scrim'), P = {
+      toc: { axis: 'x', dir: 1, ok: () => !$('#btnToc').hidden }, settings: { axis: 'x', dir: -1, ok: () => true, draw: renderSettings }, top: { axis: 'y', dir: 1, ok: () => true, draw: renderTop } };
+    let g = null;
     document.addEventListener('touchstart', e => {
       g = null;
-      if (e.touches.length !== 1 || !usable() || e.target.closest('input, select, textarea')) return;
-      const p = e.touches[0], open = d.classList.contains('open');
-      if (!open && p.clientX > window.innerWidth * 0.45) return;
-      g = { x: p.clientX, y: p.clientY, open, w: d.offsetWidth, on: false, last: p.clientX, t: e.timeStamp, v: 0 };
+      if (e.touches.length !== 1 || $('#present').classList.contains('on') || $('#modal').classList.contains('on') || e.target.closest('input, select, textarea')) return;
+      const p = e.touches[0], open = document.querySelector('.drawer.open'), W = window.innerWidth;
+      let can;
+      if (open) can = open.scrollHeight - open.scrollTop - open.clientHeight > 2 && open.id === 'top' ? [] : [open.id];   // a tall panel (phone on its side) scrolls first
+      else {
+        can = p.clientX < W * 0.45 ? ['toc'] : p.clientX > W * 0.55 ? ['settings'] : [];
+        // down from the bar at any time, or from the upper part of a page that is already at its top
+        if (e.target.closest('.bar') || (window.scrollY <= 0 && p.clientY < window.innerHeight * 0.3)) can.push('top');
+      }
+      g = { x: p.clientX, y: p.clientY, open: !!open, can, id: null };
     }, { passive: true });
     document.addEventListener('touchmove', e => {
       if (!g) return;
       const p = e.touches[0], dx = p.clientX - g.x, dy = p.clientY - g.y;
-      if (!g.on) {
-        if (e.touches.length > 1 || Math.abs(dy) > 12 && Math.abs(dy) > Math.abs(dx)) { g = null; return; }   // reading up and down the page
-        if (Math.abs(dx) < 12 || Math.abs(dx) < Math.abs(dy) * 1.3) return;
-        if (g.open ? dx > 0 : dx < 0) { g = null; return; }
-        g.on = true; d.style.transition = 'none'; d.style.visibility = 'visible'; scrim.classList.add('on');
+      if (!g.id) {
+        if (e.touches.length > 1) { g = null; return; }
+        const ax = Math.abs(dx), ay = Math.abs(dy);
+        if (Math.max(ax, ay) < 12) return;
+        const axis = ax > ay * 1.3 ? 'x' : ay > ax ? 'y' : null;
+        if (!axis) return;
+        const d = axis === 'x' ? dx : dy;
+        g.id = g.can.find(k => P[k].axis === axis && P[k].ok() && (d * P[k].dir > 0) === !g.open);
+        if (!g.id) { g = null; return; }                                                                      // just reading up and down the page
+        const m = P[g.id]; if (!g.open && m.draw) m.draw();
+        g.el = $('#' + g.id); g.size = axis === 'x' ? g.el.offsetWidth : g.el.offsetHeight; g.last = axis === 'x' ? p.clientX : p.clientY; g.t = e.timeStamp; g.v = 0;
+        g.el.style.transition = 'none'; g.el.style.visibility = 'visible'; scrim.classList.add('on');
       }
       if (e.cancelable) e.preventDefault();
-      g.v = (p.clientX - g.last) / Math.max(1, e.timeStamp - g.t); g.last = p.clientX; g.t = e.timeStamp;
-      g.pos = Math.min(0, Math.max(-g.w, (g.open ? 0 : -g.w) + dx * (g.open ? 1 : 1.6)));                      // reaches fully open near the middle of the screen
-      place(g.pos);
+      const m = P[g.id], at = m.axis === 'x' ? p.clientX : p.clientY, d = (m.axis === 'x' ? dx : dy) * m.dir;
+      g.v = (at - g.last) * m.dir / Math.max(1, e.timeStamp - g.t); g.last = at; g.t = e.timeStamp;
+      g.out = Math.max(0, Math.min(g.size, g.open ? g.size + d : d * (m.axis === 'x' ? 1.6 : 1.3)));          // how much of the menu is showing
+      g.el.style.transform = `translate${m.axis.toUpperCase()}(${(g.out - g.size) * m.dir}px)`;
     }, { passive: false });
     const end = e => {
-      if (!g || !g.on) { g = null; return; }
-      const open = e.type === 'touchcancel' ? g.open : Math.abs(g.v) > 0.4 ? g.v > 0 : g.pos > -g.w * 0.55;
-      g = null; d.style.transition = ''; void d.offsetWidth; free();
-      if (open) openDrawer('toc'); else closeAll();
+      if (!g || !g.id) { g = null; return; }
+      const { id, el: d } = g, way = g.open ? -1 : 1, done = (g.open ? g.size - g.out : g.out) / g.size;         // how far it was moved, open or shut
+      const go2 = e.type !== 'touchcancel' && (g.v * way > 0.4 || (done > 0.2 && g.v * way > -0.1)), open = go2 ? !g.open : g.open;
+      g = null; d.style.transition = ''; void d.offsetWidth; d.style.transform = d.style.visibility = '';
+      if (open) openDrawer(id); else closeAll();
     };
     document.addEventListener('touchend', end); document.addEventListener('touchcancel', end);
   }
