@@ -76,7 +76,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = 'b33bd734a6';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '37c02f7de0';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -837,7 +837,7 @@
     if (R.pascha) rows = [{ kind: 'rubric', en: 'During Holy Week the readings of each hour are in the Holy Pascha book (Readings › Holy Pascha).' }];
     else if (R.missing && def.part !== 'synax') rows = [{ kind: 'rubric', en: (R.missing === 'lent' ? 'Great Lent weekday' : 'Holy Fifty Days weekday') + ' readings come from the ' + (R.missing === 'lent' ? 'Katameros of Great Lent' : 'Katameros of the Holy Fifty Days') + ', which is not in the library yet.' }];
     else if (def.part === 'synax') {
-      const S2 = await getJSON('data/synaxarium.json');
+      const S2 = await getJSON('data/synaxarium-2026.json');
       const e = S2.days[c.m + '-' + c.d] || null, A = e && e.ar;
       rows = await deaconSlice('dc-basil-deacon', 'APEKRAN', 'THE TRISAGION');
       // English and Arabic Synaxarium layered side by side; whichever exists is shown. Machine translation
@@ -955,7 +955,7 @@
       if (!part) { out.push(r); continue; }
       if (part === 'synax') {
         const easter = CopticCal.easterJDN(CopticCal.jdnToGreg(j).y);
-        const e = (await getJSON('data/synaxarium.json')).days[c.m + '-' + c.d], at = (e && e.ar && e.ar.titles) || [], et = (e && e.titles) || [];
+        const e = (await getJSON('data/synaxarium-2026.json')).days[c.m + '-' + c.d], at = (e && e.ar && e.ar.titles) || [], et = (e && e.titles) || [];
         const dn = l => CopticCal.formatCoptic(j, l).replace(/[,،]/g, '').split(/\s+/).slice(0, 2), de = dn('en'), da = dn('ar');
         const day = de.find(x => /\d/.test(x)) || String(c.d), mon = en => (en ? de : da).find(x => !/[\d٠-٩]/.test(x)) || '';
         const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
@@ -1125,7 +1125,7 @@
         const j = nowJDN(), c = CopticCal.jdnToCoptic(j);
         // only the names of the day's saints and feasts, never the story
         // every commemoration of the day from the Synaxarium (not only the saints that have composed hymns)
-        const e = (await getJSON('data/synaxarium.json')).days[c.m + '-' + c.d] || {};
+        const e = (await getJSON('data/synaxarium-2026.json')).days[c.m + '-' + c.d] || {};
         const short = x => (x || '').replace(/\s+On this day[\s\S]*$/, '').replace(/^[\d.\s]+/, '').replace(/^The (?:Commemoration|Martyrdom|Departure) of (?:the )?/i, '').replace(/\.$/, '').slice(0, 70);
         let list = (e.stories || []).map(st => S.ui === 'ar' && st.ar ? st.ar.title : short(st.en && st.en.title)).filter(Boolean);
         if (!list.length) list = (e.titles || []).map(short);
@@ -1559,7 +1559,7 @@
           line('Praxis', 'rd-l-acts', l.acts), line('Liturgy Psalm', 'rd-l-pg', l.psalm), line('Liturgy Gospel', 'rd-l-pg', l.gospel)));
       }
       const c = CopticCal.jdnToCoptic(j);
-      const syn = (await getJSON('data/synaxarium.json')).days[c.m + '-' + c.d];
+      const syn = (await getJSON('data/synaxarium-2026.json')).days[c.m + '-' + c.d];
       if (syn) out.push(el('h2', { class: 'ctitle' }, 'Synaxarion'), el('div', { class: 'list' }, syn.titles.map(x => el('a', { class: 'li', href: '#/doc/rd-l-synax' }, el('span', { class: 't' }, x)))));
       if (R.src) out.push(el('p', { class: 'note', style: 'padding:0 16px' }, R.src));
     }

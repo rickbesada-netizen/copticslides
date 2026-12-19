@@ -5,7 +5,8 @@ Source: the Synaxarium table of the Katameros API database (MIT, github.com/pier
 Core/KatamerosDatabase.db), which follows the current Coptic Orthodox Synaxarium (Holy Synod revision)
 in English and Arabic, one row per commemoration, aligned between the languages by StoryId.
 
-Usage: python3 build-synaxarium.py KatamerosDatabase.db reader/data/synaxarium.json
+Usage: python3 build-synaxarium.py KatamerosDatabase.db reader/data/synaxarium-2026.json
+(the app reads synaxarium-2026.json; a new name forces phones holding an old copy to load it)
 
 Output, per day "M-D":
   stories: [{en: {title, paras}, ar: {title, paras}}]   every commemoration, in church order
