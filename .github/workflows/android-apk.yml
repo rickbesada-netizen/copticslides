@@ -5,6 +5,9 @@ on:
     paths:
       - 'android-app/**'
       - '.github/workflows/android-apk.yml'
+      - 'reader/data/**'
+      - 'reader/js/**'
+      - 'assets/**'
   workflow_dispatch:
 jobs:
   apk:
@@ -24,6 +27,16 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
+      - name: Bundle the website inside the app for offline use
+        run: |
+          S=android-app/app/src/main/assets/site
+          rm -rf "$S" && mkdir -p "$S"
+          cp index.html manifest.webmanifest sw.js "$S"/
+          cp -r assets icons praise bible readings "$S"/
+          mkdir -p "$S/reader"
+          cp reader/index.html reader/manifest.webmanifest reader/sw.js reader/offline.json "$S/reader"/
+          cp -r reader/css reader/js reader/fonts reader/theme reader/icons reader/data reader/img "$S/reader"/
+          du -sh "$S"
       - name: Build installable APK
         working-directory: android-app
         run: gradle --no-daemon assembleDebug
@@ -44,5 +57,5 @@ jobs:
         run: |
           gh release create "android-build-${{ github.run_number }}" CopticSlides-Android.apk \
             --title "Coptic Slides Android build ${{ github.run_number }}" \
-            --notes "Installable Android testing APK. Download CopticSlides-Android.apk from Assets. Website content updates automatically; native app changes require installing a new build." \
+            --notes "Installable Android testing APK. Download CopticSlides-Android.apk from Assets. Works fully offline: the whole website is bundled inside the app. When online, website content updates arrive automatically; native app changes require installing a new build." \
             --latest

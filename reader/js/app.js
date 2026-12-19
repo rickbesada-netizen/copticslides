@@ -845,6 +845,11 @@
       const fifty = (() => { const E = CopticCal.easterJDN(CopticCal.jdnToGreg(j).y); return j > E && j <= E + 49; })();
       const body = fifty ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
           { kind: 'rubric', en: 'The Synaxarium is not read during the Holy Fifty Days.', ar: 'لا يقرأ السنكسار في أيام الخماسين المقدسة.' }]
+        : (e && e.stories && e.stories.length) ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
+          // every commemoration of the day, each title followed by its story, English and Arabic side by side
+          ...e.stories.flatMap(s => { const E = s.en || { title: '', paras: [] }, Ar = s.ar; return [
+            { kind: 'rubric', en: E.title, ar: Ar ? Ar.title : undefined, tr: !Ar },
+            ...zip(E.paras, (Ar && Ar.paras) || [], (en, ar) => ({ en, ar, tr: !Ar }))]; })]
         : (e && (e.paras.length || (A && A.paras.length))) ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
           ...zip(e.titles || [], (A && A.titles) || [], (en, ar) => ({ kind: 'rubric', en, ar, tr: !A })),
           ...zip(e.paras || [], (A && A.paras) || [], (en, ar) => ({ en, ar, tr: !A }))]
@@ -957,7 +962,8 @@
         if (j > easter && j <= easter + 49) out.push({ kind: 'rubric', cls: 'spoken', en: 'The Synaxarium is not read during the Holy Fifty Days.', ar: 'لا يقرأ السنكسار في أيام الخماسين المقدسة.' });
         else if (e) {
           out.push({ kind: 'heading', en: 'Synaxarium: ' + copText(j), ar: 'السنكسار' });
-          (et.length ? et.map(x => ({ en: x })) : at.map(x => ({ ar: x }))).forEach(x => out.push(x));   // the two books list different saints, so they are not put side by side
+          (e.stories ? e.stories.map(s => ({ en: s.en && s.en.title, ar: s.ar && s.ar.title }))   // aligned by commemoration
+            : et.length ? et.map(x => ({ en: x })) : at.map(x => ({ ar: x }))).forEach(x => out.push(x));
           out.push({ kind: 'link', href: '#/doc/rd-l-synax', en: 'Read the full Synaxarium', ar: 'اقرأ السنكسار كاملاً' });
         }
         continue;
@@ -1943,7 +1949,20 @@
     window.addEventListener('resize', () => { if (Math.abs(window.innerWidth - lastW) > 120 && current.id) { lastW = window.innerWidth; renderDoc(); } });
     window.addEventListener('hashchange', route);
     route();
-    if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) offlineSetup();
+  }
+  // Download the whole reader for offline use and show a small progress pill while it runs.
+  function offlineSetup() {
+    const pill = el('div', { class: 'offline-pill', role: 'status', 'aria-live': 'polite' }); document.body.append(pill);
+    const ar = () => S.ui === 'ar', show = (t, ms) => { pill.textContent = t; pill.classList.add('on'); clearTimeout(pill._t); if (ms) pill._t = setTimeout(() => pill.classList.remove('on'), ms); };
+    const done = () => { try { return localStorage.getItem('lr.offline') === '1'; } catch (e) { return false; } };
+    navigator.serviceWorker.addEventListener('message', ev => {
+      const m = ev.data; if (!m || m.type !== 'offline') return;
+      if (m.state === 'progress' && m.total > 2e6) show((ar() ? 'جارٍ التنزيل للاستخدام بدون إنترنت ' : 'Downloading for offline use ') + Math.min(99, Math.floor(100 * m.done / m.total)) + '%');
+      else if (m.state === 'ready') { if (!done() || m.fresh) show(ar() ? 'التطبيق جاهز للعمل بدون إنترنت' : 'Ready to use offline', 3500); try { localStorage.setItem('lr.offline', '1'); } catch (e) { } }
+      else if (m.state === 'partial') pill.classList.remove('on');
+    });
+    navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(r => { if (navigator.onLine !== false && r.active) r.active.postMessage('precache'); }).catch(() => {});
   }
   init();
 })();

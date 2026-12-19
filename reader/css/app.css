@@ -4,14 +4,13 @@
 @font-face {
   font-family: 'Traditional Bohairic';
   src: local('FreeSerifAvvaShenouda'),
-       url('https://cdn.jsdelivr.net/gh/abanobmikaeel/coptic.io@1a2f16a7e05f2e29d18a994ce65da4fb52cd11be/apps/web/public/fonts/FreeSerifAvvaShenouda.ttf') format('truetype'),
-       url('https://st-takla.org/Dlds/fonts/webfont/FreeSerifAvvaShenouda.ttf') format('truetype');
+       url(../fonts/avva-shenouda.woff2) format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
   unicode-range: U+0020-0040,U+005B-0060,U+007B-007E,U+0300-036F,U+0370-03FF,U+2C80-2CFF;
 }
-@font-face { font-family: 'Antinoou Web'; src: local('Antinoou'), url('https://cdn.jsdelivr.net/gh/CopticScriptorium/coptic-nlp@master/antinoou-webfont.woff') format('woff'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Antinoou Web'; src: local('Antinoou'), url(../fonts/antinoou.woff2) format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
 @font-face{font-family:'Kufam';src:url(../fonts/kufam-latin.woff2) format('woff2');font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212}
 @font-face{font-family:'Kufam';src:url(../fonts/kufam-arabic.woff2) format('woff2');font-weight:400 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC}
 @font-face{font-family:'Garamond';src:url(../fonts/garamond-400.woff2) format('woff2');font-weight:400;font-display:swap}
@@ -301,3 +300,6 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 @media print { .bar, .drawer, .scrim, .pager, .colhdr { display: none !important; } body { background: none; padding: 0; } }
 .infopanel .links { display: grid; }
 .infopanel .links a { padding: 12px 0; border-top: 1px solid var(--line); font-size: 19px; font-weight: 600; text-decoration: none; color: var(--accent); }
+/* offline download progress */
+.offline-pill{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:9999;background:#3a1838;color:#f5d799;font:500 14px/1.2 system-ui,sans-serif;padding:9px 16px;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.35);transition:opacity .25s,transform .25s;white-space:nowrap}
+.offline-pill.on{opacity:1;transform:translate(-50%,0)}
