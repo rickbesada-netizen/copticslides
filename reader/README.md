@@ -30,7 +30,9 @@ An offline-capable Coptic liturgical reader, organised like a content library
 * Search across English, Coptic and Arabic (Arabic search ignores vowel marks and hamza forms).
 * App language: English, العربية, Français, Español, Deutsch, Italiano.
 * Themes: Projector (book style), Dark, Light, Sepia. Adjustable text size, side-by-side or stacked layout.
-* Installable app (PWA) that works offline after first use.
+* Installable app (PWA) that works fully offline: on first open it downloads every file it uses
+  (listed in `offline.json`, about 41 MB) and keeps them; a small pill shows the progress.
+* The full Synaxarium: every commemoration of every day (Holy Synod edition), English and Arabic side by side.
 
 ## Run locally
 
@@ -57,6 +59,8 @@ js/translit.js                 transliteration engines (Coptic↔Latin/Arabic, A
 js/calendar.js                 Coptic calendar and Easter computus
 js/i18n.js                     interface translations
 data/library.json              books → groups → sections
+data/synaxarium.json           every commemoration of every day, EN + AR (tools/build-synaxarium.py)
+offline.json                   files kept for offline use (tools/build-offline-manifest.py; rerun after any change)
 data/resurrection.json         Resurrection Feast content
 data/pascha/*.json             Holy Pascha content (one file per day)
 img/res/                       Resurrection slides that are pictures only (hymn vocalisation charts etc.)

@@ -8,7 +8,15 @@ import android.os.Bundle;
 import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
+import android.net.ConnectivityManager;
+import android.net.NetworkCapabilities;
+import android.webkit.ServiceWorkerClient;
+import android.webkit.ServiceWorkerController;
 import android.webkit.ValueCallback;
+import android.webkit.WebResourceResponse;
+import java.io.InputStream;
+import java.util.HashMap;
+import java.util.Map;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
@@ -72,7 +80,16 @@ public class MainActivity extends Activity {
         settings.setAllowContentAccess(false);
         settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
         settings.setMediaPlaybackRequiresUserGesture(true);
+        // The whole website is bundled inside the app (assets/site, copied in by the APK build), so with no
+        // connection every page, the Synaxarium, the readings and the library still open. When the phone is
+        // online the live website is used, so content updates still arrive without a new APK.
+        if (android.os.Build.VERSION.SDK_INT >= 24) {
+            ServiceWorkerController.getInstance().setServiceWorkerClient(new ServiceWorkerClient() {
+                @Override public WebResourceResponse shouldInterceptRequest(WebResourceRequest request) { return offlineAsset(request); }
+            });
+        }
         web.setWebViewClient(new WebViewClient() {
+            @Override public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) { return offlineAsset(request); }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 Uri uri=request.getUrl();
                 if ("https".equalsIgnoreCase(uri.getScheme()) && "copticslides.netlify.app".equalsIgnoreCase(uri.getHost())) return false;
@@ -107,6 +124,40 @@ public class MainActivity extends Activity {
         setContentView(root);
         if(savedInstanceState!=null) web.restoreState(savedInstanceState);
         else web.loadUrl(HOME);
+    }
+    private static final Map<String,String> MIME = new HashMap<>();
+    static {
+        MIME.put("html","text/html"); MIME.put("js","text/javascript"); MIME.put("css","text/css"); MIME.put("json","application/json");
+        MIME.put("webmanifest","application/manifest+json"); MIME.put("svg","image/svg+xml"); MIME.put("png","image/png"); MIME.put("jpg","image/jpeg");
+        MIME.put("jpeg","image/jpeg"); MIME.put("webp","image/webp"); MIME.put("gif","image/gif"); MIME.put("woff2","font/woff2"); MIME.put("woff","font/woff");
+        MIME.put("ttf","font/ttf"); MIME.put("pdf","application/pdf"); MIME.put("txt","text/plain");
+    }
+    private boolean online() {
+        try {
+            ConnectivityManager cm = (ConnectivityManager) getSystemService(CONNECTIVITY_SERVICE);
+            NetworkCapabilities nc = cm.getNetworkCapabilities(cm.getActiveNetwork());
+            return nc != null && nc.hasCapability(NetworkCapabilities.NET_CAPABILITY_VALIDATED);
+        } catch (Exception e) { return true; }
+    }
+    // the bundled copy of a page or file of the website, when the phone is offline
+    private WebResourceResponse offlineAsset(WebResourceRequest request) {
+        Uri uri = request.getUrl();
+        if (!"GET".equalsIgnoreCase(request.getMethod()) || !"copticslides.netlify.app".equalsIgnoreCase(uri.getHost()) || online()) return null;
+        String path = uri.getPath() == null ? "/" : uri.getPath();
+        if (path.endsWith("/")) path += "index.html";
+        if (path.contains("..")) return null;
+        String name = path.substring(path.lastIndexOf('/') + 1);
+        if (!name.contains(".")) path += "/index.html";
+        try {
+            InputStream in = getAssets().open("site" + path);
+            String ext = path.substring(path.lastIndexOf('.') + 1).toLowerCase();
+            String mime = MIME.containsKey(ext) ? MIME.get(ext) : "application/octet-stream";
+            String enc = mime.startsWith("text/") || mime.contains("json") || mime.contains("svg") ? "utf-8" : null;
+            WebResourceResponse r = new WebResourceResponse(mime, enc, in);
+            Map<String,String> h = new HashMap<>(); h.put("Access-Control-Allow-Origin", "*"); h.put("Cache-Control", "no-cache");
+            r.setResponseHeaders(h);
+            return r;
+        } catch (Exception e) { return null; }
     }
     private void addButton(LinearLayout bar,String text,Runnable action) {
         Button b=new Button(this);

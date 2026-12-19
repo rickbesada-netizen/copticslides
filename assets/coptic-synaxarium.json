@@ -1,14 +1,4302 @@
 {
-  "source": "Coptic Synaxarium (uploaded Coptic edition)",
-  "note": "This index is being verified against the supplied Coptic Synaxarium. Ethiopian Synaxarium is excluded. No complete copyrighted source text reproduced.",
-  "days": {
-    "1-1": {
-      "title": "1 Thout — Nayrouz",
-      "commemorations": [
-        "Feast of El-Nayrouz (Coptic New Year)",
-        "Martyrdom of St. Bartholomew the Apostle",
-        "Departure of St. Melyos (Milius), third Pope of Alexandria"
-      ]
-    }
-  }
+"source": "Coptic Orthodox Synaxarium (Holy Synod edition), every commemoration of every day; full text in /reader/data/synaxarium.json",
+"days": {
+"1-1": {
+"title": "1 Thout",
+"commemorations": [
+"Feast of El-Nayrouz (Beginning of the New Coptic Year)",
+"The Commemoration of the Healing of the Righteous Job",
+"The Martyrdom of St. Bartholomew the Apostle",
+"The Departure of Pope Milius (Milio), the Third Patriarch of the See of St. Mark",
+"The Departure of Pope Marcus (Mark) the Fifth, the Ninety-Eighth Patriarch of the See of St. Mark"
+],
+"ar": [
+"عيد النيروز رأس السنة القبطية",
+"تذكار شفاء أيوب الصديق",
+"إستشهاد القديس برثلماوس الرسول",
+"نياحة البابا ميليوس البطريرك الثالث من بطاركة الكرازة المرقسية",
+"نياحة البابا مرقس الخامس البطريرك الثامن والتسعين من بطاركة الكرازة المرقسية"
+]
+},
+"1-2": {
+"title": "2 Thout",
+"commemorations": [
+"The Martyrdom of St. John the Baptist",
+"The Martyrdom of St. Dasya the Soldier"
+],
+"ar": [
+"إستشهاد القديس العظيم يوحنا المعمدان",
+"إستشهاد القديس داسيه الجندى"
+]
+},
+"1-3": {
+"title": "3 Thout",
+"commemorations": [
+"A Council held in the city of Alexandria, during the papacy of Pope Dionysius, in reference to the immortality of the spirit",
+"The Departure of St. Theodora the Penitent (of Alexandria)"
+],
+"ar": [
+"أجتماع مجمع مقدس بمدينة الإسكندرية فى عهد البابا ديونيسيوس بشأن خلود النفس",
+"نياحة القديسة ثيؤدورة التائبة"
+]
+},
+"1-4": {
+"title": "4 Thout",
+"commemorations": [
+"The Commemoration of Joshua, the son of Nun",
+"The Departure of Pope Macarius II, 69th Pope of Alexandria",
+"The Departure of St. Verena"
+],
+"ar": [
+"تذكار نياحة يشوع بن نون",
+"نياحة البابا مكاريوس الثانى البطريرك التاسع والستين من بطاركة الكرازة المرقسية",
+"نياحة القديسة فيرينا"
+]
+},
+"1-5": {
+"title": "5 Thout",
+"commemorations": [
+"The Martyrdom of Saint Sophia"
+],
+"ar": [
+"إستشهاد القديسة صوفيا"
+]
+},
+"1-6": {
+"title": "6 Thout",
+"commemorations": [
+"The Martyrdom of Isaiah the Prophet, Son of Amoz",
+"The Martyrdom of Saint Basilissa"
+],
+"ar": [
+"إستشهاد إشعياء النبى",
+"إستشهاد القديسة باشيلية أو باسيليا"
+]
+},
+"1-7": {
+"title": "7 Thout",
+"commemorations": [
+"The Departure of Pope Dioscorus, 25th Pope of Alexandria",
+"The Departure of Pope Youannes (John) XII, 93rd Pope of Alexandria",
+"The Martyrdom of St. Rebecca and her five children, Agathon, Peter, John, Amun and Amuna",
+"The Departure of St. Severian (Severianus), Bishop of Gabala"
+],
+"ar": [
+"نياحة البابا ديسقوروس البطريرك الخامس والعشرين من بطاركة الكرازة المرقسية",
+"نياحة البابا يوأنس الثانى عشر البطريرك الثالث والتسعين من بطاركة الكرازة المرقسية",
+"إستشهاد القديسة رفقة وأولادها الخمسة أغاثون وبطرس ويوحنا وآمون وآمونه",
+"نياحة القديس سوريانوس أسقف جبلة"
+]
+},
+"1-8": {
+"title": "8 Thout",
+"commemorations": [
+"The Departure of Moses the Prophet",
+"The Martyrdom of Zacharias the Priest",
+"The Martyrdom of St. Dimides (Diomede), the Presbyter"
+],
+"ar": [
+"نياحة موسى النبى",
+"إستشهاد زكريا الكاهن",
+"استشهاد القديس ديميدس القس"
+]
+},
+"1-9": {
+"title": "9 Thout",
+"commemorations": [
+"The Martyrdom of St. Pisora the Bishop",
+"The Martyrdom of the Honorable Bishops, Pilus and Nylios"
+],
+"ar": [
+"إستشهاد الأب القديس الأنبا بيسورة الأسقف",
+"إستشهاد الأسقفين الجليلين بيليوس ونيلوس"
+]
+},
+"1-10": {
+"title": "10 Thout",
+"commemorations": [
+"The Martyrdom of Sts. Youannes the Egyptian and his companions",
+"The Martyrdom of Saint Matruna",
+"The Commemoration of Sts. Basin and Her Three Children"
+],
+"ar": [
+"إستشهاد القديس يوأنس المصرى",
+"إستشهاد القديسة مطرونة",
+"تذكار إستشهاد القديسة باسين وأولادها الثلاثة"
+]
+},
+"1-11": {
+"title": "11 Thout",
+"commemorations": [
+"The Martyrdom of Saint Basilides (Wasilides), the Minister",
+"The Martyrdom of the Three Farmers in Esna"
+],
+"ar": [
+"إستشهاد القديس واسيليدس الوزير",
+"إستشهاد الثلاثة فلاحين في مدينة إسنا"
+]
+},
+"1-12": {
+"title": "12 Thout",
+"commemorations": [
+"The Commemoration of the Archangel Michael",
+"The Commemoration of the Assembly of the Third Ecumenical Council at Ephesus",
+"The Translocation of the relics of Sts. Clemus (Aklimos) and his companions"
+],
+"ar": [
+"تذكار رئيس الملائكة الجليل ميخائيل",
+"تذكار أنعقاد المجمع المسكونى بأفسس",
+"تذكار نقل أعضاء الشهداء إقليمس وأصحابه إلى مدينة الإسكندرية"
+]
+},
+"1-13": {
+"title": "13 Thout",
+"commemorations": [
+"The Commemoration of the Miracle performed by St. Basilius (Basil) the Great, Bishop of Caesarea, Cappadocia",
+"The Departure of Pope Mettaos II (Matthew II), 90th Patriarch of the See of St. Mark"
+],
+"ar": [
+"تذكار الأعجوبة التى صنعها القديس باسيليوس الكبير أسقف قيصرية الكبادوك",
+"نياحة البابا متاؤس الثانى البطريرك التسعين من بطاركة الكرازة المرقسية"
+]
+},
+"1-14": {
+"title": "14 Thout",
+"commemorations": [
+"The Departure of St. Agathon the Stylite",
+"The Martyrdom of Sts. Felix and Regula, his Sister, and St. Exuperantius"
+],
+"ar": [
+"نياحة القديس أغاثون العمودى",
+"استشهاد القديس فيلكس وريجولا أخته والقديس أكسيوبرانتيوس"
+]
+},
+"1-15": {
+"title": "15 Thout",
+"commemorations": [
+"The Translocation of the Body of St. Stephen the Archdeacon",
+"The Departure of Anba Athanasius El-Quosy"
+],
+"ar": [
+"نقل جسد القديس إسطفانوس رئيس الشمامسة إلى القسطنطينية",
+"نياحة الأنبا أثناسيوس القوصي"
+]
+},
+"1-16": {
+"title": "16 Thout",
+"commemorations": [
+"The Consecration of the church of Resurrection in Jerusalem"
+],
+"ar": [
+"تكريس كنيسة القيامة بأورشليم"
+]
+},
+"1-17": {
+"title": "17 Thout",
+"commemorations": [
+"The commemoration of the Celebration of the Honorable Cross in the Church of Resurrection",
+"The Martyrdom of St. Castor, the Presbyter",
+"The Departure of St. Theognosta",
+"The Departure of the Saint el-Moallem (Master) Girgis el-Gohari"
+],
+"ar": [
+"تذكار الإحتفال بالصليب المجيد في كنيسة القيامة",
+"إستشهاد القديس قسطور القس",
+"نياحة القديسة ثاؤغنسطا",
+"نياحة القديس المعلم جرجس الجوهرى"
+]
+},
+"1-18": {
+"title": "18 Thout",
+"commemorations": [
+"The Second day of the Feast of the Cross",
+"The Martyrdom of St. Prophorius (Porphyrius)",
+"The Martyrdom of St. Stephen the Presbyter, and St. Niceta (Niketa)"
+],
+"ar": [
+"ثانى يوم عيد الصليب المجيد",
+"إستشهاد القديس بروفوريوس",
+"إستشهاد القديس إسطفانوس القس والقديسة نيكيتى"
+]
+},
+"1-19": {
+"title": "19 Thout",
+"commemorations": [
+"The Third day of the Feast of the Cross",
+"The Commemoration of the lifting up of St. Gregory, from the Pit"
+],
+"ar": [
+"ثالث يوم عيد الصليب المجيد",
+"تذكار إصعاد القديس غريغوريوس من الجب"
+]
+},
+"1-20": {
+"title": "20 Thout",
+"commemorations": [
+"The Departure of St. Theopista",
+"The Departure of Pope Athanasius the Second, the Twenty-Eighth Patriarch of the See of St. Mark",
+"The Martyrdom of St. Melitina the Virgin"
+],
+"ar": [
+"نياحة القديسة ثاؤبستى",
+"نياحة البابا أثناسيوس الثانى البطريرك الثامن والعشرين من بطاركة الكرازة المرقسية",
+"إستشهاد القديسة ملاتينى العذراء"
+]
+},
+"1-21": {
+"title": "21 Thout",
+"commemorations": [
+"The Commemoration of the Virgin St. Mary, the Theotokos",
+"The Martyrdom of St. Cyprian (Cyprianus) the Bishop and St. Justina"
+],
+"ar": [
+"تذكار والدة الإله القديسة مريم",
+"إستشهاد القديس كبريانوس الأسقف والقديسة يوستينة"
+]
+},
+"1-22": {
+"title": "22 Thout",
+"commemorations": [
+"The Martyrdom of Saints Cotylas (Kobtlas) and Axoua, his Sister, and Tatas, his Friend",
+"The Martyrdom of St. Julius of Aqfahs (El-Akfehasi), the Writer of the Biography of Martyrs, and his companions"
+],
+"ar": [
+"إستشهاد القديسين كوتلاس وإكسوا أخته وتاتاس صديقهما",
+"إستشهاد القديس يوليوس الأقفهصى كاتب سير الشهداء ومن معه"
+]
+},
+"1-23": {
+"title": "23 Thout",
+"commemorations": [
+"The Martyrdom of Sts. Eunapius (Onanius) and Andrew his Brother",
+"The Commemoration of the Martyr St. Thecla"
+],
+"ar": [
+"إستشهاد القديسين البارين أونانيوس وأندراوس أخيه",
+"تذكار القديسة الشهيدة تكلا"
+]
+},
+"1-24": {
+"title": "24 Thout",
+"commemorations": [
+"The Martyrdom of St. Quadratus, One of the Seventy Disciples",
+"The Departure of St. Gregory, the Theologian",
+"The Departure of St. Gregory, the Monk"
+],
+"ar": [
+"إستشهاد القديس كودارتس أحد السبعين رسولاً",
+"نياحة القديس غريغوريوس الثيئولوغوس",
+"نياحة القديس غريغوريوس الراهب"
+]
+},
+"1-25": {
+"title": "25 Thout",
+"commemorations": [
+"The Departure of Jonah, the Great Prophet",
+"The Martyrdom of St. Maurice, the Leader of the Theban Legion"
+],
+"ar": [
+"نياحة يونان النبى",
+"إستشهاد القديس موريس قائد الفرقة الطيبية"
+]
+},
+"1-26": {
+"title": "26 Thout",
+"commemorations": [
+"The Annunciation of Zacharias the Priest with the Birth of John the Baptist"
+],
+"ar": [
+"بشارة زكريا الكاهن بميلاد يوحنا المعمدان"
+]
+},
+"1-27": {
+"title": "27 Thout",
+"commemorations": [
+"The Martyrdom of St. Eustathius, his Two Sons and his Wife"
+],
+"ar": [
+"إستشهاد القديس اسطاثيوس وزوجته وولديه"
+]
+},
+"1-28": {
+"title": "28 Thout",
+"commemorations": [
+"The Martyrdom of Saints Abadir (Apater) and Era-ee (Erini), his Sister"
+],
+"ar": [
+"إستشهاد القديسين أبادير وإيرائي أخته"
+]
+},
+"1-29": {
+"title": "29 Thout",
+"commemorations": [
+"The Commemoration of the Three Major Feasts of the Lord",
+"The Martyrdom of St. Arbsima (Repsima), Agatha her Mother and the 72 Virgins",
+"The Martyrdom of St. Febronia (the Coptic Nun)"
+],
+"ar": [
+"تذكار الأعياد الثلاثة السيدية الكبرى وهي البشارة والميلاد والقيامة",
+"إستشهاد القديسة أربسيما وأغاثى أمها ومن معهما",
+"إستشهاد القديسة فيبرونيا"
+]
+},
+"1-30": {
+"title": "30 Thout",
+"commemorations": [
+"The Commemoration of the Miracle that God Performed for St. Athanasius the Apostolic"
+],
+"ar": [
+"تذكار المعجزة التي صنعها الرب مع القديس أثناسيوس الرسولى البطريرك العشرين للكرازة المرقسية"
+]
+},
+"2-1": {
+"title": "1 Paopi",
+"commemorations": [
+"The Martyrdom of Saint Anastasia"
+],
+"ar": [
+"إستشهاد القديسة أنسطاسية"
+]
+},
+"2-2": {
+"title": "2 Paopi",
+"commemorations": [
+"The Coming of Saint Severus, Patriarch of Antioch, to Egypt"
+],
+"ar": [
+"تذكار مجئ القديس ساويرس بطريرك أنطاكية الي مصر"
+]
+},
+"2-3": {
+"title": "3 Paopi",
+"commemorations": [
+"The Departure of St. Siemon II, 51st Pope of the See of St. Mark",
+"The Martyrdom of Sts. Ursus and Victor of the Theban Legion",
+"The Departure of Empress Theodora",
+"The Martyrdom of St. John El-Ashruby, the Soldier"
+],
+"ar": [
+"نياحة البابا سيمون الثاني البطريرك الحادي والخمسون من بطاركة الكرازة المرقسية",
+"إستشهاد القديسين أورسوس وبقطر من الفرقة الطيبية",
+"نياحة القديسة ثيودورة",
+"أستشهاد القديس يوحنا الجُندي الأشروبي"
+]
+},
+"2-4": {
+"title": "4 Paopi",
+"commemorations": [
+"The Martyrdom of St. Bacchus, the Friend of St. Sergius"
+],
+"ar": [
+"إستشهاد القديس واخس رفيق القديس سرجيوس"
+]
+},
+"2-5": {
+"title": "5 Paopi",
+"commemorations": [
+"The Martyrdom of St. Paul, Patriarch of Constantinople",
+"The Departure of Anba Peter, Bishop of El-Bahnasa"
+],
+"ar": [
+"استشهاد القديس بولس بطريرك القسطنطينية",
+"نياحة الأنبا بطرس أسقف البهنسا"
+]
+},
+"2-6": {
+"title": "6 Paopi",
+"commemorations": [
+"The Departure of the Righteous Hannah, Mother of Samuel, the Prophet"
+],
+"ar": [
+"نياحة الصديقة حنة أم صموئيل النبي"
+]
+},
+"2-7": {
+"title": "7 Paopi",
+"commemorations": [
+"The Departure of St. Paul of Tammoh"
+],
+"ar": [
+"نياحة القديس الأنبا بولا الطموهي"
+]
+},
+"2-8": {
+"title": "8 Paopi",
+"commemorations": [
+"The Martyrdom of St. Matra",
+"The Martyrdom of the Saints Abba Or, Tosia (Susanna) and their Children",
+"The Departure of Abba Agathon, the Hermit"
+],
+"ar": [
+"إستشهاد القديس مطرا",
+"إستشهاد القديسين أباهور وطوسيا واولادهما",
+"نياحة القديس الانبا اغاثون المتوحد"
+]
+},
+"2-9": {
+"title": "9 Paopi",
+"commemorations": [
+"The Departure of Pope Omanious (Eumenes), the Seventh Patriarch of the See of St. Mark",
+"The Commemoration of St. Simon (Simeon), the Bishop"
+],
+"ar": [
+"نياحة البابا أومانيوس البطريرك السابع من بطاركة الكرازة المرقسية",
+"تذكار القديس سمعان الإسقف"
+]
+},
+"2-10": {
+"title": "10 Paopi",
+"commemorations": [
+"The Martyrdom of St. Sergius, the Friend of St. Bacchus"
+],
+"ar": [
+"استشهاد القديس سرجيوس رفيق واخس"
+]
+},
+"2-11": {
+"title": "11 Paopi",
+"commemorations": [
+"The Departure of St. James, Patriarch of Antioch",
+"The Departure of St. Pelagia, the Penitent"
+],
+"ar": [
+"نياحة الأنبا يعقوب بطريرك انطاكية",
+"نياحة القديسة بيلاجية التائبة"
+]
+},
+"2-12": {
+"title": "12 Paopi",
+"commemorations": [
+"The Commemoration of the Honorable Archangel Michael",
+"The Martyrdom of St. Matthew the Evangelist",
+"The Departure of Abba Demetrius I, the Vinedresser, 12th Patriarch of Alexandria"
+],
+"ar": [
+"تذكار رئيس الملائكة الجليل ميخائيل",
+"إستشهاد القديس متي الانجيلي البشير",
+"نياحة البابا القديس ديمتريوس الكرام البطريرك الثانى عشر من بطاركة الكرازة المرقسية"
+]
+},
+"2-13": {
+"title": "13 Paopi",
+"commemorations": [
+"The Departure of Saint Zacharias, the Monk"
+],
+"ar": [
+"نياحة القديس زكريا الراهب"
+]
+},
+"2-14": {
+"title": "14 Paopi",
+"commemorations": [
+"The Departure of St. Philip, One of the Seven Deacons"
+],
+"ar": [
+"نياحة القديس فيلبس أحد الشمامسة السبعة"
+]
+},
+"2-15": {
+"title": "15 Paopi",
+"commemorations": [
+"The Martyrdom of Saint Panteleimon, the Physician"
+],
+"ar": [
+"أستشهاد بندلائيمون الطبيب"
+]
+},
+"2-16": {
+"title": "16 Paopi",
+"commemorations": [
+"The Departure of St. Agathon, 39th Pope of Alexandria",
+"The Commemoration of the Sts. Carpus, Apollo and Peter"
+],
+"ar": [
+"نياحة الانبا اغاثون البطريرك التاسع والثلاثين من بطاركة الكرازة المرقسية",
+"تذكار القديسين كاربوس وأبولوس وبطرس"
+]
+},
+"2-17": {
+"title": "17 Paopi",
+"commemorations": [
+"The Departure of St. Dioscorus II, 31st Pope of Alexandria"
+],
+"ar": [
+"نياحة البابا ديسقورس الثاني البطريرك الحادي والثلاثين من بطاركة الكرازة المرقسية"
+]
+},
+"2-18": {
+"title": "18 Paopi",
+"commemorations": [
+"The Departure of the Honorable Father Saint Theophilus, 23rd Pope of Alexandria"
+],
+"ar": [
+"نياحة البابا القديس ثاؤفيلس البطريرك الثالث والعشرين من بطاركة الكرازة المرقسية"
+]
+},
+"2-19": {
+"title": "19 Paopi",
+"commemorations": [
+"The Martyrdom of Sts. Theophilus and His Wife in Fayyum",
+"The Assembly of a Council in Antioch against Paul of Samosata"
+],
+"ar": [
+"استشهاد القديس ثاؤفيلس وزوجته",
+"عقد مجمع بإنطاكية لمحاكمة بولس الساموساطى"
+]
+},
+"2-20": {
+"title": "20 Paopi",
+"commemorations": [
+"The Departure of the Great St. John Colobos (the Short)"
+],
+"ar": [
+"نياحة القديس يوحنا القصير"
+]
+},
+"2-21": {
+"title": "21 Paopi",
+"commemorations": [
+"The Commemoration of the Theotokos, the Virgin St. Mary",
+"The Departure of Joel the Prophet",
+"The Relocation of the Body of Lazarus, the Beloved of the Lord",
+"The Departure of Anba Roweis, (St. Freig, Ava Tegi)"
+],
+"ar": [
+"التذكار الشهري لوالدة الإله القديسة مريم",
+"نياحة يوئيل النبي",
+"نقل جسد لعازر حبيب الرب",
+"نياحة القديس الأنبا رويس"
+]
+},
+"2-22": {
+"title": "22 Paopi",
+"commemorations": [
+"The Martyrdom of Saint Luke the Evangelist"
+],
+"ar": [
+"إستشهاد القديس لوقا الانجيلى"
+]
+},
+"2-23": {
+"title": "23 Paopi",
+"commemorations": [
+"The Martyrdom of St. Dionysius, Bishop of Corinth",
+"The Departure of St. Yousab, 52nd Pope of Alexandria"
+],
+"ar": [
+"إستشهاد القديس ديوناسيوس أسقف كورنثوس",
+"نياحة البابا يوساب الأول البطريرك الثانى والخمسين من بطاركة الكرازة المرقسية"
+]
+},
+"2-24": {
+"title": "24 Paopi",
+"commemorations": [
+"The Departure of the Great Father Abba Hilarion, the Monk",
+"The Martyrdom of the Sts. Paul, Longinus and Deenah (Zena)"
+],
+"ar": [
+"نياحة إيلاريون الكبير الراهب",
+"إستشهاد القديسين بولس ولنجينوس ودينة"
+]
+},
+"2-25": {
+"title": "25 Paopi",
+"commemorations": [
+"The Departure of Saint Abib, the Friend of St. Apollo",
+"The Consecration of the Church of the martyr Julius El-Akfehasi (Aqfahs), the Writer of the Biography of Martyrs"
+],
+"ar": [
+"نياحة القديس أبيب صديق القديس أبوللو",
+"تكريس كنيسة الشهيد يوليوس الأقفهصي كاتب سير الشهداء"
+]
+},
+"2-26": {
+"title": "26 Paopi",
+"commemorations": [
+"The Martyrdom of Saint Timon the Apostle",
+"The Commemoration of the Seven Martyrs on the Mount of St. Antonius"
+],
+"ar": [
+"إستشهاد القديس تيمون الرسول أحد السبعين رسولاً وأحد الشمامسة السبعة",
+"تذكار السبعة الشهداء بجبل أنطونيوس"
+]
+},
+"2-27": {
+"title": "27 Paopi",
+"commemorations": [
+"The Martyrdom of St. Macarius, Bishop of Edko (Tkoou)"
+],
+"ar": [
+"إستشهاد القديس مكاريوس أسقف قاو"
+]
+},
+"2-28": {
+"title": "28 Paopi",
+"commemorations": [
+"Martyrdom of the Sts. Marcian (Marcianus) and Mercurius"
+],
+"ar": [
+"إستشهاد القديسين مركيانوس ومركوريوس"
+]
+},
+"2-29": {
+"title": "29 Paopi",
+"commemorations": [
+"The commemoration of the Three Major Feasts of the Lord",
+"The Martyrdom of St. Demetrius of Thessalonica",
+"The Departure of Pope Gabriel VII, the 95th Pope of Alexandria"
+],
+"ar": [
+"تذكار الأعياد الثلاثة السيدية \" البشارة والميلاد والقيامة \"",
+"إستشهاد القديس ديمتريوس التسالونيكى",
+"نياحة البابا القديس غبريال السابع البطريرك الخامس والتسعين من بطاركة الكرازة المرقسية"
+]
+},
+"2-30": {
+"title": "30 Paopi",
+"commemorations": [
+"The Appearance of the Holy Head of St. Mark the Evangelist and the Consecration of his Church",
+"The Departure of St. Ibrahim El-Menofy, the Hermit"
+],
+"ar": [
+"ظهور رأس القديس مارمرقس الإنجيلي الرسول، وتكريس كنيسته",
+"نياحة القديس إبراهيم المتوحد"
+]
+},
+"3-1": {
+"title": "1 Hathor",
+"commemorations": [
+"The Martyrdom of ST. Cleopas the Apostle, one of the two Disciples of Emmaus",
+"The Martyrdom of St. Cyriacus, Bishop of Jerusalem and his Mother",
+"The Martyrdom of the Saints Maximus, Numitius, Victor (Boctor), and Philip (Philopus)",
+"The Martyrdom of St. Anastasia the Elder and St. Cyril (Kyrollos)"
+],
+"ar": [
+"إستشهاد القديس كليوباس الرسول أحد تلميذي عمواس",
+"إستشهاد القديس كرياكوس أسقف أورشليم مع والدته",
+"إستشهاد القديسين مكسيموس ونوميتيوس وبقطر وفيلبس",
+"إستشهاد القديسة أنستاسيا الكبيرة والقديس كيرلس"
+]
+},
+"3-2": {
+"title": "2 Hathor",
+"commemorations": [
+"The Departure of St. Peter III, 27th Pope of Alexandria",
+"The Martyrdom of St. Macarius the Libyan",
+"The Departure of St. Aframios El-Rahawy"
+],
+"ar": [
+"نياحة البابا بطرس الثالث البطريرك السابع والعشرين من بطاركة الكرازة المرقسية",
+"إستشهاد القديس مقار الليبي",
+"نياحة القديس أفراميوس الرهاوي"
+]
+},
+"3-3": {
+"title": "3 Hathor",
+"commemorations": [
+"The Martyrdom of St. Athanasius and His Sister, Irene",
+"The Martyrdom of St. Aghathon",
+"The Departure of St. Cyriacus, from the city of Corinth"
+],
+"ar": [
+"إستشهاد القديس أثناسيوس وأخته إيرينى",
+"إستشهاد القديس أغاثون",
+"نياحة القديس كرياكوس من أهل كورنثوس"
+]
+},
+"3-4": {
+"title": "4 Hathor",
+"commemorations": [
+"The Martyrdom of Saints John and James, Bishops of Persia",
+"The Martyrdom of Anba Thomas, the Bishop",
+"The Martyrdom of Saints Epimachus and Adrianus (Azarianus)"
+],
+"ar": [
+"إستشهاد القديسين يوحنا ويعقوب أسقفي فارس",
+"إستشهاد الأنبا توماس الأسقف",
+"إستشهاد القديسين أبيماخوس وعزريانوس"
+]
+},
+"3-5": {
+"title": "5 Hathor",
+"commemorations": [
+"The Appearance of the Head of St. Longinus, the Soldier",
+"The Martyrdom of St. Timothy, the Deacon",
+"The Relocation of the Body of St. Theodore, the Prince, to the city of Shotb",
+"The Departure of St. Yousab (Joseph) on the Shamah Mount"
+],
+"ar": [
+"ظهور رأس لُنجينوس الجندى",
+"استشهاد القديس تيموثاوس",
+"نقل جسد الأمير تادرس الشاطبي إلى بلدة شطب",
+"نياحة القديس يوساب بجبل شامة"
+]
+},
+"3-6": {
+"title": "6 Hathor",
+"commemorations": [
+"The Commemoration of the Consecration of the church of the Virgin in the Mouharaque Monastery in Quosquam Mount",
+"The Departure of St. Felix, Pope of Rome"
+],
+"ar": [
+"تذكار تكريس كنيسة القديسة العذراء الأثرية بدير المحرق العامر بجبل قسقام",
+"نياحة القديس فيلكس بابا رومية"
+]
+},
+"3-7": {
+"title": "7 Hathor",
+"commemorations": [
+"The Consecration of the Church of St. George of Cappadocia, in the city of Lydda",
+"The Martyrdom of St. George, the Alexandrian",
+"The Martyrdom of St. Nehroua (Naharua), of Fayyum",
+"The Martyrdom of Sts. Akebsyma, Itala and Joseph",
+"The Departure of St. Mina, Bishop of Tamai (Thmoui) El-Amdid"
+],
+"ar": [
+"تكريس كنيسة الشهيد العظيم مار جرجس الرومانى باللد",
+"إستشهاد القديس مار جرجس الإسكندري",
+"إستشهاد الأنبا نهروه",
+"إستشهاد القديسين أكبسيما وايتالا ويوسف",
+"نياحة القديس الأنبا مينا أسقف تمى الأمديد"
+]
+},
+"3-8": {
+"title": "8 Hathor",
+"commemorations": [
+"The Commemoration of the Four Incorporeal Creatures",
+"The Martyrdom of St. Nikandros, Priest of Myra",
+"The Departure of Father Pierius, Dean of the Theological School of Alexandria"
+],
+"ar": [
+"تذكار الأربعة المخلوقات غير المتجسدين",
+"إستشهاد القديس نيكاندروس كاهن ميرا",
+"نياحة الأب بيريوس مدير مدرسة الإسكندرية اللاهوتية"
+]
+},
+"3-9": {
+"title": "9 Hathor",
+"commemorations": [
+"The Assembly of the First Ecumenical Council at Nicea",
+"The Departure of Pope Isaac, the 41st Pope of Alexandria",
+"The Consecration of the Great Cathedral in Abbasia - Cairo"
+],
+"ar": [
+"إجتماع مجمع نيقية المسكوني الأول",
+"نياحة البابا إسحق البطريرك الحادي والأربعين من بطاركة الكرازة المرقسية",
+"تدشين الكاتدرائية الكبرى بالعباسية – القاهرة"
+]
+},
+"3-10": {
+"title": "10 Hathor",
+"commemorations": [
+"The Martyrdom of the Fifty Virgins and their mother St. Sophia",
+"The Assembly of a Council in Rome because of the glorious Feast of Theophany and the Great Lent"
+],
+"ar": [
+"إستشهاد العذاري الخمسين وأمهن",
+"إجتماع مجمع بروما بسبب عيد الغطاس المجيد والصوم الكبير"
+]
+},
+"3-11": {
+"title": "11 Hathor",
+"commemorations": [
+"The Departure of St. Anna (Hannah), the mother of the Holy Virgin St. Mary",
+"The Martyrdom of St. Michael, the Monk",
+"The Martyrdom of Sts. Archelaus and Elisha the Hegumen"
+],
+"ar": [
+"نياحة القديسة حنة والدة القديسة العذراء مريم",
+"أستشهاد القديس ميخائيل الراهب",
+"أستشهاد القديسين أرشيلاؤس وإليشع القمص"
+]
+},
+"3-12": {
+"title": "12 Hathor",
+"commemorations": [
+"The Commemoration of the Honored Archangel Michael, the Head of the Heavenly Hosts",
+"The Departure of St. John (Youhanna), the Syrian"
+],
+"ar": [
+"تذكار رئيس الملائكة الجليل ميخائيل رئيس جند الرب",
+"نياحة القديس يوحنا السرياني"
+]
+},
+"3-13": {
+"title": "13 Hathor",
+"commemorations": [
+"The Commemoration of the Honorable Archangel Gabriel",
+"The Departure of Pope Zacharias, 64th Pope of Alexandria",
+"The Martyrdom of St. Tadros Tyro",
+"The Departure of St. Timothy, Bishop of Ansena (Antinoe)",
+"The Departure of Anba Yousab (Joseph), in El-Assas Mountain"
+],
+"ar": [
+"تذكار رئيس الملائكة الجليل جبرائيل",
+"نياحة البابا زخارياس البطريرك الرابع والستين من بطاركة الكرازة المرقسية",
+"استشهاد القديس تادرس تيرو",
+"نياحة القديس الأنبا تيموثاوس أسقف أنصنا",
+"نياحة الأنبا يوساب بجبل الأساس"
+]
+},
+"3-14": {
+"title": "14 Hathor",
+"commemorations": [
+"The Departure of St. Martinus, Bishop of Thrace",
+"The Martyrdom of Officer Faros and the Six Hermits"
+],
+"ar": [
+"نياحة القديس مرتينوس أسقف ثراكي",
+"إستشهاد الضابط فاروس ومعلميه"
+]
+},
+"3-15": {
+"title": "15 Hathor",
+"commemorations": [
+"The Martyrdom of Saint Mari-Mina, the Wonder Worker",
+"The Departure of St. John, El-Rabban (Priest-Monk)"
+],
+"ar": [
+"استشهاد القديس مار مينا العجائبي",
+"نياحة القديس يوحنا الربان"
+]
+},
+"3-16": {
+"title": "16 Hathor",
+"commemorations": [
+"The Beginning of the Fast of the Nativity (Advent) in our Coptic Orthodox Church",
+"The Consecration of the Church of St. Abu-Nofer (Onuphrius) the Hermit",
+"The Martyrdom of Saint Yostus, the Bishop",
+"The Departure of Pope Mina II, the 61st Patriarch of the SEE of St. Mark",
+"The Departure of St. Nilus of Sinai"
+],
+"ar": [
+"بدء صوم الميلاد في كنيستنا القبطية الأرثوذكسية",
+"تكريس كنيسة القديس أبي نفر السائح",
+"إستشهاد القديس يسطس الأسقف",
+"نياحة البابا مينا الثاني البطريرك الحادي والستين من بطاركة الكرازة المرقسية",
+"نياحة القديس نيلس السينائي"
+]
+},
+"3-17": {
+"title": "17 Hathor",
+"commemorations": [
+"The Departure of Saint John Chrysostom",
+"The Departure of St. Paul of the Danfeek Mount"
+],
+"ar": [
+"نياحة القديس يوحنا ذهبي الفم",
+"نياحة القديس بولس بجبل دنفيق"
+]
+},
+"3-18": {
+"title": "18 Hathor",
+"commemorations": [
+"The Martyrdom of Saint Philip the Apostle",
+"The Martyrdom of the Two Saints: Atrasis and Yona (Junia)",
+"The Commemoration of the Miracle of Moving the Mokattam Mountain"
+],
+"ar": [
+"إستشهاد القديس فيلبس الرسول",
+"إستشهاد القديستين أدروسيس ويوأنا",
+"تذكار معجزة نقل جبل المقطم"
+]
+},
+"3-19": {
+"title": "19 Hathor",
+"commemorations": [
+"The Consecration of the Church of Sts. Sergius and Bacchus",
+"The Martyrdom of St. Abibus"
+],
+"ar": [
+"تكريس كنيسة سرجيوس وواخس بالرصافة",
+"إستشهاد القديس أبيبوس"
+]
+},
+"3-20": {
+"title": "20 Hathor",
+"commemorations": [
+"The Departure of St. Anianus, 2nd Pope of Alexandria",
+"The Consecration of the Churches of Prince Theodore El-Shotbe, and Prince Theodore El-Mishreke"
+],
+"ar": [
+"نياحة القديس إنيانوس البطريرك الثاني من بطاركة الكرازة المرقسية",
+"تكريس بيعتي الأمير تادرس الشُطبي والأمير تادرس المشرقي"
+]
+},
+"3-21": {
+"title": "21 Hathor",
+"commemorations": [
+"The Commemoration of the Virgin St. Mary, the Theotokos",
+"The Departure of Saint Gregory, the Wonder Worker (Thaumaturgus)",
+"The Departure of Saint Cosma II, 54th Pope of Alexandria",
+"The Departure of St. John El-Tabayse in Assiut Mount",
+"The Commemoration of the Holy Martyrs Alphaeus, Zacchaeus, Romanus and John, and the Commemoration of the Saints Thomas, Victor and Isaac of the City of Ashmunein",
+"The Translocation of the Body of St. Yehness (John) Kama from his monastery to the Syrian Monastery"
+],
+"ar": [
+"تذكار نياحة القديسة مريم العذراء والدة الإله",
+"نياحة القديس غريغوريوس العجائبي",
+"نياحة البابا قسما الثاني البطريرك الرابع والخمسين من بطاركة الكرازة المرقسية",
+"نياحة القديس يوحنا التبايسي بجبل أسيوط",
+"تذكار القديسين حلفا وزكا ورومانوس ويوحنا الشهداء. وتذكار القديسين توما وبقطر وإسحق من الأشمونين",
+"نقل جسد القديس الأنبا يحنس كاما من ديره إلي دير السريان"
+]
+},
+"3-22": {
+"title": "22 Hathor",
+"commemorations": [
+"The Martyrdom of Saints Cosmas, Demian, Their Brothers and Their Mother"
+],
+"ar": [
+"استشهاد القديسين قزمان ودميان وإخوتهما وأمهما"
+]
+},
+"3-23": {
+"title": "23 Hathor",
+"commemorations": [
+"The Departure of St. Cornelius the Centurion",
+"The Consecration of the Church of the Martyr, St. Marina"
+],
+"ar": [
+"نياحة القديس كرنيليوس قائد المئة",
+"تذكار تكريس كنيسة القديسة مارينا الشهيدة"
+]
+},
+"3-24": {
+"title": "24 Hathor",
+"commemorations": [
+"The Commemoration of the Twenty-Four Presbyters",
+"The Martyrdom of Bishop Narcees, and St. Thecla",
+"The Departure of St. Proclus, Patriarch of Constantinople"
+],
+"ar": [
+"تذكار الأربعة والعشرين قسيساً غير المتجسدين",
+"استشهاد الأسقف نارسيس والقديسة تكلا",
+"نياحة البابا بروكلس بطريرك القسطنطينية"
+]
+},
+"3-25": {
+"title": "25 Hathor",
+"commemorations": [
+"The Martyrdom of St. Mercurius Known as the Saint with the Two Swords"
+],
+"ar": [
+"إستشهاد القديس مرقوريوس الشهير بأبي سيفين"
+]
+},
+"3-26": {
+"title": "26 Hathor",
+"commemorations": [
+"The Martyrdom of Sts. Valerian and Tiburtius, His Brother",
+"The Departure of St. Gregory, Bishop of Nyssa"
+],
+"ar": [
+"استشهاد القديس بالاريانوس وأخيه تيبورينوس",
+"نياحة القديس غريغوريوس النيصي أسقف نيصص"
+]
+},
+"3-27": {
+"title": "27 Hathor",
+"commemorations": [
+"The Martyrdom of St. James the Persian (Intercisus, Sawn-Asunder)",
+"The Consecration of the Church of St. Victor Ebn-Romanus"
+],
+"ar": [
+"استشهاد القديس يعقوب الفارسي المقطع",
+"تكريس كنيسة الشهيد بقطر بن رومانوس"
+]
+},
+"3-28": {
+"title": "28 Hathor",
+"commemorations": [
+"The Martyrdom of St. Sarapamon, Bishop of Niku"
+],
+"ar": [
+"إستشهاد القديس صرابامون أسقف نيقيوس"
+]
+},
+"3-29": {
+"title": "29 Hathor",
+"commemorations": [
+"The commemoration of the Three Major Feasts of the Lord",
+"The Martyrdom of St. Peter, “the Seal of the Martyrs”, 17th Pope of Alexandria",
+"The Martyrdom of St. Clement, Pope of Rome",
+"The Martyrdom of St. Catherine of Alexandria"
+],
+"ar": [
+"تذكار الأعياد الثلاثة السيدية الكبري \" البشارة والميلاد والقيامة \"",
+"إستشهاد البابا بطرس \" خاتم الشهداء \" البطريرك السابع عشر من بطاركة الكرسي المرقسي",
+"إستشهاد القديس إكليمنضس الأول بابا روما",
+"إستشهاد القديسة كاترين الإسكندرانية"
+]
+},
+"3-30": {
+"title": "30 Hathor",
+"commemorations": [
+"The Martyrdom of St. Macarius",
+"The Martyrdom of the Monk St. John El-Qalyuby",
+"The Departure of St. Acacius, Patriarch of Constantinople",
+"The Consecration of the Church of Saints Cosmas, Demian, Their Brothers and Their Mother"
+],
+"ar": [
+"إستشهاد القديس مكاريوس",
+"إستشهاد الراهب القديس يوحنا القليوبي",
+"نياحة القديس أكاكيوس بطريرك القسطنطينية",
+"تكريس بيعة القديسين قزمان ودميان وإخوتهما وأمهم"
+]
+},
+"4-1": {
+"title": "1 Koiak",
+"commemorations": [
+"The Departure of Pope Youannes III, the 40th Patriarch of Alexandria",
+"The Departure of Pope Athanasius III, the 76th Patriarch of Alexandria",
+"The Departure of St. Peter El-Rahawy, Bishop of Gaza",
+"The Consecration of the Church of the Martyr Abe-Fam the Soldier, in the city of Abnub",
+"The Consecration of the Church of the Saint Abba Shenouda, the Archimandrite"
+],
+"ar": [
+"نياحة البابا يوأنس الثالث البطريرك الأربعين من بطاركة الكرازة المرقسية",
+"نياحة البابا أثناسيوس الثالث البطريرك السادس والسبعين من بطاركة الكرازة المرقسية",
+"نياحة القديس بطرس الرهاوى (أسقف غزة)",
+"تكريس كنيسة الشهيد أبى فام الجندى ببلدة أبنوب",
+"تكريس كنيسة القديس العظيم الأنبا شنودة رئيس المتوحدين"
+]
+},
+"4-2": {
+"title": "2 Koiak",
+"commemorations": [
+"The Departure of the Saint Abba Or (Abahor), the Monk",
+"The Departure of the Saint Abba Hermina, the Anchorite"
+],
+"ar": [
+"نياحة القديس أباهور الراهب",
+"نياحة القديس الأنبا هرمينا السائح"
+]
+},
+"4-3": {
+"title": "3 Koiak",
+"commemorations": [
+"The Entrance of Saint Mary into the Temple at Jerusalem",
+"The Martyrdom of St. Bestavros, the New Martyr"
+],
+"ar": [
+"تذكار تقديم القديسة العذراء مريم إلى الهيكل بأورشليم",
+"استشهاد القديس بسطفروس (صليب الجديد)"
+]
+},
+"4-4": {
+"title": "4 Koiak",
+"commemorations": [
+"The Martyrdom of St. Andrew, One of the Twelve Apostles",
+"The consecration of the Church of St. John El-Heraquly",
+"The Translocation of the Bodies of the Two Saints Anba Bishoy and Anba Paula"
+],
+"ar": [
+"إستشهاد القديس أندراوس أحد الاثنى عشر رسولاً",
+"تذكار تكريس كنيسة القديس ماريوحنا الهرقلى بأم القصور بديروط",
+"تذكار نقل جسدى القديسين الأنبا بيشوى والأنبا بولا"
+]
+},
+"4-5": {
+"title": "5 Koiak",
+"commemorations": [
+"The Departure of Nahum, the Prophet",
+"The Martyrdom of St. Victor (Boctor) of Assiut",
+"The Martyrdom of St. Isidore (Isidorus)"
+],
+"ar": [
+"نياحة ناحوم النبى",
+"استشهاد القديس بقطر الذي من أسيوط",
+"استشهاد القديس ايسوذوروس"
+]
+},
+"4-6": {
+"title": "6 Koiak",
+"commemorations": [
+"The Departure of Pope Abraam (Abraham) Ebn-Zaraa, 62nd pope of Alexandria",
+"The Martyrdom of St. Patlas (Anatolius – Anatole) the presbyter"
+],
+"ar": [
+"نياحة البابا أبرآم بن زرعة البطريرك الثانى والستين من بطاركة الكرازة المرقسية",
+"استشهاد القديس باطلس القس"
+]
+},
+"4-7": {
+"title": "7 Koiak",
+"commemorations": [
+"The Departure of St. Mettaos El-Fakhoury (Matthew the Poor)",
+"The Martyrdom of Saints Banina and Banawa",
+"The Consecration of the Church of St. Abiskhiron (of Qalin) El-kelieni",
+"The Departure of St. John Bishop of Armant",
+"The Martyrdom of the Distinguished Coptic Engineer Sa-eed Ebn Kateb El-Faraghany"
+],
+"ar": [
+"نياحة القديس متاؤس الفاخورى بجبل أصفون بإسنا",
+"استشهاد القديسين بانينا وباناوا",
+"تذكار تكريس كنيسة الشهيد ابسخيرون القلينى",
+"نياحة القديس يوحنا أسقف أرمنت",
+"إستشهاد المهندس القبطي النابغة سعيد بن كاتب الفرغاني"
+]
+},
+"4-8": {
+"title": "8 Koiak",
+"commemorations": [
+"The Martyrdom of St. Esi (Isi) and His Sister Thecla",
+"The Martyrdom of the Two Saints: Barbara and Juliana",
+"The Departure of the Saint Abba Samuel the Confessor",
+"The Departure of St. Heraclas (Yaraklas), 13th Pope of Alexandria"
+],
+"ar": [
+"إستشهاد القديس إيسى وتكلا أخته",
+"إستشهاد القديستين بربارة و يوليانة",
+"نياحة القديس الأنبا صموئيل المعترف",
+"نياحة البابا ياروكلاس البطريرك الثالث عشر من بطاركة الكرازة المرقسية"
+]
+},
+"4-9": {
+"title": "9 Koiak",
+"commemorations": [
+"The Departure of St. Poemen the Confessor"
+],
+"ar": [
+"نياحة القديس بيمن المعترف"
+]
+},
+"4-10": {
+"title": "10 Koiak",
+"commemorations": [
+"The Departure of St. Nicholas, Bishop of Myra",
+"The Martyrdom of St. Shura of Akhmeem",
+"The Relocation of the Body of St. Severus, Patriarch of Antioch"
+],
+"ar": [
+"نياحة القديس نيقولاوس أسقف مورا",
+"استشهاد القديس شورة من أهل أخميم",
+"تذكار نقل جسد القديس ساويرس بطريرك أنطاكية"
+]
+},
+"4-11": {
+"title": "11 Koiak",
+"commemorations": [
+"The Departure of Anba Pijimi, the Anchorite",
+"The Martyrdom of St. Abtelmaos (Ptolemy), a Native of Denderah",
+"The Commemoration of the consecration of the Church of St. Claudius (Ekladius), in the city of Bakour, district of Abu-Taig"
+],
+"ar": [
+"نياحة القديس الأنبا بيجمى السائح",
+"إستشهاد القديس أبطلماوس من أهل دندرة",
+"تذكار تكريس كنيسة القديس أقلاديوس بناحية باقور أبو تيج"
+]
+},
+"4-12": {
+"title": "12 Koiak",
+"commemorations": [
+"The Commemoration of the Honorable Michael, the Archangel",
+"The Departure of St. Hedra, Bishop of Aswan",
+"The Departure of St. John the Confessor",
+"Assembly of a Council in Rome against Benates (Novatus) the Priest"
+],
+"ar": [
+"تذكار رئيس الملائكة الطاهر ميخائيل",
+"نياحة القديس الأنبا هدرا الأسوانى",
+"نياحة القديس يوحنا المعترف",
+"انعقاد مجمع برومية على نوباطس القس"
+]
+},
+"4-13": {
+"title": "13 Koiak",
+"commemorations": [
+"The Commemoration of the Honorable Archangel Raphael",
+"The Martyrdom of St. Barsanuphius, the Monk",
+"The Departure of Pope Mark (Marcus) VIII, 108th Pope of Alexandria",
+"The Departure of St. Aprakius",
+"The Departure of St. Elias (Elijah) the Anchorite",
+"The Consecration of the Church of St. Misael the Anchorite"
+],
+"ar": [
+"تذكار رئيس الملائكة الجليل روفائيل",
+"استشهاد القديس برشنوفيوس الراهب",
+"نياحة البابا مرقس الثامن البطريرك المائة وثمانية من بطاركة الكرسى المرقسى",
+"نياحة الأب ابراكيوس",
+"نياحة القديس إيليا السائح",
+"تكريس كنيسة القديس ميصائيل السائح"
+]
+},
+"4-14": {
+"title": "14 Koiak",
+"commemorations": [
+"The Martyrdom of Saint (Mari) Behnam and Sarah, His Sister",
+"The Martyrdom of Saint Ammonius, Bishop of Esna (Latopolis)",
+"The Martyrdom of Saints Simeon of Menouf, Abba Or, and Abba Mina the Elder",
+"The Departure of Pope Christodoulos, 66th Pope of Alexandria",
+"The Departure of Saint Christodoulos, the Anchorite"
+],
+"ar": [
+"إستشهاد القديس بهنام و سارة أخته",
+"إستشهاد القديس الأنبا أمونيوس أسقف إسنا",
+"إستشهاد القديسين سمعان المنوفى و أباهور و أبا مينا الشيخ",
+"نياحة البابا خرستوذولوس البطريرك السادس والستين من بطاركة الكرازة المرقسية",
+"نياحة القديس خرستوذولوس السائح"
+]
+},
+"4-15": {
+"title": "15 Koiak",
+"commemorations": [
+"The Departure of St. Gregory, Patriarch of the Armenians",
+"The Departure of St. Lucas, the Stylite",
+"The Departure of the saint Anba Ezekiel, a native of Armunt"
+],
+"ar": [
+"نياحة القديس غريغوريوس بطريرك الأرمن",
+"نياحة القديس لوكاس العمودى",
+"نياحة القديس الأنبا حزقيال من أرمنت"
+]
+},
+"4-16": {
+"title": "16 Koiak",
+"commemorations": [
+"The Departure of the Righteous Gideon, One of the Judges of Israel",
+"The Martyrdom of Saints Harouadj, Ananias and Khouzi",
+"The Martyrdom of Sts. Eulogius and Arsenius, Patron Sts. of El-Hadid monastery in Akhmeem",
+"The Martyrdom of St. Amsah el-Quifty",
+"The Consecration of the Church of St. James, the Persian"
+],
+"ar": [
+"نياحة البار جدعون أحد قضاة بنى إسرائيل",
+"إستشهاد القديسين هرواج وحنانيا وخوزى الذين من أخميم",
+"إستشهاد القديسين أولوجيوس وأرسانيوس صاحبى دير الحديد بأخميم",
+"إستشهاد القديس أمساح القفطى",
+"تكريس كنيسة القديس يعقوب الفارسى الشهير بالمقطع"
+]
+},
+"4-17": {
+"title": "17 Koiak",
+"commemorations": [
+"The Commemoration of the Relocation of the Body of St. Luke the Stylite",
+"The Departure of St. Elias, in Mount Bash-waw"
+],
+"ar": [
+"تذكار نقل جسد القديس لوكاس العمودى",
+"نياحة القديس إيلياس بجبل بشواو"
+]
+},
+"4-18": {
+"title": "18 Koiak",
+"commemorations": [
+"The Commemoration of the Relocation of the Relics of St. Titus to Constantinople",
+"The Martyrdom of St. Heracleas and St. Philemon the Priest"
+],
+"ar": [
+"نقل جسد القديس تيطس أسقف كريت إلى القسطنطينية",
+"استشهاد القديسين ياروكلاس وفليمون القس"
+]
+},
+"4-19": {
+"title": "19 Koiak",
+"commemorations": [
+"The Departure of Pope Gabriel VI, the 91st Pope of Alexandria",
+"The Departure of Anba John, Bishop of El-Berollos, Who Gathered the Biographies of the Saints (The Synaxarium)"
+],
+"ar": [
+"نياحة البابا غبريال السادس البطريرك الحادى والتسعين من بطاركة الكرازة المرقسية",
+"نياحة القديس الأنبا يوحنا أسقف البرلس جامع السنكسار"
+]
+},
+"4-20": {
+"title": "20 Koiak",
+"commemorations": [
+"The Departure of Haggai the Prophet",
+"The Martyrdom of Abba Elias, Bishop of El-Kosiah"
+],
+"ar": [
+"نياحة حجى النبى",
+"استشهاد الأنبا إيلياس أسقف القوصية"
+]
+},
+"4-21": {
+"title": "21 Koiak",
+"commemorations": [
+"The Commemoration of the Pure Virgin St. Mary, the Theotokos",
+"The Martyrdom of St. Barnabas, One of the Seventy Apostles"
+],
+"ar": [
+"تذكار والدة الإله القديسة الطاهرة مريم العذراء",
+"إستشهاد القديس برنابا أحد السبعين رسولاً"
+]
+},
+"4-22": {
+"title": "22 Koiak",
+"commemorations": [
+"The Commemoration of the Honorable Archangel Gabriel, the Announcer",
+"The Martyrdom of St. Pachom and Dalusham his Sister",
+"The Departure of Pope Anastasius, the 36th Patriarch of Alexandria"
+],
+"ar": [
+"تذكار الملاك الجليل غبريال المبشر",
+"إستشهاد القديس باخوم وضالوشام أخته",
+"نياحة البابا أنسطاسيوس البطريرك السادس والثلاثين من بطاركة الكرازة المرقسية"
+]
+},
+"4-23": {
+"title": "23 Koiak",
+"commemorations": [
+"The Departure of David, the Prophet and King",
+"The Departure of St. Timothy, the Anchorite"
+],
+"ar": [
+"نياحة داود النبى والملك",
+"نياحة القديس تيموثاوس السائح"
+]
+},
+"4-24": {
+"title": "24 Koiak",
+"commemorations": [
+"The Martyrdom of St. Ignatius, Theophorus, Patriarch of Antioch"
+],
+"ar": [
+"استشهاد القديس أغناطيوس الثيؤفوروس أسقف إنطاكية"
+]
+},
+"4-25": {
+"title": "25 Koiak",
+"commemorations": [
+"The Departure of St. John Kama (Khame), the Priest",
+"The Departure of St. Abshai of Mount Toud"
+],
+"ar": [
+"نياحة القديس الأنبا يحنس كاما القس",
+"نياحة القديس الأنبا بشاى بجبل الطود"
+]
+},
+"4-26": {
+"title": "26 Koiak",
+"commemorations": [
+"The Martyrdom of St. Anastasia",
+"The Consecration of the Church of the Two Martyrs Anba Bishay and Anba Peter"
+],
+"ar": [
+"إستشهاد القديسة أنسطاسيا",
+"تكريس كنيسة الشهيدين أنبا بشاى وأنبا بطرس"
+]
+},
+"4-27": {
+"title": "27 Koiak",
+"commemorations": [
+"The Martyrdom of Anba \"Bisadi\" (Psote), Bishop of Psoi"
+],
+"ar": [
+"إستشهاد القديس الأنبا بسادة أسقف أبصاى"
+]
+},
+"4-28": {
+"title": "28 Koiak",
+"commemorations": [
+"The Paramoun of the Holy Nativity Feast",
+"The Martyrdom of 150 Men and 24 Women from the City of Ansena",
+"The Grand Opening of the Cathedral of the Nativity of Christ"
+],
+"ar": [
+"برامون عيد الميلاد المجيد",
+"إستشهاد 150 رجلاً، و 24 امرأة من مدينة أنصنا",
+"افتتاح كاتدرائية ميلاد المسيح"
+]
+},
+"4-29": {
+"title": "29 Koiak",
+"commemorations": [
+"The Feast of the Glorified Birth of Our Lord Jesus Christ (Christmas)",
+"The commemoration of the Martyrs of Akhmeem"
+],
+"ar": [
+"عيد الميلاد المجيد",
+"تذكار شهداء أخميم"
+]
+},
+"4-30": {
+"title": "30 Koiak",
+"commemorations": [
+"The Departure of St. John (Youannis), the Hegumen of Scetis",
+"The Adoration of the Wise men (Magi) for the Savior",
+"The Martyrdom of the Saint the Hegumen Michael el-Tokhy",
+"The Martyrdom of Zacharias the Child and His Companions in Akhmeem"
+],
+"ar": [
+"نياحة القديس يوأنس قمص شيهيت",
+"سجود المجوس للمخلص الطفل يسوع",
+"إستشهاد القديس القمص ميخائيل الطوخى",
+"إستشهاد الطفل زكريا ومن معه بأخميم"
+]
+},
+"5-1": {
+"title": "1 Toba",
+"commemorations": [
+"The Martyrdom of St. Stephen the Archdeacon",
+"The Martyrdom of St. Lawindianus (Leontius)",
+"The Martyrdom of St. Dioscorus and his Brother Esculapius"
+],
+"ar": [
+"إستشهاد القديس إسطفانوس رئيس الشمامسة",
+"إستشهاد القديس لاونديانوس",
+"إستشهاد القديسين ديوسقوروس وأخيه سكلابيوس"
+]
+},
+"5-2": {
+"title": "2 Toba",
+"commemorations": [
+"The Departure of Anba Theonas, 16th Pope of Alexandria",
+"The Martyrdom of St. Callinicus, Bishop of Oseem",
+"The Departure of Anba Youna"
+],
+"ar": [
+"نياحة الأنبا ثاؤنا البطريرك السادس عشر من بطاركة الكرازة المرقسية",
+"استشهاد القديس غللينيكوس أسقف أوسيم",
+"نياحة القديس الأنبا يونا"
+]
+},
+"5-3": {
+"title": "3 Toba",
+"commemorations": [
+"The Martyrdom of the Children of Bethlehem"
+],
+"ar": [
+"إستشهاد أطفال بيت لحم"
+]
+},
+"5-4": {
+"title": "4 Toba",
+"commemorations": [
+"The Departure of St. John the Evangelist"
+],
+"ar": [
+"نياحة القديس يوحنا الإنجيلى"
+]
+},
+"5-5": {
+"title": "5 Toba",
+"commemorations": [
+"The Martyrdom of St. Eusegnius (Eugenius) the Soldier",
+"The Martyrdom of St. Banikarous (Panekyris, the Persian)",
+"The Departure of Pope Theodosius II, the 79th Pope of Alexandria",
+"The Departure of Pope Mettaos I (Matthew), the 87th Pope of Alexandria"
+],
+"ar": [
+"إستشهاد القديس أوساغنيوس الجندى",
+"إستشهاد القديس بانيكاروس",
+"نياحة البابا ثيؤدوسيوس الثانى البطريرك التاسع والسبعين من بطاركة الكرازة المرقسية",
+"نياحة البابا متاؤس الأول البطريرك السابع والثمانين من بطاركة الكرازة المرقسية"
+]
+},
+"5-6": {
+"title": "6 Toba",
+"commemorations": [
+"The Honorable Feast of Circumcision",
+"The Commemoration of the Ascension of the Prophet Elijah alive into Heaven",
+"The Martyrdom of the Four Archons in Esna",
+"The Departure of Pope Marcianus, 8th Patriarch of Alexandria",
+"The Departure of Pope Mark III, 73rd Patriarch of Alexandria",
+"The Departure of Pope Gabriel III, 77th Patriarch of Alexandria",
+"The Departure of St. Basil the Great, the Archbishop of Caesarea, Cappadocia",
+"The Consecration of the Church of St. Isaac of Tiphre"
+],
+"ar": [
+"عيد الختان المجيد",
+"تذكار صعود إيليا النبى إلى السماء حياً",
+"إستشهاد الأربعة أراخنة بإسنا",
+"نياحة البابا مركيانوس البطريرك الثامن من بطاركة الكرازة المرقسية",
+"نياحة البابا مرقس الثالث البطريرك الثالث والسبعين من بطاركة الكرازة المرقسية",
+"نياحة البابا غبريال الثالث البطريرك السابع والسبعين من بطاركة الكرازة المرقسية",
+"نياحة القديس باسيليوس الكبير رئيس أساقفة الكبادوك",
+"تكريس كنيسة الشهيد إسحق الدفراوى"
+]
+},
+"5-7": {
+"title": "7 Toba",
+"commemorations": [
+"The Departure of St. Silvester, Pope of Rome"
+],
+"ar": [
+"نياحة القديس سلفستروس بابا روما"
+]
+},
+"5-8": {
+"title": "8 Toba",
+"commemorations": [
+"The Return of the Head of St. Mark the Apostle",
+"The Departure of Pope Andronicus, 37th Pope of Alexandria",
+"The Departure of Pope Benjamin I, 38th Pope of Alexandria",
+"The Departure of Pope Gabriel V, 88th Pope of Alexandria",
+"The Consecration of the Church of St. Macarius the Great"
+],
+"ar": [
+"عودة رأس القديس مارمرقس الرسول",
+"نياحة البابا أندرونيقوس البطريرك السابع والثلاثين من بطاركة الكرازة المرقسية",
+"نياحة البابا بنيامين الأول البطريرك الثامن والثلاثين من بطاركة الكرازة المرقسية",
+"نياحة البابا غبريال الخامس البطريرك الثامن والثمانين من بطاركة الكرازة المرقسية",
+"تذكار تكريس كنيسة القديس مكاريوس الكبير"
+]
+},
+"5-9": {
+"title": "9 Toba",
+"commemorations": [
+"The Departure of St. Abraam, Friend of Abba Gawarga",
+"The Departure of the Saint Abba Phees"
+],
+"ar": [
+"نياحة القديس أبرآم رفيق الأنبا جاورجى",
+"نياحة القديس أبا فيس"
+]
+},
+"5-10": {
+"title": "10 Toba",
+"commemorations": [
+"Paramouni of the Honorable Theophany Feast (Epiphany)",
+"The Departure of St. Justus, Disciple of Anba Samuel the confessor"
+],
+"ar": [
+"برامون عيد الغطاس المجيد",
+"نياحة القديس يسطس تلميذ الأنبا صموئيل المعترف"
+]
+},
+"5-11": {
+"title": "11 Toba",
+"commemorations": [
+"The Theophany Feast of Our Lord, Epiphany (Baptism of the Lord Christ)",
+"The Departure of Pope Youannes (John) VI, 74th Patriarch of Alexandria",
+"The Departure of Pope Benjamin II, 82nd Patriarch of Alexandria"
+],
+"ar": [
+"عيد الظهور الإلهى (الغطاس المجيد)",
+"نياحة البابا يوأنس السادس البطريرك الرابع والسبعين من بطاركة الكرازة المرقسية",
+"نياحة البابا بنيامين الثانى البطريرك الثانى والثمانين من بطاركة الكرازة المرقسية"
+]
+},
+"5-12": {
+"title": "12 Toba",
+"commemorations": [
+"The Second day of the feast of Holy Theophany",
+"The Commemoration of the Honorable Archangel Michael",
+"The Martyrdom of St. Theodore El-Mishreke (Oriental)",
+"The Martyrdom of St. Anatolius"
+],
+"ar": [
+"ثانى أيام عيد الغطاس المجيد",
+"تذكار رئيس الملائكة الجليل ميخائيل",
+"إستشهاد القديس تادرس المشرقى",
+"إستشهاد القديس أناطوليوس الفارسى"
+]
+},
+"5-13": {
+"title": "13 Toba",
+"commemorations": [
+"The Feast of the Wedding at Cana of Galilee",
+"The Martyrdom of St. Demiana",
+"The Departure of St. Theophilus, the Monk"
+],
+"ar": [
+"عيد عرس قانا الجليل",
+"إستشهاد القديسة دميانة",
+"نياحة القديس ثاؤفيلس الراهب"
+]
+},
+"5-14": {
+"title": "14 Toba",
+"commemorations": [
+"The Departure of St. Archelides the monk",
+"The Martyrdom of St. Mahrati (Mohrael)",
+"The Departure of St. Maximus, the Brother of St. Dometius"
+],
+"ar": [
+"نياحة القديس أرشليدس الراهب",
+"إستشهاد القديسة مهراتى (للقديسة مهراتى اسم آخر هو مهرائيل)",
+"نياحة القديس مكسيموس أخى القديس دوماديوس"
+]
+},
+"5-15": {
+"title": "15 Toba",
+"commemorations": [
+"The Departure of Obadiah, the Prophet"
+],
+"ar": [
+"نياحة عوبديا النبى"
+]
+},
+"5-16": {
+"title": "16 Toba",
+"commemorations": [
+"The Martyrdom of St. Philotheus",
+"The Departure of Pope John IV, 48th patriarch of Alexandria"
+],
+"ar": [
+"إستشهاد القديس فيلوثيئوس",
+"نياحة البابا يوأنس الرابع البطريرك الثامن والأربعين من بطاركة الكرازة المرقسية"
+]
+},
+"5-17": {
+"title": "17 Toba",
+"commemorations": [
+"The Departure of St. Dometius, the Brother of St. Maximus",
+"The Departure of Anba Yusab el-Abbah, Bishop of Girga"
+],
+"ar": [
+"نياحة القديس دوماديوس أخى القديس مكسيموس",
+"نياحة القديس الأنبا يوساب الأبح أسقف جرجا"
+]
+},
+"5-18": {
+"title": "18 Toba",
+"commemorations": [
+"The Departure of St. James, Bishop of Nisibis",
+"The commemoration of Mary and Martha, the Sisters of the Beloved Lazarus",
+"The Departure of Anba Andrew (Andras), known as Abou El-Leef"
+],
+"ar": [
+"نياحة القديس يعقوب أسقف نصيبين",
+"تذكار مريم ومرثا أختى لعازر الحبيب",
+"نياحة الأنبا أندراس الشهير بأبو الليف"
+]
+},
+"5-19": {
+"title": "19 Toba",
+"commemorations": [
+"The Discovery of the Relics of St. Abahour (Pihour), St. Bisoura (Pisoura) and their Mother Ampera (Asra)"
+],
+"ar": [
+"اكتشاف أعضاء القديسين أباهور وبيسورى وأمبيرة أمهما"
+]
+},
+"5-20": {
+"title": "20 Toba",
+"commemorations": [
+"The Departure of St. Prochorus, One of the Seventy Disciples",
+"The Martyrdom of Anba Kloag (Bagoug), the Priest",
+"The Martyrdom of St. Behna (Bahnou)",
+"The Commemoration of the Consecration of the Church of St. John, the Owner of the Golden Gospel"
+],
+"ar": [
+"نياحة القديس بروخورس أحد السبعين رسولاً",
+"استشهاد القديس أبا كلوج القس",
+"استشهاد القديس بهناو",
+"تذكار تكريس كنيسة القديس يوحنا صاحب الإنجيل الذهب"
+]
+},
+"5-21": {
+"title": "21 Toba",
+"commemorations": [
+"The Departure of the Virgin St. Mary, the Mother of God",
+"The Departure of St. Hilaria, the Daughter of Emperor Zeno"
+],
+"ar": [
+"نياحة والدة الإله القديسة مريم العذراء",
+"نياحة القديسة إيلارية ابنة الملك زينون"
+]
+},
+"5-22": {
+"title": "22 Toba",
+"commemorations": [
+"The Departure of the Great Saint Anba Anthony (Antonius) the Father of all Monks"
+],
+"ar": [
+"نياحة القديس العظيم الأنبا أنطونيوس أب جميع الرهبان"
+]
+},
+"5-23": {
+"title": "23 Toba",
+"commemorations": [
+"The Martyrdom of St. Timothy the Apostle",
+"The Departure of Pope Cyril (Kyrillos) IV, 110th Patriarch of Alexandria"
+],
+"ar": [
+"استشهاد القديس تيموثاوس تلميذ القديس بولس الرسول وأسقف أفسس",
+"نياحة البابا كيرلس الرابع أبى الإصلاح البطريرك المائة والعاشر من بطاركة الكرازه المرقسية"
+]
+},
+"5-24": {
+"title": "24 Toba",
+"commemorations": [
+"The Departure of St. Mary the Ascetic (The Shut-In)",
+"The Martyrdom of Anba Bisada the Priest"
+],
+"ar": [
+"نياحة القديسة مريم الحبيسة الناسكة",
+"إستشهاد القديس بسادة القس"
+]
+},
+"5-25": {
+"title": "25 Toba",
+"commemorations": [
+"The Departure of St. Peter of Scetis (the Ascetic)",
+"The Martyrdom of St. Askala (Asela)"
+],
+"ar": [
+"نياحة القديس بطرس العابد",
+"استشهاد القديس أسكلاس"
+]
+},
+"5-26": {
+"title": "26 Toba",
+"commemorations": [
+"The Martyrdom of the Forty-Nine Saints, the Elders of Shiheet (Scetis)",
+"The Martyrdom of St. Bagoush",
+"The Departure of St. Anastasia"
+],
+"ar": [
+"إستشهاد التسعة والأربعين شهيداً شيوخ برية شيهيت",
+"إستشهاد القديس بجوش",
+"نياحة القديسة أنسطاسية"
+]
+},
+"5-27": {
+"title": "27 Toba",
+"commemorations": [
+"The Commemoration of the Honorable Archangel Suriel",
+"The Martyrdom of St. Abe-Fam the Soldier (St. Phoebammon)",
+"The Martyrdom of St. Serapion",
+"The Translocation of the Relics of St. Timothy the Apostle"
+],
+"ar": [
+"تذكار رئيس الملائكة الجليل سوريال",
+"أستشهاد القديس أبى فام الجندى الأوسيمى",
+"أستشهاد القديس سرابيون",
+"تذكار نقل جسد القديس تيموثاوس تلميذ معلمنا القديس بولس الرسول"
+]
+},
+"5-28": {
+"title": "28 Toba",
+"commemorations": [
+"The Martyrdom of the Saint Anba Kaou",
+"The Martyrdom of St. Clement, Bishop of Angora",
+"The Martyrdom of St. Babylas (Philyas) Bishop of Thmoui (Tamai) El-Amdid"
+],
+"ar": [
+"إستشهاد القديس الأنبا كاؤو الناسك",
+"إستشهاد القديس اكليمنضس أسقف أنقرة",
+"إستشهاد القديس فيلياس أسقف تمى الأمديد"
+]
+},
+"5-29": {
+"title": "29 Toba",
+"commemorations": [
+"The Departure of St. Eksanie (St. Xene)",
+"The Departure of St. Seriakus (Syriacus) the Struggle-mantled"
+],
+"ar": [
+"نياحة القديسة أكساني",
+"نياحة القديس سرياكوس المجاهد"
+]
+},
+"5-30": {
+"title": "30 Toba",
+"commemorations": [
+"The Martyrdom of the Virginal Saints Pistis, Helpis, Agape and their Mother Sophia",
+"The Departure of Pope Mina I, the 47th Patriarch of Alexandria",
+"The Departure of St. Ibrahim el-Rahawy the Hermit"
+],
+"ar": [
+"أستشهاد العذارى القديسات بيستيس وهلبيس وأغابى وأمهن صوفية",
+"نياحة البابا مينا الأول البطريرك السابع والأربعين من بطاركة الكرازة المرقسية",
+"نياحة القديس إبراهيم المتوحد"
+]
+},
+"6-1": {
+"title": "1 Amshir",
+"commemorations": [
+"The Commemoration of the Second Universal Council in the city of Constantinople",
+"The Martyrdom of St. Abadion Bishop of Ansena",
+"The Consecration of the Church of St. Peter, the Seal of Martyrs in the City of Alexandria"
+],
+"ar": [
+"تذكار اجتماع المجمع المسكونى الثانى بمدينة القسطنطينية",
+"إستشهاد القديس أباديون أسقف أنصنا",
+"تكريس كنيسة القديس بطرس خاتم الشهداء بمدينة الإسكندرية"
+]
+},
+"6-2": {
+"title": "2 Amshir",
+"commemorations": [
+"The Departure of the Great Saint Anba Paul, the First Hermit",
+"The Departure of St. Longinus, Abbot of El-Zugag Monastery and his father St. Lucianus"
+],
+"ar": [
+"نياحة القديس العظيم الأنبا بولا أول السواح",
+"نياحة القديس لنجينوس رئيس دير الزجاج، ووالده القديس لوقيانوس"
+]
+},
+"6-3": {
+"title": "3 Amshir",
+"commemorations": [
+"The Departure of St. James, the Monk",
+"The Departure of St. Hedra, of the Rock of Banhadab"
+],
+"ar": [
+"نياحة القديس يعقوب الراهب",
+"نياحة القديس هدرا بحاجر بنهدب"
+]
+},
+"6-4": {
+"title": "4 Amshir",
+"commemorations": [
+"The Martyrdom of St. Agabus, One of the Seventy Disciples"
+],
+"ar": [
+"إستشهاد القديس أغابوس أحد السبعين رسولاً"
+]
+},
+"6-5": {
+"title": "5 Amshir",
+"commemorations": [
+"The Commemoration of the Relocation of the Relics of the Forty-Nine Elders of the Wilderness of Shiheet",
+"The Departure of St. Agrippinus, 10th Pope of Alexandria",
+"The Departure of the Saint Anba Bishay the Founder of the Red Monastery",
+"The Departure of St. Apollo, the Companion of Anba Abib",
+"The Martyrdom of St. Hippolytus, Pope of Rome",
+"The Departure of St. Aba-Noub, the Owner of the Golden Fan"
+],
+"ar": [
+"تذكار نقل أعضاء التسعة والأربعين شهيداً شيوخ برية شيهيت",
+"نياحة البابا أغريبينوس البطريرك العاشر من بطاركة الكرازة المرقسية",
+"نياحة القديس الأنبا بشاى صاحب الدير الأحمر",
+"نياحة الأنبا أبوللو رفيق القديس الأنبا أبيب من قديسى القرن الرابع الميلادى",
+"استشهاد القديس أبوليدس بابا روما",
+"نياحة القديس أبانوب صاحب المروحة الذهب"
+]
+},
+"6-6": {
+"title": "6 Amshir",
+"commemorations": [
+"The Martyrdom of Sts. Cyrus, John, the Three Virgins and Their Mother",
+"The Departure of Pope Mark (Marcus) IV, 84th Patriarch of Alexandria",
+"The Departure of St. Zanofios"
+],
+"ar": [
+"استشهاد القديسين أباكير ويوحنا والثلاث عذارى وأمهن",
+"نياحة البابا مرقس الرابع البطريرك الرابع والثمانين من بطاركة الكرازة المرقسية",
+"نياحة القديس زانوفيوس"
+]
+},
+"6-7": {
+"title": "7 Amshir",
+"commemorations": [
+"The Departure of St. Alexandros II, 43rd Pope of Alexandria",
+"The Departure of St. Theodorus (Theodore), 45th Pope of Alexandria"
+],
+"ar": [
+"نياحة البابا القديس ألكسندروس البطريرك الثالث والأربعين من بطاركة الكرازة المرقسية",
+"نياحة البابا القديس ثيؤدورس البطريرك الخامس والأربعين من بطاركة الكرازة المرقسية"
+]
+},
+"6-8": {
+"title": "8 Amshir",
+"commemorations": [
+"The Feast of Presenting the Lord Christ to the Temple",
+"The Departure of St. Simeon the Elder",
+"The Commemoration of the Contemporary Martyrs of the Coptic Church"
+],
+"ar": [
+"عيد دخول السيد المسيح إلى الهيكل",
+"نياحة القديس سمعان الشيخ",
+"تِذْكَارُ شُهَدَاءِ الْكَنِيسَةِ الْقِبْطِيَّةِ فِي الْعَصْرِ الْحَدِيثِ"
+]
+},
+"6-9": {
+"title": "9 Amshir",
+"commemorations": [
+"The Departure of St. Barsauma, the Father of the Syrian Monks",
+"The Martyrdom of St. Paul the Syrian",
+"The Martyrdom of St. Simeon",
+"The Departure of St. Euphrosyne of Alexandria"
+],
+"ar": [
+"نياحة الأنبا برسوم أب رهبان السريان",
+"استشهاد القديس بولس السريانى",
+"استشهاد القديس سمعان",
+"نياحة القديسة أفروسينا"
+]
+},
+"6-10": {
+"title": "10 Amshir",
+"commemorations": [
+"The Martyrdom of St. Philo, Bishop of the Persians",
+"The Martyrdom of St. Justus, the Son of Emperor Numerian",
+"The Departure of St. Isidore of Pelusium"
+],
+"ar": [
+"إستشهاد القديس فيلو أسقف فارس",
+"إستشهاد القديس يسطس إبن الملك نوماريوس",
+"نياحة القديس إيسوذوروس الفرمى"
+]
+},
+"6-11": {
+"title": "11 Amshir",
+"commemorations": [
+"The Departure of Pope Yoannis XIII (John), 94th Patriarch of Alexandria",
+"The Martyrdom of St. Fabianus (Fabrianus), Pope of Rome"
+],
+"ar": [
+"نياحة البابا القديس يوأنس الثالث عشر البطريرك الرابع والتسعين من بطاركة الكرازة المرقسية",
+"استشهاد القديس فابيانوس بابا روما"
+]
+},
+"6-12": {
+"title": "12 Amshir",
+"commemorations": [
+"The Commemoration of the Honorable Archangel Michael",
+"The Departure of St. Gelasius, the Ascetic"
+],
+"ar": [
+"تذكار رئيس الملائكة الجليل ميخائيل",
+"نياحة القديس جلاسيوس الناسك"
+]
+},
+"6-13": {
+"title": "13 Amshir",
+"commemorations": [
+"The Martyrdom of St. Sergius of Atripe, His Father, Mother, Sister, and Many Others with Them",
+"The Departure of St. Timothy III, the 32nd Patriarch of Alexandria"
+],
+"ar": [
+"إستشهاد القديس سرجيوس الأتريبى وأبيه وأمه وأخته وكثيرين معهم",
+"نياحة القديس تيموثاؤس الثالث البطريرك الثانى والثلاثين من بطاركة الكرازة المرقسية"
+]
+},
+"6-14": {
+"title": "14 Amshir",
+"commemorations": [
+"The Departure of St. Severus, Patriarch of Antioch",
+"The Departure of St. James (Jacob), 50th Patriarch of Alexandria"
+],
+"ar": [
+"نياحة القديس ساويرس بطريرك أنطاكية",
+"نياحة البابا القديس يعقوب البطريرك الخمسين من بطاركة الكرازة المرقسية"
+]
+},
+"6-15": {
+"title": "15 Amshir",
+"commemorations": [
+"The Departure of St. Paphnoute, the Monk",
+"The Martyrdom of the Righteous Zechariah the Prophet the Son of Berechiah, the Son of Iddo",
+"The Martyrdom of Anba Begoul (Pigol) the Priest",
+"The Consecration of the First Church Dedicated for the Forty Martyrs of Sebaste"
+],
+"ar": [
+"نياحة القديس بفنوتيوس الراهب",
+"استشهاد الصديق زكريا النبى بن براخيا بن عدو",
+"استشهاد القديس أبا بيجول القس",
+"تكريس أول كنيسة للأربعين شهيداً الذين استشهدوا فى سبسطية"
+]
+},
+"6-16": {
+"title": "16 Amshir",
+"commemorations": [
+"The Departure of St. Elizabeth, Mother of St. John the Baptist",
+"The Departure of Pope Michael III, the 92nd Patriarch of Alexandria",
+"The Departure of the Hegumen Michael (Mikhael) el-Behairy, el Muharraqy"
+],
+"ar": [
+"نياحة القديسة أليصابات أم القديس يوحنا المعمدان",
+"نياحة البابا القديس ميخائيل الثالث البطريرك الثانى والتسعين من بطاركة الكرازة المرقسية",
+"نياحة القديس القمص ميخائيل البحيرى المحرقى"
+]
+},
+"6-17": {
+"title": "17 Amshir",
+"commemorations": [
+"The Martyrdom of St. Mina the Monk",
+"The Consecration of the Church of St. Castor of Bardanouha"
+],
+"ar": [
+"أستشهاد القديس مينا الراهب",
+"تكريس كنيسة القديس قسطور البردنوهى"
+]
+},
+"6-18": {
+"title": "18 Amshir",
+"commemorations": [
+"The Departure of St. Malatius the Confessor, Patriarch of Antioch",
+"The Consecration of the Church of St. Paul the Simple"
+],
+"ar": [
+"نياحة القديس ملاتيوس المُعترف بطريرك أنطاكية",
+"تدشين كنيسة القديس بولس البسيط"
+]
+},
+"6-19": {
+"title": "19 Amshir",
+"commemorations": [
+"The Commemoration of the Relocation of the Relics of St. Martianus the Monk to Antioch"
+],
+"ar": [
+"تذكار نقل أعضاء القديس مرتيانوس الراهب إلى أنطاكية"
+]
+},
+"6-20": {
+"title": "20 Amshir",
+"commemorations": [
+"The Departure of St. Peter II, 21st Patriarch of Alexandria",
+"The Martyrdom of the Saints, Basil, Theodore and Timothy in Alexandria"
+],
+"ar": [
+"نياحة البابا القديس بطرس الثانى البطريرك الحادى والعشرين من بطاركة الكرازة المرقسية",
+"أستشهاد القديسين باسليوس وثاؤدروس وتيموتاوس بالإسكندرية"
+]
+},
+"6-21": {
+"title": "21 Amshir",
+"commemorations": [
+"The Commemoration of the Virgin St. Mary, the Theotokos",
+"The Martyrdom of St. Onesimus, the Disciple of the Apostle St. Paul",
+"The Departure of St. Gabriel I, 57th Patriarch of Alexandria",
+"The Departure of St. Zacharias, Bishop of Sakha"
+],
+"ar": [
+"تذكار القديسة العذراء مريم والدة الإله",
+"إستشهاد القديس أنسيموس تلميذ القديس بولس الرسول",
+"نياحة البابا القديس غبريال الأول البطريرك السابع والخمسين من بطاركة الكرازة المرقسية",
+"نياحة القديس زخارياس أسقف سخا"
+]
+},
+"6-22": {
+"title": "22 Amshir",
+"commemorations": [
+"The Departure of St. Maruta (Marouta) the Bishop"
+],
+"ar": [
+"نياحة القديس ماروتا أسقف ميافرقين (من بلاد ما بين النهرين شمالى نصيبين)"
+]
+},
+"6-23": {
+"title": "23 Amshir",
+"commemorations": [
+"The Martyrdom of St. Eusebius, Son of Basilides the Vizier"
+],
+"ar": [
+"إستشهاد القديس أوسابيوس ابن القديس واسيليدس الوزير"
+]
+},
+"6-24": {
+"title": "24 Amshir",
+"commemorations": [
+"The Departure of St. Agapetus the Bishop",
+"The Martyrdom of St. Timothy and St. Matthias"
+],
+"ar": [
+"نياحة القديس أغابيطوس الأسقف",
+"إستشهاد القديسين تيموتاوس بمدينة غزة ومتياس بمدينة قوص"
+]
+},
+"6-25": {
+"title": "25 Amshir",
+"commemorations": [
+"The Martyrdom of Sts. Philemon, Apphia, and their Son Archippus",
+"The Martyrdom of St. Quona, in the City of Rome",
+"The Martyrdom of St. Mina, in the City of Quos",
+"The Departure of St. Abu-Fana in Mount Delga"
+],
+"ar": [
+"إستشهاد القديسين فليمون وأبفية وأرخبس ابنهما",
+"إستشهاد القديس قونا بمدينة روما. (أو الشماس قزماس بروما)",
+"إستشهاد القديس مينا بمدينة قوص",
+"نياحة القديس أبو فانا بجبل دلجا"
+]
+},
+"6-26": {
+"title": "26 Amshir",
+"commemorations": [
+"The Departure of the Righteous Hosea, the Prophet",
+"The Martyrdom of St. Zadok and the 128 who were with Him",
+"The Martyrdom of the Two Bishops, Tyranius and Silvanus and the Priest Zinopius and Their Companions in the city of Tyre"
+],
+"ar": [
+"نياحة الصديق هوشع النبى",
+"استشهاد القديس صادوق والمائة والثمانية والعشرين الذين معه",
+"استشهاد الأسقفين تيرانيوس وسلوانس والكاهن زينوبيوس ورفاقهم فى مدينة صور"
+]
+},
+"6-27": {
+"title": "27 Amshir",
+"commemorations": [
+"The Departure of St. Eustathius, Patriarch of Antioch",
+"The Martyrdom of St. Perpetua and her Companions"
+],
+"ar": [
+"نياحة القديس أوسطاسيوس بطريرك أنطاكية",
+"استشهاد القديسة بِرْبِتْوَا ومَنْ معها"
+]
+},
+"6-28": {
+"title": "28 Amshir",
+"commemorations": [
+"The Relocation of the Relics of the Martyr St. Theodore (Tadros), the Oriental (el-Mishreke)"
+],
+"ar": [
+"نقل أعضاء القديس تاوضروس (تادرس) المشرقى الشهيد"
+]
+},
+"6-29": {
+"title": "29 Amshir",
+"commemorations": [
+"The Martyrdom of St. Polycarp, Bishop of Smyrna"
+],
+"ar": [
+"إستشهاد القديس بوليكاربوس أسقف سميرنا"
+]
+},
+"6-30": {
+"title": "30 Amshir",
+"commemorations": [
+"The Appearance of the Head of St. John the Baptist",
+"The Departure of Pope Kyrollos VI, the 116th Pope of Alexandria"
+],
+"ar": [
+"وجود رأس القديس يوحنا المعمدان",
+"نياحة البابا كيرلس السادس البطريرك المئة والسادس عشر من بطاركة الإسكندرية"
+]
+},
+"7-1": {
+"title": "1 Baramhat",
+"commemorations": [
+"The Martyrdom of St. Makronius and Thecla",
+"The Martyrdom of St. Alexandrus, the Soldier",
+"The Departure of St. Narcissus, Bishop of Jerusalem",
+"The Departure of Anba Marcura, the Bishop",
+"The Departure of the Monk George (Guirguis) Ebn El-A’ameed known as Ebn el-Makeen"
+],
+"ar": [
+"أستشهاد القديسين مقرونيوس وتكلا",
+"أستشهاد القديس ألكسندروس الجندى",
+"نياحة القديس نركيسوس أسقف بيت المقدس",
+"نياحة القديس مرقورة الأسقف",
+"نياحة الراهب جرجس بن العميد الشهير بابن المكين"
+]
+},
+"7-2": {
+"title": "2 Baramhat",
+"commemorations": [
+"The Martyrdom of St. Macrobius (Macrawy) the Bishop"
+],
+"ar": [
+"أستشهاد القديس الأنبا مكراوى الأسقف"
+]
+},
+"7-3": {
+"title": "3 Baramhat",
+"commemorations": [
+"The Departure of the Holy Father Pope Cosmas, 58th Patriarch of Alexandria",
+"The Martyrdom of St. Porphyry",
+"The Departure of St. Porphyry, Bishop of Gaza",
+"The Departure of St. Hadid the priest"
+],
+"ar": [
+"نياحة القديس الأنبا قسما البطريرك الثامن والخمسين من بطاركة الكرازة المرقسية",
+"أستشهاد القديس برفوريوس",
+"نياحة القديس برفوريوس أسقف غزة",
+"نياحة القديس الأنبا حديد القس"
+]
+},
+"7-4": {
+"title": "4 Baramhat",
+"commemorations": [
+"The Assembly of a Holy Council on the island of Bani-Omar",
+"The Martyrdom of St. Haboulyous (Hanulius) the prince"
+],
+"ar": [
+"أجتماع مجمع بجزيرة بنى عمر على قوم يُقال لهم الأربعتعشرية بخصوص القيامة المقدسة",
+"أستشهاد القديس هانوليوس الأمير"
+]
+},
+"7-5": {
+"title": "5 Baramhat",
+"commemorations": [
+"The Departure of Anba Serapamon, Hegumen of Abba Yehnis (John) monastery",
+"The Martyrdom of St. Eudoxia (Eutychia)"
+],
+"ar": [
+"نياحة القديس الأنبا صرابامون قمص دير القديس الأنبا يحنس القصير",
+"أستشهاد القديسة أوذوكسية"
+]
+},
+"7-6": {
+"title": "6 Baramhat",
+"commemorations": [
+"The Martyrdom of St. Dioscorus",
+"The Departure of the Bishop St. Theodotus, the Confessor."
+],
+"ar": [
+"أستشهاد القديس ديوسقورس فى زمان العرب",
+"نياحة القديس ثاؤدوطس الأسقف المعترف"
+]
+},
+"7-7": {
+"title": "7 Baramhat",
+"commemorations": [
+"The Martyrdom of Sts. Philemon and Apollonius",
+"The Martyrdom of St. Mary the Israelite"
+],
+"ar": [
+"أستشهاد القديسين فليمون وأبلانيوس",
+"أستشهاد القديسة مريم الإسرائيلية"
+]
+},
+"7-8": {
+"title": "8 Baramhat",
+"commemorations": [
+"The Martyrdom of St. Matthias, the apostle",
+"The Departure of St. Julian, the Eleventh Pope of Alexandria",
+"The Martyrdom of St. Arianus, the Governor of Ansena",
+"The Departure of Pope Shenouda III, the 117th Pope of Alexandria"
+],
+"ar": [
+"أستشهاد القديس متياس الرسول",
+"نياحة القديس البابا يوليانوس البطريرك الحادى عشر من بطاركة الكرازة المرقسية",
+"أستشهاد القديس أريانوس والى أنصنا",
+"نياحة البابا شنوده الثالث البطريرك المئة والسابع عشر من بطاركة الإسكندرية"
+]
+},
+"7-9": {
+"title": "9 Baramhat",
+"commemorations": [
+"The Departure of St. Konan, the Confessor",
+"The Martyrdom of Sts. Andrianus, Martha his wife, Eusebius, Armanius, and Forty Martyrs"
+],
+"ar": [
+"نياحة القديس كونن المعترف",
+"أستشهاد القديسين أندريانوس ومرثا زوجته وأوسابيوس وأرما وأربعين شهيداً"
+]
+},
+"7-10": {
+"title": "10 Baramhat",
+"commemorations": [
+"Commemoration of the Appearance of the Honorable Cross"
+],
+"ar": [
+"تذكار ظهور الصليب المجيد"
+]
+},
+"7-11": {
+"title": "11 Baramhat",
+"commemorations": [
+"The Martyrdom of St. Basil (Basilius) the Bishop"
+],
+"ar": [
+"أستشهاد القديس باسيليوس أسقف أورشليم"
+]
+},
+"7-12": {
+"title": "12 Baramhat",
+"commemorations": [
+"The Commemoration of the Honorable Archangel Michael",
+"The revealing of the virginity of St. Demetrius, 12th Pope of Alexandria",
+"The Martyrdom of St. Malachi (Malachious) of Palestine",
+"The Martyrdom of St. Glathinos in Damascus",
+"The Departure of the Saint Hegumen Pishoy Kamel"
+],
+"ar": [
+"تذكار رئيس الملائكة الطاهر ميخائيل",
+"ظهور بتولية البابا ديمتريوس الكرام البطريرك الثانى عشر من بطاركة الكرازة المرقسية",
+"أستشهاد القديس ملاخى بأرض فلسطين",
+"استشهاد القديس جلاذينوس في دمشق",
+"نياحة القديس القمّص بيشوي كامل"
+]
+},
+"7-13": {
+"title": "13 Baramhat",
+"commemorations": [
+"The Martyrdom of the Forty Martyrs of Sebaste",
+"The Departure of Pope Dionysius, 14th Patriarch of Alexandria",
+"The Return of the Great Sts. Anba Macarius the Great and Anba Macarius of Alexandria, from Exile"
+],
+"ar": [
+"أستشهاد الأربعين شهيداً بسبسطية",
+"نياحة القديس البابا ديونسيوس البطريرك الرابع عشر من بطاركة الكرازة المرقسية",
+"تذكار عودة القديسين مكاريوس الكبير ومكاريوس الإسكندرى من منفاهما"
+]
+},
+"7-14": {
+"title": "14 Baramhat",
+"commemorations": [
+"The Martyrdom of the Bishops Eugenius, Agathodorus and Elpidius",
+"The Martyrdom of St. Shenouda (Sinouti) El Bahnasawy",
+"The Departure of Anba Kyrillos (Cyril) III, 75th Patriarch of Alexandria"
+],
+"ar": [
+"أستشهاد الأساقفة أوجانيوس وأغاتودرس والبديوس",
+"أستشهاد القديس شنودة البهنساوى",
+"نياحة القديس البابا كيرلس الثالث البطريرك الخامس والسبعين من بطاركة الكرازة المرقسية"
+]
+},
+"7-15": {
+"title": "15 Baramhat",
+"commemorations": [
+"The Departure of St. Sarah the Nun",
+"The Martyrdom of St. Helias of Ahnas"
+],
+"ar": [
+"نياحة القديسة سارة الراهبة",
+"أستشهاد القديس إيلياس الإهناسى"
+]
+},
+"7-16": {
+"title": "16 Baramhat",
+"commemorations": [
+"The Apparition of the Virgin St. Mary in the church of St. Demiana in Papadouplo, Shoubra, Cairo, Egypt",
+"The Departure of Pope Khail I (Mikhael), 46th Patriarch of Alexandria"
+],
+"ar": [
+"ظهور القديسة العذراء مريم بكنيسة الشهيدة دميانة بحى بابا دوبلو بشبرا – القاهرة",
+"نياحة القديس البابا خائيل الأول البطريرك السادس والأربعين من بطاركة الكرازة المرقسية"
+]
+},
+"7-17": {
+"title": "17 Baramhat",
+"commemorations": [
+"The Departure of Lazarus, the beloved of the Lord",
+"The Martyrdom of St. Sidhom Bishay in Domiat",
+"The Departure of St. Basilius, Bishop of Jerusalem",
+"The Commemoration of St. George the ascetic, St. Belasius the martyr, and Anba Joseph the bishop"
+],
+"ar": [
+"نياحة لعازر حبيب الرب",
+"أستشهد القديس سيدهم بشاى بدمياط",
+"نياحة القديس الأنبا باسيليوس مطران القدس",
+"تذكار القديسين جرجس العابد وبلاسيوس الشهيد والأنبا يوسف الأسقف"
+]
+},
+"7-18": {
+"title": "18 Baramhat",
+"commemorations": [
+"The Martyrdom of St. Isidore, Friend of St. Sina the Soldier"
+],
+"ar": [
+"استشهاد القديس إيسوذوروس صديق سنا الجندي"
+]
+},
+"7-19": {
+"title": "19 Baramhat",
+"commemorations": [
+"The Martyrdom of St. Aristobulus, one of the 70 Apostles",
+"The Martyrdom of Sts. Alexander, Agabius and their companions"
+],
+"ar": [
+"أستشهاد القديس أرسطوبولس الرسول أحد السبعين رسولاً",
+"أستشهاد القديسين ألكسندروس وأغابيوس ومن معهما"
+]
+},
+"7-20": {
+"title": "20 Baramhat",
+"commemorations": [
+"The Departure of Pope Khail III, 56th Patriarch of Alexandria",
+"The Commemoration of Raising Lazarus, from the dead"
+],
+"ar": [
+"نياحة القديس البابا خائيل الثالث البطريرك السادس والخمسين من بطاركة الكرازة المرقسية",
+"تذكار إقامة لعازر حبيب الرب من الموت"
+]
+},
+"7-21": {
+"title": "21 Baramhat",
+"commemorations": [
+"The Commemoration of the Theotokos, the Pure Virgin St. Mary",
+"The visit of the Savior to Bethany and the Consultation of the chief Priests to kill Lazarus, whom the Lord raised from the dead",
+"The Martyrdom of Sts. Theodore and Timothy"
+],
+"ar": [
+"تذكار والدة الإله القديسة الطاهرة مريم العذراء",
+"دخول المخلص بيت عنيا وتشاور عظماء الكهنة على قتل لعازر الذي أقامه الرب",
+"أستشهاد القديسين تاؤدوروس وتيموثاوس"
+]
+},
+"7-22": {
+"title": "22 Baramhat",
+"commemorations": [
+"The Departure of St. Kyrollos (Cyril), Bishop of Jerusalem",
+"The Departure of the Just Man Joseph of Arimathea",
+"The Departure of St. Michael, Bishop of Naqadah"
+],
+"ar": [
+"نياحة القديس كيرلس أسقف أورشليم",
+"نياحة البار يوسف الرامى",
+"نياحة القديس ميخائيل أسقف نقادة"
+]
+},
+"7-23": {
+"title": "23 Baramhat",
+"commemorations": [
+"The Departure of the Great Prophet Daniel"
+],
+"ar": [
+"نياحة الصديق العظيم دانيال النبى"
+]
+},
+"7-24": {
+"title": "24 Baramhat",
+"commemorations": [
+"The Apparition of the Pure Virgin St. Mary on her church in Zeiton",
+"The Departure of Pope Macarius I, 59th Patriarch of Alexandria"
+],
+"ar": [
+"تذكار ظهور القديسة العذراء مريم بكنيستها بالزيتون",
+"نياحة القديس البابا مكاريوس الأول البطريرك التاسع والخمسين من بطاركة الكرازة المرقسية"
+]
+},
+"7-25": {
+"title": "25 Baramhat",
+"commemorations": [
+"The Departure of St. Prisca, One of the Seventy Apostles",
+"The Martyrdom of St. Onesiphorus, one of the Seventy Apostles",
+"The Departure of Pope Mattheos III, the One Hundredth Patriarch of Alexandria"
+],
+"ar": [
+"نياحة القديس فريسكا أحد السبعين رسولاً",
+"أستشهاد القديس انيسيفورس أحد السبعين رسولاً",
+"نياحة القديس البابا متاؤس الثالث البطريرك المائة من بطاركة الكرازة المرقسية"
+]
+},
+"7-26": {
+"title": "26 Baramhat",
+"commemorations": [
+"The Departure of St. Euphrasia (Eupraxia), the virgin",
+"The Departure of Pope Peter VI, 104th Patriarch of Alexandria"
+],
+"ar": [
+"نياحة القديسة براكسيا العذراء",
+"نياحة القديس البابا بطرس السادس البطريرك المائة والرابع من بطاركة الكرازة المرقسية"
+]
+},
+"7-27": {
+"title": "27 Baramhat",
+"commemorations": [
+"The Commemoration of the Crucifixion of Our Lord Jesus Christ",
+"The Departure of St. Macarius the Great",
+"The Martyrdom of St. Domicos"
+],
+"ar": [
+"صلب ربنا يسوع المسيح بالجسد من أجل خلاص العالم",
+"نياحة القديس مكاريوس الكبير أب رهبان برية شيهيت",
+"أستشهاد القديس دوميكيوس"
+]
+},
+"7-28": {
+"title": "28 Baramhat",
+"commemorations": [
+"The Departure of Emperor Constantine the Great",
+"The Departure of Pope Peter (Petros) VII, 109th Patriarch of Alexandria",
+"The Departure of Anba Sarabamon, known as \"Abu Tarha\" Bishop of El-Menufia"
+],
+"ar": [
+"نياحة الإمبراطور قسطنطين الكبير",
+"نياحة البابا بطرس السابع البطريرك المائة والتاسع من بطاركة الكرازة المرقسية",
+"نياحة القديس الأنبا صرابامون الشهير بأبى طرحة"
+]
+},
+"7-29": {
+"title": "29 Baramhat",
+"commemorations": [
+"The Feast of the Glorious Annunciation",
+"The Commemoration of the Resurrection of the Lord Christ from the dead"
+],
+"ar": [
+"عيد البشارة المجيد",
+"تذكار قيامة السيد المسيح من الأموات"
+]
+},
+"7-30": {
+"title": "30 Baramhat",
+"commemorations": [
+"The Commemoration of the Archangel Gabriel the Announcer",
+"The Departure of Samson, One of the Judges of Israel",
+"The Commemoration of the Relocation of the Relics of St. James the Persian, known as Intercisus or Sawn-Asunder"
+],
+"ar": [
+"تذكار رئيس الملائكة غبريال المبشر",
+"نياحة شمشون أحد قضاة بنى إسرائيل",
+"تذكار نقل أعضاء القديس يعقوب الفارسى الشهير بالمقطع"
+]
+},
+"8-1": {
+"title": "1 Baramouda",
+"commemorations": [
+"The Departure of St. Silvanus the monk",
+"The Departure of Aaron the priest",
+"The Raid of the Arabs of Upper Egypt on the Wilderness of Shiheet (Scetis)"
+],
+"ar": [
+"نياحة القديس سلوانس الراهب",
+"نياحة هارون الكاهن",
+"تذكار غارة عُربان الصعيد علي برية شيهيت"
+]
+},
+"8-2": {
+"title": "2 Baramouda",
+"commemorations": [
+"The Martyrdom of St. Christopher",
+"The Departure of Pope Yoannis IX, 81st Patriarch of Alexandria"
+],
+"ar": [
+"أستشهاد القديس خرستوفورس",
+"نياحة القديس البابا يوأنس التاسع البطريرك الحادي والثمانين من بطاركة الكرازة المرقسية"
+]
+},
+"8-3": {
+"title": "3 Baramouda",
+"commemorations": [
+"The Departure of Pope Michael II, 71st Patriarch of Alexandria",
+"The Departure of St. John, Bishop of Jerusalem"
+],
+"ar": [
+"نياحة القديس البابا ميخائيل الثاني البطريرك الحادى والسبعين من بطاركة الكرازة المرقسية",
+"نياحة القديس يوحنا أسقف أورشليم"
+]
+},
+"8-4": {
+"title": "4 Baramouda",
+"commemorations": [
+"The Martyrdom of Sts. Victor, Decius, Eirene the Virgin and those who were with them; men, women and virgins",
+"The Departure of St. Okeen"
+],
+"ar": [
+"شهادة القديسين بقطر وأكاكيوس وداكيوس وإيريني العذراء ومن معهم من رجال ونساء وعذاري",
+"نياحة القديس أوكين"
+]
+},
+"8-5": {
+"title": "5 Baramouda",
+"commemorations": [
+"The Martyrdom of the Prophet Ezekiel, son of Buzi",
+"The Martyrdom of St. Hepatius, Bishop of Gangara"
+],
+"ar": [
+"أستشهاد النبي حزقيال بن بوزي",
+"أستشهاد القديس هيباتيوس أسقف غنغرة"
+]
+},
+"8-6": {
+"title": "6 Baramouda",
+"commemorations": [
+"The Departure of St. Mary of Egypt, the Anchorite"
+],
+"ar": [
+"تذكار نياحة القديسة مريم المصرية السائحة"
+]
+},
+"8-7": {
+"title": "7 Baramouda",
+"commemorations": [
+"The Departure of the Righteous St. Joachim, the Father of the Blessed Virgin St. Mary",
+"The Departure of St. Macrobius",
+"The Martyrdom of Sts. Agapius and Theodora"
+],
+"ar": [
+"نياحة الصديق يواقيم والد القديسة العذراء مريم",
+"نياحة القديس مقروفيوس",
+"أستشهاد القديسين أغابيوس وثيؤدورة"
+]
+},
+"8-8": {
+"title": "8 Baramouda",
+"commemorations": [
+"The Martyrdom of the Holy Virgins: Agape, Eirene, and Shiona",
+"The Martyrdom of the 150 believers by the hand of king of Persia"
+],
+"ar": [
+"أستشهاد العذاري القديسات أغابي وإيريني وشيونية",
+"أستشهاد المائة والخمسين مؤمناً علي يد ملك الفرس"
+]
+},
+"8-9": {
+"title": "9 Baramouda",
+"commemorations": [
+"The Departure of St. Zosima (Zosimus) the Priest",
+"The commemoration of the Sign that took place by the hands of Pope Shenouda I, 55th Patriarch of Alexandria"
+],
+"ar": [
+"نياحة القديس الأنبا زوسيما القس",
+"تذكار الأعجوبة التي صُنعت علي يد القديس البابا شنودة الأول البطريرك الخامس والخمسين"
+]
+},
+"8-10": {
+"title": "10 Baramouda",
+"commemorations": [
+"The Departure of Anba Isaac, the Disciple of Anba Apollo",
+"The Departure of Pope Gabriel II, 70th patriarch of Alexandria, known as Ibn Turayk"
+],
+"ar": [
+"نياحة الأنبا إيساك تلميذ الأنبا أبّلوس",
+"نياحة القديس البابا غبريال الثاني البطريرك السبعين الشهير بابن تريك"
+]
+},
+"8-11": {
+"title": "11 Baramouda",
+"commemorations": [
+"The Departure of St. Theodora the Nun",
+"The Departure of St. John, Bishop of Gaza"
+],
+"ar": [
+"نياحة القديسة ثيؤدورا",
+"نياحة القديس يوحنا أسقف غزة"
+]
+},
+"8-12": {
+"title": "12 Baramouda",
+"commemorations": [
+"The Commemoration of the Honorable Archangel Michael",
+"The Departure of St. Alexander, the Confessor, Bishop of Jerusalem",
+"The Departure of St. Antonios, Bishop of Thmoui"
+],
+"ar": [
+"تذكار رئيس الملائكة الجليل ميخائيل",
+"نياحة القديس ألكسندروس المعترف أسقف أورشليم",
+"نياحة القديس أنطونيوس أسقف طمويه"
+]
+},
+"8-13": {
+"title": "13 Baramouda",
+"commemorations": [
+"The Martyrdom of Sts. Joshua and Joseph",
+"The Departure of Pope Yoannis XVII, 105th Patriarch of Alexandria",
+"The Departure of St. Dionisa (Denisa) the Deaconess",
+"The Martyrdom of St. Midius"
+],
+"ar": [
+"أستشهاد القديسين يشوع ويوسف",
+"نياحة القديس البابا يوأنس السابع عشر البطريرك الخامس بعد المائة من بطاركة الكرازة المرقسية",
+"نياحة القديسة ديونيسة",
+"أستشهاد القديس ميديوس الشهيد"
+]
+},
+"8-14": {
+"title": "14 Baramouda",
+"commemorations": [
+"The Departure of Pope Maximus, 15th Patriarch of Alexandria",
+"The Departure of St. Ehron the Syrian"
+],
+"ar": [
+"نياحة القديس البابا مكسيموس البطريرك الخامس عشر من بطاركة الكرازة المرقسية",
+"نياحة القديس أهرون السرياني"
+]
+},
+"8-15": {
+"title": "15 Baramouda",
+"commemorations": [
+"The Consecration of the church of St. Agabus, one of the Seventy Disciples",
+"The Martyrdom of St. Alexandra, the Empress",
+"The Departure of Pope Mark VI, 101st Patriarch of Alexandria"
+],
+"ar": [
+"تكريس كنيسة القديس أغابوس",
+"أستشهاد القديسة ألكسندرة الملكة",
+"نياحة القديس البابا مرقس السادس البطريرك الأول بعد المائة من بطاركة الكرازة المرقسية"
+]
+},
+"8-16": {
+"title": "16 Baramouda",
+"commemorations": [
+"The Martyrdom of St. Antipas, Bishop of Pergamos",
+"the Commemoration of Enoch the Just, being taken alive to Heaven"
+],
+"ar": [
+"أستشهاد القديس أنتيباس أسقف برغامس تلميذ القديس يوحنا الرسول",
+"تذكار إصعاد أخنوخ البار حياً إلي السماء"
+]
+},
+"8-17": {
+"title": "17 Baramouda",
+"commemorations": [
+"The Martyrdom of St. James One of the Twelve Apostles and the Brother of St. John the Beloved",
+"The Departure of St. Nicodemus"
+],
+"ar": [
+"أستشهاد القديس يعقوب الكبير أحد الإثني عشر رسولاً وشقيق القديس يوحنا الحبيب",
+"نياحة القديس نيقوديموس"
+]
+},
+"8-18": {
+"title": "18 Baramouda",
+"commemorations": [
+"The Martyrdom of St. Arsenius, the Disciple of St. Sousnyous",
+"The Departure of St. Apollo, the disciple of St. Samuel the Confessor"
+],
+"ar": [
+"أستشهاد القديس أرسانيوس تلميذ القديس سوسنيوس",
+"نياحة القديس أبوللو تلميذ القديس الأنبا صموئيل المعترف"
+]
+},
+"8-19": {
+"title": "19 Baramouda",
+"commemorations": [
+"The Martyrdom of St. Simeon the Armenian, Bishop of the country of Persia",
+"The Martyrdom of the blessed Youhanna (John) Abu Nagaah El-Kabeer, the Vizier Abu Elaala Fahd ibn Ibrahim and their companions",
+"The Martyrdom of the Monk Daoud (David) ibn Ghobrial el-Bargy"
+],
+"ar": [
+"أستشهاد القديس سمعان الأرمني اسقف بلاد فارس",
+"أستشهاد الشهداء يوحنا أبو نجاح الكبير والرئيس أبو العلا فهد بن إبراهيم وزملائهما",
+"أستشهاد الراهب داود بن غبريال"
+]
+},
+"8-20": {
+"title": "20 Baramouda",
+"commemorations": [
+"The Martyrdom of St. Babnuda (Paphnute) of Dendereh"
+],
+"ar": [
+"أستشهاد القديس ببنودة الذي من دندرة"
+]
+},
+"8-21": {
+"title": "21 Baramouda",
+"commemorations": [
+"The Commemoration of the Virgin St. Mary, the Theotokos",
+"The Departure of St. Hierotheos, Bishop of Athens"
+],
+"ar": [
+"تذكار القديسة العذراء مريم والدة الإله",
+"نياحة القديس بروثاؤس أسقف أثينا"
+]
+},
+"8-22": {
+"title": "22 Baramouda",
+"commemorations": [
+"The Departure of Pope Alexander I, 19th Patriarch of Alexandria",
+"The Departure of Pope Mark II, 49th Patriarch of Alexandria",
+"The Departure of Pope Khail II, 53rd Patriarch of Alexandria",
+"The Departure of St. Isaac (Ishaq), of Hourin"
+],
+"ar": [
+"نياحة القديس البابا الكسندروس الأول البطريرك التاسع عشر من بطاركة الكرازة المرقسية",
+"نياحة القديس البابا مرقس الثاني البطريرك التاسع والأربعين من بطاركة الكرازة المرقسية",
+"نياحة القديس البابا خائيل الثاني البطريرك الثالث والخمسين من بطاركة الكرازة المرقسية",
+"نياحة القديس إسحق الهوريني"
+]
+},
+"8-23": {
+"title": "23 Baramouda",
+"commemorations": [
+"The Martyrdom of St. George Prince of the Martyrs"
+],
+"ar": [
+"شهادة القديس جورجيوس العظيم من الشهداء"
+]
+},
+"8-24": {
+"title": "24 Baramouda",
+"commemorations": [
+"The Martyrdom of St. Sina, the Soldier",
+"The Departure of Pope Sinuthius (Shenouda I), 55th Patriarch of Alexandria"
+],
+"ar": [
+"أستشهاد القديس سنا الجندي رفيق القديس إيسوذورس",
+"نياحة القديس البابا شنودة الأول البطريرك الخامس والخمسين من بطاركة الكرازة المرقسية"
+]
+},
+"8-25": {
+"title": "25 Baramouda",
+"commemorations": [
+"The Martyrdom of St. Sarah and her two sons",
+"The Commemoration of St. Theodore the hermit and the One hundred and twenty martyrs"
+],
+"ar": [
+"أستشهاد القديسة سارة وولداها",
+"أستشهاد القديس تاوضروس العابد والمائة والعشرين شهيداً"
+]
+},
+"8-26": {
+"title": "26 Baramouda",
+"commemorations": [
+"The Martyrdom of St. Sousnyos",
+"The Departure of Pope Yoannis VII, 78th Patriarch of Alexandria"
+],
+"ar": [
+"شهادة القديس سوسنيوس ومعه ألف ومائة شخص",
+"نياحة القديس البابا يوأنس السابع البطريرك الثامن والسبعين من بطاركة الكرازة المرقسية"
+]
+},
+"8-27": {
+"title": "27 Baramouda",
+"commemorations": [
+"The Martyrdom of St. Boctor Ebn Romanus"
+],
+"ar": [
+"شهادة القديس بقطر بن رومانوس"
+]
+},
+"8-28": {
+"title": "28 Baramouda",
+"commemorations": [
+"The Martyrdom of St. Milius, the Ascetic"
+],
+"ar": [
+"أستشهاد القديس ميليوس الناسك"
+]
+},
+"8-29": {
+"title": "29 Baramouda",
+"commemorations": [
+"The commemoration of the Three Major Feasts of the Lord",
+"The Departure of St. Erastus, the Apostle",
+"The Departure of St. Acacius, Bishop of Jerusalem"
+],
+"ar": [
+"تذكار الأعياد السيدية البشارة والميلاد والقيامة",
+"نياحة القديس أرسطوس أحد السبعين رسولاً",
+"نياحة القديس أكاكيوس أسقف أورشليم"
+]
+},
+"8-30": {
+"title": "30 Baramouda",
+"commemorations": [
+"The Martyrdom of the Great Saint Mark, the Apostle, the Evangelist of the Land of Egypt"
+],
+"ar": [
+"أستشهاد القديس مار مرقس الرسول الإنجيلي كاروز الديار المصرية"
+]
+},
+"9-1": {
+"title": "1 Bashans",
+"commemorations": [
+"The Nativity of the Blessed Virgin Mary the Mother of God"
+],
+"ar": [
+"ميلاد البتول العذراء مريم والدة الإله"
+]
+},
+"9-2": {
+"title": "2 Bashans",
+"commemorations": [
+"The Departure of the Righteous Job",
+"The Departure of St. Tadros (Theodore) of Tabennisis, the Disciple of St. Pachomius",
+"The Martyrdom of St. Philotheos"
+],
+"ar": [
+"نياحة أيوب الصديق",
+"نياحة القديس تادرس الطبانيسى تلميذ القديس باخوميوس اب الشركة",
+"أستشهاد القديس فيلوثاوس من درنكة"
+]
+},
+"9-3": {
+"title": "3 Bashans",
+"commemorations": [
+"The Departure of St. Jason, One of the Seventy Disciples",
+"The Martyrdom of St. Otimus, the Priest",
+"The Departure of Pope Gabriel IV, the 86th Patriarch of Alexandria"
+],
+"ar": [
+"نياحة القديس ياسون احد السبعين رسولاً",
+"استشهاد القديس اوتيموس القس من فوه",
+"نياحة القديس البابا غبريال الرابع البطريرك السادس والثمانين من بطاركة الكرازة المرقسية"
+]
+},
+"9-4": {
+"title": "4 Bashans",
+"commemorations": [
+"The Departure of Pope John I (Yoannis), the 29th Patriarch of Alexandria",
+"The Departure of Pope Yoannis V, the 72nd Patriarch of Alexandria"
+],
+"ar": [
+"نياحة القديس البابا يوأنس الأول البطريرك التاسع والعشرين من بطاركة الكرازة المرقسية",
+"نياحة القديس البابا يوأنس الخامس البطريرك الثانى والسبعين من بطاركة الكرازة المرقسية"
+]
+},
+"9-5": {
+"title": "5 Bashans",
+"commemorations": [
+"The Martyrdom of Jeremiah the Prophet"
+],
+"ar": [
+"أستشهاد إرميا النبى العظيم"
+]
+},
+"9-6": {
+"title": "6 Bashans",
+"commemorations": [
+"The Martyrdom of St. Isaac of Tiphre (El-Defrawi)",
+"The Martyrdom of Mother Dolagy and Her Four Children",
+"The Martyrdom of Anba Paphnute of El-Bandarah",
+"The Departure of St. Macarius of Alexandria",
+"The Arrival of the Relics of the Coptic Martyrs of Libya"
+],
+"ar": [
+"أستشهاد القديس إسحق الدفراوى",
+"أستشهاد الأم دولاجى وأولادها الأربعة",
+"أستشهاد الأنبا ببنودة من البندارة",
+"نياحة القديس مكاريوس الإسكندرى",
+"وصول رفات الشهداء الأقباط من ليبيا"
+]
+},
+"9-7": {
+"title": "7 Bashans",
+"commemorations": [
+"The Departure of St. Athanasius the Apostolic the 20th Pope of Alexandria"
+],
+"ar": [
+"نياحة القديس العظيم البابا أثناسيوس الرسولى البطريرك العشرين من بطاركة الكرازة المرقسية"
+]
+},
+"9-8": {
+"title": "8 Bashans",
+"commemorations": [
+"The Commemoration of the Ascension of Our Lord Jesus Christ to Heaven",
+"The Martyrdom of St. John of Senhout",
+"The Departure of St. Daniel the Hegumen of the Wilderness of Shiheet (Scetis)"
+],
+"ar": [
+"تذكار صعود ربنا يسوع المسيح إلى السماء",
+"أستشهاد القديس يحنس السنهوتى",
+"نياحة القديس الأنبا دانيال قمص برية شيهيت"
+]
+},
+"9-9": {
+"title": "9 Bashans",
+"commemorations": [
+"The Departure of St. Helena, the Queen",
+"The Departure of Pope Yoannis XI, 89th Patriarch of Alexandria",
+"The Departure of Pope Gabriel VIII, 97th Patriarch of Alexandria"
+],
+"ar": [
+"نياحة القديسة هيلانة الملكة",
+"نياحة القديس البابا يوأنس الحادى عشر البطريرك التاسع والثمانين من بطاركة الكرازة المرقسية",
+"نياحة القديس البابا غبريال الثامن البطريرك السابع والتسعين من بطاركة الكرازة المرقسية"
+]
+},
+"9-10": {
+"title": "10 Bashans",
+"commemorations": [
+"The Departure of the Three Holy Young Men Hananiah, Azariah and Mishael"
+],
+"ar": [
+"نياحة الثلاثة فتية القديسين حنانيا وعزاريا وميصائيل"
+]
+},
+"9-11": {
+"title": "11 Bashans",
+"commemorations": [
+"The Departure of St. Paphnotius (St. Paphnute), the Bishop",
+"The Martyrdom of St. Theoclia, the wife of St. Justus"
+],
+"ar": [
+"تذكار نياحة الأنبا بفنوتيوس الأسقف",
+"تذكار أستشهاد القديسة ثاؤكليا زوجة القديس يسطس ابن الملك نوماريوس"
+]
+},
+"9-12": {
+"title": "12 Bashans",
+"commemorations": [
+"The Commemoration of the Honorable Archangel Michael",
+"The Commemoration of the Relocation of the relics of St. John Chrysostom",
+"The Commemoration of the Appearance of a Cross of light above Golgotha",
+"The Departure of Pope Mark VII, 106th Patriarch of Alexandria",
+"The Martyrdom of Master (Moallem) Malati",
+"The Commemoration of the Consecration of the church of St. Demiana"
+],
+"ar": [
+"تذكار رئيس الملائكة الجليل ميخائيل",
+"تذكار نقل أعضاء القديس يوحنا ذهبي الفم",
+"تذكار ظهور صليب من نور فوق الجلجثة",
+"تذكار نياحة القديس البابا مرقس السابع البطريرك السادس بعد المائة من بطاركة الكرازة المرقسية",
+"تذكار أستشهاد المعلم ملطى",
+"تذكار تكريس كنيسة الشهيدة دميانة"
+]
+},
+"9-13": {
+"title": "13 Bashans",
+"commemorations": [
+"The Departure of St. Arsenius, the Tutor of the Emperor's Children",
+"The Martyrdom of the Saint Abba Pigol (Begoul) the Soldier"
+],
+"ar": [
+"نياحة القديس أرسانيوس معلم أولاد الملوك",
+"أستشهاد القديس أبا بجول الجندي"
+]
+},
+"9-14": {
+"title": "14 Bashans",
+"commemorations": [
+"The Departure of St. Pachomius (Pakhom), the Father of the Spiritual Communal Monastic life (Cenobitic life)",
+"The Martyrdom of St. Epimachus (Ephimachus) of Pelusium"
+],
+"ar": [
+"نياحة القديس باخوميوس أب الشركة الرهبانية",
+"أستشهاد القديس أبيماخوس الفرمى"
+]
+},
+"9-15": {
+"title": "15 Bashans",
+"commemorations": [
+"The Martyrdom of St. Simon the Zealot (Simon the Canaanite), one of the Twelve Apostles",
+"The Martyrdom of 400 martyrs in Dandara (Denderah)",
+"The Martyrdom of the Hermit St. Mina the Deacon",
+"The Departure of the Priest Shams El-Ri'asah Abi El-Barakat known as Ebn Kabr"
+],
+"ar": [
+"أستشهاد القديس سمعان الغيور القانوي أحد الاثنى عشر",
+"أستشهاد أربعمائة شهيد بدندرة على اسم السيد المسيح",
+"تذكار الشماس مينا المتوحد",
+"نياحة القس شمس الرئاسة أبي البركات الشهير بإبن كبر"
+]
+},
+"9-16": {
+"title": "16 Bashans",
+"commemorations": [
+"The Consecration of the church of St. John the Evangelist in the city of Alexandria"
+],
+"ar": [
+"تكريس كنيسة القديس يوحنا الانجيلي بمدينة الإسكندرية"
+]
+},
+"9-17": {
+"title": "17 Bashans",
+"commemorations": [
+"The Departure of St. Epiphanius, Bishop of Cyprus"
+],
+"ar": [
+"تذكار نياحة القديس ابيفانوس أسقف قبرص"
+]
+},
+"9-18": {
+"title": "18 Bashans",
+"commemorations": [
+"The Commemoration of the feast of Pentecost",
+"The Departure of St. George (Ga'orgi), the Friend of St. Abraam"
+],
+"ar": [
+"تذكار عيد العنصرة",
+"نياحة القديس جورجى رفيق القديس أبرام"
+]
+},
+"9-19": {
+"title": "19 Bashans",
+"commemorations": [
+"The Departure of Abba Isaac, the Priest of El-Qalali (Cells)",
+"The Martyrdom of St. Isidorus (Isidore) of Antioch"
+],
+"ar": [
+"نياحة القديس الأنبا أسحق قس القلالى",
+"أستشهاد القديس أيسوذورس الانطاكي"
+]
+},
+"9-20": {
+"title": "20 Bashans",
+"commemorations": [
+"The Martyrdom of the Six Soldiers who accompanied Claudius Stratelates, the Martyr",
+"The Departure of St. Ammonius the Hermit"
+],
+"ar": [
+"أستشهاد الجنود الستة الذين رافقوا الامير اقلاديوس الشهيد",
+"نياحة القديس الانبا امونيوس المتوحد بجبل تونة"
+]
+},
+"9-21": {
+"title": "21 Bashans",
+"commemorations": [
+"The Commemoration of the Holy and Pure Virgin St. Mary",
+"The Departure of St. Marcian (Martinianus)"
+],
+"ar": [
+"التذكار الشهرى للقديسة العذراء مريم والدة الإله",
+"نياحة القديس مارتينيانوس"
+]
+},
+"9-22": {
+"title": "22 Bashans",
+"commemorations": [
+"The Departure of St. Andronicus, one of the Seventy Disciples",
+"The martyrdom of 142 Young Men and 28 Women",
+"The Departure of St. Amoun, the Founder of the Wilderness of Nitria"
+],
+"ar": [
+"نياحة القديس أندرونيقوس أحد السبعين",
+"أستشهاد 142 صبياً ومعهم 28 سيدة",
+"نياحة القديس آمون مؤسس برية نتريا"
+]
+},
+"9-23": {
+"title": "23 Bashans",
+"commemorations": [
+"The Departure of St. Junia, One of the Seventy Apostles",
+"The Martyrdom of St. Thecla during the passion of St. Claudius",
+"The Departure of St. Botamoun the Confessor",
+"The Martyrdom of St. Julian (Yulianus) and his Mother in Alexandria"
+],
+"ar": [
+"نياحة القديس يونياس أحد السبعين",
+"شهادة القديسة تكلا أثناء محاكمة الأمير أقلاديوس",
+"نياحة القديس بوتامون المعترف",
+"شهادة القديس يوليانوس وأمه بالإسكندرية"
+]
+},
+"9-24": {
+"title": "24 Bashans",
+"commemorations": [
+"The Commemoration of the Entrance of the Lord Christ into Egypt",
+"The Departure of Habakkuk the Prophet",
+"The Martyrdom of the Monk St. Bashnouna El-Maqari"
+],
+"ar": [
+"تذكار مجئ السيد المسيح إلى أرض مصر",
+"نياحة حبقوق النبى",
+"أستشهاد الراهب القديس بشنونة المقارى"
+]
+},
+"9-25": {
+"title": "25 Bashans",
+"commemorations": [
+"The Martyrdom of St. Colluthus of Antinoe (Known as Abu Colta) the Physician",
+"The Departure of the Honored Archon El-Mo’alem Ibrahim El-Gohari"
+],
+"ar": [
+"أستشهاد القديس قلتة الأنصناوى الطبيب",
+"نياحة الأرخن الكريم المعلم إبراهيم الجوهرى"
+]
+},
+"9-26": {
+"title": "26 Bashans",
+"commemorations": [
+"The Martyrdom of St. Thomas the Apostle"
+],
+"ar": [
+"استشهاد القديس توما أحد الاثنى عشر رسولاً"
+]
+},
+"9-27": {
+"title": "27 Bashans",
+"commemorations": [
+"The Departure of Lazarus the Beloved of the Lord",
+"The Departure of St. Thomas the Anchorite of Shinshif Mount",
+"The Departure of Pope Yoannis II, the 30th Patriarch of Alexandria"
+],
+"ar": [
+"نياحة القديس لعازر حبيب الرب",
+"نياحة القديس الأنبا توماس السائح بجبل شنشيف",
+"نياحة القديس البابا يوأنس الثانى البطريرك الثلاثين من بطاركة الكرازة المرقسية"
+]
+},
+"9-28": {
+"title": "28 Bashans",
+"commemorations": [
+"The Commemoration of the Relocation of the Body of St. Epiphanius, Bishop of Cyprus"
+],
+"ar": [
+"تذكار نقل جسد القديس ابيفانيوس اسقف قبرص"
+]
+},
+"9-29": {
+"title": "29 Bashans",
+"commemorations": [
+"The Commemoration of the Three Major Feasts of the Lord",
+"The Departure of St. Simon the Stylite"
+],
+"ar": [
+"تذكار الاعياد السيدية البشارة و الميلاد و القيامة",
+"نياحة القديس سمعان العمودى"
+]
+},
+"9-30": {
+"title": "30 Bashans",
+"commemorations": [
+"The Departure of St. Fournos (Fores), one of the seventy disciples",
+"The Departure of Pope Michael I, the 68th Patriarch of Alexandria"
+],
+"ar": [
+"نياحة القديس فورس الرسول احد السبعين",
+"نياحة القديس البابا ميخائيل الأول البطريرك الثامن و الستين من بطاركة الكرازة المرقسية"
+]
+},
+"10-1": {
+"title": "1 Paona",
+"commemorations": [
+"The Departure of St. Corpus, One of the Seventy",
+"The Martyrdom of St. Abe-Fame (Bifam) El-Tahawy the soldier",
+"The Consecration of the church of St. Leontief of Tripoli",
+"The Martyrdom of St. Qozman El-Tahawy and his companions",
+"The Martyrdom of St. Zikam"
+],
+"ar": [
+"نياحة القديس كاربوس أحد السبعين",
+"أستشهاد القديس أبى فام الطحاوى الجندى",
+"تكريس كنيسة القديس لاونديوس الشامى",
+"أستشهاد القديس قزمان الطلحاوى ورفقته",
+"أستشهاد القديس زكام"
+]
+},
+"10-2": {
+"title": "2 Paona",
+"commemorations": [
+"The Appearance of the Bodies of St. John the Baptist and Elisha the Prophet",
+"The Departure of Pope Yoannis XVIII, 107th Patriarch of Alexandria"
+],
+"ar": [
+"ظهور جسدى القديس يوحنا المعمدان وأليشع النبى",
+"نياحة القديس البابا يوأنس الثامن عشر البطريرك السابع بعد المائة من بطاركة الكرازة المرقسية"
+]
+},
+"10-3": {
+"title": "3 Paona",
+"commemorations": [
+"The Martyrdom of St. Alladius the Bishop",
+"The Departure of St. Abraam, Bishop of El Fayyom",
+"The Departure of the Ascetic St. Martha of Egypt"
+],
+"ar": [
+"أستشهاد القديس اللاديوس الأسقف",
+"نياحة القديس الأنبا أبرام أسقف الفيوم والجيزة",
+"نياحة القديسة مرثا المصرية الناسكة"
+]
+},
+"10-4": {
+"title": "4 Paona",
+"commemorations": [
+"The Martyrdom of St. Shinosy (Sanusi)",
+"The Martyrdom of John of Heraclia",
+"The Martyrdom of the Saints Anba Amoun and the Righteous Sophia",
+"The Departure of St. Abba Or",
+"The Departure of Pope Yoannis VIII, 80th Patriarch of Alexandria"
+],
+"ar": [
+"أستشهاد القديس سينوسيوس",
+"أستشهاد القديس يوحنا الهرقلى",
+"أستشهاد القديس الأنبا آمون والبارة صوفية",
+"نياحة القديس أباهور",
+"نياحة القديس البابا يوأنس الثامن البطريرك الثمانين من بطاركة الكرازة المرقسية"
+]
+},
+"10-5": {
+"title": "5 Paona",
+"commemorations": [
+"The Departure of St. James the Oriental, the Confessor",
+"The Martyrdom of St Bifam",
+"The Martyrdom of Sts. Anba Bishay (Ebsoy) and Anba Botros (Peter)",
+"The Consecration of the church of St. Boctor (Victor) in the region of Sho"
+],
+"ar": [
+"نياحة القديس يعقوب المشرقى المعترف",
+"أستشهاد القديس بيفام",
+"أستشهاد القديسين بشاى وبطرس",
+"تكريس كنيسة القديس بقطر بناحية شو"
+]
+},
+"10-6": {
+"title": "6 Paona",
+"commemorations": [
+"The Martyrdom of St. Theodore, the Monk",
+"The Martyrdom of the Four Archons in Esna",
+"The Departure of St. Didymus the Blind"
+],
+"ar": [
+"أستشهاد القديس ثيؤدورس الراهب",
+"أستشهاد الأربعة أراخنة بإسنا",
+"نياحة القديس ديديموس الضرير"
+]
+},
+"10-7": {
+"title": "7 Paona",
+"commemorations": [
+"The Martyrdom of St. Abaskhiroun of Qalin, the Soldier",
+"The Departure of St. Moises of Akhmim Mount",
+"The Consecration of the church of St. Matthew (Mettaos) el-Fakhory in Esna Mount"
+],
+"ar": [
+"أستشهاد القديس أبسخيرون الجندى القلينى",
+"نياحة القديس مويسيس بجبل أخميم",
+"تكريس كنيسة الأنبا متاؤس الفاخورى بجبل إسنا"
+]
+},
+"10-8": {
+"title": "8 Paona",
+"commemorations": [
+"The Commemoration of the Consecration of the Church of the Virgin Lady known as El-Mahamma",
+"The Martyrdom of St. George (Girgis), the new martyr",
+"The Commemoration of St. Tamada and her children, and Armenius and his mother"
+],
+"ar": [
+"تذكار تكريس كنيسة السيدة العذراء المعروفة بالمحمة",
+"أستشهاد القديس جرجس الجديد",
+"تذكار القديسة تمادا وأولادها وأرمانوس وأمه"
+]
+},
+"10-9": {
+"title": "9 Paona",
+"commemorations": [
+"The Departure of Samuel the Prophet",
+"The Martyrdom of St. Lucilianus and four others with him",
+"The Martyrdom of Sts. Abamoun and Serna",
+"The Relocation of the Relics of St. Mercurius Abu Safain to Cairo"
+],
+"ar": [
+"نياحة القديس صموئيل النبى",
+"أستشهاد القديس لوكيليانوس وأربعة آخرين معه",
+"أستشهاد القديسين أبامون وسرنا",
+"نقل أعضاء الشهيد مرقوريوس أبى سيفين إلى مصر"
+]
+},
+"10-10": {
+"title": "10 Paona",
+"commemorations": [
+"The Martyrdom of the Priest St. Maxy el-Shinrawy",
+"The Martyrdom of St. Dabamon, her Sister Epistemon and their Mother Sophia",
+"The Commemoration of Opening the Churches",
+"The Departure of Pope Yoannis XVI, 103rd Patriarch of Alexandria"
+],
+"ar": [
+"أستشهاد القديس القس مكسى الشنراوى",
+"أستشهاد القديسة دابامون وأختها بصطامون وأمهما صوفية",
+"تذكار غلق البرابى وفتح الكنائس",
+"نياحة القديس البابا يوأنس السادس عشر البطريرك 103 من بطاركة الكرازة المرقسية"
+]
+},
+"10-11": {
+"title": "11 Paona",
+"commemorations": [
+"The Martyrdom of St. Claudius",
+"The Commemoration of the Consecration of the Altar of the Forty Martyrs in Alexandria"
+],
+"ar": [
+"أستشهاد القديس أقلاديوس",
+"تذكار تكريس هيكل الأربعين شهيداً بكنيسة إبسوتير (المخلص) بالإسكندرية"
+]
+},
+"10-12": {
+"title": "12 Paona",
+"commemorations": [
+"The Commemoration of Archangel Michael",
+"The Departure of St. Euphemia",
+"The Departure of St. Justus, 6th Patriarch of Alexandria",
+"The Departure of Pope Kyrillos II, 67th Patriarch of the See of St. Mark"
+],
+"ar": [
+"تذكار رئيس الملائكة ميخائيل",
+"نياحة القديسة أوفيمية",
+"نياحة القديس البابا يسطس البطريرك السادس من بطاركة الكرازة المرقسية",
+"نياحة القديس البابا كيرلس الثانى البطريرك السابع والستين من بطاركة الكرازة المرقسية"
+]
+},
+"10-13": {
+"title": "13 Paona",
+"commemorations": [
+"The Commemoration of the Archangel Gabriel, the Announcer",
+"The Departure of St. John, Bishop of Jerusalem"
+],
+"ar": [
+"تذكار رئيس الملائكة جبرائيل المبشر",
+"نياحة القديس يوحنا أسقف أورشليم"
+]
+},
+"10-14": {
+"title": "14 Paona",
+"commemorations": [
+"The Martyrdom of Sts. Apakir, John, Ptolemy and Philip",
+"The Departure of Pope John (Yoannis) XIX, 113th Patriarch of the See of St. Mark"
+],
+"ar": [
+"أستشهاد القديسين أباكير وفيلبس ويوحنا وأبطلماوس",
+"نياحة القديس البابا يوأنس التاسع عشر البطريرك الثالث عشر بعد المائة من بطاركة الكرازة المرقسية"
+]
+},
+"10-15": {
+"title": "15 Paona",
+"commemorations": [
+"The Consecration of the Church of Mari Mina, the Wonder worker, at Mariut",
+"Receiving the Relics of St. Mark"
+],
+"ar": [
+"تكريس كنيسة الشهيد مارمينا العجائبى بمريوط",
+"استلام جسد مارمرقس"
+]
+},
+"10-16": {
+"title": "16 Paona",
+"commemorations": [
+"The Departure of Abba Nofer the Anchorite"
+],
+"ar": [
+"نياحة القديس أبى نوفر السائح"
+]
+},
+"10-17": {
+"title": "17 Paona",
+"commemorations": [
+"The Departure of St. Latsoun el-Behnesawy",
+"The Return of the Relics of St. Mark to the New St. Mark Cathedral"
+],
+"ar": [
+"نياحة القديس لاتصون البهنساوى",
+"عودة رفات القديس مارمرقس إلى الكاتدرائية المرقسية الجديدة"
+]
+},
+"10-18": {
+"title": "18 Paona",
+"commemorations": [
+"The Departure of Pope Demianos, 35th Patriarch of Alexandria",
+"The Inauguration of the New St. Mark Cathedral in the Monastery of Anba Roweis in Cairo"
+],
+"ar": [
+"نياحة القديس البابا داميانوس البطريرك الخامس والثلاثين من بطاركة الكرازة المرقسية",
+"افتتاح الكاتدرائية الجديدة بدير الأنبا رويس بالقاهرة"
+]
+},
+"10-19": {
+"title": "19 Paona",
+"commemorations": [
+"The Martyrdom of St. George (Girgis) known as el-Mozahim (the Zahimian)",
+"The Martyrdom of St. Bishai Anoub",
+"The Departure of Pope Archillas (Archilaous), 18th Patriarch of Alexandria",
+"The First Pontifical Liturgy in the New St. Mark Cathedral in the Monastery of Anba Roweis and placing the relics of St. Mark in the Shrine prepared for him under the altar of the Cathedral"
+],
+"ar": [
+"أستشهاد القديس جرجس المزاحم",
+"أستشهاد القديس بشاى أنوب",
+"نياحة البابا أرشيلاؤس البطريرك الثامن عشر من بطاركة الكرازة المرقسية",
+"وضع جسد القديس مارمرقس الرسول بالمزار المخصص له بكنيسته بدير الأنبا رويس"
+]
+},
+"10-20": {
+"title": "20 Paona",
+"commemorations": [
+"The Departure of Elisha, the Prophet",
+"The Consecration of the church of Abba Klog, the Priest"
+],
+"ar": [
+"نياحة القديس أليشع النبى",
+"تكريس كنيسة القديس أباكلوج القس"
+]
+},
+"10-21": {
+"title": "21 Paona",
+"commemorations": [
+"The Commemoration of the First Church Built for the Virgin Mary in the city of Philippi",
+"The Commemoration of the Miracle of Melting the Iron in the city of Bartus by the Prayers of the Virgin St. Mary",
+"The Martyrdom of St. Timothy of Memphis (El-Masry)",
+"The Departure of St. Kedron, 4th Patriarch of Alexandria"
+],
+"ar": [
+"تذكار بناء أول كنيسة للعذراء مريم بمدينة فيلبى",
+"تذكار معجزة حل الحديد بمدينة برطس بصلوات القديسة العذراء مريم",
+"أستشهاد القديس تيموثاوس المصرى",
+"نياحة القديس البابا كردونوس البطريرك الرابع من بطاركة الكرازة المرقسية"
+]
+},
+"10-22": {
+"title": "22 Paona",
+"commemorations": [
+"The Consecration of the Church of Sts. Cosmas, Demian, Their Brothers and Mother"
+],
+"ar": [
+"تكريس كنيسة الشهيدين قزمان ودميان وأخوتهما وأمهما"
+]
+},
+"10-23": {
+"title": "23 Paona",
+"commemorations": [
+"The Departure of the Saint Abba Noub the Confessor"
+],
+"ar": [
+"نياحة القديس أبانوب المعترف"
+]
+},
+"10-24": {
+"title": "24 Paona",
+"commemorations": [
+"The Martyrdom of the Mighty Saint Abba Moses the Ethiopian",
+"The Departure of St. Isidore, the Priest of Scetis"
+],
+"ar": [
+"أستشهاد القديس الأنبا موسى الأسود",
+"نياحة القديس إيسوذورس قس الإسقيط"
+]
+},
+"10-25": {
+"title": "25 Paona",
+"commemorations": [
+"The Departure of Pope Peter IV, 34th Patriarch of Alexandria"
+],
+"ar": [
+"نياحة القديس البابا بطرس الرابع البطريرك الرابع والثلاثين من بطاركة الكرازة المرقسية"
+]
+},
+"10-26": {
+"title": "26 Paona",
+"commemorations": [
+"The Consecration of the Church of Archangel Gabriel",
+"The Commemoration of the Miracle of the Sign \"The Sun Standing Still\" Through The Prayers of Joshua Son of Nun"
+],
+"ar": [
+"تكريس كنيسة الملاك غبريال بجبل النقلون بالفيوم",
+"تذكار معجزة توقف الشمس عن الحركة التي ظهرت بصلوات يشوع بن نون"
+]
+},
+"10-27": {
+"title": "27 Paona",
+"commemorations": [
+"The Martyrdom of St. Ananias, the Apostle",
+"The Martyrdom of St. Thomas of Shentalet",
+"The Departure of St. John Ebn el-Abah"
+],
+"ar": [
+"أستشهاد القديس حنانيا الرسول",
+"أستشهاد القديس توماس الذي من شندلات",
+"نياحة القديس يوحنا بن الأبح"
+]
+},
+"10-28": {
+"title": "28 Paona",
+"commemorations": [
+"The Departure of Pope Theodosius, 33rd Patriarch of Alexandria",
+"The Commemoration of the Consecration of the Church of Anba Sarabamon, Bishop of Nikios"
+],
+"ar": [
+"نياحة القديس البابا ثاؤدوسيوس البطريرك الثالث والثلاثين من بطاركة الكرازة المرقسية",
+"تذكار تكريس كنيسة الأنبا صرابامون أسقف نيقيوس"
+]
+},
+"10-29": {
+"title": "29 Paona",
+"commemorations": [
+"The Commemoration of the Three Major Feasts of the Lord",
+"The Martyrdom of the Seven Ascetics in Tounah Mount",
+"The Martyrdom of Sts. Abba Hour and his Mother Theodora"
+],
+"ar": [
+"تذكار الأعياد السيدية البشارة والميلاد والقيامة",
+"أستشهاد السبعة نساك بجبل تونة",
+"أستشهاد القديسين أباهور وثيودورة أمه"
+]
+},
+"10-30": {
+"title": "30 Paona",
+"commemorations": [
+"The Nativity of St. John, the Baptist",
+"The Departure of Pope Cosmas I, 44th Patriarch of the See of St. Mark"
+],
+"ar": [
+"ميلاد القديس يوحنا المعمدان",
+"نياحة القديس البابا قسما الأول البطريرك الرابع والأربعين من بطاركة الكرازة المرقسية"
+]
+},
+"11-1": {
+"title": "1 Epep",
+"commemorations": [
+"The Martyrdom of Saint Febronia, the Ascetic",
+"The Departure of Sts Bioukha and Tayaban the priests",
+"The Consecration of the church of the Martyr Mari Mina in Mount Abnoub"
+],
+"ar": [
+"أستشهاد القديسة أفرونيا الناسكة",
+"نياحة القديسين بيوخا وتيابان القسيسين",
+"تكريس كنيسة الشهيد مار مينا بجبل أبنوب"
+]
+},
+"11-2": {
+"title": "2 Epep",
+"commemorations": [
+"The Departure of St. Jude, the Apostle (Lebbaeus whose surname was Thaddaeus)"
+],
+"ar": [
+"أستشهاد القديس يهوذا الرسول (لبَّاوس الملقب تدَّاوس)"
+]
+},
+"11-3": {
+"title": "3 Epep",
+"commemorations": [
+"The Departure of St. Cyril (Kyrillos) I, 24th Pope of Alexandria",
+"The Departure of St. Celestine, Pope of Rome"
+],
+"ar": [
+"نياحة القديس البابا كيرلس الأول، البطريرك الرابع والعشرون من بطاركة الكرازة المرقسية",
+"نياحة القديس كلستينوس بابا روما"
+]
+},
+"11-4": {
+"title": "4 Epep",
+"commemorations": [
+"The Commemoration of the Relocation of the Relics of the Two Martyrs Apakir and John"
+],
+"ar": [
+"تذكار نقل أعضاء الشهيدين أباكير ويوحنا"
+]
+},
+"11-5": {
+"title": "5 Epep",
+"commemorations": [
+"The Martyrdom of Sts. Peter and Paul, the Apostles",
+"The Martyrdom of St. Marcus, governor of el-Borolus and Father of St. Demiana"
+],
+"ar": [
+"أستشهاد القديسين بطرس وبولس",
+"أستشهاد القديس مرقس والي البرلس، والد القديسة دميانة"
+]
+},
+"11-6": {
+"title": "6 Epep",
+"commemorations": [
+"The Martyrdom of St. Aoulimpas, One of the Seventy Disciples",
+"The Martyrdom of St. Theodosia and her companions"
+],
+"ar": [
+"أستشهاد القديس أولمباس أحد السبعين تلميذاً",
+"أستشهاد القديسة ثاؤدوسية ومَن معها"
+]
+},
+"11-7": {
+"title": "7 Epep",
+"commemorations": [
+"The Departure of St. Shenouda (Shenoute), the Archimandrite"
+],
+"ar": [
+"نياحة القديس العظيم الأنبا شنودة رئيس المتوحدين"
+]
+},
+"11-8": {
+"title": "8 Epep",
+"commemorations": [
+"The Departure of St. Anba Pishoy",
+"The Martyrdom of St. Piroou and St. Athom",
+"The Martyrdom of St. Balanah, the Priest",
+"The Martyrdom of St. Epime (Pimanon)",
+"The Departure of St. Cyrus (Karas), the Anchorite",
+"The Departure of St. Marcus (Mark) el-Antony"
+],
+"ar": [
+"نياحة القديس الأنبا بيشوي",
+"أستشهاد القديسين أبيرؤوه وأثوم",
+"أستشهاد القديس بلانا القس",
+"أستشهاد القديس بيمانون",
+"نياحة القديس الأنبا كاراس السائح",
+"نياحة القديس مرقس الأنطوني"
+]
+},
+"11-9": {
+"title": "9 Epep",
+"commemorations": [
+"The Martyrdom of St. Simon son of Clopas, the Apostle and Bishop of Jerusalem",
+"The Departure of Pope Cladianus (Celadion), 9th Patriarch of Alexandria"
+],
+"ar": [
+"أستشهاد القديس سمعان بن حلفى أسقف أورشليم",
+"نياحة القديس البابا كلاوديانوس البطريرك التاسع من بطاركة الكرازة المرقسية"
+]
+},
+"11-10": {
+"title": "10 Epep",
+"commemorations": [
+"The Martyrdom of St. Theodore, Bishop of Pentapolis",
+"The Martyrdom of St. Theodore, Bishop of Corinth, and his companions"
+],
+"ar": [
+"أستشهاد القديس ثاؤدورس أسقف الخمس مدن الغربية",
+"أستشهاد القديس ثاؤدورس أسقف كورنثوس ومن معه"
+]
+},
+"11-11": {
+"title": "11 Epep",
+"commemorations": [
+"The Martyrdom of Sts. John and Simon, his cousin",
+"The Departure of St. Isaiah of Scetis"
+],
+"ar": [
+"أستشهاد القديسين يوحنا وسمعان ابن عمه",
+"نياحة القديس العظيم الأنبا إشعيا الإسقيطي"
+]
+},
+"11-12": {
+"title": "12 Epep",
+"commemorations": [
+"The Commemoration of Archangel Michael",
+"The Martyrdom of St. Abba Hour El-Siriakousy",
+"The Departure of Anba Sisoes (Shishoy) the Great"
+],
+"ar": [
+"تذكار رئيس الملائكة الجليل ميخائيل رئيس جند الرب",
+"أستشهاد القديس أباهور السرياقوسي",
+"نياحة القديس الأنبا شيشوي الكبير"
+]
+},
+"11-13": {
+"title": "13 Epep",
+"commemorations": [
+"The Departure of St. Pisentius, Bishop of Qift",
+"The Martyrdom of St. Apamon (Ammon) of Toukh",
+"The Martyrdom of St. Shenoute, during the Early Arab Rule"
+],
+"ar": [
+"نياحة القديس بسنتاؤس أسقف قفط",
+"أستشهاد القديس أبامون الطوخي",
+"أستشهاد القديس شنودة في أوائل حكم العرب"
+]
+},
+"11-14": {
+"title": "14 Epep",
+"commemorations": [
+"The Martyrdom of St. Proconius (Procopius) of Jerusalem",
+"The Departure of Pope Peter V, 83rd Patriarch of Alexandria"
+],
+"ar": [
+"أستشهاد القديس بروكونيوس",
+"نياحة القديس البابا بطرس الخامس، البطريرك الثالث والثمانون من بطاركة الكرازة المرقسية"
+]
+},
+"11-15": {
+"title": "15 Epep",
+"commemorations": [
+"The Departure of St. Ephrem the Syrian",
+"The Martyrdom of St. Cyriacus and St. Julitta, his Mother",
+"The Martyrdom of St. Horesius (Harsios) of Soul"
+],
+"ar": [
+"نياحة القديس مار أفرام السرياني",
+"أستشهاد القديسين كيرياكوس ويوليتا أمه",
+"أستشهاد القديس أورسيوس"
+]
+},
+"11-16": {
+"title": "16 Epep",
+"commemorations": [
+"The Departure of St. John, the Owner of the Golden Gospel",
+"The Relocation of the Relics of St. George, the Great Martyr to his Church in Old Cairo",
+"The Consecration of the church of St. Philotheos"
+],
+"ar": [
+"نياحة القديس يوحنا صاحب الإنجيل الذهب",
+"تذكار وضع جسد الشهيد مار جرجس الروماني بكنيسته في مصر القديمة",
+"تكريس بيعة الشهيد فيلوثيئوس"
+]
+},
+"11-17": {
+"title": "17 Epep",
+"commemorations": [
+"The Martyrdom of St. Euphemia",
+"The Martyrdom of the Two Saints Thecla and Martha who were from Esna"
+],
+"ar": [
+"أستشهاد القديسة أوفيمية",
+"أستشهاد القديستين تكلا ومرثا من إسنا"
+]
+},
+"11-18": {
+"title": "18 Epep",
+"commemorations": [
+"The Martyrdom of St. James the Apostle, the Brother of the Lord, Bishop of Jerusalem"
+],
+"ar": [
+"أستشهاد القديس يعقوب الرسول أخو الرب"
+]
+},
+"11-19": {
+"title": "19 Epep",
+"commemorations": [
+"The Martyrdom of Sts. Bidaba, Bishop of Qift, Anba Andrew, and Anba Christodolos",
+"The Martyrdom of the Martyrs of the Massacre of Esna",
+"The Martyrdom of St. Pantaleemon the Physician",
+"The Departure of Pope Yoannis X, 85th Patriarch of Alexandria"
+],
+"ar": [
+"أستشهاد القديسِين الأنبا بضابا أسقف قفط والأنبا أندراوس والأنبا خرستوذولوس",
+"أستشهاد شهداء مذبحة إسنا",
+"شهادة مار بطلون الشهيد والطبيب باسنا",
+"نياحة القديس البابا يوأنَّس العاشر البطريرك الخامس والثمانين من بطاركة الكرازة المرقسية"
+]
+},
+"11-20": {
+"title": "20 Epep",
+"commemorations": [
+"The Martyrdom of St. Theodore of Shotep"
+],
+"ar": [
+"أستشهاد القديس تادرس الشُطبي"
+]
+},
+"11-21": {
+"title": "21 Epep",
+"commemorations": [
+"The Commemoration of the Lady, the Virgin St. Mary",
+"The Departure of St. Sisinnios (Sosenius), the Eunuch"
+],
+"ar": [
+"تذكار القديسة العذراء مريم",
+"نياحة القديس سوسنيوس الخصي"
+]
+},
+"11-22": {
+"title": "22 Epep",
+"commemorations": [
+"The Martyrdom of St. Macarius, the Son of Basilides (Wasilides) the Minister",
+"The Martyrdom of St. Leontius of Tripoli (Lawendius)"
+],
+"ar": [
+"أستشهاد القديس مكاريوس بن واسيليدِس الوزير",
+"أستشهاد القديس لاونديوس"
+]
+},
+"11-23": {
+"title": "23 Epep",
+"commemorations": [
+"The Martyrdom of St. Longinus the Soldier",
+"The Martyrdom of St. Marina, of Antioch"
+],
+"ar": [
+"أستشهاد القديس لنجينوس القائد",
+"أستشهاد القديسة مارينا"
+]
+},
+"11-24": {
+"title": "24 Epep",
+"commemorations": [
+"The Martyrdom of St. Apa-Noub of Nahisah",
+"The Departure of Pope Simeon I, 42nd Patriarch of Alexandria"
+],
+"ar": [
+"أستشهاد القديس أبانوب النهيسي",
+"نياحة القديس البابا سيماؤن الأول، البطريرك الثاني والأربعين من بطاركة الكرازة المرقسية"
+]
+},
+"11-25": {
+"title": "25 Epep",
+"commemorations": [
+"The Consecration of the Church of St. Mercurius Abu-Safain",
+"The Martyrdom of St. Isaac",
+"The Martyrdom of St. Hilaria",
+"The Martyrdom of Sts. Thecla and Mouji",
+"The Martyrdom of St. Antonius (Anthony) of Beba",
+"The Martyrdom of St. Abakragoun",
+"The Martyrdom of St. Dometius El-Souriany (The Syrian)",
+"The Departure of St. Palamon"
+],
+"ar": [
+"تكريس كنيسة الشهيد مرقوريوس أبي سيفين",
+"أستشهاد القديس إسحق",
+"أستشهاد القديسة ليارية",
+"أستشهاد القديستين تكلة وموجي",
+"أستشهاد القديس أنطونيوس البباوي",
+"أستشهاد القديس أباكراجون",
+"أستشهاد القديس دوماديوس السرياني",
+"نياحة القديس بلامون"
+]
+},
+"11-26": {
+"title": "26 Epep",
+"commemorations": [
+"The Departure of the Upright St. Joseph, the Carpenter",
+"The Departure of St. Timothy, 22nd Pope of Alexandria"
+],
+"ar": [
+"نياحة القديس يوسف البار، خطيب القديسة مريم العذراء وخادم سر التجسد الإلهي",
+"نياحة القديس البابا تيموثاوس الأول، البطريرك الثاني والعشرون من بطاركة الكرازة المرقسية"
+]
+},
+"11-27": {
+"title": "27 Epep",
+"commemorations": [
+"The Martyrdom of St. Apamon (Abba Amoun)",
+"The Consecration of the Church of St. Abba Fam (Bifam), the Soldier of Oseem"
+],
+"ar": [
+"أستشهاد القديس أبامون",
+"تكريس كنيسة القديس أبي فام الجندي الأوسيمي"
+]
+},
+"11-28": {
+"title": "28 Epep",
+"commemorations": [
+"The Departure of St. Mary Magdalene"
+],
+"ar": [
+"نياحة القديسة مريم المجدلية"
+]
+},
+"11-29": {
+"title": "29 Epep",
+"commemorations": [
+"The Commemoration of the Three Major Feasts of the Lord",
+"The Commemoration of the Relocation of the Relics of St. Andrew, the Apostle",
+"The Martyrdom of St. Ouarshenoufa (Warshenofius)"
+],
+"ar": [
+"تذكار الأعياد السيدية: البشارة، الميلاد والقيامة",
+"تذكار نقل أعضاء القديس أندراوس الرسول",
+"أستشهاد القديس ورشنوفيوس"
+]
+},
+"11-30": {
+"title": "30 Epep",
+"commemorations": [
+"The Martyrdom of Sts. Mercurius and Ephraem"
+],
+"ar": [
+"أستشهاد القديسين مرقوريوس وأفرام من أخميم"
+]
+},
+"12-1": {
+"title": "1 Mesra",
+"commemorations": [
+"The Martyrdom of St. Apoli, Son of Justus",
+"The Departure of Pope Kyrillos V (Cyril), 112th Patriarch of Alexandria"
+],
+"ar": [
+"أستشهاد القديس أبالى بن يسطس",
+"نياحة القديس البابا كيرلس الخامس البطريرك الثانى عشر بعد المائة من بطاركة الكرازة المرقسية"
+]
+},
+"12-2": {
+"title": "2 Mesra",
+"commemorations": [
+"The Departure of St. Pa'esa (Athanasia)"
+],
+"ar": [
+"نياحة القديسة بائيسة"
+]
+},
+"12-3": {
+"title": "3 Mesra",
+"commemorations": [
+"The Relocation of the Body of St. Simon (Simeon) the Stylite to the city of Constantinople",
+"The Departure of Pope Ebrimus (Primus), Fifth Patriarch of Alexandria"
+],
+"ar": [
+"نقل جسد القديس سمعان العمودى إلى مدينة القسطنطينية",
+"نياحة القديس البابا إبريموس البطريرك الخامس من بطاركة الكرازة المرقسية"
+]
+},
+"12-4": {
+"title": "4 Mesra",
+"commemorations": [
+"The Departure of Hezekiah, the Righteous King",
+"The Consecration of the Church of the Great St. Anthony (Antonius)"
+],
+"ar": [
+"نياحة حزقيا الملك البار",
+"تكريس كنيسة القديس الأنبا أنطونيوس"
+]
+},
+"12-5": {
+"title": "5 Mesra",
+"commemorations": [
+"The Martyrdom of St. John the Soldier"
+],
+"ar": [
+"أستشهاد القديس يوحنا الجندى"
+]
+},
+"12-6": {
+"title": "6 Mesra",
+"commemorations": [
+"The Martyrdom of St. Julietta",
+"The Departure of St. Jacob al-Baradai",
+"The Departure of Abba Besa, the Disciple of St. Shenouda the Archimandrite"
+],
+"ar": [
+"أستشهاد القديسة يوليطة المجاهدة",
+"نياحة القديس يعقوب البرادعي",
+"نياحة القديس الأنبا ويصا تلميذ الأنبا شنودة رئيس المتوحدين"
+]
+},
+"12-7": {
+"title": "7 Mesra",
+"commemorations": [
+"The Annunciation of the Angel to St. Joachim with the Birth of the Virgin St. Mary",
+"The Departure of Pope Timothy II, 26th Patriarch of Alexandria",
+"The Departure of St. Pisentius the Hermit in the Todd Mount"
+],
+"ar": [
+"بشارة الملاك للقديس يواقيم بميلاد القديسة العذراء مريم",
+"نياحة القديس البابا تيموثاوس الثانى البطريرك السادس والعشرين من بطاركة الكرازة المرقسية",
+"نياحة القديس بسنتاؤس الناسك بجبل الطود"
+]
+},
+"12-8": {
+"title": "8 Mesra",
+"commemorations": [
+"The Martyrdom of Sts. Eleazar, Salome, His Wife, and Their Children"
+],
+"ar": [
+"أستشهاد القديسين أليعازر وزوجته سالومى وأولادهما"
+]
+},
+"12-9": {
+"title": "9 Mesra",
+"commemorations": [
+"The Martyrdom of St. Ari, the Priest of Shatanof"
+],
+"ar": [
+"أستشهاد القديس آرى الشطانوفى القس"
+]
+},
+"12-10": {
+"title": "10 Mesra",
+"commemorations": [
+"The Martyrdom of St. Pihebs (Bekhibs)",
+"The Martyrdom of St. Matra"
+],
+"ar": [
+"أستشهاد القديس بيخبيس",
+"أستشهاد القديس مطرا"
+]
+},
+"12-11": {
+"title": "11 Mesra",
+"commemorations": [
+"The Departure of St. Moisis, Bishop of Ouseem"
+],
+"ar": [
+"نياحة القديس مويسيس أسقف أوسيم"
+]
+},
+"12-12": {
+"title": "12 Mesra",
+"commemorations": [
+"The Commemoration of the Honorable Archangel Michael",
+"The commemoration of the Reign of Emperor Constantine, in Rome"
+],
+"ar": [
+"تذكار رئيس الملائكة الجليل ميخائيل",
+"تذكار تملك الإمبراطور البار قسطنطين على عرش روما"
+]
+},
+"12-13": {
+"title": "13 Mesra",
+"commemorations": [
+"The Feast of Transfiguration of Our Lord on Mount Tabor"
+],
+"ar": [
+"عيد التجلى المجيد"
+]
+},
+"12-14": {
+"title": "14 Mesra",
+"commemorations": [
+"The Commemoration of the Great Sign, the Lord had Manifested During the Papacy of Pope Theophilus"
+],
+"ar": [
+"تذكار الآية العظيمة التى صنعها الله فى عهد البابا ثاوفيلس البطريرك الثالث والعشرين"
+]
+},
+"12-15": {
+"title": "15 Mesra",
+"commemorations": [
+"The Departure of St. Mary Known as Marina, the Ascetic",
+"The Departure of the Saintly Archdeacon Habib Girgis"
+],
+"ar": [
+"نياحة القديسة مارينا الراهبة"
+]
+},
+"12-16": {
+"title": "16 Mesra",
+"commemorations": [
+"The Revealing of the Assumption of the Body of the Pure Virgin St. Mary to Heaven",
+"The Departure of Pope Matthew IV (Mattheos), 102nd Patriarch of Alexandria"
+],
+"ar": [
+"إعلان صعود جسد القديسة الطاهرة مريم إلى السماء",
+"نياحة القديس البابا متاؤس الرابع البطريرك الثانى بعد المائة من بطاركة الكرازة المرقسية"
+]
+},
+"12-17": {
+"title": "17 Mesra",
+"commemorations": [
+"The Martyrdom of St. James the Soldier"
+],
+"ar": [
+"أستشهاد القديس يعقوب الجندى"
+]
+},
+"12-18": {
+"title": "18 Mesra",
+"commemorations": [
+"The Departure of St. Alexander, Patriarch of Constantinople",
+"The Martyrdom of St. Eudaemon, of Armant (El-Armanti)"
+],
+"ar": [
+"نياحة البابا ألكسندروس بطريرك القسطنطينية",
+"أستشهاد القديس ودامون الأرمنتي"
+]
+},
+"12-19": {
+"title": "19 Mesra",
+"commemorations": [
+"The Return of the Body of St. Macarius the Great to His Monastery in Scetis"
+],
+"ar": [
+"إعادة جسد القديس مكاريوس الكبير إلى ديره ببرية شيهيت"
+]
+},
+"12-20": {
+"title": "20 Mesra",
+"commemorations": [
+"The Martyrdom of the Seven Young Men of Ephesus"
+],
+"ar": [
+"أستشهاد الفتية السبعة الذين من أفسس"
+]
+},
+"12-21": {
+"title": "21 Mesra",
+"commemorations": [
+"The Commemoration of the Virgin St. Mary, the Mother of God",
+"The Departure of St. Irene (Eirene)"
+],
+"ar": [
+"تذكار القديسة العذراء مريم والدة الإله",
+"نياحة القديسة إيرينى"
+]
+},
+"12-22": {
+"title": "22 Mesra",
+"commemorations": [
+"The Departure of Micah, the Prophet",
+"The Departure of St. Augustine"
+],
+"ar": [
+"نياحة ميخا النبى",
+"نياحة القديس أوغسطينوس"
+]
+},
+"12-23": {
+"title": "23 Mesra",
+"commemorations": [
+"The Martyrdom of Thirty Thousand Christians in Alexandria",
+"The Martyrdom of St. Demian in Antioch"
+],
+"ar": [
+"أستشهاد ثلاثين ألف مسيحى بمدينة الإسكندرية",
+"أستشهاد القديس دميان بأنطاكية"
+]
+},
+"12-24": {
+"title": "24 Mesra",
+"commemorations": [
+"The Departure of St. Thomas, Bishop of Mar'ash (Syria)",
+"The Departure of St. Takla Haymanot, the Ethiopian"
+],
+"ar": [
+"نياحة القديس توما أسقف مرعش",
+"نياحة القديس تكلاهيمانوت الحبشى"
+]
+},
+"12-25": {
+"title": "25 Mesra",
+"commemorations": [
+"The Departure of St. Bessarion, the Great",
+"The Departure of Pope Macarius III, 114th Patriarch of Alexandria"
+],
+"ar": [
+"نياحة القديس بيساريون الكبير",
+"نياحة القديس البابا مكاريوس الثالث البطريرك الرابع عشر بعد المائة من بطاركة الكرازة المرقسية"
+]
+},
+"12-26": {
+"title": "26 Mesra",
+"commemorations": [
+"The Martyrdom of St. Moses (Moisees) and his Sister Sarah",
+"The Martyrdom of St. Agabius, the Soldier, and his Sister Thecla"
+],
+"ar": [
+"أستشهاد القديس مويسيس والبارة سارة أخته",
+"أستشهاد القديس أغابيوس الجندى والبارة تكلة أخته"
+]
+},
+"12-27": {
+"title": "27 Mesra",
+"commemorations": [
+"The Martyrdom of Sts. Benjamin and his Sister Eudoxia",
+"The Martyrdom of St. Mary, the Armenian"
+],
+"ar": [
+"أستشهاد القديس بنيامين وأودكسية أخته",
+"أستشهاد القديسة مريم الأرمنية"
+]
+},
+"12-28": {
+"title": "28 Mesra",
+"commemorations": [
+"The Commemoration of the Patriarchs: Abraham, Isaac, and Jacob"
+],
+"ar": [
+"تذكار الآباء القديسين إبراهيم وإسحق ويعقوب"
+]
+},
+"12-29": {
+"title": "29 Mesra",
+"commemorations": [
+"The Commemoration of the Three Major Feasts of the Lord",
+"The Martyrdom of Sts. Athanasius, the Bishop and his two Servants",
+"The Arrival of the Relic of St. John, the Short, to the Wilderness of Scetis"
+],
+"ar": [
+"تذكار الأعياد السيدية البشارة والميلاد والقيامة",
+"أستشهاد القديس أثناسيوس الأسقف وغلاميه",
+"وصول جسد القديس يحنس القصير إلى برية شيهيت"
+]
+},
+"12-30": {
+"title": "30 Mesra",
+"commemorations": [
+"The Departure of Malachi, the Prophet"
+],
+"ar": [
+"نياحة ملاخى النبى"
+]
+},
+"13-1": {
+"title": "1 Nasie",
+"commemorations": [
+"The Departure of St. Eutychus",
+"The Martyrdom of St. Pishay (Abshai), the Antiochian"
+],
+"ar": [
+"نياحة القديس أفتيخوس",
+"استشهاد القديس بشاى أخى القديس أباهور"
+]
+},
+"13-2": {
+"title": "2 Nasie",
+"commemorations": [
+"The Departure of St. Titus, the Apostle"
+],
+"ar": [
+"نياحة القديس تيطس الرسول"
+]
+},
+"13-3": {
+"title": "3 Nasie",
+"commemorations": [
+"The commemoration of the Archangel Raphael",
+"The Martyrdom of Sts. Andrianus, and his companions",
+"The Departure of Pope Yoannis XIV, 96th Patriarch of Alexandria"
+],
+"ar": [
+"تذكار رئيس الملائكة الجليل روفائيل",
+"استشهاد القديسين أندريانوس ومن معه",
+"نياحة القديس البابا يؤانس الرابع عشر البطريرك السادس والتسعين من بطاركة الكرازة المرقسية"
+]
+},
+"13-4": {
+"title": "4 Nasie",
+"commemorations": [
+"The Departure of St. Poimen, the Hermit"
+],
+"ar": [
+"نياحة الأنبا بيمن المتوحد"
+]
+},
+"13-5": {
+"title": "5 Nasie",
+"commemorations": [
+"The Departure of the Righteous Amos, the Prophet",
+"The Departure of St. James, Bishop of Misr",
+"The Departure of St. Yoannis XV, 99th Pope of Alexandria",
+"The Departure of St. Barsoum, the \"Naked\""
+],
+"ar": [
+"نياحة عاموس النبى",
+"نياحة القديس يعقوب أسقف مصر",
+"نياحة القديس البابا يؤانس الخامس عشر البطريرك التاسع والتسعين من بطاركة الكرازة المرقسية",
+"نياحة القديس برسوم العريان"
+]
+},
+"13-6": {
+"title": "6 Nasie",
+"commemorations": [
+"A Thanksgiving to God"
+],
+"ar": [
+"شكر الي الله ربنا جميعاً"
+]
+}
+}
 }
