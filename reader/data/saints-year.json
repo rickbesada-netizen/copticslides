@@ -46,6 +46,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲇⲁⲥⲓⲁ"
 },
 {
+"id": "sx-1-3-1",
+"day": "1-3",
+"title": "The Departure of St. Theodora the Penitent (of Alexandria)",
+"cat": "monk",
+"pl": false,
+"fem": true,
+"en": "Saint Theodora",
+"ar": "القديسة ثيؤدورة التائبة",
+"cop": "ϯⲁ̀ⲅⲓⲁ Ⲑⲉⲟⲇⲱⲣⲁ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-1-4-1",
 "day": "1-4",
 "title": "The Departure of St. Macarius, 69th Pope of Alexandria",
@@ -55,6 +67,18 @@
 "en": "our holy father Pope Macarius",
 "ar": "البابا مقاريوس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲁⲕⲁⲣⲓⲟⲥ"
+},
+{
+"id": "sx-1-4-2",
+"day": "1-4",
+"title": "The Departure of St. Verena",
+"cat": "monk",
+"pl": false,
+"fem": true,
+"en": "Saint Verena",
+"ar": "القديسة فيرينا",
+"cop": "ϯⲁ̀ⲅⲓⲁ Ⲃⲉⲣⲉⲛⲁ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-1-5-1",
@@ -121,6 +145,18 @@
 "en": "our holy father Abba Severianus the Bishop",
 "ar": "الأنبا ساويريانوس الأسقف",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲥⲉⲩⲏⲣⲓⲁⲛⲟⲥ"
+},
+{
+"id": "sx-1-7-4",
+"day": "1-7",
+"title": "The Departure of Pope Youannes (John) XII, 93rd Pope of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Youannes XII",
+"ar": "البابا يوأنس الثانى عشر",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲟⲩⲁⲛⲛⲉⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-1-8-1",
@@ -233,6 +269,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲅⲁⲑⲱⲛ"
 },
 {
+"id": "sx-1-15-1",
+"day": "1-15",
+"title": "The Departure of Anba Athanasius El-Quosy",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Athanasius El-Quosy",
+"ar": "الأنبا أثناسيوس القوصي",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲑⲁⲛⲁⲥⲓⲟⲥ Ⲉⲗⲕⲟⲩⲟⲥⲓ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-1-16-1",
 "day": "1-16",
 "title": "The Translocation of the Relics of St. John Chrysostom (of the Golden Mouth)",
@@ -253,6 +301,18 @@
 "en": "Saint Theognosta",
 "ar": "القديسة ثوجنوستا",
 "cop": "ϯⲁ̀ⲅⲓⲁ Ⲑⲉⲟⲅⲛⲟⲥⲧⲁ"
+},
+{
+"id": "sx-1-17-2",
+"day": "1-17",
+"title": "The Martyrdom of St. Castor, the Presbyter",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Castor",
+"ar": "القديس قسطور القس",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲕⲁⲥⲧⲟⲣ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-1-18-1",
@@ -398,6 +458,18 @@
 "cop": "ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲉⲑⲟⲩⲁⲃ Ⲓⲱⲛⲁⲥ"
 },
 {
+"id": "sx-1-25-2",
+"day": "1-25",
+"title": "The Martyrdom of St. Maurice, the Leader of the Theban Legion",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Maurice",
+"ar": "القديس موريس قائد الفرقة الطيبية",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲁⲟⲩⲣⲓⲕⲉ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-1-27-1",
 "day": "1-27",
 "title": "The Martyrdom of St. Eustathius and His Two Sons",
@@ -429,6 +501,18 @@
 "en": "the holy martyrs Arbsima and their companions",
 "ar": "الشهداء أربسيما",
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲣⲃⲥⲓⲙⲁ"
+},
+{
+"id": "sx-1-29-2",
+"day": "1-29",
+"title": "The Martyrdom of St. Febronia (the Coptic Nun)",
+"cat": "martyr",
+"pl": false,
+"fem": true,
+"en": "the holy martyr Febronia",
+"ar": "القديسة فيبرونيا",
+"cop": "ϯⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲫⲉⲃⲣⲱⲛⲓⲁ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-1-30-1",
@@ -495,6 +579,18 @@
 "en": "our holy father Pope Paul",
 "ar": "البابا بولس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲡⲁⲩⲗⲟⲥ"
+},
+{
+"id": "sx-2-5-2",
+"day": "2-5",
+"title": "The Departure of Anba Peter, Bishop of El-Bahnasa",
+"cat": "bishop",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Peter the Bishop",
+"ar": "الأنبا بطرس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲡⲉⲧⲣⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-2-6-1",
@@ -849,6 +945,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲇⲏⲙⲏⲧⲣⲓⲟⲥ"
 },
 {
+"id": "sx-2-29-2",
+"day": "2-29",
+"title": "The Departure of Pope Gabriel VII, the 95th Pope of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Gabriel VII",
+"ar": "البابا القديس غبريال السابع",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲅⲁⲃⲣⲓⲏⲗ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-2-30-1",
 "day": "2-30",
 "title": "The Departure of St. Ibrahim (Ibraham) the Hermit",
@@ -893,6 +1001,30 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲡⲉⲧⲣⲟⲥ"
 },
 {
+"id": "sx-3-2-2",
+"day": "3-2",
+"title": "The Martyrdom of St. Macarius the Libyan",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Macarius",
+"ar": "القديس مقار الليبي",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲁⲕⲁⲣⲓⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-3-2-3",
+"day": "3-2",
+"title": "The Departure of St. Aframios El-Rahawy",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Aframios El-Rahawy",
+"ar": "القديس أفراميوس الرهاوي",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲫⲣⲁⲙⲓⲟⲥ Ⲉⲗⲣⲁϩⲁⲟⲩⲓ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-3-3-1",
 "day": "3-3",
 "title": "The Departure of St. Cyriacus",
@@ -913,6 +1045,18 @@
 "en": "the holy fathers Athanasius and Irene",
 "ar": "القديسين أثناسيوس وإيريني",
 "cop": "ⲛⲉⲛⲓⲟϯ ⲉⲑⲟⲩⲁⲃ Ⲁⲑⲁⲛⲁⲥⲓⲟⲥ ⲛⲉⲙ Ⲓⲣⲏⲛⲏ"
+},
+{
+"id": "sx-3-3-3",
+"day": "3-3",
+"title": "The Martyrdom of St. Aghathon",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Aghathon",
+"ar": "القديس أغاثون",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲅϩⲁⲑⲟⲛ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-3-4-1",
@@ -937,6 +1081,18 @@
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲉⲡⲓⲙⲁⲭⲟⲥ ⲛⲉⲙ Ⲁⲇⲣⲓⲁⲛⲟⲥ"
 },
 {
+"id": "sx-3-4-3",
+"day": "3-4",
+"title": "The Martyrdom of Anba Thomas, the Bishop",
+"cat": "bishop",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Thomas the Bishop",
+"ar": "الأنبا توماس الأسقف",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲑⲱⲙⲁⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-3-5-1",
 "day": "3-5",
 "title": "The Appearance of the Head of St. Longinus, the Soldier",
@@ -959,6 +1115,18 @@
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲧⲓⲙⲟⲑⲉⲟⲥ ⲛⲉⲙ Ⲑⲉⲟⲇⲱⲣⲟⲥ"
 },
 {
+"id": "sx-3-5-3",
+"day": "3-5",
+"title": "The Departure of St. Yousab (Joseph) on the Shamah Mount",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Yousab",
+"ar": "القديس يوساب",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲱⲥⲏⲫ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-3-6-1",
 "day": "3-6",
 "title": "The Departure of St. Felix, Pope of Rome",
@@ -979,6 +1147,18 @@
 "en": "the holy martyr Nehroua",
 "ar": "الشهيد نهروا",
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲛⲉϩⲣⲟⲩⲁ"
+},
+{
+"id": "sx-3-8-1",
+"day": "3-8",
+"title": "The Martyrdom of St. Nikandros, Priest of Myra",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Nikandros",
+"ar": "القديس نيكاندروس كاهن ميرا",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲛⲓⲕⲁⲛⲇⲣⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-3-9-1",
@@ -1025,6 +1205,30 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲣⲭⲉⲗⲁⲟⲥ"
 },
 {
+"id": "sx-3-11-3",
+"day": "3-11",
+"title": "The Martyrdom of St. Michael, the Monk",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Michael",
+"ar": "القديس ميخائيل الراهب",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲓⲭⲁⲏⲗ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-3-12-1",
+"day": "3-12",
+"title": "The Departure of St. John (Youhanna), the Syrian",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba John",
+"ar": "القديس يوحنا السرياني",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-3-13-1",
 "day": "3-13",
 "title": "The Departure of St. Timothy, Bishop of Ansena (Antinoe)",
@@ -1045,6 +1249,30 @@
 "en": "our holy father Pope Zacharias",
 "ar": "البابا زكريا البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲍⲁⲭⲁⲣⲓⲁⲥ"
+},
+{
+"id": "sx-3-13-3",
+"day": "3-13",
+"title": "The Martyrdom of St. Tadros Tyro",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Tadros Tyro",
+"ar": "القديس تادرس تيرو",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲧⲁⲇⲣⲟⲥ Ⲧⲓⲣⲟ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-3-13-4",
+"day": "3-13",
+"title": "The Departure of Anba Yousab (Joseph), in El-Assas Mountain",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Yousab",
+"ar": "الأنبا يوساب",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲱⲥⲏⲫ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-3-14-1",
@@ -1069,6 +1297,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲁⲣⲓⲙⲓⲛⲁ"
 },
 {
+"id": "sx-3-15-2",
+"day": "3-15",
+"title": "The Departure of St. John, El-Rabban (Priest-Monk)",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba John",
+"ar": "القديس يوحنا الربان",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-3-16-1",
 "day": "3-16",
 "title": "The Consecration of the Church of St. Abu-Nofer (Onuphrius)",
@@ -1091,6 +1331,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲓⲟⲥⲧⲟⲥ"
 },
 {
+"id": "sx-3-16-3",
+"day": "3-16",
+"title": "The Departure of St. Nilus of Sinai",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Nilus",
+"ar": "القديس نيلس السينائي",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲛⲓⲗⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-3-17-1",
 "day": "3-17",
 "title": "The Departure of Saint John Chrysostom",
@@ -1100,6 +1352,18 @@
 "en": "our holy father Abba John",
 "ar": "القديس الأنبا يوحنا",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ"
+},
+{
+"id": "sx-3-17-2",
+"day": "3-17",
+"title": "The Departure of St. Paul of the Danfeek Mount",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Paul",
+"ar": "القديس بولس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲡⲁⲩⲗⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-3-18-1",
@@ -1146,6 +1410,18 @@
 "cop": "ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲃⲁⲣⲑⲟⲗⲟⲙⲉⲟⲥ"
 },
 {
+"id": "sx-3-19-3",
+"day": "3-19",
+"title": "The Martyrdom of St. Abibus",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Abibus",
+"ar": "القديس أبيبوس",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲃⲓⲃⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-3-20-1",
 "day": "3-20",
 "title": "The Departure of St. Anianus, 2nd Pope of Alexandria",
@@ -1190,6 +1466,18 @@
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲗⲫⲁⲉⲟⲥ ⲛⲉⲙ Ⲍⲁⲕⲭⲁⲉⲟⲥ ⲛⲉⲙ Ⲣⲟⲙⲁⲛⲟⲥ ⲛⲉⲙ Ⲓⲱⲁⲛⲛⲏⲥ ⲛⲉⲙ Ⲃⲓⲕⲧⲱⲣ"
 },
 {
+"id": "sx-3-21-4",
+"day": "3-21",
+"title": "The Translocation of the Body of St. Yehness (John) Kama from his monastery to the Syrian Monastery",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Yehness Kama",
+"ar": "القديس الأنبا يحنس كاما",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲉϩⲛⲉⲥⲥ Ⲕⲁⲙⲁ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-3-22-1",
 "day": "3-22",
 "title": "The Martyrdom of Saints Cosmas, Damian, Their Brothers and Their Mother",
@@ -1221,6 +1509,18 @@
 "en": "Saint Marina",
 "ar": "القديسة مارينا",
 "cop": "ϯⲁ̀ⲅⲓⲁ Ⲙⲁⲣⲓⲛⲁ"
+},
+{
+"id": "sx-3-24-1",
+"day": "3-24",
+"title": "The Departure of St. Proclus, Patriarch of Constantinople",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Proclus",
+"ar": "البابا بروكلس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲡⲣⲟⲕⲗⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-3-26-1",
@@ -1256,6 +1556,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲓⲁⲕⲱⲃⲟⲥ"
 },
 {
+"id": "sx-3-27-2",
+"day": "3-27",
+"title": "The Consecration of the Church of St. Victor Ebn-Romanus",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Victor Ebn-Romanus",
+"ar": "الشهيد بقطر بن رومانوس",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲃⲓⲕⲧⲱⲣ Ⲉⲃⲛⲣⲟⲙⲁⲛⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-3-28-1",
 "day": "3-28",
 "title": "The Martyrdom of St. Sarapamon, Bishop of Niku",
@@ -1287,6 +1599,18 @@
 "en": "our holy father Pope Clement",
 "ar": "البابا أكليمنضس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲕⲗⲏⲙⲏⲥ"
+},
+{
+"id": "sx-3-29-3",
+"day": "3-29",
+"title": "The Martyrdom of St. Catherine of Alexandria",
+"cat": "martyr",
+"pl": false,
+"fem": true,
+"en": "the holy martyr Catherine",
+"ar": "القديسة كاترين الإسكندرانية",
+"cop": "ϯⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲕⲁⲧⲉⲣⲓⲛⲏ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-3-30-1",
@@ -1322,6 +1646,18 @@
 "cop": "ⲛⲏⲉⲑⲟⲩⲁⲃ Ⲕⲟⲥⲙⲁⲥ ⲛⲉⲙ Ⲇⲁⲙⲓⲁⲛⲟⲥ"
 },
 {
+"id": "sx-3-30-4",
+"day": "3-30",
+"title": "The Martyrdom of the Monk St. John El-Qalyuby",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr John El-Qalyuby",
+"ar": "الراهب القديس يوحنا القليوبي",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲓⲱⲁⲛⲛⲏⲥ Ⲉⲗⲕⲁⲗⲓⲟⲩⲃⲓ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-4-1-1",
 "day": "4-1",
 "title": "The Departure of St. Peter Elrahawy, Bishop of Gaza",
@@ -1344,6 +1680,30 @@
 "cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ϣⲉⲛⲟⲩϯ"
 },
 {
+"id": "sx-4-1-3",
+"day": "4-1",
+"title": "The Departure of Pope Youannes III, the 40th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Youannes III",
+"ar": "البابا يوأنس الثالث",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲟⲩⲁⲛⲛⲉⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-4-1-4",
+"day": "4-1",
+"title": "The Departure of Pope Athanasius III, the 76th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Athanasius III",
+"ar": "البابا أثناسيوس الثالث",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲁⲑⲁⲛⲁⲥⲓⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-4-2-1",
 "day": "4-2",
 "title": "The Departure of the Saint Abba Hor, the Monk",
@@ -1355,6 +1715,42 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ϩⲱⲣ"
 },
 {
+"id": "sx-4-2-2",
+"day": "4-2",
+"title": "The Departure of the Saint Abba Or (Abahor), the Monk",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Or",
+"ar": "القديس أباهور الراهب",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲟⲣ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-4-2-3",
+"day": "4-2",
+"title": "The Departure of the Saint Abba Hermina, the Anchorite",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Hermina",
+"ar": "القديس الأنبا هرمينا السائح",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ϩⲉⲣⲙⲓⲛⲁ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-4-3-1",
+"day": "4-3",
+"title": "The Martyrdom of St. Bestavros, the New Martyr",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Bestavros",
+"ar": "القديس بسطفروس (صليب الجديد)",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲃⲉⲥⲧⲁⲃⲣⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-4-4-1",
 "day": "4-4",
 "title": "The Martyrdom of St. Andrew the Apostle, the Brother of St. Peter",
@@ -1364,6 +1760,18 @@
 "en": "Saint Andrew the Apostle",
 "ar": "القديس أندراوس الرسول",
 "cop": "ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲛⲇⲣⲉⲁⲥ"
+},
+{
+"id": "sx-4-4-2",
+"day": "4-4",
+"title": "The consecration of the Church of St. John El-Heraquly",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint John El-Heraquly",
+"ar": "القديس ماريوحنا الهرقلى بأم القصور بديروط",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲱⲁⲛⲛⲏⲥ Ⲉⲗϩⲉⲣⲁⲕⲟⲩⲗⲓ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-4-5-1",
@@ -1421,6 +1829,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲛⲁⲧⲟⲗⲓⲟⲥ"
 },
 {
+"id": "sx-4-6-3",
+"day": "4-6",
+"title": "The Martyrdom of St. Patlas (Anatolius – Anatole) the presbyter",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Patlas",
+"ar": "القديس باطلس القس",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲡⲁⲧⲗⲁⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-4-7-1",
 "day": "4-7",
 "title": "The Departure of St. Matthew the Poor",
@@ -1430,6 +1850,42 @@
 "en": "our holy father Abba Matthew",
 "ar": "القديس الأنبا متى",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲙⲁⲧⲑⲉⲟⲥ"
+},
+{
+"id": "sx-4-7-2",
+"day": "4-7",
+"title": "The Departure of St. Mettaos El-Fakhoury (Matthew the Poor)",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Mettaos El-Fakhoury",
+"ar": "القديس متاؤس الفاخورى",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲙⲉⲧⲧⲁⲟⲥ Ⲉⲗⲫⲁⲭⲟⲩⲣⲓ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-4-7-3",
+"day": "4-7",
+"title": "The Consecration of the Church of St. Abiskhiron (of Qalin) El-kelieni",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Abiskhiron El-kelieni",
+"ar": "الشهيد ابسخيرون القلينى",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲁⲃⲓⲥⲭⲓⲣⲟⲛ Ⲉⲗⲕⲉⲗⲓⲉⲛⲓ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-4-7-4",
+"day": "4-7",
+"title": "The Departure of St. John Bishop of Armant",
+"cat": "bishop",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba John the Bishop",
+"ar": "القديس يوحنا",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-4-8-1",
@@ -1487,6 +1943,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲡⲟⲓⲙⲏⲛ"
 },
 {
+"id": "sx-4-9-2",
+"day": "4-9",
+"title": "The Departure of St. Poemen the Confessor",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Poemen",
+"ar": "القديس بيمن المعترف",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲡⲟⲓⲙⲏⲛ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-4-10-1",
 "day": "4-10",
 "title": "The Relocation of the Body of St. Severus, Patriarch of Antioch",
@@ -1509,6 +1977,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲛⲓⲕⲟⲗⲁⲟⲥ"
 },
 {
+"id": "sx-4-10-3",
+"day": "4-10",
+"title": "The Martyrdom of St. Shura of Akhmeem",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Shura",
+"ar": "القديس شورة",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ϣⲟⲩⲣⲁ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-4-11-1",
 "day": "4-11",
 "title": "The Departure of the Saint Abba Pijimi",
@@ -1518,6 +1998,30 @@
 "en": "our holy father Abba Pijimi",
 "ar": "القديس الأنبا بيجيمي",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲡⲓϫⲓⲙⲓ"
+},
+{
+"id": "sx-4-11-2",
+"day": "4-11",
+"title": "The Martyrdom of St. Abtelmaos (Ptolemy), a Native of Denderah",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Abtelmaos",
+"ar": "القديس أبطلماوس",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲃⲧⲉⲗⲙⲁⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-4-11-3",
+"day": "4-11",
+"title": "The Commemoration of the consecration of the Church of St. Claudius (Ekladius), in the city of Bakour, district of Abu-Taig",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Claudius",
+"ar": "القديس أقلاديوس",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲕⲗⲁⲟⲩⲇⲓⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-4-12-1",
@@ -1586,6 +2090,54 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲙⲓⲥⲁⲉⲁⲗ"
 },
 {
+"id": "sx-4-13-4",
+"day": "4-13",
+"title": "The Departure of Pope Mark (Marcus) VIII, 108th Pope of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Mark VIII",
+"ar": "البابا مرقس الثامن",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲁⲣⲕⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-4-13-5",
+"day": "4-13",
+"title": "The Departure of St. Aprakius",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Aprakius",
+"ar": "الأب ابراكيوس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲡⲣⲁⲕⲓⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-4-13-6",
+"day": "4-13",
+"title": "The Departure of St. Elias (Elijah) the Anchorite",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Elias",
+"ar": "القديس إيليا السائح",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲉⲗⲓⲁⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-4-13-7",
+"day": "4-13",
+"title": "The Consecration of the Church of St. Misael the Anchorite",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Misael",
+"ar": "القديس ميصائيل السائح",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲙⲓⲥⲁⲉⲗ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-4-14-1",
 "day": "4-14",
 "title": "The Martyrdom of Saints Behnam and Sarah, His Sister",
@@ -1641,6 +2193,30 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲅⲣⲏⲅⲟⲣⲓⲟⲥ"
 },
 {
+"id": "sx-4-15-2",
+"day": "4-15",
+"title": "The Departure of St. Lucas, the Stylite",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Lucas",
+"ar": "القديس لوكاس العمودى",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲗⲟⲩⲕⲁⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-4-15-3",
+"day": "4-15",
+"title": "The Departure of the saint Anba Ezekiel, a native of Armunt",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Ezekiel",
+"ar": "القديس الأنبا حزقيال",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲉⲍⲉⲕⲓⲏⲗ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-4-16-1",
 "day": "4-16",
 "title": "The Departure of the Righteous Gideon, One of the Judges of Israel",
@@ -1674,6 +2250,18 @@
 "cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲁⲕⲱⲃⲟⲥ"
 },
 {
+"id": "sx-4-16-4",
+"day": "4-16",
+"title": "The Martyrdom of St. Amsah el-Quifty",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Amsah el-Quifty",
+"ar": "القديس أمساح القفطى",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲙⲥⲁϩ Ⲕⲟⲩⲓⲫⲧⲓ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-4-17-1",
 "day": "4-17",
 "title": "The Commemoration of the Departure of St. Luke the Stylite and the Relocation of His Holy Relics",
@@ -1683,6 +2271,18 @@
 "en": "our holy father Abba Luke",
 "ar": "القديس الأنبا لوقا",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲗⲟⲩⲕⲁⲥ"
+},
+{
+"id": "sx-4-17-2",
+"day": "4-17",
+"title": "The Departure of St. Elias, in Mount Bash-waw",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Elias",
+"ar": "القديس إيلياس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲉⲗⲓⲁⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-4-18-1",
@@ -1718,6 +2318,18 @@
 "cop": "ⲛⲉⲛⲓⲟϯ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ Ⲓⲱⲁⲛⲛⲏⲥ"
 },
 {
+"id": "sx-4-19-2",
+"day": "4-19",
+"title": "The Departure of Pope Gabriel VI, the 91st Pope of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Gabriel VI",
+"ar": "البابا غبريال السادس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲅⲁⲃⲣⲓⲏⲗ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-4-20-1",
 "day": "4-20",
 "title": "The Departure of the Upright Haggai the Prophet",
@@ -1727,6 +2339,18 @@
 "en": "the holy prophet Haggai",
 "ar": "النبي حجي",
 "cop": "ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲅⲅⲉⲟⲥ"
+},
+{
+"id": "sx-4-20-2",
+"day": "4-20",
+"title": "The Martyrdom of Abba Elias, Bishop of El-Kosiah",
+"cat": "bishop",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Elias the Bishop",
+"ar": "الأنبا إيلياس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲉⲗⲓⲁⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-4-21-1",
@@ -1828,6 +2452,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ"
 },
 {
+"id": "sx-4-25-2",
+"day": "4-25",
+"title": "The Departure of St. Abshai of Mount Toud",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Abshai",
+"ar": "القديس الأنبا بشاى",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲃϣⲁⲓ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-4-26-1",
 "day": "4-26",
 "title": "The Martyrdom of St. Anastasia",
@@ -1905,6 +2541,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲕⲁⲗⲗⲓⲛⲓⲕⲟⲥ"
 },
 {
+"id": "sx-5-2-3",
+"day": "5-2",
+"title": "The Departure of Anba Youna",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Youna",
+"ar": "القديس الأنبا يونا",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲟⲩⲛⲁ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-5-4-1",
 "day": "5-4",
 "title": "The Departure of St. John the Evangelist and Theologian",
@@ -1927,6 +2575,42 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲉⲩⲥⲉⲅⲛⲓⲟⲥ"
 },
 {
+"id": "sx-5-5-2",
+"day": "5-5",
+"title": "The Martyrdom of St. Banikarous (Panekyris, the Persian)",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Banikarous",
+"ar": "القديس بانيكاروس",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲃⲁⲛⲓⲕⲁⲣⲟⲩⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-5-3",
+"day": "5-5",
+"title": "The Departure of Pope Theodosius II, the 79th Pope of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Theodosius II",
+"ar": "البابا ثيؤدوسيوس الثانى",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲑⲉⲟⲇⲟⲥⲓⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-5-4",
+"day": "5-5",
+"title": "The Departure of Pope Mettaos I (Matthew), the 87th Pope of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Mettaos I",
+"ar": "البابا متاؤس الأول",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲉⲧⲧⲁⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-5-6-1",
 "day": "5-6",
 "title": "The Departure of St. Marcianus, 8th Pope of Alexandria",
@@ -1947,6 +2631,42 @@
 "en": "our holy father Abba Basil the Bishop",
 "ar": "الأنبا باسيليوس الأسقف",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲃⲁⲥⲓⲗⲓⲟⲥ"
+},
+{
+"id": "sx-5-6-3",
+"day": "5-6",
+"title": "The Departure of Pope Mark III, 73rd Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Mark III",
+"ar": "البابا مرقس الثالث",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲁⲣⲕⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-6-4",
+"day": "5-6",
+"title": "The Departure of Pope Gabriel III, 77th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Gabriel III",
+"ar": "البابا غبريال الثالث",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲅⲁⲃⲣⲓⲏⲗ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-6-5",
+"day": "5-6",
+"title": "The Consecration of the Church of St. Isaac of Tiphre",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Isaac",
+"ar": "الشهيد إسحق الدفراوى",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲥⲁⲁⲕ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-5-7-1",
@@ -1993,6 +2713,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲃⲉⲛⲓⲁⲙⲓⲛ"
 },
 {
+"id": "sx-5-8-4",
+"day": "5-8",
+"title": "The Departure of Pope Gabriel V, 88th Pope of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Gabriel V",
+"ar": "البابا غبريال الخامس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲅⲁⲃⲣⲓⲏⲗ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-5-9-1",
 "day": "5-9",
 "title": "The Departure of Abba Abraam, Companion of Abba Gawarga",
@@ -2002,6 +2734,54 @@
 "en": "our holy father Abba Abraam",
 "ar": "القديس الأنبا أبرآم",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲃⲣⲁⲁⲙ"
+},
+{
+"id": "sx-5-9-2",
+"day": "5-9",
+"title": "The Departure of the Saint Abba Phees",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Phees",
+"ar": "القديس أبا فيس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲫⲏⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-10-1",
+"day": "5-10",
+"title": "The Departure of St. Justus, Disciple of Anba Samuel the confessor",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Justus",
+"ar": "القديس يسطس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ϫⲟⲩⲥⲧⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-11-1",
+"day": "5-11",
+"title": "The Departure of Pope Youannes (John) VI, 74th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Youannes VI",
+"ar": "البابا يوأنس السادس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲟⲩⲁⲛⲛⲉⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-11-2",
+"day": "5-11",
+"title": "The Departure of Pope Benjamin II, 82nd Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Benjamin II",
+"ar": "البابا بنيامين الثانى",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲃⲉⲛⲓⲁⲙⲓⲛ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-5-12-1",
@@ -2046,6 +2826,30 @@
 "en": "the saints Archiledis and Maximus",
 "ar": "القديسين أرخيلديس ومكسيموس",
 "cop": "ⲛⲏⲉⲑⲟⲩⲁⲃ Ⲁⲣⲭⲓⲗⲉⲇⲓⲥ ⲛⲉⲙ Ⲙⲁⲝⲓⲙⲟⲥ"
+},
+{
+"id": "sx-5-14-2",
+"day": "5-14",
+"title": "The Departure of St. Archelides the monk",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Archelides",
+"ar": "القديس أرشليدس الراهب",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲣⲭⲉⲗⲓⲇⲉⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-14-3",
+"day": "5-14",
+"title": "The Martyrdom of St. Mahrati (Mohrael)",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Mahrati",
+"ar": "القديسة مهراتى (للقديسة مهراتى اسم آخر هو مهرائيل)",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲁϩⲣⲁⲧⲓ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-5-15-1",
@@ -2103,6 +2907,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲓⲱⲥⲏⲫ"
 },
 {
+"id": "sx-5-17-3",
+"day": "5-17",
+"title": "The Departure of St. Dometius, the Brother of St. Maximus",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Dometius",
+"ar": "القديس دوماديوس أخى القديس مكسيموس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲇⲟⲙⲉⲧⲓⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-5-18-1",
 "day": "5-18",
 "title": "The Departure of St. James, Bishop of Nisibis",
@@ -2112,6 +2928,18 @@
 "en": "our holy father Abba James the Bishop",
 "ar": "الأنبا يعقوب الأسقف",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲓⲁⲕⲱⲃⲟⲥ"
+},
+{
+"id": "sx-5-18-2",
+"day": "5-18",
+"title": "The Departure of Anba Andrew (Andras), known as Abou El-Leef",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Andrew",
+"ar": "الأنبا أندراس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲛⲇⲣⲉⲁⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-5-19-1",
@@ -2145,6 +2973,54 @@
 "en": "Saint John",
 "ar": "القديس يوحنا",
 "cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲱⲁⲛⲛⲏⲥ"
+},
+{
+"id": "sx-5-20-3",
+"day": "5-20",
+"title": "The Martyrdom of Anba Kloag (Bagoug), the Priest",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Kloag",
+"ar": "القديس أبا كلوج القس",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲕⲗⲟⲁⲅ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-20-4",
+"day": "5-20",
+"title": "The Martyrdom of St. Behna (Bahnou)",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Behna",
+"ar": "القديس بهناو",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲃⲉϩⲛⲁ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-21-1",
+"day": "5-21",
+"title": "The Departure of St. Hilaria, the Daughter of Emperor Zeno",
+"cat": "monk",
+"pl": false,
+"fem": true,
+"en": "Saint Hilaria",
+"ar": "القديسة إيلارية ابنة الملك زينون",
+"cop": "ϯⲁ̀ⲅⲓⲁ Ⲓⲗⲁⲣⲓⲁ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-22-1",
+"day": "5-22",
+"title": "The Departure of the Great Saint Anba Anthony (Antonius) the Father of all Monks",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Anthony",
+"ar": "القديس العظيم الأنبا أنطونيوس أب جميع الرهبان",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-5-23-1",
@@ -2224,6 +3100,18 @@
 "cop": "ϯⲁ̀ⲅⲓⲁ Ⲁⲛⲁⲥⲧⲁⲥⲓⲁ"
 },
 {
+"id": "sx-5-26-2",
+"day": "5-26",
+"title": "The Martyrdom of St. Bagoush",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Bagoush",
+"ar": "القديس بجوش",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲃⲁⲅⲟⲩϣ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-5-27-1",
 "day": "5-27",
 "title": "The Martyrdom of St. Sarapion",
@@ -2268,6 +3156,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲃⲉⲫⲁⲙ"
 },
 {
+"id": "sx-5-27-5",
+"day": "5-27",
+"title": "The Martyrdom of St. Serapion",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Serapion",
+"ar": "القديس سرابيون",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲥⲉⲣⲁⲡⲓⲟⲛ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-5-28-1",
 "day": "5-28",
 "title": "The Martyrdom of St. Clement",
@@ -2288,6 +3188,18 @@
 "en": "the holy martyr Kaou",
 "ar": "الشهيد كاو",
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲕⲁⲟⲩ"
+},
+{
+"id": "sx-5-28-3",
+"day": "5-28",
+"title": "The Martyrdom of St. Babylas (Philyas) Bishop of Thmoui (Tamai) El-Amdid",
+"cat": "bishop",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Babylas the Bishop",
+"ar": "القديس فيلياس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲃⲁⲃⲓⲗⲁⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-5-29-1",
@@ -2312,6 +3224,30 @@
 "cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲥⲉⲣⲓⲁⲕⲟⲥ"
 },
 {
+"id": "sx-5-29-3",
+"day": "5-29",
+"title": "The Departure of St. Eksanie (St. Xene)",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Eksanie",
+"ar": "القديسة أكساني",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲉⲕⲥⲁⲛⲓⲉ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-29-4",
+"day": "5-29",
+"title": "The Departure of St. Seriakus (Syriacus) the Struggle-mantled",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Seriakus",
+"ar": "القديس سرياكوس المجاهد",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲥⲉⲣⲓⲁⲕⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-5-30-1",
 "day": "5-30",
 "title": "The Martyrdom of Saints Pistis, Helpis, Agape, and Their Mother, Sophia",
@@ -2321,6 +3257,42 @@
 "en": "the holy martyrs Pistis, Helpis, Agape and Sophia",
 "ar": "الشهداء بيستيس وهلبيس وأجابي وصوفيا",
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲡⲓⲥⲧⲓⲥ ⲛⲉⲙ Ϩⲉⲗⲡⲓⲥ ⲛⲉⲙ Ⲁⲅⲁⲡⲉ ⲛⲉⲙ Ⲥⲟⲫⲓⲁ"
+},
+{
+"id": "sx-5-30-2",
+"day": "5-30",
+"title": "The Departure of Pope Mina I, the 47th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Mina I",
+"ar": "البابا مينا الأول",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲏⲛⲁ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-5-30-3",
+"day": "5-30",
+"title": "The Departure of St. Ibrahim el-Rahawy the Hermit",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Ibrahim el-Rahawy",
+"ar": "القديس إبراهيم المتوحد",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲃⲣⲁϩⲓⲙ Ⲣⲁϩⲁⲟⲩⲓ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-6-1-1",
+"day": "6-1",
+"title": "The Martyrdom of St. Abadion Bishop of Ansena",
+"cat": "bishop",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Abadion the Bishop",
+"ar": "القديس أباديون",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲁⲃⲁⲇⲓⲟⲛ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-6-2-1",
@@ -2354,6 +3326,18 @@
 "en": "our holy father Abba James",
 "ar": "القديس الأنبا يعقوب",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲁⲕⲱⲃⲟⲥ"
+},
+{
+"id": "sx-6-3-2",
+"day": "6-3",
+"title": "The Departure of St. Hedra, of the Rock of Banhadab",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Hedra",
+"ar": "القديس هدرا بحاجر بنهدب",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ϩⲏⲇⲣⲁ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-6-4-1",
@@ -2400,6 +3384,30 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲡⲟⲗⲗⲱ"
 },
 {
+"id": "sx-6-5-4",
+"day": "6-5",
+"title": "The Martyrdom of St. Hippolytus, Pope of Rome",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Hippolytus",
+"ar": "القديس أبوليدس بابا روما",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ϩⲓⲡⲡⲟⲗⲓⲧⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-6-5-5",
+"day": "6-5",
+"title": "The Departure of St. Aba-Noub, the Owner of the Golden Fan",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Aba-Noub",
+"ar": "القديس أبانوب صاحب المروحة الذهب",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲃⲁⲛⲟⲩⲃ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-6-6-1",
 "day": "6-6",
 "title": "The Appearance of the Body of St. Apolidus (Hippolytus), Pope of Rome",
@@ -2420,6 +3428,30 @@
 "en": "the holy martyrs Abakir and John and their companions",
 "ar": "الشهداء أباكير ويوحنا",
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲡⲁ Ⲕⲩⲣⲟⲥ ⲛⲉⲙ Ⲓⲱⲁⲛⲛⲏⲥ"
+},
+{
+"id": "sx-6-6-3",
+"day": "6-6",
+"title": "The Departure of Pope Mark (Marcus) IV, 84th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Mark IV",
+"ar": "البابا مرقس الرابع",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲁⲣⲕⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-6-6-4",
+"day": "6-6",
+"title": "The Departure of St. Zanofios",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Zanofios",
+"ar": "القديس زانوفيوس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲍⲁⲛⲟⲫⲓⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-6-7-1",
@@ -2444,6 +3476,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲑⲉⲟⲇⲟⲣⲟⲥ"
 },
 {
+"id": "sx-6-8-1",
+"day": "6-8",
+"title": "The Departure of St. Simeon the Elder",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Simeon",
+"ar": "القديس سمعان الشيخ",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲥⲩⲙⲉⲱⲛ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-6-9-1",
 "day": "6-9",
 "title": "The Departure of St. Barsauma, the Father of the Syrian Monks",
@@ -2464,6 +3508,30 @@
 "en": "the holy martyr Paul",
 "ar": "الشهيد بولس",
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲡⲁⲩⲗⲟⲥ"
+},
+{
+"id": "sx-6-9-3",
+"day": "6-9",
+"title": "The Martyrdom of St. Simeon",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Simeon",
+"ar": "القديس سمعان",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲥⲩⲙⲉⲱⲛ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-6-9-4",
+"day": "6-9",
+"title": "The Departure of St. Euphrosyne of Alexandria",
+"cat": "monk",
+"pl": false,
+"fem": true,
+"en": "Saint Euphrosyne",
+"ar": "القديسة أفروسينا",
+"cop": "ϯⲁ̀ⲅⲓⲁ Ⲉⲩⲫⲣⲟⲥⲓⲛⲉ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-6-10-1",
@@ -2519,6 +3587,18 @@
 "en": "our holy father Pope Fabianus",
 "ar": "البابا فابيانوس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲫⲁⲃⲓⲁⲛⲟⲥ"
+},
+{
+"id": "sx-6-11-2",
+"day": "6-11",
+"title": "The Departure of Pope Yoannis XIII (John), 94th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Yoannis XIII",
+"ar": "البابا القديس يوأنس الثالث عشر",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-6-12-1",
@@ -2598,6 +3678,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲡⲁⲫⲛⲟⲩⲧⲉ"
 },
 {
+"id": "sx-6-15-3",
+"day": "6-15",
+"title": "The Martyrdom of Anba Begoul (Pigol) the Priest",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Begoul",
+"ar": "القديس أبا بيجول القس",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲃⲉⲅⲟⲩⲗ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-6-16-1",
 "day": "6-16",
 "title": "The Departure of St. Elizabeth, Mother of St. John the Baptist",
@@ -2609,6 +3701,30 @@
 "cop": "ϯⲁ̀ⲅⲓⲁ Ⲉⲗⲓⲥⲁⲃⲉⲧ"
 },
 {
+"id": "sx-6-16-2",
+"day": "6-16",
+"title": "The Departure of Pope Michael III, the 92nd Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Michael III",
+"ar": "البابا القديس ميخائيل الثالث",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲓⲭⲁⲏⲗ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-6-17-1",
+"day": "6-17",
+"title": "The Consecration of the Church of St. Castor of Bardanouha",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Castor",
+"ar": "القديس قسطور البردنوهى",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲕⲁⲥⲧⲟⲣ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-6-18-1",
 "day": "6-18",
 "title": "The Departure of St. Malatius the Confessor, Patriarch of Antioch",
@@ -2618,6 +3734,18 @@
 "en": "our holy father Pope Malatius",
 "ar": "البابا مالاتيوس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲁⲗⲁⲧⲓⲟⲥ"
+},
+{
+"id": "sx-6-18-2",
+"day": "6-18",
+"title": "The Consecration of the Church of St. Paul the Simple",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Paul",
+"ar": "تدشين كنيسة القديس بولس البسيط",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲡⲁⲩⲗⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-6-19-1",
@@ -2741,6 +3869,30 @@
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲣⲭⲓⲡⲡⲟⲥ ⲛⲉⲙ Ⲫⲓⲗⲏⲙⲱⲛ"
 },
 {
+"id": "sx-6-25-2",
+"day": "6-25",
+"title": "The Martyrdom of St. Quona, in the City of Rome",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Quona",
+"ar": "القديس قونا",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲕⲟⲩⲟⲛⲁ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-6-25-3",
+"day": "6-25",
+"title": "The Departure of St. Abu-Fana in Mount Delga",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Abu-Fana",
+"ar": "القديس أبو فانا",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲃⲟⲩⲫⲁⲛⲁ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-6-26-1",
 "day": "6-26",
 "title": "The Departure of St. Hosea, the Prophet",
@@ -2805,6 +3957,18 @@
 "en": "Saint John",
 "ar": "القديس يوحنا",
 "cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲓⲱⲁⲛⲛⲏⲥ"
+},
+{
+"id": "sx-6-30-2",
+"day": "6-30",
+"title": "The Departure of Pope Kyrollos VI, the 116th Pope of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Kyrollos VI",
+"ar": "البابا كيرلس السادس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲕⲓⲣⲟⲗⲗⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-7-1-1",
@@ -2928,6 +4092,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲡⲉⲧⲣⲟⲥ"
 },
 {
+"id": "sx-7-5-4",
+"day": "7-5",
+"title": "The Martyrdom of St. Eudoxia (Eutychia)",
+"cat": "martyr",
+"pl": false,
+"fem": true,
+"en": "the holy martyr Eudoxia",
+"ar": "القديسة أوذوكسية",
+"cop": "ϯⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲉⲩⲇⲟⲝⲓⲁ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-7-6-1",
 "day": "7-6",
 "title": "The Martyrdom of St. Dioscorus",
@@ -3003,6 +4179,18 @@
 "en": "the holy martyr Arianus",
 "ar": "الشهيد أريانوس",
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲣⲓⲁⲛⲟⲥ"
+},
+{
+"id": "sx-7-8-4",
+"day": "7-8",
+"title": "The Departure of Pope Shenouda III, the 117th Pope of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Shenouda III",
+"ar": "البابا شنوده الثالث",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ϣⲉⲛⲟⲩϯ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-7-9-1",
@@ -3082,6 +4270,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲅⲗⲁⲑⲓⲛⲟⲥ"
 },
 {
+"id": "sx-7-12-5",
+"day": "7-12",
+"title": "The Departure of the Saint Hegumen Pishoy Kamel",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Hegumen Pishoy Kamel",
+"ar": "القديس القمّص بيشوي كامل",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ϩⲉⲅⲟⲩⲙⲉⲛ Ⲡⲓϣⲱⲓ Ⲕⲁⲙⲉⲗ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-7-13-1",
 "day": "7-13",
 "title": "The Departure of Abba Dionysius, the Fourteenth Pope of Alexandria",
@@ -3137,6 +4337,18 @@
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲉⲩⲅⲉⲛⲓⲟⲥ ⲛⲉⲙ Ⲁⲅⲁⲑⲟⲇⲟⲣⲟⲥ ⲛⲉⲙ Ⲉⲗⲡⲓⲇⲓⲟⲥ"
 },
 {
+"id": "sx-7-14-4",
+"day": "7-14",
+"title": "The Departure of Anba Kyrillos (Cyril) III, 75th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Kyrillos III",
+"ar": "القديس البابا كيرلس الثالث",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲕⲩⲣⲓⲗⲗⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-7-15-1",
 "day": "7-15",
 "title": "The Departure of St. Sarah the nun",
@@ -3157,6 +4369,18 @@
 "en": "the holy martyr Helias",
 "ar": "الشهيد هلياس",
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ϩⲉⲗⲓⲁⲥ"
+},
+{
+"id": "sx-7-16-1",
+"day": "7-16",
+"title": "The Departure of Pope Khail I (Mikhael), 46th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Khail I",
+"ar": "القديس البابا خائيل الأول",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲭⲁⲓⲗ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-7-17-1",
@@ -3236,6 +4460,18 @@
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲗⲉⲝⲁⲛⲇⲣⲟⲥ ⲛⲉⲙ Ⲁⲅⲁⲃⲓⲟⲥ ⲛⲉⲙ Ⲧⲓⲙⲟⲗ ⲛⲉⲙ Ⲇⲓⲟⲛⲓⲥⲓⲟⲥ ⲛⲉⲙ Ⲣⲟⲙⲟⲩⲗⲟⲥ"
 },
 {
+"id": "sx-7-20-1",
+"day": "7-20",
+"title": "The Departure of Pope Khail III, 56th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Khail III",
+"ar": "القديس البابا خائيل الثالث",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲭⲁⲓⲗ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-7-21-1",
 "day": "7-21",
 "title": "The Consultation of the chief Priests to put the righteous Lazarus to death, whome the Lord raised from the dead",
@@ -3267,6 +4503,18 @@
 "en": "our holy father Abba Michael the Bishop",
 "ar": "الأنبا ميخائيل الأسقف",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲙⲓⲭⲁⲏⲗ"
+},
+{
+"id": "sx-7-22-3",
+"day": "7-22",
+"title": "The Departure of St. Kyrollos (Cyril), Bishop of Jerusalem",
+"cat": "bishop",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Kyrollos the Bishop",
+"ar": "القديس كيرلس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲕⲓⲣⲟⲗⲗⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-7-23-1",
@@ -3311,6 +4559,30 @@
 "en": "our holy father Pope Mattheos",
 "ar": "البابا ماتثوس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲁⲧⲑⲉⲟⲥ"
+},
+{
+"id": "sx-7-25-3",
+"day": "7-25",
+"title": "The Departure of St. Prisca, One of the Seventy Apostles",
+"cat": "apostle",
+"pl": false,
+"fem": false,
+"en": "Saint Prisca",
+"ar": "القديس فريسكا",
+"cop": "ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲡⲣⲓⲥⲕⲁ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-7-25-4",
+"day": "7-25",
+"title": "The Martyrdom of St. Onesiphorus, one of the Seventy Apostles",
+"cat": "apostle",
+"pl": false,
+"fem": false,
+"en": "Saint Onesiphorus",
+"ar": "القديس انيسيفورس",
+"cop": "ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲟⲛⲉⲥⲓⲫⲟⲣⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-7-26-1",
@@ -3377,6 +4649,18 @@
 "en": "our holy father Abba Sarapamon the Bishop",
 "ar": "الأنبا صرابامون الأسقف",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲥⲁⲣⲁⲡⲁⲙⲱⲛ"
+},
+{
+"id": "sx-7-28-3",
+"day": "7-28",
+"title": "The Departure of Anba Sarabamon, known as \"Abu Tarha\" Bishop of El-Menufia",
+"cat": "bishop",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Sarabamon the Bishop",
+"ar": "القديس الأنبا صرابامون",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲥⲁⲣⲁⲃⲁⲙⲟⲛ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-7-30-1",
@@ -3467,6 +4751,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ"
 },
 {
+"id": "sx-8-3-2",
+"day": "8-3",
+"title": "The Departure of Pope Michael II, 71st Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Michael II",
+"ar": "القديس البابا ميخائيل الثاني",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲓⲭⲁⲏⲗ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-8-4-1",
 "day": "8-4",
 "title": "The Martyrdom Of The Saints Victor, Decius, Eirene the Virgin and those with them men, women and virgins",
@@ -3476,6 +4772,18 @@
 "en": "the holy martyrs Victor and Eirene",
 "ar": "الشهداء بقطر وإيرني",
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲃⲓⲕⲧⲱⲣ ⲛⲉⲙ Ⲉⲓⲣⲉⲛⲉ"
+},
+{
+"id": "sx-8-4-2",
+"day": "8-4",
+"title": "The Departure of St. Okeen",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Okeen",
+"ar": "القديس أوكين",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲟⲕⲏⲛ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-8-5-1",
@@ -3564,6 +4872,30 @@
 "en": "our holy father Abba Zosimus",
 "ar": "القديس الأنبا زوسيموس",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲍⲟⲥⲓⲙⲟⲥ"
+},
+{
+"id": "sx-8-9-2",
+"day": "8-9",
+"title": "The Departure of St. Zosima (Zosimus) the Priest",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Zosima",
+"ar": "القديس الأنبا زوسيما القس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲍⲟⲥⲓⲙⲁ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-8-9-3",
+"day": "8-9",
+"title": "The commemoration of the Sign that took place by the hands of Pope Shenouda I, 55th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Shenouda I",
+"ar": "الأعجوبة التي صُنعت علي يد القديس البابا شنودة الأول",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ϣⲉⲛⲟⲩϯ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-8-10-1",
@@ -3665,6 +4997,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ"
 },
 {
+"id": "sx-8-13-4",
+"day": "8-13",
+"title": "The Martyrdom of St. Midius",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Midius",
+"ar": "القديس ميديوس الشهيد",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲓⲇⲓⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-8-14-1",
 "day": "8-14",
 "title": "The Departure of the Holy Father Anba Maximus The Fifteenth Pope of Alexandria",
@@ -3674,6 +5018,18 @@
 "en": "our holy father Pope Maximus",
 "ar": "البابا مكسيموس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲁⲝⲓⲙⲟⲥ"
+},
+{
+"id": "sx-8-14-2",
+"day": "8-14",
+"title": "The Departure of St. Ehron the Syrian",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Ehron",
+"ar": "القديس أهرون السرياني",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲉϩⲣⲟⲛ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-8-15-1",
@@ -3742,6 +5098,18 @@
 "cop": "ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲓⲁⲕⲱⲃⲟⲥ"
 },
 {
+"id": "sx-8-17-2",
+"day": "8-17",
+"title": "The Departure of St. Nicodemus",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Nicodemus",
+"ar": "القديس نيقوديموس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲛⲓⲕⲟⲇⲏⲙⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-8-18-1",
 "day": "8-18",
 "title": "The Martyrdom of St. Arsenius, Slave of St. Sousnyous",
@@ -3751,6 +5119,18 @@
 "en": "the holy martyr Arsenius",
 "ar": "الشهيد أرسانيوس",
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲣⲥⲉⲛⲓⲟⲥ"
+},
+{
+"id": "sx-8-18-2",
+"day": "8-18",
+"title": "The Departure of St. Apollo, the disciple of St. Samuel the Confessor",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Apollo",
+"ar": "القديس أبوللو",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲡⲟⲗⲗⲱ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-8-19-1",
@@ -3830,6 +5210,42 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲥⲁⲁⲕ"
 },
 {
+"id": "sx-8-22-2",
+"day": "8-22",
+"title": "The Departure of Pope Alexander I, 19th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Alexander I",
+"ar": "القديس البابا الكسندروس الأول",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲁⲗⲉⲝⲁⲛⲇⲣⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-8-22-3",
+"day": "8-22",
+"title": "The Departure of Pope Mark II, 49th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Mark II",
+"ar": "القديس البابا مرقس الثاني",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲁⲣⲕⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-8-22-4",
+"day": "8-22",
+"title": "The Departure of Pope Khail II, 53rd Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Khail II",
+"ar": "القديس البابا خائيل الثاني",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲭⲁⲓⲗ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-8-24-1",
 "day": "8-24",
 "title": "The Departure of Pope Sinuthius (Shenouda I), 55th Pope of Alexandria",
@@ -3894,6 +5310,30 @@
 "en": "our holy father Pope Youannis",
 "ar": "البابا يواننيس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲟⲩⲁⲛⲛⲓⲥ"
+},
+{
+"id": "sx-8-26-3",
+"day": "8-26",
+"title": "The Martyrdom of St. Sousnyos",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Sousnyos",
+"ar": "شهادة القديس سوسنيوس ومعه ألف ومائة شخص",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲥⲟⲩⲥⲛⲓⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-8-26-4",
+"day": "8-26",
+"title": "The Departure of Pope Yoannis VII, 78th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Yoannis VII",
+"ar": "القديس البابا يوأنس السابع",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-8-27-1",
@@ -3984,6 +5424,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲫⲓⲗⲟⲑⲁⲟⲥ"
 },
 {
+"id": "sx-9-2-4",
+"day": "9-2",
+"title": "The Martyrdom of St. Philotheos",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Philotheos",
+"ar": "القديس فيلوثاوس",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲫⲓⲗⲟⲑⲉⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-9-3-1",
 "day": "9-3",
 "title": "The Departure of St. Jason, one of the Seventy disciples",
@@ -4026,6 +5478,18 @@
 "en": "our holy father Pope Yoannis",
 "ar": "البابا يوأنس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ"
+},
+{
+"id": "sx-9-4-2",
+"day": "9-4",
+"title": "The Departure of Pope John I (Yoannis), the 29th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope John I",
+"ar": "القديس البابا يوأنس الأول",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-9-5-1",
@@ -4215,6 +5679,18 @@
 "cop": "ⲛⲉⲛⲓⲟϯ ⲉⲑⲟⲩⲁⲃ Ⲁⲣⲥⲁⲛⲓⲟⲥ ⲛⲉⲙ Ⲉⲙⲡⲉⲣⲟⲣⲥ"
 },
 {
+"id": "sx-9-13-2",
+"day": "9-13",
+"title": "The Martyrdom of the Saint Abba Pigol (Begoul) the Soldier",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Pigol",
+"ar": "القديس أبا بجول الجندي",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲡⲓϫⲟⲗ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-9-14-1",
 "day": "9-14",
 "title": "The Departure of St. Pachomius (Pakhom), the Father of the Spiritual Communal Monastic life (Cenobitic life)",
@@ -4325,6 +5801,18 @@
 "cop": "ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲛⲇⲣⲟⲛⲓⲕⲟⲥ"
 },
 {
+"id": "sx-9-22-2",
+"day": "9-22",
+"title": "The Departure of St. Amoun, the Founder of the Wilderness of Nitria",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Amoun",
+"ar": "القديس آمون مؤسس برية نتريا",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲙⲟⲩⲛ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-9-23-1",
 "day": "9-23",
 "title": "The Departure of St. Junia, One of the Seventy Disciples",
@@ -4345,6 +5833,30 @@
 "en": "the holy martyr Julian",
 "ar": "الشهيد جوليان",
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ϫⲟⲩⲗⲓⲁⲛ"
+},
+{
+"id": "sx-9-23-3",
+"day": "9-23",
+"title": "The Martyrdom of St. Thecla during the passion of St. Claudius",
+"cat": "martyr",
+"pl": false,
+"fem": true,
+"en": "the holy martyr Thecla during",
+"ar": "شهادة القديسة تكلا أثناء محاكمة الأمير أقلاديوس",
+"cop": "ϯⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲑⲉⲕⲗⲁ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-9-23-4",
+"day": "9-23",
+"title": "The Departure of St. Botamoun the Confessor",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Botamoun",
+"ar": "القديس بوتامون المعترف",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲃⲟⲧⲁⲙⲟⲩⲛ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-9-24-1",
@@ -4391,6 +5903,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲃⲣⲁϩⲓⲙ"
 },
 {
+"id": "sx-9-26-1",
+"day": "9-26",
+"title": "The Martyrdom of St. Thomas the Apostle",
+"cat": "apostle",
+"pl": false,
+"fem": false,
+"en": "Saint Thomas",
+"ar": "القديس توما",
+"cop": "ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲑⲱⲙⲁⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-9-27-1",
 "day": "9-27",
 "title": "The Departure of Lazarus the beloved of the Lord",
@@ -4400,6 +5924,30 @@
 "en": "our holy father Abba Lazarus",
 "ar": "القديس الأنبا لعازر",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲗⲁⲍⲁⲣⲟⲥ"
+},
+{
+"id": "sx-9-27-2",
+"day": "9-27",
+"title": "The Departure of St. Thomas the Anchorite of Shinshif Mount",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Thomas",
+"ar": "القديس الأنبا توماس السائح",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲑⲱⲙⲁⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-9-27-3",
+"day": "9-27",
+"title": "The Departure of Pope Yoannis II, the 30th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Yoannis II",
+"ar": "القديس البابا يوأنس الثانى",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-9-28-1",
@@ -4446,6 +5994,30 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲫⲟⲩⲣⲛⲟⲩⲥ"
 },
 {
+"id": "sx-9-30-3",
+"day": "9-30",
+"title": "The Departure of St. Fournos (Fores), one of the seventy disciples",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Fournos",
+"ar": "القديس فورس الرسول",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲫⲟⲩⲣⲛⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-9-30-4",
+"day": "9-30",
+"title": "The Departure of Pope Michael I, the 68th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Michael I",
+"ar": "القديس البابا ميخائيل الأول",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲓⲭⲁⲏⲗ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-10-1-1",
 "day": "10-1",
 "title": "The Consecration of the church of St. Leontius of Tripoli",
@@ -4477,6 +6049,42 @@
 "en": "Saint Abe-Fam",
 "ar": "القديس أبفام",
 "cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲁⲃⲉⲫⲁⲙ"
+},
+{
+"id": "sx-10-1-4",
+"day": "10-1",
+"title": "The Departure of St. Corpus, One of the Seventy",
+"cat": "apostle",
+"pl": false,
+"fem": false,
+"en": "Saint Corpus",
+"ar": "القديس كاربوس",
+"cop": "ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲕⲟⲣⲡⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-10-1-5",
+"day": "10-1",
+"title": "The Consecration of the church of St. Leontief of Tripoli",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Leontief",
+"ar": "القديس لاونديوس الشامى",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲗⲉⲟⲛⲧⲓⲉⲫ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-10-1-6",
+"day": "10-1",
+"title": "The Martyrdom of St. Zikam",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Zikam",
+"ar": "القديس زكام",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲍⲓⲕⲁⲙ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-10-2-1",
@@ -4600,6 +6208,30 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ"
 },
 {
+"id": "sx-10-4-6",
+"day": "10-4",
+"title": "The Martyrdom of St. Shinosy (Sanusi)",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Shinosy",
+"ar": "القديس سينوسيوس",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ϣⲓⲛⲟⲥⲓ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-10-4-7",
+"day": "10-4",
+"title": "The Departure of St. Abba Or",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Or",
+"ar": "القديس أباهور",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲟⲣ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-10-5-1",
 "day": "10-5",
 "title": "The Departure of St. James of the East",
@@ -4644,6 +6276,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲑⲉⲟⲇⲱⲣⲟⲥ"
 },
 {
+"id": "sx-10-6-2",
+"day": "10-6",
+"title": "The Departure of St. Didymus the Blind",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Didymus",
+"ar": "القديس ديديموس الضرير",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲇⲓⲇⲓⲙⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-10-7-1",
 "day": "10-7",
 "title": "The Martyrdom of St. Abaskhiroun the Soldier",
@@ -4653,6 +6297,30 @@
 "en": "the holy martyr Abaskhiroun",
 "ar": "الشهيد أباسخيرون",
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲃⲁⲥⲭⲓⲣⲟⲩⲛ"
+},
+{
+"id": "sx-10-7-2",
+"day": "10-7",
+"title": "The Departure of St. Moises of Akhmim Mount",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Moises",
+"ar": "القديس مويسيس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲙⲟⲓⲥⲉⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-10-7-3",
+"day": "10-7",
+"title": "The Consecration of the church of St. Matthew (Mettaos) el-Fakhory in Esna Mount",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Matthew el-Fakhory",
+"ar": "الأنبا متاؤس الفاخورى",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲙⲁⲧⲑⲉⲟⲥ Ⲫⲁⲭⲟⲣⲓ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-10-8-1",
@@ -4721,6 +6389,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ"
 },
 {
+"id": "sx-10-10-3",
+"day": "10-10",
+"title": "The Martyrdom of the Priest St. Maxy el-Shinrawy",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Maxy el-Shinrawy",
+"ar": "القديس القس مكسى الشنراوى",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲁⲝⲓ Ϣⲓⲛⲣⲁⲟⲩⲓ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-10-11-1",
 "day": "10-11",
 "title": "The Martyrdom of St. Claudius",
@@ -4752,6 +6432,18 @@
 "en": "Saint Euphemia",
 "ar": "القديسة أوفيمية",
 "cop": "ϯⲁ̀ⲅⲓⲁ Ⲉⲩⲫⲏⲙⲓⲁ"
+},
+{
+"id": "sx-10-12-3",
+"day": "10-12",
+"title": "The Departure of St. Justus, 6th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Justus",
+"ar": "القديس البابا يسطس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ϫⲟⲩⲥⲧⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-10-13-1",
@@ -4831,6 +6523,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲇⲁⲙⲓⲁⲛⲟⲥ"
 },
 {
+"id": "sx-10-18-2",
+"day": "10-18",
+"title": "The Departure of Pope Demianos, 35th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Demianos",
+"ar": "القديس البابا داميانوس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲇⲉⲙⲓⲁⲛⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-10-19-1",
 "day": "10-19",
 "title": "The Departure of Pope Archelaus, the Eighteenth Pope of Alexandria",
@@ -4853,6 +6557,18 @@
 "cop": "ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲃⲓϣⲁⲓ ⲛⲉⲙ Ⲁⲛⲟⲩⲃ"
 },
 {
+"id": "sx-10-19-3",
+"day": "10-19",
+"title": "The Departure of Pope Archillas (Archilaous), 18th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Archillas",
+"ar": "البابا أرشيلاؤس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲁⲣⲭⲓⲗⲗⲁⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-10-20-1",
 "day": "10-20",
 "title": "The Departure of Elisha, the Prophet",
@@ -4862,6 +6578,18 @@
 "en": "the holy prophet Elisha",
 "ar": "النبي أليشع",
 "cop": "ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲉⲑⲟⲩⲁⲃ Ⲉⲗⲓⲥⲉⲟⲥ"
+},
+{
+"id": "sx-10-20-2",
+"day": "10-20",
+"title": "The Consecration of the church of Abba Klog, the Priest",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Klog",
+"ar": "القديس أباكلوج القس",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲕⲗⲟⲅ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-10-21-1",
@@ -4886,6 +6614,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲕⲉⲇⲣⲟⲛ"
 },
 {
+"id": "sx-10-21-3",
+"day": "10-21",
+"title": "The Departure of St. Kedron, 4th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Kedron",
+"ar": "القديس البابا كردونوس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲕⲉⲇⲣⲟⲛ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-10-22-1",
 "day": "10-22",
 "title": "The Consecration of the Church of Sts. Cosmas, Damian, Their Mother, and Brothers",
@@ -4906,6 +6646,30 @@
 "en": "our holy father Abba Noub",
 "ar": "القديس الأنبا نوب",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲛⲟⲩⲃ"
+},
+{
+"id": "sx-10-24-1",
+"day": "10-24",
+"title": "The Martyrdom of the Mighty Saint Abba Moses the Ethiopian",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Moses",
+"ar": "القديس الأنبا موسى الأسود",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲱⲩⲥⲏⲥ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-10-24-2",
+"day": "10-24",
+"title": "The Departure of St. Isidore, the Priest of Scetis",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Isidore",
+"ar": "القديس إيسوذورس قس الإسقيط",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲥⲓⲇⲱⲣⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-10-25-1",
@@ -4974,6 +6738,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲑⲱⲙⲁⲥ"
 },
 {
+"id": "sx-10-27-3",
+"day": "10-27",
+"title": "The Departure of St. John Ebn el-Abah",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba John Ebn el-Abah",
+"ar": "القديس يوحنا بن الأبح",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ Ⲉⲃⲛ Ⲁⲃⲁϩ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-10-28-1",
 "day": "10-28",
 "title": "The Departure of St. Theodosius, 33rd Pope of Alexandria",
@@ -4994,6 +6770,18 @@
 "en": "our holy father Abba Sarabamoun the Bishop",
 "ar": "الأنبا سارابامون الأسقف",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲥⲁⲣⲁⲃⲁⲙⲟⲩⲛ"
+},
+{
+"id": "sx-10-28-3",
+"day": "10-28",
+"title": "The Commemoration of the Consecration of the Church of Anba Sarabamon, Bishop of Nikios",
+"cat": "bishop",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Sarabamon the Bishop",
+"ar": "الأنبا صرابامون",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲁⲃⲃⲁ Ⲥⲁⲣⲁⲃⲁⲙⲟⲛ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-10-29-1",
@@ -5038,6 +6826,18 @@
 "en": "Saint Thaddaeus the Apostle",
 "ar": "القديس ثاددايوس الرسول",
 "cop": "ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲑⲁⲇⲇⲁⲉⲟⲥ"
+},
+{
+"id": "sx-11-2-2",
+"day": "11-2",
+"title": "The Departure of St. Jude, the Apostle (Lebbaeus whose surname was Thaddaeus)",
+"cat": "apostle",
+"pl": false,
+"fem": false,
+"en": "Saint Jude",
+"ar": "القديس يهوذا الرسول (لبَّاوس الملقب تدَّاوس)",
+"cop": "ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ϫⲟⲩⲇⲉ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-11-3-1",
@@ -5172,6 +6972,30 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲉⲡⲓⲙⲉ"
 },
 {
+"id": "sx-11-8-5",
+"day": "11-8",
+"title": "The Departure of St. Anba Pishoy",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Pishoy",
+"ar": "القديس الأنبا بيشوي",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲡⲓϣⲱⲓ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-11-8-6",
+"day": "11-8",
+"title": "The Departure of St. Marcus (Mark) el-Antony",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Marcus el-Antony",
+"ar": "القديس مرقس الأنطوني",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲙⲁⲣⲕⲟⲥ Ⲁⲛⲧⲱⲛⲓⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-11-9-1",
 "day": "11-9",
 "title": "The Martyrdom of St. Simon Cleophas, the Apostle",
@@ -5181,6 +7005,18 @@
 "en": "the holy Apostles Simon and Cleophas",
 "ar": "الرسل القديسين سمعان وكلوفاس",
 "cop": "ⲛⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲥⲓⲙⲱⲛ ⲛⲉⲙ Ⲕⲗⲉⲟⲫⲁⲥ"
+},
+{
+"id": "sx-11-9-2",
+"day": "11-9",
+"title": "The Departure of Pope Cladianus (Celadion), 9th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Cladianus",
+"ar": "القديس البابا كلاوديانوس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲕⲗⲁⲇⲓⲁⲛⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-11-10-1",
@@ -5225,6 +7061,30 @@
 "en": "our holy father Abba Isaiah",
 "ar": "القديس الأنبا إشعياء",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲏⲥⲁⲏⲁⲥ"
+},
+{
+"id": "sx-11-12-1",
+"day": "11-12",
+"title": "The Martyrdom of St. Abba Hour El-Siriakousy",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Hour El-Siriakousy",
+"ar": "القديس أباهور السرياقوسي",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ϩⲟⲩⲣ Ⲉⲗⲥⲓⲣⲓⲁⲕⲟⲩⲥⲓ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-11-12-2",
+"day": "11-12",
+"title": "The Departure of Anba Sisoes (Shishoy) the Great",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Sisoes",
+"ar": "القديس الأنبا شيشوي الكبير",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲥⲓⲥⲟⲉⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-11-13-1",
@@ -5315,6 +7175,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ϩⲟⲣⲉⲥⲓⲟⲥ"
 },
 {
+"id": "sx-11-15-4",
+"day": "11-15",
+"title": "The Departure of St. Ephrem the Syrian",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Ephrem",
+"ar": "القديس مار أفرام السرياني",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲉⲫⲣⲉⲙ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-11-16-1",
 "day": "11-16",
 "title": "The Departure of St. John, of the Golden Gospel",
@@ -5324,6 +7196,18 @@
 "en": "our holy father Abba John",
 "ar": "القديس الأنبا يوحنا",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ"
+},
+{
+"id": "sx-11-16-2",
+"day": "11-16",
+"title": "The Consecration of the church of St. Philotheos",
+"cat": "saint",
+"pl": false,
+"fem": false,
+"en": "Saint Philotheos",
+"ar": "الشهيد فيلوثيئوس",
+"cop": "ⲡⲓⲁ̀ⲅⲓⲟⲥ Ⲫⲓⲗⲟⲑⲉⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-11-17-1",
@@ -5379,6 +7263,18 @@
 "en": "our holy father Pope Youanis",
 "ar": "البابا يوانيس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲟⲩⲁⲛⲓⲥ"
+},
+{
+"id": "sx-11-19-4",
+"day": "11-19",
+"title": "The Departure of Pope Yoannis X, 85th Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Yoannis X",
+"ar": "القديس البابا يوأنَّس العاشر",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-11-20-1",
@@ -5467,6 +7363,18 @@
 "en": "our holy father Pope Simeon",
 "ar": "البابا سمعان البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲥⲩⲙⲉⲱⲛ"
+},
+{
+"id": "sx-11-24-3",
+"day": "11-24",
+"title": "The Martyrdom of St. Apa-Noub of Nahisah",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Apa-Noub",
+"ar": "القديس أبانوب النهيسي",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲁⲡⲁⲛⲟⲩⲃ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-11-25-1",
@@ -5689,6 +7597,18 @@
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲁⲃⲣⲓⲁⲙⲟⲥ"
 },
 {
+"id": "sx-12-3-3",
+"day": "12-3",
+"title": "The Departure of Pope Ebrimus (Primus), Fifth Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Ebrimus",
+"ar": "القديس البابا إبريموس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲉⲃⲣⲓⲙⲟⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-12-4-1",
 "day": "12-4",
 "title": "The Departure of Hezekiah the King",
@@ -5722,6 +7642,30 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ϫⲟⲩⲗⲓⲉⲧⲧⲁ"
 },
 {
+"id": "sx-12-6-2",
+"day": "12-6",
+"title": "The Departure of St. Jacob al-Baradai",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Jacob al-Baradai",
+"ar": "القديس يعقوب البرادعي",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲓⲁⲕⲱⲃ Ⲃⲁⲣⲁⲇⲁⲓ",
+"src": "synaxarium-2026"
+},
+{
+"id": "sx-12-6-3",
+"day": "12-6",
+"title": "The Departure of Abba Besa, the Disciple of St. Shenouda the Archimandrite",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Besa",
+"ar": "القديس الأنبا ويصا",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲃⲉⲥⲁ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-12-7-1",
 "day": "12-7",
 "title": "The Departure of St. Timothy II (Timotheos), 26th Pope of Alexandria",
@@ -5731,6 +7675,18 @@
 "en": "our holy father Pope Timothy",
 "ar": "البابا تيموثاوس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲧⲓⲙⲟⲑⲉⲟⲥ"
+},
+{
+"id": "sx-12-7-2",
+"day": "12-7",
+"title": "The Departure of St. Pisentius the Hermit in the Todd Mount",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Pisentius",
+"ar": "القديس بسنتاؤس الناسك",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲡⲓⲥⲉⲛⲧⲓⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-12-8-1",
@@ -5788,6 +7744,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲡⲓⲅⲉⲃⲥ"
 },
 {
+"id": "sx-12-10-3",
+"day": "12-10",
+"title": "The Martyrdom of St. Pihebs (Bekhibs)",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Pihebs",
+"ar": "القديس بيخبيس",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲡⲓϩⲉⲃⲥ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-12-11-1",
 "day": "12-11",
 "title": "The Departure of St. Moisis, Bishop of Ouseem",
@@ -5830,6 +7798,18 @@
 "en": "our holy father Pope Mattias",
 "ar": "البابا ماتتياس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲁⲧⲧⲓⲁⲥ"
+},
+{
+"id": "sx-12-16-2",
+"day": "12-16",
+"title": "The Departure of Pope Matthew IV (Mattheos), 102nd Patriarch of Alexandria",
+"cat": "pope",
+"pl": false,
+"fem": false,
+"en": "our holy father Pope Matthew IV",
+"ar": "القديس البابا متاؤس الرابع",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲙⲁⲧⲑⲉⲟⲥ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-12-17-1",
@@ -5909,6 +7889,18 @@
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ϩⲁⲇⲓⲇ"
 },
 {
+"id": "sx-12-22-3",
+"day": "12-22",
+"title": "The Departure of St. Augustine",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Augustine",
+"ar": "القديس أوغسطينوس",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲁⲟⲩⲅⲟⲩⲥⲧⲓⲛⲉ",
+"src": "synaxarium-2026"
+},
+{
 "id": "sx-12-23-1",
 "day": "12-23",
 "title": "The Martyrdom of St. Damian in Antioch",
@@ -5918,6 +7910,18 @@
 "en": "the holy martyr Damian",
 "ar": "الشهيد دميان",
 "cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲇⲁⲙⲓⲁⲛⲟⲥ"
+},
+{
+"id": "sx-12-23-2",
+"day": "12-23",
+"title": "The Martyrdom of St. Demian in Antioch",
+"cat": "martyr",
+"pl": false,
+"fem": false,
+"en": "the holy martyr Demian",
+"ar": "القديس دميان بأنطاكية",
+"cop": "ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲇⲉⲙⲓⲁⲛ",
+"src": "synaxarium-2026"
 },
 {
 "id": "sx-12-24-1",
@@ -6182,6 +8186,18 @@
 "en": "our holy father Pope Yoannis",
 "ar": "البابا يوأنس البطريرك",
 "cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲡⲓⲁⲣⲭⲏⲉⲣⲉⲩⲥ ⲁⲃⲃⲁ Ⲓⲱⲁⲛⲛⲏⲥ"
+},
+{
+"id": "sx-13-5-5",
+"day": "13-5",
+"title": "The Departure of St. Barsoum, the \"Naked\"",
+"cat": "monk",
+"pl": false,
+"fem": false,
+"en": "our holy father Abba Barsoum",
+"ar": "القديس برسوم العريان",
+"cop": "ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲁⲃⲃⲁ Ⲃⲁⲣⲥⲱⲙⲁ",
+"src": "synaxarium-2026"
 }
 ]
 }
