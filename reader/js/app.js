@@ -1124,12 +1124,12 @@
       try {
         const j = nowJDN(), c = CopticCal.jdnToCoptic(j);
         // only the names of the day's saints and feasts, never the story
-        const names = (await saintsFor(j)).map(x => S.ui === 'ar' ? x.ar : x.en.replace(/^the /, '').replace(/^./, ch => ch.toUpperCase()));
-        let list = names;
-        if (!list.length) {
-          const e = (await getJSON('data/synaxarium.json')).days[c.m + '-' + c.d] || {};
-          list = (e.titles || []).map(x => x.replace(/\s+On this day[\s\S]*$/, '').replace(/^[\d.\s]+/, '').replace(/^The (?:Commemoration|Martyrdom|Departure) of (?:the )?/i, '').replace(/\.$/, '').slice(0, 70));
-        }
+        // every commemoration of the day from the Synaxarium (not only the saints that have composed hymns)
+        const e = (await getJSON('data/synaxarium.json')).days[c.m + '-' + c.d] || {};
+        const short = x => (x || '').replace(/\s+On this day[\s\S]*$/, '').replace(/^[\d.\s]+/, '').replace(/^The (?:Commemoration|Martyrdom|Departure) of (?:the )?/i, '').replace(/\.$/, '').slice(0, 70);
+        let list = (e.stories || []).map(st => S.ui === 'ar' && st.ar ? st.ar.title : short(st.en && st.en.title)).filter(Boolean);
+        if (!list.length) list = (e.titles || []).map(short);
+        if (!list.length) list = (await saintsFor(j)).map(x => S.ui === 'ar' ? x.ar : x.en.replace(/^the /, '').replace(/^./, ch => ch.toUpperCase()));
         btn.lastChild.textContent = list.length ? [...new Set(list)].join(' · ') : (S.ui === 'ar' ? 'السنكسار' : 'Synaxarium');
       } catch (err) { btn.lastChild.textContent = 'Synaxarium'; }
     })();
