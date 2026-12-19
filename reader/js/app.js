@@ -76,7 +76,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = '59a7d0b2c4';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '3e9a92fca0';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -963,7 +963,7 @@
         if (j > easter && j <= easter + 49) out.push({ kind: 'rubric', cls: 'spoken', en: 'The Synaxarium is not read during the Holy Fifty Days.', ar: 'لا يقرأ السنكسار في أيام الخماسين المقدسة.' });
         else if (e) {
           out.push({ kind: 'heading', en: 'Synaxarium: ' + copText(j), ar: 'السنكسار' });
-          (e.stories ? e.stories.map(s => ({ en: s.en && s.en.title, ar: s.ar && s.ar.title }))   // aligned by commemoration
+          (e.stories ? e.stories.map(s => ({ en: s.en && s.en.title, ar: s.ar && s.ar.title, ar_lat: s.ar && s.ar.tlat }))   // aligned by commemoration
             : et.length ? et.map(x => ({ en: x })) : at.map(x => ({ ar: x }))).forEach(x => out.push(x));
           out.push({ kind: 'link', href: '#/doc/rd-l-synax', en: 'Read the full Synaxarium', ar: 'اقرأ السنكسار كاملاً' });
         }

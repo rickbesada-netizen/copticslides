@@ -16,7 +16,7 @@
   const WORDS = { 'الله': 'Allah', 'اللّه': 'Allah', 'اللهم': 'Allahomma', 'لله': 'lellah', 'بالله': 'bellah', 'والله': 'wallah',
     'يارب': 'ya Rabb', 'آمين': 'ameen', 'امين': 'ameen', 'هلليلويا': 'alleluia', 'الليلويا': 'alleluia', 'يسوع': 'Yasoo\'', 'المسيح': 'el-Maseeh',
     'هذا': 'haza', 'هذه': 'hazehi', 'ذلك': 'zalek', 'تلك': 'telk', 'الذي': 'allazi', 'الذى': 'allazi', 'التي': 'allati', 'التى': 'allati',
-    'الذين': 'allazeen', 'مع': "ma'a", 'نحن': 'nahno', 'ونحن': 'wa nahno', 'أنت': 'anta', 'انت': 'anta', 'هو': 'howa', 'هي': 'heya', 'هى': 'heya', 'لكن': 'laken', 'هكذا': 'hakaza', 'أولئك': 'ola\'ek', 'اولئك': 'ola\'ek', 'هؤلاء': 'ha\'ola\'' };
+    'الذين': 'allazeen', 'مع': "ma'a", 'و': 'wa', 'السنكسار': 'es-Sinaksar', 'الشعب': 'esh-sha\'b', 'الكاهن': 'el-kahen', 'الشماس': 'esh-shammas', 'رب': 'Rabb', 'يا': 'ya', 'ثم': 'thomma', 'أيضا': 'aydan', 'أيضاً': 'aydan', 'ايضا': 'aydan', 'ايضاً': 'aydan', 'نحن': 'nahno', 'ونحن': 'wa nahno', 'أنت': 'anta', 'انت': 'anta', 'هو': 'howa', 'هي': 'heya', 'هى': 'heya', 'لكن': 'laken', 'هكذا': 'hakaza', 'أولئك': 'ola\'ek', 'اولئك': 'ola\'ek', 'هؤلاء': 'ha\'ola\'' };
   const base = w => w.replace(/[\u064B-\u0652\u0670\u0640]/g, '');
 
   function parse(w) {            // letters with their marks
@@ -51,6 +51,7 @@
       const l = L[i], prev = L[i - 1], next = L[i + 1];
       const c = l.c;
       // long vowels and diphthongs
+      if (c === 'ى' && prev && prev.v === KASRA) { out = out.replace(/e$/, '') + 'ee'; continue; }
       if (c === 'ا' || c === 'ى' || c === 'آ') {
         if (c === 'آ') { out += (out ? "'a" : 'a'); continue; }
         if (i === 0 || (out === '' || out.endsWith('-'))) {        // hamzat al-wasl / initial alef
@@ -62,14 +63,18 @@
         if (!/a$/.test(out)) out += 'a';                           // long a (fatha already written)
         continue;
       }
-      if (c === 'و' && prev && !l.v && !l.sh && (prev.v === DAMMA || (!prev.v && i > 0 && C[prev.c] !== undefined))) {
+      if (c === 'و' && prev && (!l.v || (l.v === SUKUN && prev.v === DAMMA)) && !l.sh && (prev.v === DAMMA || (!prev.v && i > 0 && C[prev.c] !== undefined))) {
         out = out.replace(/o$/, '') + 'oo'; continue;
       }
-      if (c === 'ي' && prev && !l.v && !l.sh && (prev.v === KASRA || (!prev.v && i > 0))) {
+      if (c === 'ي' && prev && (!l.v || (l.v === SUKUN && prev.v === KASRA)) && !l.sh && (prev.v === KASRA || (!prev.v && i > 0))) {
         out = out.replace(/e$/, '') + 'ee'; continue;
       }
       if (c === 'ة') { out += (i === last ? '' : 't'); if (i === last && !/a$/.test(out)) out += 'a'; continue; }
       let s = C[c] !== undefined ? C[c] : c;
+      const startOfStem = out === '' || out.endsWith('-');
+      // a word never starts with two consonants: an unmarked first letter takes a vowel
+      if (startOfStem && !l.v && next && !'اويى'.includes(next.c)) l.v = c === 'إ' ? KASRA : c === 'أ' && next.v === SUKUN ? FATHA : FATHA;
+      if ((c === 'أ' || c === 'إ') && !l.v) l.v = c === 'إ' ? KASRA : FATHA;
       if (c === 'ي' && prev && prev.v === FATHA && (!l.v || l.v === SUKUN) && !l.sh) s = 'y';
       if (c === 'و' && prev && prev.v === FATHA && (!l.v || l.v === SUKUN) && !l.sh) s = 'w';
       out += l.sh ? s + s.slice(-1) : s;
@@ -80,6 +85,7 @@
       }
     }
     out = out.replace(/''+/g, "'").replace(/^'/, '').replace(/-'/, '-').replace(/aa+/g, 'a').replace(/([^aeo])'$/, "$1'");
+    out = out.replace(/^(wa|fa)'(?=[aeo])/, '$1 ');          // wa + hamza: "wa elahena", not "wa'elahena"
     return out || b;
   }
 
