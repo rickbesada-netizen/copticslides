@@ -849,7 +849,7 @@
         : (e && e.stories && e.stories.length) ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
           // every commemoration of the day, each title followed by its story, English and Arabic side by side
           ...e.stories.flatMap(s => { const E = s.en || { title: '', paras: [] }, Ar = s.ar; return [
-            { kind: 'rubric', en: E.title, ar: Ar ? Ar.title : undefined, tr: !Ar },
+            { kind: 'heading', en: E.title, ar: Ar ? Ar.title : undefined, tr: !Ar },   // its own entry in the Contents list
             ...zip(E.paras, (Ar && Ar.paras) || [], (en, ar) => ({ en, ar, tr: !Ar }))]; })]
         : (e && (e.paras.length || (A && A.paras.length))) ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
           ...zip(e.titles || [], (A && A.titles) || [], (en, ar) => ({ kind: 'rubric', en, ar, tr: !A })),
