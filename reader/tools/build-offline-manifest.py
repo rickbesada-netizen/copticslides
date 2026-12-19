@@ -17,7 +17,33 @@ SKIP_EXT = {'.md', '.txt', '.py', '.sh'}
 SKIP_NAMES = {'pdfjs-LICENSE', 'supabase-LICENSE'}
 
 
+def stamp():
+    # version stamps: data files in app.js (DATA_V), code files in index.html (?v=), so a phone
+    # holding old copies is made to fetch the new ones
+    import re
+    h = hashlib.sha1()
+    for base, _, names in sorted(os.walk(os.path.join(ROOT, 'data'))):
+        for n in sorted(names):
+            with open(os.path.join(base, n), 'rb') as f:
+                h.update(n.encode()); h.update(f.read())
+    app = os.path.join(ROOT, 'js', 'app.js')
+    s = open(app, encoding='utf-8').read()
+    s = re.sub(r"const DATA_V = '[^']*';", "const DATA_V = '%s';" % h.hexdigest()[:10], s)
+    open(app, 'w', encoding='utf-8').write(s)
+    c = hashlib.sha1()
+    for d in ('css', 'js'):
+        for n in sorted(os.listdir(os.path.join(ROOT, d))):
+            p = os.path.join(ROOT, d, n)
+            if os.path.isfile(p):
+                c.update(open(p, 'rb').read())
+    idx = os.path.join(ROOT, 'index.html')
+    t = open(idx, encoding='utf-8').read()
+    t = re.sub(r'((?:href="css|src="js)/[a-z0-9]+\.(?:css|js))(\?v=[a-z0-9]+)?"', lambda m: m.group(1) + '?v=' + c.hexdigest()[:10] + '"', t)
+    open(idx, 'w', encoding='utf-8').write(t)
+
+
 def main():
+    stamp()
     files = []
     paths = list(INCLUDE_FILES)
     for d in INCLUDE_DIRS:
