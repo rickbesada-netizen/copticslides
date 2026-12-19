@@ -14,7 +14,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 INCLUDE_DIRS = ['css', 'js', 'fonts', 'theme', 'icons', 'data', 'img']
 INCLUDE_FILES = ['index.html', 'manifest.webmanifest']
 SKIP_EXT = {'.md', '.txt', '.py', '.sh'}
-SKIP_NAMES = {'pdfjs-LICENSE', 'supabase-LICENSE'}
+SKIP_NAMES = {'pdfjs-LICENSE', 'supabase-LICENSE', 'synaxarium.json'}   # old name, kept only for old app versions
 
 
 def stamp():

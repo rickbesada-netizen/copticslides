@@ -77,7 +77,7 @@ self.addEventListener('fetch', e => {
     }).catch(async () => (await fromCache(req)) || fetch(req)));
   } else {
     // data, images and fonts: the kept copy first, then the network (and keep what comes back)
-    e.respondWith(fromCache(req).then(r => r || fetch(req).then(res => {
+    e.respondWith(fromCache(req).then(r => r || fetch(req, { cache: 'no-store' }).then(res => {
       if (res.ok) { const cp = res.clone(), key = new URL(u.pathname, u.origin).href; caches.open(FILES).then(c => c.put(key, cp)); }
       return res;
     })));
