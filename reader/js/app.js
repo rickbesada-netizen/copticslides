@@ -76,7 +76,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = '37c02f7de0';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '59a7d0b2c4';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -789,7 +789,7 @@
         if (!ar && !en) continue;
         const row = { cls: 'verse' };
         if (en) row.en = v + ' ' + en;
-        if (ar) { row.ar = arNum(String(v)) + ' ' + stripHarakat(ar); row.ar_lat = v + ' ' + Translit.arabicToLatin(ar); }
+        if (ar) { row.ar = arNum(String(v)) + ' ' + stripHarakat(ar); row.ar_lat = v + ' ' + (window.ArPhon ? ArPhon.arabicToPhonetic(ar, Translit.arabicToLatin) : Translit.arabicToLatin(ar)); }
         rows.push(row);
       }
     }
@@ -842,15 +842,15 @@
       rows = await deaconSlice('dc-basil-deacon', 'APEKRAN', 'THE TRISAGION');
       // English and Arabic Synaxarium layered side by side; whichever exists is shown. Machine translation
       // fills the Arabic only when the Arabic book has no entry for the day.
-      const zip = (a, b, f) => Array.from({ length: Math.max(a.length, b.length) }, (_, i) => f(a[i], b[i]));
+      const zip = (a, b, f) => Array.from({ length: Math.max(a.length, b.length) }, (_, i) => f(a[i], b[i], i));
       const fifty = (() => { const E = CopticCal.easterJDN(CopticCal.jdnToGreg(j).y); return j > E && j <= E + 49; })();
       const body = fifty ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
           { kind: 'rubric', en: 'The Synaxarium is not read during the Holy Fifty Days.', ar: 'لا يقرأ السنكسار في أيام الخماسين المقدسة.' }]
         : (e && e.stories && e.stories.length) ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
           // every commemoration of the day, each title followed by its story, English and Arabic side by side
           ...e.stories.flatMap(s => { const E = s.en || { title: '', paras: [] }, Ar = s.ar; return [
-            { kind: 'heading', en: E.title, ar: Ar ? Ar.title : undefined, tr: !Ar },   // its own entry in the Contents list
-            ...zip(E.paras, (Ar && Ar.paras) || [], (en, ar) => ({ en, ar, tr: !Ar }))]; })]
+            { kind: 'heading', en: E.title, ar: Ar ? Ar.title : undefined, ar_lat: Ar && Ar.tlat, tr: !Ar },   // its own entry in the Contents list
+            ...zip(E.paras, (Ar && Ar.paras) || [], (en, ar, k) => ({ en, ar, ar_lat: Ar && Ar.lat ? Ar.lat[k] : undefined, tr: !Ar }))]; })]
         : (e && (e.paras.length || (A && A.paras.length))) ? [{ kind: 'heading', en: 'Synaxarium — ' + copText(j), ar: 'السنكسار' },
           ...zip(e.titles || [], (A && A.titles) || [], (en, ar) => ({ kind: 'rubric', en, ar, tr: !A })),
           ...zip(e.paras || [], (A && A.paras) || [], (en, ar) => ({ en, ar, tr: !A }))]
@@ -1051,7 +1051,7 @@
       case 'ar_lat':
         if (row.ar_lat) return row.ar_lat;
         if (S.bookPhon && row.en_ph && !row.cop && !row.cop_img) return row.en_ph;
-        return row.ar ? T.arabicToLatin(row.ar) : '';
+        return row.ar ? (window.ArPhon ? ArPhon.arabicToPhonetic(row.ar, T.arabicToLatin) : T.arabicToLatin(row.ar)) : '';
       case 'en_ar': return row.en ? T.latinToArabic(row.en) : '';
     }
     return '';
