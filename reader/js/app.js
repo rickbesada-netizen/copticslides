@@ -872,7 +872,14 @@
         : [{ kind: 'rubric', en: 'This day is not in the Synaxarium book.' }];
       const melodies = [];
       if (S.saintVerses) { const H = await saintHymns(); for (const x of await saintsFor(j)) { const m = x.composed ? [] : await saintMelody(x); melodies.push(...(m.length || !H ? m : sxRows(x, H, 'melody'))); } }
-      rows = [...body, ...melodies, ...rows];
+      // Today's saints: their Praxis and Gospel responses, always listed with the Synaxarium (not in the Holy Fifty Days)
+      const resp = [];
+      if (!fifty) {
+        const H = await saintHymns(), L = await saintsFor(j);
+        if (L.length) resp.push({ kind: 'heading', en: 'Today’s saints — Praxis and Gospel responses', ar: 'قديسو اليوم — مردات الإبركسيس والإنجيل' });
+        for (const x of L) resp.push(...saintResponse(Object.assign({ H }, x), 'praxis'), ...saintResponse(Object.assign({ H }, x), 'gospel'));
+      }
+      rows = [...body, ...resp, ...melodies, ...rows];
     } else if (def.svc !== 'liturgy') {
       const svc = R[def.svc] || {};
       rows = await deaconSlice('dc-offering-of-incense-vespers-matins', 'LITANY OF THE GOSPEL', '(Concluding Prayer');
