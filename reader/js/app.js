@@ -652,7 +652,7 @@
   const setDocSongs = (id, v) => { try { localStorage.setItem('lr.docsongs.' + id, JSON.stringify(v)); } catch (e) { } };
   const SONG_DOCS = id => /^ag-/.test(id) || /@dist$/.test(id) || id === 'saint-melodies-today' || /^dc-holy-communion|^res-385$|^dc-glorification/.test(id) || /^dc-third-hour|^dc-sixth-hour/.test(id);
   // Kiahk: Psalm 150 at the Distribution gets the refrain "He who was begotten of the Father…" after each verse
-  const KIAHK_PS150 = { cls: 'refrain', en: 'He who was begotten of the Father before all ages, came and was incarnate of the Virgin. Alleluia.', cop: 'Ⲡⲓⲙⲓⲥⲓ ⲉ̀ⲃⲟⲗϧⲉⲛ Ⲫ̀ⲓⲱⲧ ϧⲁϫⲱⲟⲩ ⲛ̀ⲛⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ: ⲁϥⲓ̀ ⲁϥϭⲓⲥⲁⲣⲝ ⲉ̀ⲃⲟⲗϧⲉⲛ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.', ar: 'المولود من الآب قبل كل الدهور، أتى وتجسد من العذراء. هلليلويا.' };
+  const KIAHK_PS150 = { cls: 'refrain', en: 'The begotten of the Father before all ages was incarnate of the Virgin.', cop: 'Ⲡⲓⲙⲓⲥⲓ ⲉ̀ⲃⲟⲗϧⲉⲛ Ⲫ̀ⲓⲱⲧ ϧⲁϫⲱⲟⲩ ⲛ̀ⲛⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ: ⲁϥϭⲓⲥⲁⲣⲝ ⲉ̀ⲃⲟⲗϧⲉⲛ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.', ar: 'المولود من الآب قبل كل الدهور، تجسد من العذراء.' };
   function withKiahkPs150(rows) {
     if (!isKiahk()) return rows;
     const out = []; let inPs = false;
