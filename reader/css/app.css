@@ -303,3 +303,4 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 /* offline download progress */
 .offline-pill{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:9999;background:#3a1838;color:#f5d799;font:500 14px/1.2 system-ui,sans-serif;padding:9px 16px;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.35);transition:opacity .25s,transform .25s;white-space:nowrap}
 .offline-pill.on{opacity:1;transform:translate(-50%,0)}
+.row.refrain .cell { color: var(--head); font-style: italic; font-weight: 600; }

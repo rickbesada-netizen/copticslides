@@ -651,8 +651,23 @@
   const docSongs = id => { try { return JSON.parse(localStorage.getItem('lr.docsongs.' + id) || '[]'); } catch (e) { return []; } };
   const setDocSongs = (id, v) => { try { localStorage.setItem('lr.docsongs.' + id, JSON.stringify(v)); } catch (e) { } };
   const SONG_DOCS = id => /^ag-/.test(id) || /@dist$/.test(id) || id === 'saint-melodies-today' || /^dc-holy-communion|^res-385$|^dc-glorification/.test(id) || /^dc-third-hour|^dc-sixth-hour/.test(id);
+  // Kiahk: Psalm 150 at the Distribution gets the refrain "He who was begotten of the Father…" after each verse
+  const KIAHK_PS150 = { cls: 'refrain', en: 'He who was begotten of the Father before all ages, came and was incarnate of the Virgin. Alleluia.', cop: 'Ⲡⲓⲙⲓⲥⲓ ⲉ̀ⲃⲟⲗϧⲉⲛ Ⲫ̀ⲓⲱⲧ ϧⲁϫⲱⲟⲩ ⲛ̀ⲛⲓⲉ̀ⲱⲛ ⲧⲏⲣⲟⲩ: ⲁϥⲓ̀ ⲁϥϭⲓⲥⲁⲣⲝ ⲉ̀ⲃⲟⲗϧⲉⲛ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ.', ar: 'المولود من الآب قبل كل الدهور، أتى وتجسد من العذراء. هلليلويا.' };
+  function withKiahkPs150(rows) {
+    if (!isKiahk()) return rows;
+    const out = []; let inPs = false;
+    for (const r of rows) {
+      if (r.kind === 'heading') inPs = /^psalm 150\b/i.test((r.en || '').trim());
+      out.push(r);
+      if (!inPs) continue;
+      if (r.kind === 'heading') { out.push({ kind: 'rubric', en: 'In the month of Kiahk, this refrain is sung after each verse:', ar: 'في شهر كيهك يقال هذا القرار بعد كل ربع:' }, KIAHK_PS150); continue; }
+      if (!r.kind && /alleluia/i.test(r.en || '')) out.push(KIAHK_PS150);
+      else if (r.kind === 'rubric' || /hear us/i.test(r.en || '')) inPs = false;
+    }
+    return out;
+  }
   async function withExtras(id, rows) {
-    let out = rows;
+    let out = withKiahkPs150(rows);
     if (/^dc-liturgy-of-st-basil@dist$/.test(id)) {
       const mel = await saintMelodiesToday();
       out = [...out, { kind: 'heading', en: 'Melodies of today’s saints', ar: 'مدائح قديسي اليوم' },
