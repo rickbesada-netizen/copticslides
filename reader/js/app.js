@@ -517,18 +517,46 @@
   }
   const sxG = x => x.pl ? 'p' : (x.fem ? 'f' : 'm');
   const sxFill = (t, x) => { const E = x.en.replace(/^the /, ''), A = x.arv || x.ar, C = x.cop; const f = v => v && v.replace(/\{C\}/g, C).replace(/\{E\}/g, E).replace(/\{A\}/g, A); return { cop: f(t.cop), en: f(t.en), ar: f(t.ar) }; };
+  // Praxis response for a saint, in the Church's pattern: "Hail to you, O <saint>. Hail to <title>." then the intercession
+  const PX2 = {
+    angel: { m: ['Hail to the head of the heavenly powers.', 'ⲭⲉⲣⲉ ⲡⲓⲁⲣⲭⲱⲛ ⲛ̀ⲧⲉ ⲧ̀ϫⲟⲙ ⲛ̀ⲛⲁ̀ⲛⲓⲫⲏⲟⲩⲓ̀.', 'السلام لرئيس القوات السمائية.'] },
+    martyr: { m: ['Hail to the courageous hero, the struggle-bearer.', 'ⲭⲉⲣⲉ ⲡⲓϫⲱⲣⲓ ⲛ̀ⲅⲉⲛⲛⲉⲟⲥ ⲡⲓⲁⲑⲗⲟⲫⲟⲣⲟⲥ.', 'السلام للشجاع المجاهد.'],
+      f: ['Hail to the holy struggle-bearer.', 'ⲭⲉⲣⲉ ϯⲁⲑⲗⲟⲫⲟⲣⲟⲥ ⲉⲑⲟⲩⲁⲃ.', 'السلام للمجاهدة القديسة.'],
+      p: ['Hail to the courageous struggle-bearers.', 'ⲭⲉⲣⲉ ⲛⲓⲁⲑⲗⲟⲫⲟⲣⲟⲥ ⲛ̀ϫⲱⲣⲓ.', 'السلام للمجاهدين الشجعان.'] },
+    apostle: { m: ['Hail to the apostle of Christ.', 'ⲭⲉⲣⲉ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.', 'السلام لرسول المسيح.'],
+      p: ['Hail to the apostles of Christ.', 'ⲭⲉⲣⲉ ⲛⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.', 'السلام لرسل المسيح.'] },
+    pope: { m: ['Hail to the good shepherd.', 'ⲭⲉⲣⲉ ⲡⲓⲙⲁⲛⲉ̀ⲥⲱⲟⲩ ⲉ̀ⲛⲁⲛⲉϥ.', 'السلام للراعي الصالح.'],
+      p: ['Hail to the good shepherds.', 'ⲭⲉⲣⲉ ⲛⲓⲙⲁⲛⲉ̀ⲥⲱⲟⲩ ⲉ̀ⲛⲁⲛⲉⲩ.', 'السلام للرعاة الصالحين.'] },
+    monk: { m: ['Hail to the cross-bearer.', 'ⲭⲉⲣⲉ ⲡⲓⲥ̀ⲧⲁⲩⲣⲟⲫⲟⲣⲟⲥ.', 'السلام للابس الصليب.'],
+      f: ['Hail to the cross-bearer.', 'ⲭⲉⲣⲉ ϯⲥ̀ⲧⲁⲩⲣⲟⲫⲟⲣⲟⲥ.', 'السلام للابسة الصليب.'],
+      p: ['Hail to the cross-bearers.', 'ⲭⲉⲣⲉ ⲛⲓⲥ̀ⲧⲁⲩⲣⲟⲫⲟⲣⲟⲥ.', 'السلام للابسي الصليب.'] },
+    prophet: { m: ['Hail to the prophet of God.', 'ⲭⲉⲣⲉ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲛ̀ⲧⲉ Ⲫ̀ⲛⲟⲩϯ.', 'السلام لنبي الله.'],
+      p: ['Hail to the prophets of God.', 'ⲭⲉⲣⲉ ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲛ̀ⲧⲉ Ⲫ̀ⲛⲟⲩϯ.', 'السلام لأنبياء الله.'] },
+    saint: { m: ['Hail to the saint of Christ.', 'ⲭⲉⲣⲉ ⲡⲓⲁ̀ⲅⲓⲟⲥ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.', 'السلام لقديس المسيح.'],
+      f: ['Hail to the saint of Christ.', 'ⲭⲉⲣⲉ ϯⲁ̀ⲅⲓⲁ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.', 'السلام لقديسة المسيح.'],
+      p: ['Hail to the saints of Christ.', 'ⲭⲉⲣⲉ ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.', 'السلام لقديسي المسيح.'] } };
+  PX2.bishop = PX2.pope;
+  function praxisHail(x) {
+    if (x.id === 'mary') return { en: 'Hail to you who found grace. Hail to her who gave birth to Christ.', cop: 'Ⲭⲉⲣⲉ ⲛⲉ ⲑⲏⲉ̀ⲧⲁⲥϫⲓⲙⲓ ⲛ̀ⲟⲩϩ̀ⲙⲟⲧ: ⲭⲉⲣⲉ ⲑⲏⲉ̀ⲧⲁⲥⲙⲓⲥⲓ ⲙ̀Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.', ar: 'السلام لكِ يا من وجدتِ نعمة، السلام للتي ولدت المسيح.' };
+    const AN = [['Michael', 'Ⲙⲓⲭⲁⲏⲗ', 'ميخائيل'], ['Gabriel', 'Ⲅⲁⲃⲣⲓⲏⲗ', 'غبريال'], ['Raphael', 'Ⲣⲁⲫⲁⲏⲗ', 'رافائيل']].find(a => x.cat === 'angel' && x.en.includes(a[0]));
+    if (AN) return { en: 'Hail to ' + AN[0] + ', the great archangel. ' + PX2.angel.m[0], cop: 'Ⲭⲉⲣⲉ ' + AN[1] + ' ⲡⲓⲛⲓϣϯ ⲛ̀ⲁⲣⲭⲏⲁ̀ⲅⲅⲉⲗⲟⲥ: ' + PX2.angel.m[1], ar: 'السلام ل' + AN[2] + ' رئيس الملائكة العظيم، ' + PX2.angel.m[2] };
+    const g = sxG(x), c = PX2[x.cat] || PX2.saint, t = c[g] || (g === 'f' ? PX2.saint.f : g === 'p' ? PX2.saint.p : c.m);
+    const hc = { m: 'Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ ', f: 'Ⲭⲉⲣⲉ ⲛⲉ ⲱ̀ ', p: 'Ⲭⲉⲣⲉ ⲛⲱⲧⲉⲛ ⲱ̀ ' }[g], ha = { m: 'السلام لك يا ', f: 'السلامُ لكِ يا ', p: 'السلام لكم يا ' }[g];
+    return { en: 'Hail to you, O ' + x.en.replace(/^the /, '') + '. ' + t[0], cop: hc + x.cop + ': ' + t[1], ar: ha + (x.arv || x.ar) + '، ' + t[2] };
+  }
   function sxRows(x, H, kind) {
     const g = sxG(x), F = t => sxFill(t, x), name = x.en.replace(/^the /, ''), note = { kind: 'rubric', en: H.note.en, ar: H.note.ar };
     const cat = (H.cat[x.cat] || H.cat.saint)[g];
     if (kind === 'adam') return [{ kind: 'heading', en: 'Aspasmos Adam — ' + name, ar: 'الأسبسمس الآدام — ' + x.ar, cls: 'asp' }, note, F(cat), F(H.tobh[g]), Object.assign({}, H.hina), Object.assign({}, H.chouab)];
     if (kind === 'watos') return [{ kind: 'heading', en: 'Aspasmos Watos — ' + name, ar: 'الأسبسمس الواطس — ' + x.ar, cls: 'asp' }, note, F(H.ari[g])];
     if (kind === 'melody') { const mel = sxMelody(x, H); return [{ kind: 'heading', en: 'Melody for ' + name, ar: 'مديح ' + x.ar }, note, ...(mel || [F(H.feast), F(cat), F(H.wonder), F(H.tobh[g]), F(H.hiten)])]; }
-    if (kind === 'praxis') return [{ kind: 'heading', en: 'Praxis response — ' + name, ar: 'مرد الإبركسيس — ' + x.ar }, note, F(H.tobh[g])];
+    if (kind === 'praxis') return [{ kind: 'heading', en: 'Praxis response — ' + name, ar: 'مرد الإبركسيس — ' + x.ar }, note, praxisHail(x), F(H.tobh[g])];
     return [{ kind: 'heading', en: 'Gospel response — ' + name, ar: 'مرد الإنجيل — ' + x.ar }, note, F(H.hiten)];
   }
   const saintResponse = (x, kind) => x.composed && x.H ? sxRows(x, x.H, kind === 'praxis' ? 'praxis' : 'gospel') : kind === 'praxis'
     ? [{ kind: 'heading', en: 'Praxis response — ' + x.en, ar: 'مرد الإبركسيس — ' + x.ar },
        { kind: 'rubric', en: 'The Church’s general response for the saints, with the saint’s name.', ar: 'المرد العام للقديسين باسم القديس.' },
+       praxisHail(x),
        { cop: 'Ⲧⲱⲃϩ ⲉ̀ⲡ̀ϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ ⲱ̀ ' + x.cop + ': ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.', en: 'Pray to the Lord on our behalf, O ' + x.en.replace(/^the /, '') + ', that He may forgive us our sins.', ar: (x.fem ? 'اطلبي' : 'اطلب') + ' من الرب عنا يا ' + (x.arv || x.ar) + '، ليغفر لنا خطايانا.' }]
     : [{ kind: 'heading', en: 'Gospel response — ' + x.en, ar: 'مرد الإنجيل — ' + x.ar },
        { kind: 'rubric', en: 'The Church’s general response for the saints, with the saint’s name.', ar: 'المرد العام للقديسين باسم القديس.' },
