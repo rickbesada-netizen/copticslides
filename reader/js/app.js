@@ -898,16 +898,7 @@
           ...zip(e.titles || [], (A && A.titles) || [], (en, ar) => ({ kind: 'rubric', en, ar, tr: !A })),
           ...zip(e.paras || [], (A && A.paras) || [], (en, ar) => ({ en, ar, tr: !A }))]
         : [{ kind: 'rubric', en: 'This day is not in the Synaxarium book.' }];
-      const melodies = [];
-      if (S.saintVerses) { const H = await saintHymns(); for (const x of await saintsFor(j)) { const m = x.composed ? [] : await saintMelody(x); melodies.push(...(m.length || !H ? m : sxRows(x, H, 'melody'))); } }
-      // Today's saints: their Praxis and Gospel responses, always listed with the Synaxarium (not in the Holy Fifty Days)
-      const resp = [];
-      if (!fifty) {
-        const H = await saintHymns(), L = await saintsFor(j);
-        if (L.length) resp.push({ kind: 'heading', en: 'Today’s saints — Praxis and Gospel responses', ar: 'قديسو اليوم — مردات الإبركسيس والإنجيل' });
-        for (const x of L) resp.push(...saintResponse(Object.assign({ H }, x), 'praxis'), ...saintResponse(Object.assign({ H }, x), 'gospel'));
-      }
-      rows = [...body, ...resp, ...melodies, ...rows];
+      rows = [...body, ...rows];
     } else if (def.svc !== 'liturgy') {
       const svc = R[def.svc] || {};
       rows = await deaconSlice('dc-offering-of-incense-vespers-matins', 'LITANY OF THE GOSPEL', '(Concluding Prayer');
@@ -952,8 +943,8 @@
       }
     }
     rows = await fillPassages(rows);
-    if (!R.pascha && S.saintVerses && (def.part === 'acts' || def.part === 'pg'))
-      { const H = await saintHymns(); for (const x of await saintsFor(j)) rows.push(...saintResponse(Object.assign({ H }, x), def.part === 'acts' ? 'praxis' : 'gospel')); }
+    if (!R.pascha && S.saintVerses && def.part === 'pg')      // (the saints' Praxis responses go in after the Catholic Epistle, at its response)
+      { const H = await saintHymns(); for (const x of await saintsFor(j)) rows.push(...saintResponse(Object.assign({ H }, x), 'gospel')); }
     return { id, title: { en: tt(def.title), ar: def.title.ar }, rows: [...head, ...rows] };
   }
 
@@ -1030,7 +1021,17 @@
   // ------------------------------------------------------------------ the day's order of service (js/rite.js)
   // Chooses, for the selected date, which of the book's alternatives is said, and puts in the season's responses.
   const SMART_DOC = id => /^(dc-liturgy-of-st-|dc-basil-deacon|dc-offering-of-incense|dc-seasonal-doxologies|basil-|incense-|cymbal-|hierarch-|pauline-|creation-|gregory-|cyril-|rd-)/.test(id);
+  // Today's saints' Praxis responses are sung after the Catholic Epistle, with the Church's response there (slot 'acts')
+  async function withSaintPraxis(rows) {
+    const at = rows.findIndex(r => r.kind === 'slot' && r.slot === 'acts');
+    if (at < 0) return rows;
+    const j = nowJDN(); try { if ((await readingsFor(j)).pascha) return rows; } catch (e) { }
+    const H = await saintHymns(), add = [];
+    for (const x of await saintsFor(j)) add.push(...saintResponse(Object.assign({ H }, x), 'praxis'));
+    return add.length ? [...rows.slice(0, at + 1), ...add, ...rows.slice(at + 1)] : rows;
+  }
   async function forToday(id, rows) {
+    rows = await withSaintPraxis(rows);
     rows = rows.map((r, i) => Object.assign({ _r: i }, r));
     const has = SMART_DOC(id) && rows.some(r => r.w || r.kind === 'slot' || r.sub) || (/^rd-l-(acts|pg|synax)$/.test(id));
     const info = { on: has, hiddenSaints: 0 };
@@ -1736,7 +1737,7 @@
     body.append(el('div', { class: 'sh' }, t('appLang')), row(t('appLang'), null, seg(UI_LANGS, S.ui, v => S.ui = v)));
     body.append(el('div', { class: 'sh' }, S.ui === 'ar' ? 'ألحان اليوم' : 'Hymns for the day'),
       row(S.ui === 'ar' ? 'اختيار الألحان حسب اليوم' : 'Choose hymns by the date', S.ui === 'ar' ? 'يختار التطبيق ما يقال في التاريخ والمناسبة، مثل لحن المجمرة ومردات الموسم.' : 'Shows only what is said on the selected date: the right Hymn of the Censer, the season’s responses, the litany of the waters, seeds or air.',
-        ...[['smart', S.ui === 'ar' ? 'اختر ألحان اليوم' : 'Choose for me'], ['saintVerses', S.ui === 'ar' ? 'أظهر أرباع القديسين في المردات' : 'Add saints’ verses to the Praxis and Gospel responses'], ['saintAsp', S.ui === 'ar' ? 'أظهر قديس اليوم في الأسبسمس الآدام والواطس' : 'Show today’s saint in the Aspasmos Adam and Watos'], ['prelate', S.ui === 'ar' ? 'بحضور الأب الأسقف أو المطران أو البابا' : 'A bishop, metropolitan or the Pope is present'], ['silent', S.ui === 'ar' ? 'أظهر صلوات الكاهن السرية' : 'Show the prayers the priest says silently']]
+        ...[['smart', S.ui === 'ar' ? 'اختر ألحان اليوم' : 'Choose for me'], ['saintVerses', S.ui === 'ar' ? 'أظهر أرباع القديسين في مرد الإنجيل' : 'Add saints’ verses to the Gospel response'], ['saintAsp', S.ui === 'ar' ? 'أظهر قديس اليوم في الأسبسمس الآدام والواطس' : 'Show today’s saint in the Aspasmos Adam and Watos'], ['prelate', S.ui === 'ar' ? 'بحضور الأب الأسقف أو المطران أو البابا' : 'A bishop, metropolitan or the Pope is present'], ['silent', S.ui === 'ar' ? 'أظهر صلوات الكاهن السرية' : 'Show the prayers the priest says silently']]
           .map(([k, label]) => el('label', { class: 'chk' }, el('input', { type: 'checkbox', checked: !!S[k], onchange: e => { S[k] = e.target.checked; save(); if (current.id && location.hash.startsWith('#/doc/')) viewDoc(current.id); } }), label))));
     body.append(el('div', { class: 'sh' }, t('presentMode')), row(t('presentMode'), t('pmHint'), seg([['scroll', t('pm_scroll')], ['slides', t('pm_slides')]], S.mode, v => S.mode = v)));
     body.append(el('div', { class: 'sh' }, t('scrollOpts')),
