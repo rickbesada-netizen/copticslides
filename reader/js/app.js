@@ -25,7 +25,7 @@
   const ROLES = ['PRIEST', 'DEACON', 'PEOPLE', 'READER', 'ALL', 'BISHOP'];
   const DEFAULTS = {
     ui: (navigator.language || 'en').slice(0, 2) === 'ar' ? 'ar' : 'en', theme: 'book', mode: 'scroll', fs: 20, layout: 'auto',
-    languageSlots: { english:'en', coptic:'cop', arabic:'ar' }, roles: { PRIEST: true, DEACON: true, PEOPLE: true, READER: true, ALL: true, BISHOP: true },
+    languageSlots: { english:['en'], coptic:['cop'], arabic:['ar'] }, extra: 'under', roles: { PRIEST: true, DEACON: true, PEOPLE: true, READER: true, ALL: true, BISHOP: true },
     comments: true, smart: true, saintVerses: false, saintAsp: true, prelate: false, silent: false, bookPhon: true, copScan: true, slides: true, dayStart: 0, fixedJdn: null
   };
   let S;
@@ -42,8 +42,14 @@
         S.languageSlots[slot.key] = selected || 'off';
       }
     }
-    for (const slot of LANGUAGE_SLOTS) if (!slot.options.includes(S.languageSlots[slot.key])) S.languageSlots[slot.key] = slot.options[0];
-    if (LANGUAGE_SLOTS.every(slot=>S.languageSlots[slot.key]==='off')) S.languageSlots.english='en';
+    // each column holds an ordered list of formats: the first is the main line, the rest are smaller lines under it
+    for (const slot of LANGUAGE_SLOTS) {
+      let v = S.languageSlots[slot.key];
+      v = Array.isArray(v) ? v : (v === 'off' || v == null ? [] : [v]);
+      S.languageSlots[slot.key] = [...new Set(v.filter(c => slot.options.includes(c) && c !== 'off'))];
+    }
+    if (LANGUAGE_SLOTS.every(slot => !S.languageSlots[slot.key].length)) S.languageSlots.english = ['en'];
+    if (!['under', 'cols'].includes(S.extra)) S.extra = 'under';
     save();
     S.roles = Object.assign({}, DEFAULTS.roles, S.roles);
     if (!['book', 'night', 'light', 'sepia'].includes(S.theme)) S.theme = 'book';
@@ -350,7 +356,7 @@
     // Arabic: fills the Arabic column whenever it is shown; French, Spanish, German, Italian: replace
     // the English text when the app is in that language
     const langs = [];
-    if ((S.languageSlots || {}).arabic !== 'off') langs.push('ar');
+    if (Object.values(S.languageSlots || {}).flat().some(c => c === 'ar' || c === 'ar_lat')) langs.push('ar');
     if (['fr', 'es', 'de', 'it'].includes(S.ui)) langs.push(S.ui);
     const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
     const put = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { } };
@@ -1107,16 +1113,29 @@
     }
     return '';
   }
-  const hasCol = (r, c) => (c === 'cop' && r.cop_img && r.cop_img.length) || !!colText(r, c);
+  const parts = g => String(g).split('+'), mainOf = g => parts(g)[0];
+  const hasCol = (r, g) => parts(g).some(c => (c === 'cop' && r.cop_img && r.cop_img.length) || !!colText(r, c));
+  const colLabel = g => parts(g).map(c => t('col_' + c)).join(' · ');
+  // Up to three columns (English, Coptic, Arabic). Extra formats chosen for a column either sit under its main line,
+  // smaller, so the page never needs more than three columns, or ("Each in its own column") get columns of their own.
   function activeCols(rows) {
-    return LANGUAGE_SLOTS.map(slot=>S.languageSlots[slot.key]).filter(c=>c!=='off');
+    const L = LANGUAGE_SLOTS.map(slot => S.languageSlots[slot.key]).filter(v => v.length);
+    return S.extra === 'cols' ? L.flat() : L.map(v => v.join('+'));
   }
   function roleLabel(role, c) {
     if (c === 'cop') return I18N.cop_roles[role] || '';
     if (RTL_COLS.has(c)) return (I18N.ar['role_' + role] || '') + ':';
     return (I18N.en['role_' + role] || role) + ':';
   }
-  function cellFor(row, c) {
+  function cellFor(row, g) {
+    if (parts(g).length > 1) {
+      const P = parts(g).filter(c => hasCol(row, c)), m = P[0] || mainOf(g);
+      const d = el('div', { class: 'cell grp g-' + m, 'data-label': colLabel(g), dir: RTL_COLS.has(m) ? 'rtl' : 'ltr' });
+      if (row.kind === 'role') { d.append(cellFor(row, m)); d.firstChild.removeAttribute('data-label'); return d; }
+      P.forEach((c, k) => { const x = cellFor(row, c); x.removeAttribute('data-label'); x.classList.add(k ? 'sub' : 'main'); d.append(x); });
+      return d;
+    }
+    const c = g;
     const d = el('div', { class: 'cell ' + c, 'data-label': t('col_' + c), lang: c === 'cop' ? 'cop' : RTL_COLS.has(c) ? 'ar' : 'en', dir: RTL_COLS.has(c) ? 'rtl' : null });
     if (row.kind === 'role') { d.textContent = roleLabel(row.role, c); return d; }
     if (c === 'cop' && row.cop_img && row.cop_img.length && (S.copScan || !row.cop)) {
@@ -1126,7 +1145,7 @@
     d.textContent = colText(row, c);
     return d;
   }
-  const gridTemplate = cols => cols.map(c => c === 'cop' ? 'minmax(0,1.05fr)' : 'minmax(0,1fr)').join(' ');
+  const gridTemplate = cols => cols.map(c => mainOf(c) === 'cop' ? 'minmax(0,1.05fr)' : 'minmax(0,1fr)').join(' ');
   // Languages stand side by side on every screen (English, Coptic, Arabic), portrait phones included,
   // unless "One below the other" is chosen in Settings or there are too many columns to read.
   function useStack(cols) {
@@ -1455,7 +1474,7 @@
     const stack = useStack(cols);
     const tpl = gridTemplate(cols);
     const head = el('div', { class: 'dhead' }, el('div', { class: 't' }, title.en), el('div', { class: 'a', dir: 'rtl' }, title.ar));
-    const hdr = el('div', { class: 'colhdr', style: `grid-template-columns:${tpl}` }, cols.map(c => el('span', { class: RTL_COLS.has(c) ? 'rtl' : '' }, t('col_' + c))));
+    const hdr = el('div', { class: 'colhdr', style: `grid-template-columns:${tpl}` }, cols.map(c => el('span', { class: RTL_COLS.has(mainOf(c)) ? 'rtl' : '', title: colLabel(c) }, t('col_' + mainOf(c)) + (parts(c).length > 1 ? ' +' + (parts(c).length - 1) : ''))));
     const list = el('div', { class: 'rows' });
     const frag = document.createDocumentFragment();
     for (const r of vis) {
@@ -1476,11 +1495,11 @@
       const own = cols.filter(c => hasCol(r, c));
       if (own.length) {
         // ... but Coptic always keeps its own column, so the three languages never change places
-        const fixed = own.length < cols.length && own.includes('cop') && !stack;
+        const fixed = own.length < cols.length && own.some(c => mainOf(c) === 'cop') && !stack;
         if (own.length < cols.length && !fixed) { row.style.gridTemplateColumns = gridTemplate(own); row.classList.add('partial'); }
         own.forEach(c => {
           const d = cellFor(r, c);
-          if (fixed) { const k = cols.indexOf(c); let e = k + 1; while (c === 'cop' && e < cols.length && !own.includes(cols[e])) e++; d.style.gridColumn = `${k + 1} / ${e + 1}`; }
+          if (fixed) { const k = cols.indexOf(c); let e = k + 1; while (mainOf(c) === 'cop' && e < cols.length && !own.includes(cols[e])) e++; d.style.gridColumn = `${k + 1} / ${e + 1}`; }
           row.append(d);
         });
       } else if (!r.img) continue;
@@ -1495,9 +1514,9 @@
       prev ? el('a', { href: '#/doc/' + prev }, el('small', {}, '‹ ' + t('prev')), tt(LIB.docs[prev].title)) : el('span'),
       next ? el('a', { class: 'nx', href: '#/doc/' + next }, el('small', {}, t('next') + ' ›'), tt(LIB.docs[next].title)) : el('span'));
     const notes = [];
-    for (const c of cols) if (!rows.some(r=>r.kind!=='role'&&hasCol(r,c))) notes.push(t('col_'+c)+': text unavailable in this document.');
-    if (cols.some(c => ['cop_lat', 'cop_ar', 'ar_lat', 'en_ar'].includes(c))) notes.push(t('phonApprox'));
-    if (cols.includes('cop') && rows.some(r => r.cop_img && r.cop_img.length)) notes.push(S.copScan ? t('copticImg') : t('copOcrNote'));
+    for (const c of cols.flatMap(parts)) if (!rows.some(r=>r.kind!=='role'&&hasCol(r,c))) notes.push(t('col_'+c)+': text unavailable in this document.');
+    if (cols.flatMap(parts).some(c => ['cop_lat', 'cop_ar', 'ar_lat', 'en_ar'].includes(c))) notes.push(t('phonApprox'));
+    if (cols.flatMap(parts).includes('cop') && rows.some(r => r.cop_img && r.cop_img.length)) notes.push(S.copScan ? t('copticImg') : t('copOcrNote'));
     if (rows.some(r => r.cls === 'verse' && r.en)) notes.push('English readings: World English Bible (public domain), with “the Lord” for the divine name. Arabic readings: Smith and Van Dyck.');
     const db = dayBar(current.today);
     view.replaceChildren(head, ...(db ? [db] : []), container, notes.length ? el('p', { class: 'note' }, notes.join(' ')) : '', pager);
@@ -1744,16 +1763,32 @@
       row(t('docTheme'), null, seg([['book', t('th_book')], ['night', t('th_night')], ['light', t('th_light')], ['sepia', t('th_sepia')]], S.theme, v => S.theme = v)),
       row(t('textSize') + ' [' + S.fs + ']', null, el('input', { type: 'range', min: 12, max: 44, value: S.fs, oninput: e => { S.fs = +e.target.value; applyTheme(); save(); e.target.parentNode.firstChild.textContent = t('textSize') + ' [' + S.fs + ']'; } })),
       row(t('showComments'), t('commentsHint'), chk(t('showComments'), S.comments, v => S.comments = v)));
-    const langs = row(t('showLangs'), S.ui==='ar' ? 'اختر طريقة عرض واحدة لكل لغة.' : 'Choose one display format per language. Phonetic formats replace the original script in the same column.');
+    const ar = S.ui === 'ar';
+    const langs = row(t('showLangs'), ar ? 'اختر ما تشاء في كل عمود. الأول هو السطر الرئيسي، والباقي يظهر تحته بخط أصغر. اضغط مرة أخرى للإزالة.' : 'Pick as many as you like in each column. The first you pick is the main line; the others show under it in smaller text, numbered in order. Tap again to remove.');
+    const PRESETS = [
+      [ar ? 'الأساسي' : 'Standard', { english: ['en'], coptic: ['cop'], arabic: ['ar'] }],
+      [ar ? 'قبطي + نطق إنجليزي' : 'Coptic + Coptic-English', { english: ['en'], coptic: ['cop', 'cop_lat'], arabic: ['ar'] }],
+      [ar ? 'قبطي + نطق عربي' : 'Coptic + Coptic-Arabic', { english: ['en'], coptic: ['cop', 'cop_ar'], arabic: ['ar'] }],
+      [ar ? 'الكل' : 'Everything', { english: ['en'], coptic: ['cop', 'cop_lat', 'cop_ar'], arabic: ['ar', 'ar_lat'] }],
+      [ar ? 'للشعب (بدون حروف قبطية)' : 'Congregation (no Coptic letters)', { english: ['en'], coptic: ['cop_lat', 'cop_ar'], arabic: ['ar'] }]];
+    langs.append(el('div', { class: 'presets' }, PRESETS.map(([label, v]) => el('button', { class: 'chip' + (JSON.stringify(v) === JSON.stringify(S.languageSlots) ? ' on' : ''),
+      onclick: () => { S.languageSlots = JSON.parse(JSON.stringify(v)); refresh(); } }, label))));
     for (const slot of LANGUAGE_SLOTS) {
-      langs.append(el('div',{class:'language-slot'},
-        el('div',{class:'lb'}, S.ui==='ar' ? slot.ar : slot.label),
-        seg(slot.options.map(c=>[c,c==='off'?(S.ui==='ar'?'إخفاء':'Hide'):t('col_'+c)]),S.languageSlots[slot.key],v=>{
-          S.languageSlots[slot.key]=v;
-          if(LANGUAGE_SLOTS.every(x=>S.languageSlots[x.key]==='off')) S.languageSlots.english='en';
-        })
-      ));
+      const cur = S.languageSlots[slot.key];
+      langs.append(el('div', { class: 'language-slot' },
+        el('div', { class: 'lb' }, (ar ? slot.ar : slot.label).replace(/ — .*/, '')),
+        el('div', { class: 'chips' }, slot.options.filter(c => c !== 'off').map(c => {
+          const k = cur.indexOf(c);
+          return el('button', { class: 'chip' + (k >= 0 ? ' on' : ''), onclick: () => {
+            const v = S.languageSlots[slot.key];
+            S.languageSlots[slot.key] = k >= 0 ? v.filter(x => x !== c) : [...v, c];
+            if (LANGUAGE_SLOTS.every(x => !S.languageSlots[x.key].length)) S.languageSlots.english = ['en'];
+            refresh();
+          } }, k >= 0 ? el('b', {}, String(k + 1)) : null, t('col_' + c));
+        }))));
     }
+    langs.append(el('div', { class: 'language-slot' }, el('div', { class: 'lb' }, ar ? 'الأسطر الإضافية' : 'Extra lines'),
+      seg([['under', ar ? 'تحت السطر الرئيسي' : 'Under the main line'], ['cols', ar ? 'كل واحد في عمود' : 'Each in its own column']], S.extra, v => S.extra = v)));
     body.append(langs);
     const commemorations = ['Holy Cross','Archangel Michael','Archangel Gabriel','Archangel Raphael','St. Joseph the Carpenter','St. John the Baptist','St. Peter and St. Paul','St. John the Evangelist','St. Stephen','St. Mark the Apostle','St. George','St. Mena','St. Demiana','St. Marina','St. Anthony the Great','St. Paul the Hermit','St. Macarius the Great','St. Moses the Strong','St. Bishoy','St. Shenute','St. Athanasius','St. Cyril of Alexandria','St. Mary of Egypt','St. Simon the Tanner','Pope Kyrillos VI','St. Habib Girgis','All Saints'];
     if (!Array.isArray(S.commemorations)) S.commemorations = [];
@@ -1904,7 +1939,7 @@
     let size = Math.min(56, stage.clientWidth / (Math.max(1, Number(stage.dataset.columns)||1) * (window.innerWidth <= 600 ? 7.4 : 12)), stage.clientHeight / 7);
     const cells = stage.querySelectorAll('.cell');
     for (let k = 0; k < 45; k++) {
-      cells.forEach(c => { c.style.fontSize = (c.classList.contains('ar') || c.classList.contains('cop_ar') || c.classList.contains('en_ar') ? size * 1.08 : size) + 'px'; });
+      cells.forEach(c => { if (c.classList.contains('grp')) return; c.style.fontSize = (c.classList.contains('sub') ? size * .7 : c.classList.contains('ar') || c.classList.contains('cop_ar') || c.classList.contains('en_ar') ? size * 1.08 : size) + 'px'; });
       if (stage.scrollHeight <= stage.clientHeight + 2 || size < (window.innerWidth <= 600 ? 12.5 : 13)) break;
       size *= 0.93;
     }

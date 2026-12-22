@@ -304,3 +304,17 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 .offline-pill{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:9999;background:#3a1838;color:#f5d799;font:500 14px/1.2 system-ui,sans-serif;padding:9px 16px;border-radius:999px;box-shadow:0 4px 18px rgba(0,0,0,.35);transition:opacity .25s,transform .25s;white-space:nowrap}
 .offline-pill.on{opacity:1;transform:translate(-50%,0)}
 .row.refrain .cell { color: var(--head); font-style: italic; font-weight: 600; }
+
+/* several formats in one column: the main line, then smaller lines under it */
+.cell.grp { display: flex; flex-direction: column; gap: .15em; }
+.cell.grp > .cell { font-size: inherit; }
+.cell.grp > .cell.main.cop { font-size: calc(var(--fs) * 1.1); }
+.cell.grp > .cell.main.ar { font-size: calc(var(--fs) * 1.12); }
+.cell.grp > .cell.sub { font-size: calc(var(--fs) * .74); line-height: 1.45; opacity: .9; padding-top: .2em; border-top: 1px dashed color-mix(in srgb, currentColor 18%, transparent); }
+.cell.grp > .cell.sub.cop_lat, .cell.grp > .cell.sub.ar_lat { font-style: italic; }
+.row.heading .cell.grp > .cell.sub { font-size: calc(var(--fs) * .8); border: 0; }
+.present-stage .cell.grp > .cell.sub { border-top-color: rgba(255,255,255,.15); }
+.presets, .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 8px; }
+.chip { border: 1px solid var(--line, #8885); background: transparent; color: inherit; border-radius: 999px; padding: 6px 12px; font: 500 14px var(--ui); cursor: pointer; }
+.chip.on { background: var(--purple, #5b2a86); color: #fff; border-color: transparent; }
+.chip b { display: inline-grid; place-items: center; width: 18px; height: 18px; margin-inline-end: 6px; border-radius: 50%; background: #fff; color: var(--purple, #5b2a86); font-size: 11px; }
