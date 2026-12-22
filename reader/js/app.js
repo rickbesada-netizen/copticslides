@@ -111,9 +111,11 @@
   function applyKiahk(lib) {
     const k = lib.docs['mp-kiahk'], a = lib.docs['mp-1-annual'];
     if (!k || !a) return;
-    const drop = isKiahk() ? 'mp-kiahk' : 'mp-1-annual';
-    for (const n of Object.values(lib.nodes)) if (n.items) n.items = n.items.filter(x => x.doc !== drop);
-    if (isKiahk()) lib.docs['mp-1'] = Object.assign({}, k, { parent: 'mp-kiahk', kiahk: true, title: { en: 'Midnight Praises — Month of Kiahk', ar: 'تسبحة نصف الليل — شهر كيهك' } });
+    // One Midnight Praises entry for the whole year: the Kiahk text during Kiahk, the annual one otherwise.
+    // The day's Psali and Theotokia are put in automatically by withDayTheotokia.
+    for (const n of Object.values(lib.nodes)) if (n.items) n.items = n.items.filter(x => x.doc !== 'mp-kiahk' && x.doc !== 'mp-1-annual');
+    if (isKiahk()) lib.docs['mp-1'] = Object.assign({}, k, { parent: 'mp-kiahk', kiahk: true, title: { en: 'Midnight Praises (Tasbeha) — Month of Kiahk', ar: 'تسبحة نصف الليل — شهر كيهك' } });
+    else lib.docs['mp-1'] = Object.assign({}, lib.docs['mp-1'], { title: { en: 'Midnight Praises (Tasbeha)', ar: 'تسبحة نصف الليل', ar_lat: 'Tasbeha nesf el-llayl' } });
   }
   async function loadDoc(id) {
     const lib = await library();
@@ -1036,7 +1038,35 @@
     for (const x of await saintsFor(j)) add.push(...saintResponse(Object.assign({ H }, x), 'praxis'));
     return add.length ? [...rows.slice(0, at + 1), ...add, ...rows.slice(at + 1)] : rows;
   }
+  // The Psali and Theotokia of the day of the week (Sunday … Saturday), in the Adam tune Sunday–Tuesday and Watos Wednesday–Saturday.
+  const DAYS = [['Sunday', 'الأحد'], ['Monday', 'الاثنين'], ['Tuesday', 'الثلاثاء'], ['Wednesday', 'الأربعاء'], ['Thursday', 'الخميس'], ['Friday', 'الجمعة'], ['Saturday', 'السبت']];
+  async function withDayTheotokia(id, rows) {
+    if (!/^mp-(1|1-annual|kiahk)$/.test(id)) return rows;
+    const wd = (nowJDN() + 1) % 7, [den, dar] = DAYS[wd];
+    const H = (re) => rows.findIndex(r => r.kind === 'heading' && re.test(r.en || ''));
+    const kiahk = H(/^The Sunday Psali$/) >= 0;
+    // Kiahk: the hymns sung before each weekday Theotokia — keep today's only (all of them on Sunday, the Saturday-night vigil)
+    if (kiahk && wd !== 0) {
+      const out = []; let skip = false;
+      for (const r of rows) {
+        if (r.kind === 'heading') { const m = /^Hymn before the (\w+) Theotokia/.exec(r.en || ''); skip = !!m && m[1] !== den; }
+        if (!skip) out.push(r);
+      }
+      rows = out;
+    }
+    const note = { kind: 'rubric', cls: 'pick spoken', en: `Today is ${den}: the ${den} Psali and Theotokia (${wd >= 3 ? 'Watos' : 'Adam'} tune) are said.`, ar: `اليوم ${dar}: تقال إبصالية وثيؤطوكية يوم ${dar} (${wd >= 3 ? 'واطس' : 'آدام'}).` };
+    if (wd === 0) { const at = H(kiahk ? /^The Sunday Psali$/ : /^The Annual Sunday Adam Psalie/); if (at >= 0) rows.splice(at, 0, note); return rows; }
+    const a = kiahk ? H(/^The Sunday Psali$/) : H(/^The Annual Sunday Adam Psalie/);
+    const b = kiahk ? H(/^Your Mercies, O My God$/) : H(/^The Introduction to the Creed$/);
+    if (a < 0 || b <= a) return rows;
+    const T = await getJSON('data/theotokia.json'), day = T.days[wd];
+    const order = day.order.slice(day.order.indexOf('fourth-hoos') + 1).filter(k => k !== 'concluding-litany' && k !== 'morning-doxology');
+    const block = [note];
+    for (const k of order) { const sec = (day.sections[k] || {}).rows || T.common[k]; if (sec) block.push(...sec.map(r => Object.assign({}, r))); }
+    return [...rows.slice(0, a), ...block, ...rows.slice(b)];
+  }
   async function forToday(id, rows) {
+    rows = await withDayTheotokia(id, rows);
     rows = await withSaintPraxis(rows);
     rows = rows.map((r, i) => Object.assign({ _r: i }, r));
     const has = SMART_DOC(id) && rows.some(r => r.w || r.kind === 'slot' || r.sub) || (/^rd-l-(acts|pg|synax)$/.test(id));
