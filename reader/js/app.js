@@ -25,7 +25,7 @@
   const ROLES = ['PRIEST', 'DEACON', 'PEOPLE', 'READER', 'ALL', 'BISHOP'];
   const DEFAULTS = {
     ui: (navigator.language || 'en').slice(0, 2) === 'ar' ? 'ar' : 'en', theme: 'book', mode: 'scroll', fs: 20, layout: 'auto',
-    languageSlots: { english:['en'], coptic:['cop'], arabic:['ar'] }, extra: 'under', roles: { PRIEST: true, DEACON: true, PEOPLE: true, READER: true, ALL: true, BISHOP: true },
+    languageSlots: { english:['en'], coptic:['cop'], arabic:['ar'] }, extra: 'auto', roles: { PRIEST: true, DEACON: true, PEOPLE: true, READER: true, ALL: true, BISHOP: true },
     comments: true, smart: true, saintVerses: false, saintAsp: true, prelate: false, silent: false, bookPhon: true, copScan: true, slides: true, dayStart: 0, fixedJdn: null
   };
   let S;
@@ -49,7 +49,7 @@
       S.languageSlots[slot.key] = [...new Set(v.filter(c => slot.options.includes(c) && c !== 'off'))];
     }
     if (LANGUAGE_SLOTS.every(slot => !S.languageSlots[slot.key].length)) S.languageSlots.english = ['en'];
-    if (!['under', 'cols'].includes(S.extra)) S.extra = 'under';
+    if (!['auto', 'under', 'cols'].includes(S.extra)) S.extra = 'auto';
     save();
     S.roles = Object.assign({}, DEFAULTS.roles, S.roles);
     if (!['book', 'night', 'light', 'sepia'].includes(S.theme)) S.theme = 'book';
@@ -1120,7 +1120,8 @@
   // smaller, so the page never needs more than three columns, or ("Each in its own column") get columns of their own.
   function activeCols(rows) {
     const L = LANGUAGE_SLOTS.map(slot => S.languageSlots[slot.key]).filter(v => v.length);
-    return S.extra === 'cols' ? L.flat() : L.map(v => v.join('+'));
+    // Automatic: when there are three formats or fewer in all, each gets its own column (e.g. English | Coptic | Coptic-English)
+    return S.extra === 'cols' || (S.extra === 'auto' && L.flat().length <= 3) ? L.flat() : L.map(v => v.join('+'));
   }
   function roleLabel(role, c) {
     if (c === 'cop') return I18N.cop_roles[role] || '';
@@ -1788,7 +1789,7 @@
         }))));
     }
     langs.append(el('div', { class: 'language-slot' }, el('div', { class: 'lb' }, ar ? 'الأسطر الإضافية' : 'Extra lines'),
-      seg([['under', ar ? 'تحت السطر الرئيسي' : 'Under the main line'], ['cols', ar ? 'كل واحد في عمود' : 'Each in its own column']], S.extra, v => S.extra = v)));
+      seg([['auto', ar ? 'تلقائي' : 'Automatic'], ['under', ar ? 'تحت السطر الرئيسي' : 'Under the main line'], ['cols', ar ? 'كل واحد في عمود' : 'Each in its own column']], S.extra, v => S.extra = v)));
     body.append(langs);
     const commemorations = ['Holy Cross','Archangel Michael','Archangel Gabriel','Archangel Raphael','St. Joseph the Carpenter','St. John the Baptist','St. Peter and St. Paul','St. John the Evangelist','St. Stephen','St. Mark the Apostle','St. George','St. Mena','St. Demiana','St. Marina','St. Anthony the Great','St. Paul the Hermit','St. Macarius the Great','St. Moses the Strong','St. Bishoy','St. Shenute','St. Athanasius','St. Cyril of Alexandria','St. Mary of Egypt','St. Simon the Tanner','Pope Kyrillos VI','St. Habib Girgis','All Saints'];
     if (!Array.isArray(S.commemorations)) S.commemorations = [];
@@ -1939,7 +1940,7 @@
     let size = Math.min(56, stage.clientWidth / (Math.max(1, Number(stage.dataset.columns)||1) * (window.innerWidth <= 600 ? 7.4 : 12)), stage.clientHeight / 7);
     const cells = stage.querySelectorAll('.cell');
     for (let k = 0; k < 45; k++) {
-      cells.forEach(c => { if (c.classList.contains('grp')) return; c.style.fontSize = (c.classList.contains('sub') ? size * .7 : c.classList.contains('ar') || c.classList.contains('cop_ar') || c.classList.contains('en_ar') ? size * 1.08 : size) + 'px'; });
+      cells.forEach(c => { if (c.classList.contains('grp')) return; c.style.fontSize = (c.classList.contains('sub') ? size * .9 : c.classList.contains('ar') || c.classList.contains('cop_ar') || c.classList.contains('en_ar') ? size * 1.08 : size) + 'px'; });
       if (stage.scrollHeight <= stage.clientHeight + 2 || size < (window.innerWidth <= 600 ? 12.5 : 13)) break;
       size *= 0.93;
     }

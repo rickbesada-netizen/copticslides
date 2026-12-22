@@ -248,7 +248,7 @@ mark { background: var(--hi); color: inherit; }
 
 /* ---------- slide show ---------- */
 .present { position: fixed; inset: 0; z-index: 60; background: #1a0a1b url(../theme/band.svg) 0 100% / auto 22px repeat-x; color: #f7f2e8; display: none; } .present.on { display: block; }
-.present-stage { position: absolute; inset: 0 0 26px 0; padding: 3vh clamp(16px, 4vw, 64px); display: grid; align-content: safe center; align-items: center; gap: 2.2vh clamp(18px, 3.4vw, 55px); overflow: auto; }
+.present-stage { position: absolute; inset: 0 0 26px 0; padding: 3vh calc(clamp(16px, 4vw, 64px) + env(safe-area-inset-right, 0px)) 3vh calc(clamp(16px, 4vw, 64px) + env(safe-area-inset-left, 0px)); display: grid; align-content: safe center; align-items: center; gap: 2.2vh clamp(18px, 3.4vw, 55px); overflow: auto; }
 .present-stage .cell { color: #f7f2e8; line-height: 1.45; text-align: center !important; }
 .present-stage .cell.cop { color: #f2c263; line-height: 1.6; } .present-stage .cell.ar { color: #bfe3cb; line-height: 1.6; }
 .present-stage .cell.cop_lat, .present-stage .cell.ar_lat, .present-stage .cell.cop_ar, .present-stage .cell.en_ar { color: #e0d2dc; }
@@ -306,11 +306,12 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 .row.refrain .cell { color: var(--head); font-style: italic; font-weight: 600; }
 
 /* several formats in one column: the main line, then smaller lines under it */
-.cell.grp { display: flex; flex-direction: column; gap: .15em; }
+.cell.grp { display: flex; flex-direction: column; gap: .15em; min-width: 0; }
+.cell.grp > .cell { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
 .cell.grp > .cell { font-size: inherit; }
 .cell.grp > .cell.main.cop { font-size: calc(var(--fs) * 1.1); }
 .cell.grp > .cell.main.ar { font-size: calc(var(--fs) * 1.12); }
-.cell.grp > .cell.sub { font-size: calc(var(--fs) * .74); line-height: 1.45; opacity: .9; padding-top: .2em; border-top: 1px dashed color-mix(in srgb, currentColor 18%, transparent); }
+.cell.grp > .cell.sub { font-size: calc(var(--fs) * .92); line-height: 1.45; opacity: .9; padding-top: .2em; border-top: 1px dashed color-mix(in srgb, currentColor 18%, transparent); }
 .cell.grp > .cell.sub.cop_lat, .cell.grp > .cell.sub.ar_lat { font-style: italic; }
 .row.heading .cell.grp > .cell.sub { font-size: calc(var(--fs) * .8); border: 0; }
 .present-stage .cell.grp > .cell.sub { border-top-color: rgba(255,255,255,.15); }
