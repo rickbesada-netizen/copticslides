@@ -319,3 +319,6 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 .chip { border: 1px solid var(--line, #8885); background: transparent; color: inherit; border-radius: 999px; padding: 6px 12px; font: 500 14px var(--ui); cursor: pointer; }
 .chip.on { background: var(--purple, #5b2a86); color: #fff; border-color: transparent; }
 .chip b { display: inline-grid; place-items: center; width: 18px; height: 18px; margin-inline-end: 6px; border-radius: 50%; background: #fff; color: var(--purple, #5b2a86); font-size: 11px; }
+
+/* the hymn's Coptic name (its first words) under a heading */
+.cell .nick { display: block; font-size: .78em; font-weight: 500; font-style: italic; opacity: .8; margin-top: .15em; }

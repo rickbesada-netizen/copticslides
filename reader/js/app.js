@@ -1065,7 +1065,38 @@
     for (const k of order) { const sec = (day.sections[k] || {}).rows || T.common[k]; if (sec) block.push(...sec.map(r => Object.assign({}, r))); }
     return [...rows.slice(0, a), ...block, ...rows.slice(b)];
   }
+  // Hymns are known by their first Coptic words ("Tenen", "Ti-galilea"…): a heading with no Coptic of its own
+  // gets the opening words of the hymn under it, shown in Coptic and spelt out in English and Arabic letters.
+  function withHymnNames(rows) {
+    const Tr = window.Translit;
+    const named = (r, cop) => Object.assign({}, r, { nick: { en: Tr.copticToLatin(cop.replace(/…$/, '')), ar: Tr.copticToArabic(cop.replace(/…$/, '')) } });
+    return rows.map((r, i) => {
+      if (r.kind !== 'heading' || !(r.en || '').trim()) return r;
+      if ((r.cop || '').trim()) return named(r, r.cop);
+      for (let k = i + 1; k < rows.length && k < i + 8; k++) {
+        const x = rows[k];
+        if (x.kind === 'heading') break;
+        if (x.kind) continue;
+        if (!(x.cop || '').trim()) {
+          // an Arabic hymn (madeeh): its first line, in English letters
+          const l = (x.ar_lat || '').split('\n')[0].replace(/[,.:;]+$/, '').trim();
+          return l && l.length < 60 ? Object.assign({}, r, { nick: { en: l + '…' } }) : r;
+        }
+        let w = x.cop.replace(/\s+/g, ' ').split(/[:.;،؛]/)[0].trim().split(' ');
+        if (w.length > 5) w = w.slice(0, 4);
+        const inc = w.join(' ').replace(/[,·]+$/, '');
+        if (inc.length < 3 || !/[\u2C80-\u2CFF\u03E2-\u03EF]/.test(inc)) break;
+        return named(Object.assign({}, r, { cop: inc + '…' }), inc);
+      }
+      return r;
+    });
+  }
   async function forToday(id, rows) {
+    const res = await forToday0(id, rows);
+    res.rows = withHymnNames(res.rows);
+    return res;
+  }
+  async function forToday0(id, rows) {
     rows = await withDayTheotokia(id, rows);
     rows = await withSaintPraxis(rows);
     rows = rows.map((r, i) => Object.assign({ _r: i }, r));
@@ -1174,6 +1205,8 @@
       return d;
     }
     d.textContent = colText(row, c);
+    if (row.nick && row.nick[c] && !Object.values(S.languageSlots).flat().includes(c === 'en' ? 'cop_lat' : 'cop_ar'))
+      d.append(el('span', { class: 'nick', dir: c === 'ar' ? 'rtl' : 'ltr' }, row.nick[c].endsWith('…') ? row.nick[c] : row.nick[c]));
     return d;
   }
   const gridTemplate = cols => cols.map(c => mainOf(c) === 'cop' ? 'minmax(0,1.05fr)' : 'minmax(0,1fr)').join(' ');
