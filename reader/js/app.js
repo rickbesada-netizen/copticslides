@@ -1961,6 +1961,18 @@
     // Role markers are already carried by prepareRows on each prayer.
     // Excluding standalone markers prevents duplicate slides and incorrect counts.
     pRows = pRows.filter(r => r.kind !== 'role' && r.kind !== 'link');
+    // never give a slide to a stray word or two: join it onto the slide before
+    pRows = pRows.reduce((out, r) => {
+      const p = out[out.length - 1], has = current.cols.filter(c => hasCol(r, c));
+      const small = !r.kind && !r.img && has.length === 1 && colText(r, mainOf(has[0])).trim().split(/\s+/).length <= 3;
+      const k = small && mainOf(has[0]);
+      if (small && p && !p.kind && !p.img && ['en', 'cop', 'ar'].includes(k) && (p[k] || '').trim()) {
+        const q = Object.assign({}, p, { [k]: p[k].trim() + ' ' + r[k].trim() });
+        if (k === 'ar') delete q.ar_lat;
+        out[out.length - 1] = q; return out;
+      }
+      out.push(r); return out;
+    }, []);
 
     pIdx = Math.max(0, pRows.findIndex(r => r._i >= startRow));
     $('#present').classList.add('on');
