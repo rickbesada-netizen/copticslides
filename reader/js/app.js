@@ -1063,7 +1063,20 @@
     const order = day.order.slice(day.order.indexOf('fourth-hoos') + 1).filter(k => k !== 'concluding-litany' && k !== 'morning-doxology');
     const block = [note];
     for (const k of order) { const sec = (day.sections[k] || {}).rows || T.common[k]; if (sec) block.push(...sec.map(r => Object.assign({}, r))); }
-    return [...rows.slice(0, a), ...block, ...rows.slice(b)];
+    let out = [...rows.slice(0, a), ...block, ...rows.slice(b)];
+    if (kiahk) {
+      // Kiahk weekdays: after the First Hoos, the Gospel of St Luke and the Sunday Theotokia from Part 7 to Part 9
+      // (with their hymns) are sung, then on to the Psali before the Second Hoos.
+      const g = rows.findIndex(r => r.kind === 'heading' && /^The Gospel according to St\. Luke$/.test(r.en || ''));
+      const e = rows.findIndex(r => r.kind === 'heading' && /^The Sunday Theotokia — Part 10/.test(r.en || ''));
+      const at = out.findIndex(r => r.kind === 'heading' && /^Psali Adam on the Second Hoos/.test(r.en || ''));
+      if (g >= 0 && e > g && at >= 0) {
+        const kb = rows.slice(g, e).map(r => Object.assign({}, r));
+        kb.unshift({ kind: 'rubric', cls: 'pick spoken', en: 'Kiahk weekdays: the Gospel of St Luke and the Sunday Theotokia, Parts 7 to 9, are said here, then the Psali of the Second Hoos.', ar: 'أيام كيهك: يقال هنا إنجيل معلمنا لوقا وثيؤطوكية الأحد من القطعة السابعة إلى التاسعة، ثم إبصالية الهوس الثاني.' });
+        out = [...out.slice(0, at), ...kb, ...out.slice(at)];
+      }
+    }
+    return out;
   }
   // Hymns are known by their first Coptic words ("Tenen", "Ti-galilea"…): a heading with no Coptic of its own
   // gets the opening words of the hymn under it, shown in Coptic and spelt out in English and Arabic letters.
