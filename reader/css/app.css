@@ -327,3 +327,6 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 .chapgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 8px; }
 .chapgrid a { display: flex; align-items: center; justify-content: center; height: 46px; border-radius: 10px; border: 1px solid color-mix(in srgb, currentColor 22%, transparent); font-weight: 600; text-decoration: none; }
 .chapgrid a:hover { background: color-mix(in srgb, var(--head, #c9a) 22%, transparent); }
+.bibleown { margin: 4px 0 18px; }
+.bibleown .btn { margin-top: 6px; }
+.chapgrid a::before { content: none !important; }

@@ -852,12 +852,28 @@
     return AR_BIBLE[name];
   };
   // English reading (World English Bible, public domain)
+  // or the reader's own English Bible, read from their PDF and kept on this device only
   const EN_BIBLE = {};
+  let USER_BIBLE = null, USER_BIBLE_NAME = null;
+  const userBible = () => USER_BIBLE || (USER_BIBLE = SongDB.get('bible-en').catch(() => null).then(x => { USER_BIBLE_NAME = x ? x.name : null; return x || null; }));
   const enBibleBook = b => {
     const name = b === 'Psalm' ? 'Psalms' : b;
-    if (!EN_BIBLE[name]) EN_BIBLE[name] = getJSON('data/bible-en/' + name.replace(/ /g, '_') + '.json').catch(() => null);
+    if (!EN_BIBLE[name]) EN_BIBLE[name] = userBible().then(u => u && u.books[name] ? { book: name, chapters: u.books[name], mine: u.name }
+      : getJSON('data/bible-en/' + name.replace(/ /g, '_') + '.json').catch(() => null));
     return EN_BIBLE[name];
   };
+  async function importBible(file, status) {
+    const pdfjs = await loadPdfJs();
+    if (!window.BiblePdf) await new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = 'js/biblepdf.js'; sc.onload = res; sc.onerror = () => rej(new Error('Could not load the Bible reader')); document.head.append(sc); });
+    const doc = await pdfjs.getDocument({ data: await file.arrayBuffer() }).promise;
+    const books = await BiblePdf.parse(doc, (p, n, b) => { status.textContent = `Reading page ${p} of ${n}${b ? ' — ' + b : ''}…`; });
+    const n = Object.keys(books).length, v = Object.values(books).reduce((a, c) => a + c.reduce((x, y) => x + (y || []).length, 0), 0);
+    if (n < 1 || v < 100) throw new Error('no Bible text found in this PDF');
+    const name = (/New King James|NKJV/i.test(file.name + ' ' + ((await doc.getMetadata().catch(() => ({}))).info || {}).Title) ? 'NKJV' : file.name.replace(/\.pdf$/i, ''));
+    await SongDB.set('bible-en', { name, file: file.name, books });
+    USER_BIBLE = null; for (const k in EN_BIBLE) delete EN_BIBLE[k];
+    return { name, n, v };
+  }
   const stripHarakat = s => s.replace(/[\u064B-\u0652\u0670]/g, '');
   // "13:24-43", "104:4,3", "1:1-14", "8:34-9:1" -> [[chapter, verse], ...] in the order read
   function verseList(spec) {
@@ -1551,6 +1567,7 @@
     if (ch > 1) rows.push(nav(ch - 1, `← ${book} ${ch - 1}`, `${BIBLE_AR[book] || book} ${arNum(ch - 1)} →`));
     if (ch < n) rows.push(nav(ch + 1, `${book} ${ch + 1} →`, `← ${BIBLE_AR[book] || book} ${arNum(ch + 1)}`));
     rows.push({ kind: 'link', href: '#/bible/' + encodeURIComponent(book), en: 'All chapters of ' + book, ar: 'كل أصحاحات ' + (BIBLE_AR[book] || book) });
+    if (en && en.mine) rows.splice(1, 0, { kind: 'rubric', en: `English: your ${en.mine} (on this device only) · Arabic: Van Dyck`, ar: `الإنجليزية: ${en.mine} · العربية: فاندايك` });
     const meta = { title, virtual: true, bible: book };
     LIB.docs[id] = meta;
     return { meta, sec: { id, title, rows } };
@@ -1561,20 +1578,35 @@
     const data = await getJSON('data/scripture.json');
     if (!book) {
       const have = new Set(data.map(e => e.book));
+      const mine = await userBible();
+      const status = el('p', { class: 'note', style: 'text-align:start' });
+      const input = el('input', { type: 'file', accept: 'application/pdf,.pdf', style: 'display:none' });
+      input.onchange = async () => {
+        const f = input.files[0]; if (!f) return;
+        status.textContent = 'Opening ' + f.name + '…';
+        try { const r = await importBible(f, status); status.textContent = `Loaded the ${r.name}: ${r.n} books, ${r.v.toLocaleString()} verses.`; setTimeout(() => viewBible(null), 1200); }
+        catch (e) { status.textContent = 'Could not read it: ' + e.message; }
+      };
+      const own = el('div', { class: 'bibleown' },
+        el('p', { class: 'note', style: 'text-align:start' }, mine
+          ? `English text: your ${mine.name}, kept on this device only (Arabic: Van Dyck). It is used for every reading in the app too.`
+          : 'English text: World English Bible. To read your own English Bible (e.g. the NKJV) instead, open its PDF once — it is read on this device and kept only here, not uploaded.'),
+        el('button', { class: 'btn', onclick: () => input.click() }, mine ? 'Load a different Bible PDF' : 'Use my own Bible PDF'), input,
+        mine ? el('button', { class: 'btn', style: 'margin-inline-start:8px', onclick: async () => { await SongDB.set('bible-en', null); USER_BIBLE = null; for (const k in EN_BIBLE) delete EN_BIBLE[k]; viewBible(null); } }, 'Use the World English Bible') : '', status);
       const links = el('div', { class: 'links' }, BIBLE_BOOKS.map(b => el('a', { href: '#/bible/' + encodeURIComponent(b), class: BIBLE_AR[b] && !['Tobit', 'Judith', 'Wisdom', 'Sirach', 'Baruch'].includes(b) ? '' : 'dim' }, S.ui === 'ar' ? BIBLE_AR[b] || b : b)));
-      navPage(masthead(true), navPanel(t('cat_bible'), '#/', el('div', { class: 'plist' }, el('div', { class: 'side' }, el('div', { class: 'art', html: iconOf('bible') })), links)));
+      navPage(masthead(true), navPanel(t('cat_bible'), '#/', el('div', {}, own, el('div', { class: 'plist' }, el('div', { class: 'side' }, el('div', { class: 'art', html: iconOf('bible') })), links))));
       return;
     }
     const items = [];
     const full = await enBibleBook(bibleFile(book)) || await arBibleBook(bibleFile(book));
-    if (full && full.chapters) {
-      items.push(el('div', { class: 'chapgrid' }, full.chapters.map((_, i) => el('a', { href: '#/doc/' + encodeURIComponent(`bible:${book}:${i + 1}`) }, String(i + 1)))));
-      items.push(el('p', { class: 'note', style: 'text-align:start;margin-top:14px' }, S.ui === 'ar' ? 'القراءات التي تأتي من هذا السفر في الكتب:' : 'Readings from this book in the services:'));
-    } else items.push(el('p', { class: 'note', style: 'text-align:start' }, S.ui === 'ar' ? 'نص هذا السفر غير متوفر بعد.' : 'The full text of this book isn’t in the app yet.'));
+    const head = full && full.chapters
+      ? el('div', {}, el('div', { class: 'chapgrid' }, full.chapters.map((_, i) => el('a', { href: '#/doc/' + encodeURIComponent(`bible:${book}:${i + 1}`) }, String(i + 1)))),
+          el('p', { class: 'note', style: 'text-align:start;margin-top:18px' }, S.ui === 'ar' ? 'القراءات التي تأتي من هذا السفر في الكتب:' : 'Readings from this book in the services:'))
+      : el('p', { class: 'note', style: 'text-align:start' }, S.ui === 'ar' ? 'نص هذا السفر غير متوفر بعد.' : 'The full text of this book isn’t in the app yet.');
     if (FULL_BOOK[book]) items.push(el('a', { href: '#/doc/' + FULL_BOOK[book] }, '★ ' + tt(LIB.docs[FULL_BOOK[book]].title)));
     for (const e of data.filter(e => e.book === book)) items.push(el('a', { href: `#/doc/${e.doc}?r=${e.row}` }, e.ref, el('small', { style: 'direction:ltr;font-family:var(--ui);font-size:13px' }, tt(e.title))));
-    if (!data.some(e => e.book === book) && !FULL_BOOK[book] && full) items.pop();
-    navPage(masthead(true), navPanel(book, '#/bible', el('div', { class: 'plist' }, el('div', { class: 'side' }, el('div', { class: 'art', html: iconOf('bible') })), el('div', { class: 'links' }, items))));
+
+    navPage(masthead(true), navPanel(book, '#/bible', el('div', {}, head, items.length ? el('div', { class: 'plist' }, el('div', { class: 'side' }, el('div', { class: 'art', html: iconOf('bible') })), el('div', { class: 'links' }, items)) : '')));
   }
 
   // ------------------------------------------------------------------ document
@@ -1670,7 +1702,7 @@
     for (const c of cols.flatMap(parts)) if (!rows.some(r=>r.kind!=='role'&&hasCol(r,c))) notes.push(t('col_'+c)+': text unavailable in this document.');
     if (cols.flatMap(parts).some(c => ['cop_lat', 'cop_ar', 'ar_lat', 'en_ar'].includes(c))) notes.push(t('phonApprox'));
     if (cols.flatMap(parts).includes('cop') && rows.some(r => r.cop_img && r.cop_img.length)) notes.push(S.copScan ? t('copticImg') : t('copOcrNote'));
-    if (rows.some(r => r.cls === 'verse' && r.en)) notes.push('English readings: World English Bible (public domain), with “the Lord” for the divine name. Arabic readings: Smith and Van Dyck.');
+    if (rows.some(r => r.cls === 'verse' && r.en)) notes.push(USER_BIBLE_NAME ? `English readings: your ${USER_BIBLE_NAME}, kept on this device. Arabic readings: Smith and Van Dyck.` : 'English readings: World English Bible (public domain), with “the Lord” for the divine name. Arabic readings: Smith and Van Dyck.');
     const db = dayBar(current.today);
     view.replaceChildren(head, ...(db ? [db] : []), container, notes.length ? el('p', { class: 'note' }, notes.join(' ')) : '', pager);
     decorateNotes(current.id, list, vis, head);
