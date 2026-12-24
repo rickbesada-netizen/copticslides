@@ -2132,13 +2132,23 @@
     }
     fitStage(stage);
   }
+  // Make the words as large as the screen allows: the biggest size at which everything fits, then each
+  // shorter column grows on its own (up to a third larger) to fill its share of the height.
   function fitStage(stage) {
-    let size = Math.min(56, stage.clientWidth / (Math.max(1, Number(stage.dataset.columns)||1) * (window.innerWidth <= 600 ? 7.4 : 12)), stage.clientHeight / 7);
-    const cells = stage.querySelectorAll('.cell');
-    for (let k = 0; k < 45; k++) {
-      cells.forEach(c => { if (c.classList.contains('grp')) return; c.style.fontSize = (c.classList.contains('sub') ? size * .9 : c.classList.contains('ar') || c.classList.contains('cop_ar') || c.classList.contains('en_ar') ? size * 1.08 : size) + 'px'; });
-      if (stage.scrollHeight <= stage.clientHeight + 2 || size < (window.innerWidth <= 600 ? 12.5 : 13)) break;
-      size *= 0.93;
+    const tops = [...stage.children].flatMap(ch => ch.classList.contains('cell') ? [ch] : [...ch.querySelectorAll(':scope > .cell')]);
+    const scaleOf = c => c.classList.contains('sub') ? .9 : c.classList.contains('ar') || c.classList.contains('cop_ar') || c.classList.contains('en_ar') ? 1.08 : 1;
+    const setCell = (c, sz) => { if (c.classList.contains('grp')) c.querySelectorAll(':scope > .cell').forEach(x => { x.style.fontSize = sz * scaleOf(x) + 'px'; }); else c.style.fontSize = sz * scaleOf(c) + 'px'; };
+    const all = sz => { stage.querySelectorAll('.cell').forEach(c => { if (!c.closest('.grp') || c.classList.contains('grp')) setCell(c, sz); }); };
+    const fits = () => stage.scrollHeight <= stage.clientHeight + 2 && [...stage.querySelectorAll('.cell')].every(c => c.scrollWidth <= c.clientWidth + 2);
+    const min = window.innerWidth <= 600 ? 12.5 : 13, max = Math.max(min, stage.clientHeight / 3.2);
+    let lo = min, hi = max;
+    all(hi); if (fits()) lo = hi;
+    else for (let k = 0; k < 14 && hi - lo > 0.5; k++) { const m = (lo + hi) / 2; all(m); if (fits()) lo = m; else hi = m; }
+    all(lo);
+    if (tops.length > 1 && lo < max) for (const c of tops) {
+      let a = lo, b = Math.min(max, lo * 1.35);
+      for (let k = 0; k < 8 && b - a > 0.5; k++) { const m = (a + b) / 2; setCell(c, m); if (fits()) a = m; else b = m; }
+      setCell(c, a);
     }
   }
   function presentStep(d) {
