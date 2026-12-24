@@ -420,7 +420,49 @@
     }).filter(l => l && l !== '●');
   }
   const norm = s => s.toLowerCase().replace(/[^a-z0-9؀-ۿ]+/g, ' ').trim();
+  // a Word file (.docx): each Heading 1 is a song, each block of lines between blank lines is a slide
+  async function unzipEntry(buf, name) {
+    const u8 = new Uint8Array(buf), dv = new DataView(buf);
+    let e = u8.length - 22; while (e >= 0 && dv.getUint32(e, true) !== 0x06054b50) e--;
+    if (e < 0) throw new Error('not a Word file');
+    let p = dv.getUint32(e + 16, true);
+    for (let k = dv.getUint16(e + 10, true); k > 0; k--) {
+      const method = dv.getUint16(p + 10, true), csize = dv.getUint32(p + 20, true), nlen = dv.getUint16(p + 28, true), xlen = dv.getUint16(p + 30, true), clen = dv.getUint16(p + 32, true), off = dv.getUint32(p + 42, true);
+      const fname = new TextDecoder().decode(u8.subarray(p + 46, p + 46 + nlen));
+      if (fname === name) {
+        const start = off + 30 + dv.getUint16(off + 26, true) + dv.getUint16(off + 28, true), data = u8.subarray(start, start + csize);
+        if (method === 0) return new TextDecoder().decode(data);
+        return await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text();
+      }
+      p += 46 + nlen + xlen + clen;
+    }
+    throw new Error(name + ' missing');
+  }
+  async function importDocx(file, progress) {
+    progress('Reading ' + file.name + '…');
+    const xml = new DOMParser().parseFromString(await unzipEntry(await file.arrayBuffer(), 'word/document.xml'), 'application/xml');
+    const W = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main';
+    const songs = []; let cur = null, block = [];
+    const flush = () => { if (cur && block.length) cur.slides.push(block.join('\n')); block = []; };
+    for (const p of xml.getElementsByTagNameNS(W, 'p')) {
+      const ps = p.getElementsByTagNameNS(W, 'pStyle')[0], st = ps ? ps.getAttributeNS(W, 'val') || ps.getAttribute('w:val') || '' : '';
+      let txt = '';
+      for (const n of p.getElementsByTagNameNS(W, '*')) { if (n.localName === 't') txt += n.textContent; else if (n.localName === 'br' || n.localName === 'cr') txt += '\n'; else if (n.localName === 'tab') txt += ' '; }
+      txt = txt.trim();
+      if (/^Heading1$/i.test(st)) { flush(); if (txt) { cur = { title: txt, slides: [] }; songs.push(cur); } continue; }
+      if (!cur || /^(Title|Heading2|TOC)/i.test(st)) continue;
+      if (!txt) { flush(); continue; }
+      block.push(txt);
+      if (block.length >= 6) flush();      // keep each slide to a readable size
+    }
+    flush();
+    const deck = { name: file.name, songs: songs.filter(s => s.slides.length) };
+    if (!deck.songs.length) throw new Error('no songs found (song titles should use the Heading 1 style)');
+    await SongDB.set('deck', deck); SONGS = deck;
+    return deck;
+  }
   async function importSongs(file, progress) {
+    if (/\.docx$/i.test(file.name)) return importDocx(file, progress);
     const pdfjs = await loadPdfJs();
     const doc = await pdfjs.getDocument({ data: await file.arrayBuffer() }).promise;
     const pages = [];
@@ -455,16 +497,16 @@
     setBar(t('cat_songs'), { back: true, keep: true });
     const deck = await songs();
     const status = el('p', { class: 'note', style: 'padding:0 16px' });
-    const input = el('input', { type: 'file', accept: 'application/pdf,.pdf', style: 'display:none' });
+    const input = el('input', { type: 'file', accept: 'application/pdf,.pdf,.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document', style: 'display:none' });
     input.onchange = async () => {
       const f = input.files[0]; if (!f) return;
       status.textContent = 'Opening ' + f.name + '…';
       try { const d = await importSongs(f, m => { status.textContent = m; }); status.textContent = `Imported ${d.songs.length} songs.`; viewSongs(); }
       catch (e) { status.textContent = 'Import failed: ' + e.message; }
     };
-    const pick = el('button', { class: 'btn', onclick: () => input.click() }, deck ? 'Import a new song file' : 'Open your song PDF');
+    const pick = el('button', { class: 'btn', onclick: () => input.click() }, deck ? 'Import a new song file' : 'Open your song file (Word or PDF)');
     const intro = el('p', { class: 'note', style: 'text-align:start;padding:0 16px' },
-      'Open your praise and worship song deck (a PDF saved from the slides). It is read on this device and kept only here: it is not uploaded to the website or shared. Each song opens like the other services, including the slide show.');
+      'Open your praise and worship songs once — a Word file (.docx) or a PDF of the slides. They stay saved in the app on this device, so you don’t need to open the file again. They are not uploaded to the website or shared. Each song opens like the other services, including the slide show.');
     if (!deck) { view.replaceChildren(el('h2', { class: 'ctitle' }, t('cat_songs')), intro, el('div', { class: 'pad' }, pick, input), status); return; }
     const box = el('div', { class: 'list' });
     const q = el('input', { type: 'search', placeholder: t('filter') });
