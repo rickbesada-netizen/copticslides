@@ -1,13 +1,16 @@
 """English Bible text for the day's readings: the World English Bible (public domain), from the npm package 'world-english-bible'.
-The books the Katameros reads from (Psalms and the New Testament), in the same shape as bible-ar. The divine name is written "the Lord", as it is prayed in church.
+The whole Bible (Old and New Testaments), in the same shape as bible-ar. The divine name is written "the Lord", as it is prayed in church.
 usage: build_bible_en.py PACKAGE_JSON_DIR"""
 import glob, json, os, re, sys
 src, out = sys.argv[1], 'reader/data/bible-en'; os.makedirs(out, exist_ok=True)
 NT = 'Matthew Mark Luke John Acts Romans 1_Corinthians 2_Corinthians Galatians Ephesians Philippians Colossians 1_Thessalonians 2_Thessalonians 1_Timothy 2_Timothy Titus Philemon Hebrews James 1_Peter 2_Peter 1_John 2_John 3_John Jude Revelation'.split()
 total = 0
-for b in ['Psalms'] + NT:
+OT = 'Genesis Exodus Leviticus Numbers Deuteronomy Joshua Judges Ruth 1_Samuel 2_Samuel 1_Kings 2_Kings 1_Chronicles 2_Chronicles Ezra Nehemiah Esther Job Proverbs Ecclesiastes Song_of_Solomon Isaiah Jeremiah Lamentations Ezekiel Daniel Hosea Joel Amos Obadiah Jonah Micah Nahum Habakkuk Zephaniah Haggai Zechariah Malachi'.split()
+ALL = sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(src, '*.json')))
+NAME = {f: f for f in ALL}
+for b in [x for x in json.load(open('reader/data/bible-ar/index.json', encoding='utf-8'))] if False else ['Psalms'] + NT + OT:
     ch = {}
-    for x in json.load(open(os.path.join(src, b.replace('_', '').lower() + '.json'), encoding='utf-8')):
+    for x in json.load(open(os.path.join(src, b.replace('_', '').lower().replace('songofsolomon','songofsolomon') + '.json'), encoding='utf-8')):
         if x['type'] in ('paragraph text', 'line text'): ch.setdefault(x['chapterNumber'], {}).setdefault(x['verseNumber'], []).append(x['value'].strip())
     res = []
     for c in range(1, max(ch) + 1):

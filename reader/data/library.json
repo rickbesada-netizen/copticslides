@@ -16831,9 +16831,6 @@
           "node": "readings-pascha"
         },
         {
-          "node": "readings-res"
-        },
-        {
           "special": "scripture-index",
           "title": {
             "en": "Readings Index",

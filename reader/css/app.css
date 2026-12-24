@@ -322,3 +322,8 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 
 /* the hymn's Coptic name (its first words) under a heading */
 .cell .nick { display: block; font-size: .78em; font-weight: 500; font-style: italic; opacity: .8; margin-top: .15em; }
+
+/* Bible: chapter numbers */
+.chapgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(52px, 1fr)); gap: 8px; }
+.chapgrid a { display: flex; align-items: center; justify-content: center; height: 46px; border-radius: 10px; border: 1px solid color-mix(in srgb, currentColor 22%, transparent); font-weight: 600; text-decoration: none; }
+.chapgrid a:hover { background: color-mix(in srgb, var(--head, #c9a) 22%, transparent); }

@@ -82,7 +82,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = '3e9a92fca0';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '34e816eca9';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -121,6 +121,7 @@
     const lib = await library();
     const m = lib.docs[id];
     if (/^song-\d+$/.test(id)) return songDoc(id);
+    if (/^bible:/.test(id)) return bibleChapterDoc(id);
     if (!m) return null;
     if (m.virtual && /^sxm-\d+$/.test(id)) return { meta: m, sec: await buildSaintMonth(id) };
     if (id === 'saint-melodies-today') { const rows = await saintMelodiesToday(); return { meta: m, sec: { id, title: m.title, rows: rows.length ? rows : [{ kind: 'rubric', en: 'No saint’s melody for today.', ar: 'لا يوجد مديح لقديس اليوم.' }] } }; }
@@ -751,7 +752,7 @@
     Colossians: 'كولوسي', '1 Thessalonians': 'تسالونيكي الأولى', '2 Thessalonians': 'تسالونيكي الثانية', '1 Timothy': 'تيموثاوس الأولى',
     '2 Timothy': 'تيموثاوس الثانية', Titus: 'تيطس', Philemon: 'فليمون', Hebrews: 'العبرانيين', James: 'يعقوب', '1 Peter': 'بطرس الأولى',
     '2 Peter': 'بطرس الثانية', '1 John': 'يوحنا الأولى', '2 John': 'يوحنا الثانية', '3 John': 'يوحنا الثالثة', Jude: 'يهوذا', Revelation: 'رؤيا يوحنا' };
-  const arNum = s => s.replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]).replace(/&/g, 'و');
+  const arNum = s => String(s).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[d]).replace(/&/g, 'و');
   // "13:24-43" or "1:1-14 & 2:1-4" or "104:4,3" -> tappable parts, each a plain reference
   const refParts = r => r.ref.split(/\s*[&;]\s*/).reduce((acc, part) => {
     const c = /^(\d+):/.exec(part);
@@ -1486,20 +1487,51 @@
     'Romans', '1 Corinthians', '2 Corinthians', 'Galatians', 'Ephesians', 'Philippians', 'Colossians', '1 Thessalonians', '2 Thessalonians', '1 Timothy', '2 Timothy', 'Titus', 'Philemon',
     'Hebrews', 'James', '1 Peter', '2 Peter', '1 John', '2 John', '3 John', 'Jude', 'Revelation'];
   const FULL_BOOK = { Psalms: 'psalms-449', Revelation: 'saturday-579' };
+  const BIBLE_AR = { Genesis: 'التكوين', Exodus: 'الخروج', Leviticus: 'اللاويين', Numbers: 'العدد', Deuteronomy: 'التثنية', Joshua: 'يشوع', Judges: 'القضاة', Ruth: 'راعوث', '1 Samuel': 'صموئيل الأول', '2 Samuel': 'صموئيل الثاني', '1 Kings': 'الملوك الأول', '2 Kings': 'الملوك الثاني', '1 Chronicles': 'أخبار الأيام الأول', '2 Chronicles': 'أخبار الأيام الثاني',
+    Ezra: 'عزرا', Nehemiah: 'نحميا', Tobit: 'طوبيا', Judith: 'يهوديت', Esther: 'أستير', Job: 'أيوب', Psalms: 'المزامير', Proverbs: 'الأمثال', Ecclesiastes: 'الجامعة', 'Song of Songs': 'نشيد الأنشاد', Wisdom: 'الحكمة', Sirach: 'يشوع بن سيراخ', Isaiah: 'إشعياء', Jeremiah: 'إرميا', Lamentations: 'مراثي إرميا', Baruch: 'باروخ',
+    Ezekiel: 'حزقيال', Daniel: 'دانيال', Hosea: 'هوشع', Joel: 'يوئيل', Amos: 'عاموس', Obadiah: 'عوبديا', Jonah: 'يونان', Micah: 'ميخا', Nahum: 'ناحوم', Habakkuk: 'حبقوق', Zephaniah: 'صفنيا', Haggai: 'حجي', Zechariah: 'زكريا', Malachi: 'ملاخي', Matthew: 'متى', Mark: 'مرقس', Luke: 'لوقا', John: 'يوحنا', Acts: 'أعمال الرسل',
+    Romans: 'رومية', '1 Corinthians': 'كورنثوس الأولى', '2 Corinthians': 'كورنثوس الثانية', Galatians: 'غلاطية', Ephesians: 'أفسس', Philippians: 'فيلبي', Colossians: 'كولوسي', '1 Thessalonians': 'تسالونيكي الأولى', '2 Thessalonians': 'تسالونيكي الثانية', '1 Timothy': 'تيموثاوس الأولى', '2 Timothy': 'تيموثاوس الثانية', Titus: 'تيطس', Philemon: 'فليمون',
+    Hebrews: 'العبرانيين', James: 'يعقوب', '1 Peter': 'بطرس الأولى', '2 Peter': 'بطرس الثانية', '1 John': 'يوحنا الأولى', '2 John': 'يوحنا الثانية', '3 John': 'يوحنا الثالثة', Jude: 'يهوذا', Revelation: 'رؤيا يوحنا' };
+  const bibleFile = b => b === 'Song of Songs' ? 'Song of Solomon' : b;
+  // a whole chapter, English (World English Bible) beside Arabic (Van Dyck), verse by verse
+  async function bibleChapterDoc(id) {
+    const [, book, c] = /^bible:(.+):(\d+)$/.exec(decodeURIComponent(id)) || [];
+    if (!book) return null;
+    const [en, ar] = await Promise.all([enBibleBook(bibleFile(book)), arBibleBook(bibleFile(book))]);
+    const n = Math.max((en || {}).chapters ? en.chapters.length : 0, (ar || {}).chapters ? ar.chapters.length : 0), ch = +c;
+    if (!n || ch < 1 || ch > n) return null;
+    const E = (en && en.chapters[ch - 1]) || [], A = (ar && ar.chapters[ch - 1]) || [];
+    const title = { en: `${book} ${ch}`, ar: `${BIBLE_AR[book] || book} ${arNum(ch)}` };
+    const rows = [{ kind: 'heading', en: title.en, ar: title.ar }];
+    for (let v = 0; v < Math.max(E.length, A.length); v++)
+      rows.push({ en: E[v] ? `${v + 1} ${E[v]}` : '', ar: A[v] ? `${arNum(v + 1)} ${A[v]}` : '' });
+    const nav = (k, en_, ar_) => ({ kind: 'link', href: '#/doc/' + encodeURIComponent(`bible:${book}:${k}`), en: en_, ar: ar_ });
+    if (ch > 1) rows.push(nav(ch - 1, `← ${book} ${ch - 1}`, `${BIBLE_AR[book] || book} ${arNum(ch - 1)} →`));
+    if (ch < n) rows.push(nav(ch + 1, `${book} ${ch + 1} →`, `← ${BIBLE_AR[book] || book} ${arNum(ch + 1)}`));
+    rows.push({ kind: 'link', href: '#/bible/' + encodeURIComponent(book), en: 'All chapters of ' + book, ar: 'كل أصحاحات ' + (BIBLE_AR[book] || book) });
+    const meta = { title, virtual: true, bible: book };
+    LIB.docs[id] = meta;
+    return { meta, sec: { id, title, rows } };
+  }
   async function viewBible(book) {
     await library();
     setBar('', {});
     const data = await getJSON('data/scripture.json');
     if (!book) {
       const have = new Set(data.map(e => e.book));
-      const links = el('div', { class: 'links' }, BIBLE_BOOKS.map(b => el('a', { href: '#/bible/' + encodeURIComponent(b), class: (have.has(b) || FULL_BOOK[b]) ? '' : 'dim' }, b)));
+      const links = el('div', { class: 'links' }, BIBLE_BOOKS.map(b => el('a', { href: '#/bible/' + encodeURIComponent(b), class: BIBLE_AR[b] && !['Tobit', 'Judith', 'Wisdom', 'Sirach', 'Baruch'].includes(b) ? '' : 'dim' }, S.ui === 'ar' ? BIBLE_AR[b] || b : b)));
       navPage(masthead(true), navPanel(t('cat_bible'), '#/', el('div', { class: 'plist' }, el('div', { class: 'side' }, el('div', { class: 'art', html: iconOf('bible') })), links)));
       return;
     }
     const items = [];
+    const full = await enBibleBook(bibleFile(book)) || await arBibleBook(bibleFile(book));
+    if (full && full.chapters) {
+      items.push(el('div', { class: 'chapgrid' }, full.chapters.map((_, i) => el('a', { href: '#/doc/' + encodeURIComponent(`bible:${book}:${i + 1}`) }, String(i + 1)))));
+      items.push(el('p', { class: 'note', style: 'text-align:start;margin-top:14px' }, S.ui === 'ar' ? 'القراءات التي تأتي من هذا السفر في الكتب:' : 'Readings from this book in the services:'));
+    } else items.push(el('p', { class: 'note', style: 'text-align:start' }, S.ui === 'ar' ? 'نص هذا السفر غير متوفر بعد.' : 'The full text of this book isn’t in the app yet.'));
     if (FULL_BOOK[book]) items.push(el('a', { href: '#/doc/' + FULL_BOOK[book] }, '★ ' + tt(LIB.docs[FULL_BOOK[book]].title)));
     for (const e of data.filter(e => e.book === book)) items.push(el('a', { href: `#/doc/${e.doc}?r=${e.row}` }, e.ref, el('small', { style: 'direction:ltr;font-family:var(--ui);font-size:13px' }, tt(e.title))));
-    if (!items.length) items.push(el('p', { class: 'note', style: 'text-align:start' }, t('noOccReadings')));
+    if (!data.some(e => e.book === book) && !FULL_BOOK[book] && full) items.pop();
     navPage(masthead(true), navPanel(book, '#/bible', el('div', { class: 'plist' }, el('div', { class: 'side' }, el('div', { class: 'art', html: iconOf('bible') })), el('div', { class: 'links' }, items))));
   }
 
@@ -1514,6 +1546,8 @@
     const found = rowFocus != null && (res.sec.rows[rowFocus] || {}).q;      // a search result inside a silent prayer opens with it
     today.rows = leaveQuiet(today.rows, today.info, found).map(r => r.kind === 'rubric' && SPOKEN.test(r.en || '') ? Object.assign({}, r, { cls: ((r.cls || '') + ' spoken').trim() }) : r);
     res.sec = Object.assign({}, res.sec, { rows: withWorshipVerb(await withExtras(id, today.rows)) });
+    // the season's Paralex (Mohayar) belongs in the Liturgy, not on the Synaxarium page
+    if (id === 'rd-l-synax') { let skip = false; res.sec.rows = res.sec.rows.filter(r => { if (r.kind === 'heading') skip = /^Paralex\b|Mohayar/i.test(r.en || ''); return !skip; }); }
     await translateRows(res.sec.rows);
     const arr = arrangeSections(id, res.sec.rows);
     current = { id, title: res.sec.title, rows: prepareRows(arr.rows), cols: [], node: nodeOfDoc(id), today: today.info, blocks: arr.blocks.slice(1).map(b => b.k) };
@@ -2064,7 +2098,7 @@
       if (p[0] === 'n') await viewNode(p[1]);
       else if (p[0] === 'cat') await viewNode(p[1]);
       else if (p[0] === 'bible') await viewBible(p[1] ? decodeURIComponent(p[1]) : null);
-      else if (p[0] === 'doc') { const m = /r=(\d+)/.exec(query || ''); await viewDoc(p[1], m ? +m[1] : null); }
+      else if (p[0] === 'doc') { const m = /r=(\d+)/.exec(query || ''); await viewDoc(decodeURIComponent(p[1]), m ? +m[1] : null); }
       else if (p[0] === 'search') await viewSearch(decodeURIComponent(p[1] || ''));
       else if (p[0] === 'date') viewDate();
       else if (p[0] === 'occasion-readings') await viewOccasion();
