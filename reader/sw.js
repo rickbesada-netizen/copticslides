@@ -7,7 +7,7 @@ const META = 'lr-meta';                 // the offline.json the copy was made fr
 const SHELL = ['./', 'index.html', 'css/app.css', 'js/app.js', 'js/i18n.js', 'js/translit.js', 'js/ar-phon.js', 'js/calendar.js', 'js/rite.js', 'js/icons.js', 'js/art.js', 'manifest.webmanifest',
   'fonts/coptic.woff2', 'fonts/avva-shenouda.woff2', 'fonts/antinoou.woff2', 'fonts/amiri-400.woff2', 'fonts/amiri-700.woff2', 'fonts/garamond-400.woff2', 'fonts/garamond-600.woff2', 'fonts/garamond-400i.woff2',
   'fonts/kufam-latin.woff2', 'fonts/kufam-arabic.woff2', 'theme/mark.svg', 'theme/clavus.svg', 'theme/band.svg', 'theme/roundel.svg',
-  'data/library.json', 'data/rite.json', 'icons/icon-192.png'];
+  'data/library.json', 'data/song-index.json', 'data/rite.json', 'icons/icon-192.png'];
 const BASE = new URL('./', self.location).href;
 
 self.addEventListener('install', e => {
@@ -83,3 +83,4 @@ self.addEventListener('fetch', e => {
     })));
   }
 });
+

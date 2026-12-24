@@ -1,7 +1,7 @@
 /* Coptic Slides home site: the home page, calendar, Synaxarium list, Praise & Worship and Bible pages
    are kept for offline use. The reader (/reader/) has its own service worker, which keeps the whole
    library; it is registered from the home page too, so the reader is ready offline even if it was never opened. */
-const CACHE = 'coptic-slides-shell-v4';
+const CACHE = 'coptic-slides-shell-v5';
 const CORE = ['/', '/index.html', '/manifest.webmanifest', '/icons/app-icon.svg',
   '/praise/', '/praise/native/', '/bible/', '/bible/native/', '/readings/',
   '/assets/calendar.js', '/assets/coptic-synaxarium.json', '/assets/sections.json', '/assets/priest-index.json',

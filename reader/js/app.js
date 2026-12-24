@@ -82,7 +82,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = '34e816eca9';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = 'nkjv-songs-20261225';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -120,7 +120,7 @@
   async function loadDoc(id) {
     const lib = await library();
     const m = lib.docs[id];
-    if (/^song-\d+$/.test(id)) return songDoc(id);
+    if (/^(?:catalog-)?song-\d+$/.test(id)) return songDoc(id);
     if (/^bible:/.test(id)) return bibleChapterDoc(id);
     if (!m) return null;
     if (m.virtual && /^sxm-\d+$/.test(id)) return { meta: m, sec: await buildSaintMonth(id) };
@@ -382,155 +382,85 @@
     return rows;
   }
 
-  // ------------------------------------------------------------------ My Songs (private, on this device only)
-  // The person opens their own song deck (a PDF exported from the slides). It is read in the browser,
-  // split into songs, and kept in this device's storage. Nothing is uploaded to the website.
-  I18N.en.cat_songs = 'My Songs'; if (I18N.ar) I18N.ar.cat_songs = 'ترانيمي';
+  // ------------------------------------------------------------------ Songs (built-in catalogue)
+  I18N.en.cat_songs = 'Songs'; if (I18N.ar) I18N.ar.cat_songs = 'الترانيم';
   const SongDB = {
     open() { return new Promise((res, rej) => { const r = indexedDB.open('lr-songs', 1); r.onupgradeneeded = () => r.result.createObjectStore('kv'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }); },
-    async get(k) { const db = await this.open(); return new Promise(res => { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => res(q.result); q.onerror = () => res(undefined); }); },
-    async set(k, v) { const db = await this.open(); return new Promise((res, rej) => { const tx = db.transaction('kv', 'readwrite'); tx.objectStore('kv').put(v, k); tx.oncomplete = res; tx.onerror = () => rej(tx.error); }); },
+    async get(k) { const db = await this.open(); return new Promise(res => { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => { db.close(); res(q.result); }; q.onerror = () => { db.close(); res(undefined); }; }); }
   };
   let SONGS = null;
-  async function songs() { if (!SONGS) { try { SONGS = (await SongDB.get('deck')) || null; } catch (e) { SONGS = null; } } return SONGS; }
-  function loadPdfJs() {
-    if (window.pdfjsLib) return Promise.resolve(window.pdfjsLib);
-    return new Promise((res, rej) => {
-      const sc = document.createElement('script');
-      sc.src = 'js/vendor/pdf.min.js';
-      sc.onload = () => { window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'js/vendor/pdf.worker.min.js'; res(window.pdfjsLib); };
-      sc.onerror = () => rej(new Error('Could not load the PDF reader (are you online?)'));
-      document.head.append(sc);
-    });
-  }
-  // one slide = lines of text, top to bottom
-  async function pageLines(page) {
-    const tc = await page.getTextContent();
-    const items = tc.items.filter(i => i.str && i.str.trim());
-    const rows = [];
-    for (const it of items.sort((a, b) => b.transform[5] - a.transform[5] || a.transform[4] - b.transform[4])) {
-      const y = it.transform[5], h = Math.abs(it.transform[3]) || 10;
-      const r = rows.find(r => Math.abs(r.y - y) < h * 0.5);
-      if (r) r.items.push(it); else rows.push({ y, items: [it] });
-    }
-    return rows.sort((a, b) => b.y - a.y).map(r => {
-      const its = r.items.sort((a, b) => a.transform[4] - b.transform[4]);
-      const rtl = its.some(i => /[؀-ۿ]/.test(i.str)) && its.every(i => i.dir !== 'ltr' || !/[A-Za-z]/.test(i.str));
-      return (rtl ? its.reverse() : its).map(i => i.str).join(' ').normalize('NFKC').replace(/\(\s*\)/g, '').replace(/\s+/g, ' ').trim();
-    }).filter(l => l && l !== '●');
-  }
-  const norm = s => s.toLowerCase().replace(/[^a-z0-9؀-ۿ]+/g, ' ').trim();
-  // a Word file (.docx): each Heading 1 is a song, each block of lines between blank lines is a slide
-  async function unzipEntry(buf, name) {
-    const u8 = new Uint8Array(buf), dv = new DataView(buf);
-    let e = u8.length - 22; while (e >= 0 && dv.getUint32(e, true) !== 0x06054b50) e--;
-    if (e < 0) throw new Error('not a Word file');
-    let p = dv.getUint32(e + 16, true);
-    for (let k = dv.getUint16(e + 10, true); k > 0; k--) {
-      const method = dv.getUint16(p + 10, true), csize = dv.getUint32(p + 20, true), nlen = dv.getUint16(p + 28, true), xlen = dv.getUint16(p + 30, true), clen = dv.getUint16(p + 32, true), off = dv.getUint32(p + 42, true);
-      const fname = new TextDecoder().decode(u8.subarray(p + 46, p + 46 + nlen));
-      if (fname === name) {
-        const start = off + 30 + dv.getUint16(off + 26, true) + dv.getUint16(off + 28, true), data = u8.subarray(start, start + csize);
-        if (method === 0) return new TextDecoder().decode(data);
-        return await new Response(new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text();
-      }
-      p += 46 + nlen + xlen + clen;
-    }
-    throw new Error(name + ' missing');
-  }
-  async function importDocx(file, progress) {
-    progress('Reading ' + file.name + '…');
-    const xml = new DOMParser().parseFromString(await unzipEntry(await file.arrayBuffer(), 'word/document.xml'), 'application/xml');
-    const W = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main';
-    const songs = []; let cur = null, block = [];
-    const flush = () => { if (cur && block.length) cur.slides.push(block.join('\n')); block = []; };
-    for (const p of xml.getElementsByTagNameNS(W, 'p')) {
-      const ps = p.getElementsByTagNameNS(W, 'pStyle')[0], st = ps ? ps.getAttributeNS(W, 'val') || ps.getAttribute('w:val') || '' : '';
-      let txt = '';
-      for (const n of p.getElementsByTagNameNS(W, '*')) { if (n.localName === 't') txt += n.textContent; else if (n.localName === 'br' || n.localName === 'cr') txt += '\n'; else if (n.localName === 'tab') txt += ' '; }
-      txt = txt.trim();
-      if (/^Heading1$/i.test(st)) { flush(); if (txt) { cur = { title: txt, slides: [] }; songs.push(cur); } continue; }
-      if (!cur || /^(Title|Heading2|TOC)/i.test(st)) continue;
-      if (!txt) { flush(); continue; }
-      block.push(txt);
-      if (block.length >= 6) flush();      // keep each slide to a readable size
-    }
-    flush();
-    const deck = { name: file.name, songs: songs.filter(s => s.slides.length) };
-    if (!deck.songs.length) throw new Error('no songs found (song titles should use the Heading 1 style)');
-    await SongDB.set('deck', deck); SONGS = deck;
-    return deck;
-  }
-  async function importSongs(file, progress) {
-    if (/\.docx$/i.test(file.name)) return importDocx(file, progress);
-    const pdfjs = await loadPdfJs();
-    const doc = await pdfjs.getDocument({ data: await file.arrayBuffer() }).promise;
-    const pages = [];
-    for (let i = 1; i <= doc.numPages; i++) {
-      pages.push(await pageLines(await doc.getPage(i)));
-      if (i % 25 === 0) progress(`Reading slide ${i} of ${doc.numPages}…`);
-    }
-    // index slides (bulleted lists of titles) at the start are skipped; a slide with a single short
-    // line is a song's title slide; a song's title repeated as the last line of its slides is dropped
-    const titles = new Set(pages.filter(ls => ls.length === 1 && ls[0].length < 70).map(ls => norm(ls[0])));
-    // contents slides: mostly song titles and single letters
-    const isIndex = ls => ls.length >= 5 && ls.filter(l => l.length <= 2 || titles.has(norm(l))).length >= ls.length * 0.6;
-    let start = 0;
-    while (start < pages.length && (start === 0 || isIndex(pages[start]) || pages[start].length === 0)) start++;
-    const list = []; let cur = null;
-    for (const ls of pages.slice(start)) {
-      if (!ls.length) continue;
-      if (ls.length === 1 && ls[0].length < 70) { cur = { title: ls[0], slides: [] }; list.push(cur); continue; }
-      let lines = ls.slice();
-      const foot = norm(lines[lines.length - 1]);
-      if (cur && foot === norm(cur.title)) lines.pop();
-      else if (titles.has(foot) && (!cur || foot !== norm(cur.title))) { cur = { title: lines.pop(), slides: [] }; list.push(cur); }
-      if (!cur) { cur = { title: lines[0], slides: [] }; list.push(cur); }
-      if (lines.length) cur.slides.push(lines.join('\n'));
-    }
-    const deck = { name: file.name, imported: new Date().toISOString(), songs: list.filter(s => s.slides.length && s.title.replace(/[^A-Za-z\u0600-\u06FF]/g, '').length > 2) };
-    await SongDB.set('deck', deck);
-    SONGS = deck;
-    return deck;
-  }
-  async function viewSongs() {
-    setBar(t('cat_songs'), { back: true, keep: true });
-    const deck = await songs();
-    const status = el('p', { class: 'note', style: 'padding:0 16px' });
-    const input = el('input', { type: 'file', accept: 'application/pdf,.pdf,.docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document', style: 'display:none' });
-    input.onchange = async () => {
-      const f = input.files[0]; if (!f) return;
-      status.textContent = 'Opening ' + f.name + '…';
-      try { const d = await importSongs(f, m => { status.textContent = m; }); status.textContent = `Imported ${d.songs.length} songs.`; viewSongs(); }
-      catch (e) { status.textContent = 'Import failed: ' + e.message; }
-    };
-    const pick = el('button', { class: 'btn', onclick: () => input.click() }, deck ? 'Import a new song file' : 'Open your song file (Word or PDF)');
-    const intro = el('p', { class: 'note', style: 'text-align:start;padding:0 16px' },
-      'Open your praise and worship songs once — a Word file (.docx) or a PDF of the slides. They stay saved in the app on this device, so you don’t need to open the file again. They are not uploaded to the website or shared. Each song opens like the other services, including the slide show.');
-    if (!deck) { view.replaceChildren(el('h2', { class: 'ctitle' }, t('cat_songs')), intro, el('div', { class: 'pad' }, pick, input), status); return; }
-    const box = el('div', { class: 'list' });
-    const q = el('input', { type: 'search', placeholder: t('filter') });
-    const draw = () => {
-      const f = norm(q.value); box.replaceChildren();
-      let letter = null;
-      deck.songs.map((s, i) => ({ s, i })).sort((a, b) => a.s.title.localeCompare(b.s.title)).forEach(({ s, i }) => {
-        if (f && !norm(s.title).includes(f) && !norm(s.slides.join(' ')).includes(f)) return;
-        const L = /^[A-Za-z\u0600-\u06FF]/.test(s.title) ? s.title[0].toUpperCase() : '#';
-        if (!f && L !== letter) { box.append(el('div', { class: 'sh' }, L)); letter = L; }
-        box.append(el('a', { class: 'li', href: '#/doc/song-' + i }, el('span', { class: 't' }, s.title), el('span', { class: 'a', style: 'direction:ltr;font-family:var(--ui);font-size:13px' }, s.slides.length + ' slides')));
+  const norm = s => String(s || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  // Keep older device-only song links and selections intact; catalogue IDs are independent.
+  const legacySongs = () => SongDB.get('deck').then(d => d && Array.isArray(d.songs) ? d.songs : []).catch(() => []);
+  async function songs() {
+    if (!SONGS) SONGS = Promise.all([getJSON('data/song-index.json'), legacySongs()]).then(([d, legacy]) => {
+      const list = d.songs.slice(), titles = new Set(list.map(s => norm(s.title)));
+      legacy.forEach((s, i) => {
+        if (s.title && Array.isArray(s.slides) && !titles.has(norm(s.title))) list.push({ ...s, id: 'song-' + i, label: s.title, category: 'Personal songs' });
       });
-    };
-    q.oninput = draw; draw();
-    view.replaceChildren(el('div', { class: 'sbox' }, q), box,
-      el('p', { class: 'note', style: 'padding:12px 16px' }, `${deck.songs.length} songs from ${deck.name}, kept on this device only.`),
-      el('div', { class: 'pad' }, pick, input, ' ', el('button', { class: 'btn', onclick: async () => { await SongDB.set('deck', null); SONGS = null; viewSongs(); } }, 'Remove songs from this device')), status);
+      return { songs: list };
+    }).catch(e => { SONGS = null; cache.delete('data/song-index.json'); throw e; });
+    return SONGS;
+  }
+  const getFavorites = deck => { try { const old=JSON.parse(localStorage.getItem('praise-favorites') || '[]'); return new Set(deck.songs.filter(s=>old.includes(s.id) || old.some(x=>norm(x)===norm(s.title))).map(s=>s.id)); } catch (e) { return new Set(); } };
+  const saveFavorites = f => { try { localStorage.setItem('praise-favorites', JSON.stringify([...f])); } catch(e) {} };
+  async function viewSongs() {
+    current = { id: null, rows: [], cols: [] };
+    setBar(t('cat_songs'), { back: true, keep: true });
+    view.replaceChildren(el('p', { class: 'note' }, t('loading')));
+    const deck = await songs();
+    if (location.hash !== '#/songs') return;
+    const ar = S.ui === 'ar', favorites = getFavorites(deck);
+    const box = el('div', { class: 'list' }), count = el('p', { class: 'note', 'aria-live': 'polite' });
+    const q = el('input', { type: 'search', placeholder: ar ? 'ابحث بالعنوان أو الكلمات' : 'Search songs by title or lyrics', 'aria-label': ar ? 'ابحث عن ترنيمة' : 'Search songs' });
+    const cat = el('select', { 'aria-label': ar ? 'الفئة' : 'Song category' }, el('option', { value: '' }, ar ? 'جميع الفئات' : 'All categories'), ...[...new Set(deck.songs.map(s=>s.category))].sort().map(x=>el('option',{value:x},x)));
+    const fav = el('button', { class: 'btn', 'aria-pressed': 'false' }, ar ? 'المفضلة' : 'Favorites');
+    let onlyFav = false, letter = '';
+    const az = el('div', { class: 'song-letters', 'aria-label': ar ? 'فهرس أبجدي' : 'Alphabetical index' });
+    const sorted = deck.songs.slice().sort((a,b)=>a.title.localeCompare(b.title,'en',{numeric:true}) || a.id.localeCompare(b.id));
+    const initial = x => /^[A-Za-z]/.test(x.title) ? x.title[0].toUpperCase() : '#';
+    const letters = ['', ...new Set(sorted.map(initial))];
+    function draw() {
+      const f = norm(q.value), matched = sorted.filter(s => (!f || norm(s.label + ' ' + s.slides.join(' ') + ' ' + (s.arabicSlides || []).join(' ')).includes(f)) &&
+        (!cat.value || s.category === cat.value) && (!onlyFav || favorites.has(s.id)) && (!letter || initial(s) === letter));
+      count.textContent = ar ? matched.length + ' من ' + sorted.length + ' ترنيمة' : matched.length + ' of ' + sorted.length + ' songs & prayers';
+      fav.setAttribute('aria-pressed', String(onlyFav)); fav.classList.toggle('on',onlyFav);
+      az.replaceChildren(...letters.map(l=>el('button',{class:'chip'+(l===letter?' on':''),'aria-pressed':String(l===letter),onclick:()=>{letter=l;draw();}},l || (ar?'الكل':'All'))));
+      box.replaceChildren(); let section = null;
+      for (const song of matched) {
+        const L = initial(song);
+        if (L !== section) { box.append(el('div', { class: 'sh' }, L)); section = L; }
+        const starred = favorites.has(song.id);
+        box.append(el('div', {class:'song-index-row'},
+          el('a',{class:'li',href:'#/doc/'+song.id},el('span',{class:'t'},song.label || song.title),el('span',{class:'a',style:'direction:ltr;font-family:var(--ui);font-size:13px'},song.slides.length+' slides')),
+          el('button',{class:'song-star','aria-label':(starred?'Remove favorite: ':'Favorite: ')+song.title,'aria-pressed':String(starred),onclick:()=>{const k=song.id;if(favorites.has(k))favorites.delete(k);else favorites.add(k);saveFavorites(favorites);draw();}},starred?'★':'☆')));
+      }
+      if (!matched.length) box.append(el('p',{class:'note'},ar?'لا توجد نتائج':'No songs match your search.'));
+    }
+    q.oninput = () => { letter=''; draw(); }; cat.onchange=()=>{letter='';draw();}; fav.onclick=()=>{onlyFav=!onlyFav;letter='';draw();};
+    draw();
+    view.replaceChildren(el('h2',{class:'ctitle'},ar?'فهرس الترانيم':'Praise & Worship'),el('div',{class:'sbox'},q),el('div',{class:'song-filters'},cat,fav),az,count,box);
+  }
+  function songRows(s) {
+    const hasArabic = x => /[\u0600-\u06ff]/.test(x);
+    const rows = [{kind:'heading',en:s.label || s.title}];
+    for (let i=0;i<s.slides.length;i++) {
+      const slide=s.slides[i], arText=s.arabicSlides && s.arabicSlides[i];
+      if (arText) { rows.push({en:slide,ar:arText,cls:'song'}); continue; }
+      const lines=slide.split('\n'), ar=lines.filter(hasArabic), en=lines.filter(x=>!hasArabic(x));
+      rows.push({en:en.join('\n'),ar:ar.join('\n'),cls:'song'});
+    }
+    return rows;
   }
   async function songDoc(id) {
-    const deck = await songs(); const s = deck && deck.songs[+id.slice(5)];
+    let s;
+    if (/^song-\d+$/.test(id)) s=(await legacySongs())[+id.slice(5)];
+    else s=(await songs()).songs.find(x=>x.id===id);
     if (!s) return null;
-    const ar = x => /[؀-ۿ]/.test(x) && (x.match(/[؀-ۿ]/g) || []).length > (x.match(/[A-Za-z]/g) || []).length;
-    const rows = [{ kind: 'heading', en: s.title }, ...s.slides.map(x => ar(x) ? { ar: x, cls: 'song' } : { en: x, cls: 'song' })];
-    return { meta: { title: { en: s.title } }, sec: { id, title: { en: s.title, ar: '' }, rows } };
+    const title={en:s.label || s.title,ar:''};
+    const meta={title}, rows=songRows(s);
+    LIB.docs[id]=meta;
+    return {meta, sec:{id,title,rows}};
   }
 
 
@@ -754,13 +684,13 @@
         { kind: 'link', href: '#/n/melodies', en: 'Open all Melodies', ar: 'افتح كل الألحان' }];
     }
     if (SONG_DOCS(id)) {
-      const deck = await songs();
-      const picked = docSongs(id).filter(i => deck && deck.songs[i]);
+      const deck = await songs().catch(()=>null);
+      const picked = docSongs(id);
       for (const i of picked) {
-        const d = await songDoc('song-' + i);
+        const d = await songDoc(typeof i === 'number' ? 'song-' + i : i).catch(()=>null);
         if (d) out = [...out, Object.assign({}, d.sec.rows[0], { songIdx: i }), ...d.sec.rows.slice(1)];
       }
-      out = [...out, { kind: 'songpick', en: 'My Songs', has: !!deck }];
+      out = [...out, { kind: 'songpick', en: 'Songs', has: !!deck }];
     }
     return out;
   }
@@ -778,7 +708,7 @@
     'rd-l-pg': { node: 'rd-liturgy', svc: 'liturgy', part: 'pg', title: { en: 'Psalm and Gospel', ar: 'المزمور والإنجيل' } },
   };
   function addReadingNodes(lib) {
-    if (!lib.home.some(x => x.special === 'songs')) lib.home.push({ special: 'songs', title: { en: 'My Songs', ar: 'ترانيمي' }, icon: 'songs', cat: true });
+    if (!lib.home.some(x => x.special === 'songs')) lib.home.push({ special: 'songs', title: { en: 'Songs', ar: 'الترانيم' }, icon: 'songs', cat: true });
     if (lib.nodes['rd-liturgy']) return;
     for (const [id, d] of Object.entries(RD)) lib.docs[id] = { virtual: true, title: d.title, heads: [] };
     const node = (id, en, ar, icon, docs) => (lib.nodes[id] = { id, title: { en, ar }, icon, view: 'list', items: docs.map(doc => ({ doc })) });
@@ -851,29 +781,18 @@
     if (!AR_BIBLE[name]) AR_BIBLE[name] = getJSON('data/bible-ar/' + name.replace(/ /g, '_') + '.json').catch(() => null);
     return AR_BIBLE[name];
   };
-  // English reading (World English Bible, public domain)
-  // or the reader's own English Bible, read from their PDF and kept on this device only
+  // English reading: the supplied New King James Version, parsed from the authorised PDF.
+  // Existing World English Bible data remains a fallback if an NKJV book is unavailable.
   const EN_BIBLE = {};
-  let USER_BIBLE = null, USER_BIBLE_NAME = null;
-  const userBible = () => USER_BIBLE || (USER_BIBLE = SongDB.get('bible-en').catch(() => null).then(x => { USER_BIBLE_NAME = x ? x.name : null; return x || null; }));
+  const NKJV_CREDIT = 'Scripture taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved.';
   const enBibleBook = b => {
-    const name = b === 'Psalm' ? 'Psalms' : b;
-    if (!EN_BIBLE[name]) EN_BIBLE[name] = userBible().then(u => u && u.books[name] ? { book: name, chapters: u.books[name], mine: u.name }
-      : getJSON('data/bible-en/' + name.replace(/ /g, '_') + '.json').catch(() => null));
+    const name = b === 'Psalm' ? 'Psalms' : b === 'Song of Songs' ? 'Song of Solomon' : b;
+    const file = name.replace(/ /g, '_') + '.json';
+    if (!EN_BIBLE[name]) EN_BIBLE[name] = getJSON('data/bible-nkjv/' + file)
+      .then(x => x && Array.isArray(x.chapters) ? { ...x, source: 'NKJV' } : Promise.reject(new Error('Bible text missing')))
+      .catch(() => getJSON('data/bible-en/' + file).then(x => ({ ...x, source: 'WEB' })).catch(() => null));
     return EN_BIBLE[name];
   };
-  async function importBible(file, status) {
-    const pdfjs = await loadPdfJs();
-    if (!window.BiblePdf) await new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = 'js/biblepdf.js'; sc.onload = res; sc.onerror = () => rej(new Error('Could not load the Bible reader')); document.head.append(sc); });
-    const doc = await pdfjs.getDocument({ data: await file.arrayBuffer() }).promise;
-    const books = await BiblePdf.parse(doc, (p, n, b) => { status.textContent = `Reading page ${p} of ${n}${b ? ' — ' + b : ''}…`; });
-    const n = Object.keys(books).length, v = Object.values(books).reduce((a, c) => a + c.reduce((x, y) => x + (y || []).length, 0), 0);
-    if (n < 1 || v < 100) throw new Error('no Bible text found in this PDF');
-    const name = (/New King James|NKJV/i.test(file.name + ' ' + ((await doc.getMetadata().catch(() => ({}))).info || {}).Title) ? 'NKJV' : file.name.replace(/\.pdf$/i, ''));
-    await SongDB.set('bible-en', { name, file: file.name, books });
-    USER_BIBLE = null; for (const k in EN_BIBLE) delete EN_BIBLE[k];
-    return { name, n, v };
-  }
   const stripHarakat = s => s.replace(/[\u064B-\u0652\u0670]/g, '');
   // "13:24-43", "104:4,3", "1:1-14", "8:34-9:1" -> [[chapter, verse], ...] in the order read
   function verseList(spec) {
@@ -897,7 +816,7 @@
       for (const [c, v] of verseList(spec)) {
         const ar = at(A, c, v), en = at(E, c, v);
         if (!ar && !en) continue;
-        const row = { cls: 'verse' };
+        const row = { cls: 'verse', source: E && E.source };
         if (en) row.en = v + ' ' + en;
         if (ar) { row.ar = arNum(String(v)) + ' ' + stripHarakat(ar); row.ar_lat = v + ' ' + (window.ArPhon ? ArPhon.arabicToPhonetic(ar, Translit.arabicToLatin) : Translit.arabicToLatin(ar)); }
         rows.push(row);
@@ -1562,12 +1481,12 @@
     const title = { en: `${book} ${ch}`, ar: `${BIBLE_AR[book] || book} ${arNum(ch)}` };
     const rows = [{ kind: 'heading', en: title.en, ar: title.ar }];
     for (let v = 0; v < Math.max(E.length, A.length); v++)
-      rows.push({ en: E[v] ? `${v + 1} ${E[v]}` : '', ar: A[v] ? `${arNum(v + 1)} ${A[v]}` : '' });
+      rows.push({ cls: 'verse', source: en && en.source, en: E[v] ? `${v + 1} ${E[v]}` : '', ar: A[v] ? `${arNum(v + 1)} ${A[v]}` : '' });
     const nav = (k, en_, ar_) => ({ kind: 'link', href: '#/doc/' + encodeURIComponent(`bible:${book}:${k}`), en: en_, ar: ar_ });
     if (ch > 1) rows.push(nav(ch - 1, `← ${book} ${ch - 1}`, `${BIBLE_AR[book] || book} ${arNum(ch - 1)} →`));
     if (ch < n) rows.push(nav(ch + 1, `${book} ${ch + 1} →`, `← ${BIBLE_AR[book] || book} ${arNum(ch + 1)}`));
     rows.push({ kind: 'link', href: '#/bible/' + encodeURIComponent(book), en: 'All chapters of ' + book, ar: 'كل أصحاحات ' + (BIBLE_AR[book] || book) });
-    if (en && en.mine) rows.splice(1, 0, { kind: 'rubric', en: `English: your ${en.mine} (on this device only) · Arabic: Van Dyck`, ar: `الإنجليزية: ${en.mine} · العربية: فاندايك` });
+    if (en) rows.splice(1, 0, { kind: 'rubric', en: `English: ${en.source === 'NKJV' ? 'New King James Version (NKJV)' : 'World English Bible (fallback)'} · Arabic: Van Dyck`, ar: `الإنجليزية: ${en.source} · العربية: فاندايك` });
     const meta = { title, virtual: true, bible: book };
     LIB.docs[id] = meta;
     return { meta, sec: { id, title, rows } };
@@ -1578,21 +1497,11 @@
     const data = await getJSON('data/scripture.json');
     if (!book) {
       const have = new Set(data.map(e => e.book));
-      const mine = await userBible();
-      const status = el('p', { class: 'note', style: 'text-align:start' });
-      const input = el('input', { type: 'file', accept: 'application/pdf,.pdf', style: 'display:none' });
-      input.onchange = async () => {
-        const f = input.files[0]; if (!f) return;
-        status.textContent = 'Opening ' + f.name + '…';
-        try { const r = await importBible(f, status); status.textContent = `Loaded the ${r.name}: ${r.n} books, ${r.v.toLocaleString()} verses.`; setTimeout(() => viewBible(null), 1200); }
-        catch (e) { status.textContent = 'Could not read it: ' + e.message; }
-      };
       const own = el('div', { class: 'bibleown' },
-        el('p', { class: 'note', style: 'text-align:start' }, mine
-          ? `English text: your ${mine.name}, kept on this device only (Arabic: Van Dyck). It is used for every reading in the app too.`
-          : 'English text: World English Bible. To read your own English Bible (e.g. the NKJV) instead, open its PDF once — it is read on this device and kept only here, not uploaded.'),
-        el('button', { class: 'btn', onclick: () => input.click() }, mine ? 'Load a different Bible PDF' : 'Use my own Bible PDF'), input,
-        mine ? el('button', { class: 'btn', style: 'margin-inline-start:8px', onclick: async () => { await SongDB.set('bible-en', null); USER_BIBLE = null; for (const k in EN_BIBLE) delete EN_BIBLE[k]; viewBible(null); } }, 'Use the World English Bible') : '', status);
+        el('p', { class: 'note', style: 'text-align:start' }, S.ui === 'ar' ? 'الإنجليزية: ترجمة الملك جيمس الجديدة (NKJV)، العربية: فاندايك.' : 'New King James Version (NKJV) is the default English Bible for all 66 books and Scripture-based daily readings. The existing Arabic Van Dyck text is unchanged.'),
+        el('p',{class:'note',style:'text-align:start'},S.ui==='ar'?'للدراسة الشخصية، استخدم ملاحظات الكتاب المقدس.':'The additional Coptic Orthodox books remain listed; unavailable texts are not substituted.'),
+        el('a',{class:'btn',href:'/bible/native/'},S.ui==='ar'?'ملاحظات الدراسة':'Bible study notes'),
+        el('p',{class:'note',style:'text-align:start'},NKJV_CREDIT));
       const links = el('div', { class: 'links' }, BIBLE_BOOKS.map(b => el('a', { href: '#/bible/' + encodeURIComponent(b), class: BIBLE_AR[b] && !['Tobit', 'Judith', 'Wisdom', 'Sirach', 'Baruch'].includes(b) ? '' : 'dim' }, S.ui === 'ar' ? BIBLE_AR[b] || b : b)));
       navPage(masthead(true), navPanel(t('cat_bible'), '#/', el('div', {}, own, el('div', { class: 'plist' }, el('div', { class: 'side' }, el('div', { class: 'art', html: iconOf('bible') })), links))));
       return;
@@ -1615,14 +1524,15 @@
     view.replaceChildren(el('div', { class: 'empty' }, t('loading')));
     const res = await loadDoc(id);
     if (!res) { view.replaceChildren(el('div', { class: 'empty' }, t('noResults'))); return; }
-    const today = await forToday(id, res.sec.rows);
-    today.rows = await withReadings(id, today.rows);
+    const isStaticText = /^(?:catalog-)?song-\d+$/.test(id) || /^bible:/.test(id);
+    const today = isStaticText ? { rows: res.sec.rows, info: { on: false } } : await forToday(id, res.sec.rows);
+    if (!isStaticText) today.rows = await withReadings(id, today.rows);
     const found = rowFocus != null && (res.sec.rows[rowFocus] || {}).q;      // a search result inside a silent prayer opens with it
     today.rows = leaveQuiet(today.rows, today.info, found).map(r => r.kind === 'rubric' && SPOKEN.test(r.en || '') ? Object.assign({}, r, { cls: ((r.cls || '') + ' spoken').trim() }) : r);
-    res.sec = Object.assign({}, res.sec, { rows: withWorshipVerb(await withExtras(id, today.rows)) });
+    res.sec = Object.assign({}, res.sec, { rows: isStaticText ? today.rows : withWorshipVerb(await withExtras(id, today.rows)) });
     // the season's Paralex (Mohayar) belongs in the Liturgy, not on the Synaxarium page
     if (id === 'rd-l-synax') { let skip = false; res.sec.rows = res.sec.rows.filter(r => { if (r.kind === 'heading') skip = /^Paralex\b|Mohayar/i.test(r.en || ''); return !skip; }); }
-    await translateRows(res.sec.rows);
+    if (!isStaticText) await translateRows(res.sec.rows);
     const arr = arrangeSections(id, res.sec.rows);
     current = { id, title: res.sec.title, rows: prepareRows(arr.rows), cols: [], node: nodeOfDoc(id), today: today.info, blocks: arr.blocks.slice(1).map(b => b.k) };
     setBar(tt(res.sec.title), { back: true, doc: true });
@@ -1641,14 +1551,14 @@
   function songPicker(docId, has) {
     const box = el('div', { class: 'cell', style: 'text-align:center;padding:12px 0' });
     const chosen = docSongs(docId);
-    if (!has) { box.append(el('a', { class: 'btn', href: '#/songs' }, S.ui === 'ar' ? 'أضف ترانيمك' : 'Add your songs (My Songs)')); return box; }
+    if (!has) { box.append(el('a', { class: 'btn', href: '#/songs' }, S.ui === 'ar' ? 'فهرس الترانيم' : 'Browse Songs')); return box; }
     songs().then(deck => {
-      const sel = el('select', {}, el('option', { value: '' }, S.ui === 'ar' ? 'أضف ترنيمة هنا…' : 'Add one of my songs here…'),
-        ...deck.songs.map((x, i) => ({ x, i })).sort((a, b) => a.x.title.localeCompare(b.x.title)).map(({ x, i }) => el('option', { value: i }, x.title)));
-      sel.onchange = () => { if (sel.value === '') return; const v = docSongs(docId); v.push(+sel.value); setDocSongs(docId, v); viewDoc(docId); };
+      const sel = el('select', {}, el('option', { value: '' }, S.ui === 'ar' ? 'أضف ترنيمة هنا…' : 'Add a song here…'),
+        ...deck.songs.slice().sort((a,b)=>a.title.localeCompare(b.title)).map(x=>el('option',{value:x.id},x.label || x.title)));
+      sel.onchange = () => { if (!sel.value) return; const v = docSongs(docId); v.push(sel.value); setDocSongs(docId, v); viewDoc(docId); };
       box.append(sel);
-      if (chosen.length) box.append(' ', el('button', { class: 'btn', onclick: () => { setDocSongs(docId, []); viewDoc(docId); } }, S.ui === 'ar' ? 'إزالة ترانيمي من هنا' : 'Remove my songs from here'));
-    });
+      if (chosen.length) box.append(' ', el('button', { class: 'btn', onclick: () => { setDocSongs(docId, []); viewDoc(docId); } }, S.ui === 'ar' ? 'إزالة الترانيم من هنا' : 'Remove added songs'));
+    }).catch(()=>box.append(el('a',{class:'btn',href:'#/songs'},'Browse Songs')));
     return box;
   }
   function renderDoc() {
@@ -1708,9 +1618,21 @@
     for (const c of cols.flatMap(parts)) if (!rows.some(r=>r.kind!=='role'&&hasCol(r,c))) notes.push(t('col_'+c)+': text unavailable in this document.');
     if (cols.flatMap(parts).some(c => ['cop_lat', 'cop_ar', 'ar_lat', 'en_ar'].includes(c))) notes.push(t('phonApprox'));
     if (cols.flatMap(parts).includes('cop') && rows.some(r => r.cop_img && r.cop_img.length)) notes.push(S.copScan ? t('copticImg') : t('copOcrNote'));
-    if (rows.some(r => r.cls === 'verse' && r.en)) notes.push(USER_BIBLE_NAME ? `English readings: your ${USER_BIBLE_NAME}, kept on this device. Arabic readings: Smith and Van Dyck.` : 'English readings: World English Bible (public domain), with “the Lord” for the divine name. Arabic readings: Smith and Van Dyck.');
+    if (rows.some(r => r.cls === 'verse' && r.en)) {
+      const sources = new Set(rows.filter(r=>r.cls==='verse' && r.en).map(r=>r.source).filter(Boolean));
+      if (sources.has('NKJV')) notes.push('English readings: NKJV. ' + NKJV_CREDIT);
+      if (sources.has('WEB')) notes.push('World English Bible (fallback for unavailable English text).');
+      notes.push('Arabic readings: Smith and Van Dyck.');
+    }
     const db = dayBar(current.today);
     view.replaceChildren(head, ...(db ? [db] : []), container, notes.length ? el('p', { class: 'note' }, notes.join(' ')) : '', pager);
+    if (/^(?:catalog-)?song-\d+$/.test(current.id)) {
+      try {
+        const saved=JSON.parse(localStorage.getItem('praise-private-slides') || '{}');
+        const key=Object.keys(saved).find(k=>norm(k)===norm(title.en));
+        if(key && typeof saved[key]==='string' && saved[key].trim()) view.append(el('details',{class:'pad'},el('summary',{},'Personal notes'),el('p',{style:'white-space:pre-wrap'},saved[key])));
+      } catch(e) {}
+    }
     decorateNotes(current.id, list, vis, head);
     for (const h of list.querySelectorAll('.row.heading')) {
       const r = rows.find(x => String(x._i) === h.dataset.i);
@@ -1997,7 +1919,7 @@
     body.append(el('div', { class: 'sh' }, t('general')),
       row(t('dayStart'), t('dayStartHint'), el('select', { onchange: e => { S.dayStart = +e.target.value; save(); rerender(); } }, hours.map(([v, l]) => el('option', { value: v, selected: S.dayStart === v ? true : null }, l)))),
       row(t('selectDate'), (S.fixedJdn ? gregText(S.fixedJdn) : t('live')), el('a', { class: 'btn', href: '#/date', onclick: closeAll }, t('selectOccasion'))),
-      row(t('scripture'), null, el('span', { class: 'badge' }, 'World English Bible')),
+      row(t('scripture'), null, el('span', { class: 'badge' }, 'NKJV')),
       el('div', { class: 'sr' }, el('button', { class: 'btn', onclick: () => { S = JSON.parse(JSON.stringify(DEFAULTS)); refresh(); } }, t('reset'))));
     saintSettings(body, row);
     directorSettings(body, row);
@@ -2211,7 +2133,9 @@
   function init() {
     loadSettings(); applyTheme();
     $('#btnBack').onclick = () => {
-      if (location.hash.startsWith('#/doc/') && current.node) go('#/n/' + current.node.id);
+      if (location.hash.startsWith('#/doc/') && /^(?:catalog-)?song-\d+$/.test(current.id || '')) go('#/songs');
+      else if (location.hash.startsWith('#/doc/') && /^bible:/.test(current.id || '')) go('#/bible/' + encodeURIComponent(current.id.split(':')[1]));
+      else if (location.hash.startsWith('#/doc/') && current.node) go('#/n/' + current.node.id);
       else if (history.length > 1) history.back(); else go('#/');
     };
     $('#barTitle').onclick = () => go('#/');

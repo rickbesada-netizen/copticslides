@@ -330,3 +330,17 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 .bibleown { margin: 4px 0 18px; }
 .bibleown .btn { margin-top: 6px; }
 .chapgrid a::before { content: none !important; }
+
+/* Built-in praise and worship index */
+.song-filters{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:0 16px 10px}
+.song-filters select{min-width:0;max-width:100%;flex:1}
+.song-filters .btn.on{font-weight:bold;border:2px solid currentColor}
+.song-letters{display:flex;align-items:center;flex-wrap:wrap;gap:5px;padding:4px 16px 12px}
+.song-letters .chip{min-width:32px;min-height:34px;padding:4px 8px}
+.song-letters .chip.on{font-weight:bold;border:2px solid currentColor}
+.song-index-row{display:flex;align-items:center;border-bottom:1px solid var(--line,#ccc)}
+.song-index-row .li{flex:1;min-width:0;border-bottom:0}
+.song-index-row .li .t{overflow-wrap:anywhere}
+.song-star{background:none;border:0;color:inherit;font:24px var(--ui);min-width:48px;min-height:48px;cursor:pointer}
+.song-star[aria-pressed="true"]{color:#b18b38}
+.song-index-row .song-star:focus-visible,.song-letters button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
