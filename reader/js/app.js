@@ -1677,7 +1677,13 @@
         row.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleSection(row); } };
       }
       // a language with no text in this row gives its space to the others
-      const own = cols.filter(c => hasCol(r, c));
+      // lay out only the formats this slide actually has: three or fewer get a column each (English-letter
+      // lines in the middle, Arabic script on the right); more than three stack under each other
+      const groups = LANGUAGE_SLOTS.map(sl => S.languageSlots[sl.key].filter(c => hasCol(r, c))).filter(v => v.length);
+      const flat = groups.flat(), SIDE = { en: 0, cop: 1, cop_lat: 1, ar_lat: 2, cop_ar: 3, en_ar: 3, ar: 4 };
+      const own = S.extra === 'cols' ? flat
+        : S.extra === 'auto' && flat.length <= 3 ? flat.map((c, i) => [c, i]).sort((x, y) => (SIDE[x[0]] ?? 2) - (SIDE[y[0]] ?? 2) || x[1] - y[1]).map(x => x[0])
+        : groups.map(v => v.join('+'));
       if (own.length) {
         // ... but Coptic always keeps its own column, so the three languages never change places
         const fixed = own.length < cols.length && own.some(c => mainOf(c) === 'cop') && !stack;
@@ -2125,7 +2131,13 @@
     else if (r.kind === 'heading') { const h = el('div', { class: 'p-head' }); cols.forEach(c => { const d = cellFor(r, c); if (d.textContent.trim()) h.append(d); }); stage.append(h); }
     else {
       const wrap = r.kind === 'rubric' ? el('div', { class: 'p-rubric', style: 'display:contents' }) : null;
-      const own = cols.filter(c => hasCol(r, c));
+      // lay out only the formats this slide actually has: three or fewer get a column each (English-letter
+      // lines in the middle, Arabic script on the right); more than three stack under each other
+      const groups = LANGUAGE_SLOTS.map(sl => S.languageSlots[sl.key].filter(c => hasCol(r, c))).filter(v => v.length);
+      const flat = groups.flat(), SIDE = { en: 0, cop: 1, cop_lat: 1, ar_lat: 2, cop_ar: 3, en_ar: 3, ar: 4 };
+      const own = S.extra === 'cols' ? flat
+        : S.extra === 'auto' && flat.length <= 3 ? flat.map((c, i) => [c, i]).sort((x, y) => (SIDE[x[0]] ?? 2) - (SIDE[y[0]] ?? 2) || x[1] - y[1]).map(x => x[0])
+        : groups.map(v => v.join('+'));
       stage.style.gridTemplateColumns = gridTemplate(own); stage.dataset.columns = String(own.length);
       own.forEach(c => { const d = cellFor(r, c); (wrap || stage).append(d); });
       if (wrap) stage.append(wrap);
