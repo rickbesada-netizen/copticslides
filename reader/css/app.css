@@ -344,3 +344,26 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 .song-star{background:none;border:0;color:inherit;font:24px var(--ui);min-width:48px;min-height:48px;cursor:pointer}
 .song-star[aria-pressed="true"]{color:#b18b38}
 .song-index-row .song-star:focus-visible,.song-letters button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+
+/* Songbook: fixed language columns, clean stanza spacing and shared line baselines. */
+.song-document { --song-gap: clamp(18px,3vw,44px); --song-font: var(--fs); }
+.song-document .colhdr,.song-document .rows { max-width: 1200px; margin-inline:auto; padding-inline:clamp(18px,4vw,36px); }
+.song-document.song-single .colhdr,.song-document.song-single .rows { max-width:780px; }
+.song-document .colhdr { column-gap:var(--song-gap); padding-block:12px; border-bottom:1px solid var(--line); }
+.song-document .row.heading { margin: 14px 0 4px; }
+.song-document .row.song { display:block; padding:18px 0; }
+.song-stanza { display:grid; grid-template-columns:repeat(var(--song-cols),minmax(0,1fr)); column-gap:var(--song-gap,clamp(18px,3vw,44px)); row-gap:.28em; align-items:start; min-width:0; }
+.song-lyric { min-width:0; font:400 var(--song-font,var(--fs))/1.6 var(--en); white-space:pre-line; overflow-wrap:anywhere; unicode-bidi:isolate; text-align:left; }
+.song-lyric-ar { font-family:var(--ar); color:var(--ar-ink); text-align:right; }
+.song-lyric-ar_lat { color:var(--ink2); }
+.song-stanza-stack { grid-template-columns:minmax(0,1fr); row-gap:14px; }
+.song-stanza-stack .song-lyric[data-label]::before { content:attr(data-label); display:block; margin-bottom:4px; color:var(--muted); font:600 12px/1.35 var(--ui); }
+.song-document.song-stack .colhdr { display:none; }
+.song-document.song-stack .row.song { padding:20px 0; }
+.song-stage { --song-gap:clamp(16px,3vw,48px); direction:ltr; }
+.song-stage .song-stanza { align-self:center; }
+.song-stage .song-lyric { text-align:center; color:#f7f2e8; line-height:1.42; }
+.song-stage .song-lyric-ar { color:#bfe3cb; }
+.song-stage .song-lyric-ar_lat { color:#e0d2dc; }
+.song-stage .song-slide-title { font:700 var(--song-font,48px)/1.2 var(--ui); text-align:center; overflow-wrap:anywhere; }
+.song-stage .song-stanza-stack .song-lyric[data-label]::before { color:#d1b9cc; }

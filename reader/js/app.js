@@ -82,7 +82,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = 'nkjv-songs-20261225';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = 'song-layout-20261225';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -393,13 +393,13 @@
   // Keep older device-only song links and selections intact; catalogue IDs are independent.
   const legacySongs = () => SongDB.get('deck').then(d => d && Array.isArray(d.songs) ? d.songs : []).catch(() => []);
   async function songs() {
-    if (!SONGS) SONGS = Promise.all([getJSON('data/song-index.json'), legacySongs()]).then(([d, legacy]) => {
+    if (!SONGS) SONGS = Promise.all([getJSON('data/song-catalogue-v2.json'), legacySongs()]).then(([d, legacy]) => {
       const list = d.songs.slice(), titles = new Set(list.map(s => norm(s.title)));
       legacy.forEach((s, i) => {
         if (s.title && Array.isArray(s.slides) && !titles.has(norm(s.title))) list.push({ ...s, id: 'song-' + i, label: s.title, category: 'Personal songs' });
       });
       return { songs: list };
-    }).catch(e => { SONGS = null; cache.delete('data/song-index.json'); throw e; });
+    }).catch(e => { SONGS = null; cache.delete('data/song-catalogue-v2.json'); throw e; });
     return SONGS;
   }
   const getFavorites = deck => { try { const old=JSON.parse(localStorage.getItem('praise-favorites') || '[]'); return new Set(deck.songs.filter(s=>old.includes(s.id) || old.some(x=>norm(x)===norm(s.title))).map(s=>s.id)); } catch (e) { return new Set(); } };
@@ -432,7 +432,7 @@
         if (L !== section) { box.append(el('div', { class: 'sh' }, L)); section = L; }
         const starred = favorites.has(song.id);
         box.append(el('div', {class:'song-index-row'},
-          el('a',{class:'li',href:'#/doc/'+song.id},el('span',{class:'t'},song.label || song.title),el('span',{class:'a',style:'direction:ltr;font-family:var(--ui);font-size:13px'},song.slides.length+' slides')),
+          el('a',{class:'li',href:'#/doc/'+song.id},el('span',{class:'t'},song.label || song.title),el('span',{class:'a',style:'direction:ltr;font-family:var(--ui);font-size:13px'},(song.verses || song.slides).length+' slides')),
           el('button',{class:'song-star','aria-label':(starred?'Remove favorite: ':'Favorite: ')+song.title,'aria-pressed':String(starred),onclick:()=>{const k=song.id;if(favorites.has(k))favorites.delete(k);else favorites.add(k);saveFavorites(favorites);draw();}},starred?'★':'☆')));
       }
       if (!matched.length) box.append(el('p',{class:'note'},ar?'لا توجد نتائج':'No songs match your search.'));
@@ -441,16 +441,41 @@
     draw();
     view.replaceChildren(el('h2',{class:'ctitle'},ar?'فهرس الترانيم':'Praise & Worship'),el('div',{class:'sbox'},q),el('div',{class:'song-filters'},cat,fav),az,count,box);
   }
+  const isSongDoc = id => /^(?:catalog-)?song-\d+$/.test(id || '');
+  const SONG_COLS = ['en','ar_lat','ar'];
+  const songLabel = c => c === 'ar_lat' ? (S.ui === 'ar' ? 'اللفظ بالحروف اللاتينية' : 'Transliteration') : t('col_' + c);
+  const songColumns = rows => SONG_COLS.filter(c => rows.some(r => r.kind !== 'heading' && r[c]));
   function songRows(s) {
-    const hasArabic = x => /[\u0600-\u06ff]/.test(x);
     const rows = [{kind:'heading',en:s.label || s.title}];
-    for (let i=0;i<s.slides.length;i++) {
-      const slide=s.slides[i], arText=s.arabicSlides && s.arabicSlides[i];
-      if (arText) { rows.push({en:slide,ar:arText,cls:'song'}); continue; }
-      const lines=slide.split('\n'), ar=lines.filter(hasArabic), en=lines.filter(x=>!hasArabic(x));
-      rows.push({en:en.join('\n'),ar:ar.join('\n'),cls:'song'});
+    const hasArabic = x => /[\u0600-\u06ff]/.test(x);
+    const verses = s.verses || s.slides.map((slide,i) => {
+      const arText=s.arabicSlides && s.arabicSlides[i], lines=slide.split('\n');
+      return arText ? {en:lines,ar:arText.split('\n'),aligned:lines.length===arText.split('\n').length}
+        : {en:lines.filter(x=>!hasArabic(x)),ar:lines.filter(hasArabic)};
+    });
+    for (const verse of verses) {
+      const row={cls:'song',songVerse:true,songAligned:!!verse.aligned};
+      for (const c of SONG_COLS) if (verse[c] && verse[c].length) row[c]=verse[c].join('\n');
+      rows.push(row);
     }
     return rows;
+  }
+  // Unlike prayers, a song has only its supplied languages. Keep the same columns
+  // throughout the document, and align individual lines only where the source does.
+  function songStanza(r, cols, stack = false) {
+    const selected = stack ? cols.filter(c=>r[c]) : cols;
+    const lyrics = el('div',{class:'song-stanza'+(stack?' song-stanza-stack':''),style:'--song-cols:'+selected.length+';'});
+    const add = (c, value, label) => {
+      const d=el('div',{class:'song-lyric song-lyric-'+c,dir:c==='ar'?'rtl':'ltr',lang:c==='ar'?'ar':c==='ar_lat'?'ar-Latn':'en','data-label':label?songLabel(c):null},value);
+      lyrics.append(d);
+    };
+    if (r.songAligned && !stack && selected.length>1) {
+      const lines=selected.map(c=>r[c]?r[c].split('\n'):[]);
+      for(let i=0;i<Math.max(...lines.map(a=>a.length));i++) selected.forEach((c,k)=>add(c,lines[k][i]||'',false));
+    } else {
+      for(const c of selected) add(c,r[c]||'',stack && selected.length>1);
+    }
+    return lyrics;
   }
   async function songDoc(id) {
     let s;
@@ -1564,12 +1589,13 @@
   function renderDoc() {
     const { rows, title } = current;
     const vis = rows.filter(roleVisible);
-    const cols = activeCols(vis);
+    const song = isSongDoc(current.id);
+    const cols = song ? songColumns(vis) : activeCols(vis);
     current.cols = cols;
-    const stack = useStack(cols);
+    const stack = song ? (cols.length>1 && (S.layout==='stack' || window.innerWidth<700)) : useStack(cols);
     const tpl = gridTemplate(cols);
     const head = el('div', { class: 'dhead' }, el('div', { class: 't' }, title.en), el('div', { class: 'a', dir: 'rtl' }, title.ar));
-    const hdr = el('div', { class: 'colhdr', style: `grid-template-columns:${tpl}` }, cols.map(c => el('span', { class: RTL_COLS.has(mainOf(c)) ? 'rtl' : '', title: colLabel(c) }, t('col_' + mainOf(c)) + (parts(c).length > 1 ? ' +' + (parts(c).length - 1) : ''))));
+    const hdr = el('div', { class: 'colhdr', style: `grid-template-columns:${tpl}` }, cols.map(c => el('span', { class: RTL_COLS.has(mainOf(c)) ? 'rtl' : '', title: colLabel(c) }, song ? songLabel(c) : t('col_' + mainOf(c)) + (parts(c).length > 1 ? ' +' + (parts(c).length - 1) : ''))));
     const list = el('div', { class: 'rows' });
     const frag = document.createDocumentFragment();
     for (const r of vis) {
@@ -1585,6 +1611,12 @@
         row.title = S.ui === 'ar' ? 'اضغط للطي أو التوسيع' : 'Tap to collapse or expand this prayer';
         row.onclick = () => toggleSection(row);
         row.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleSection(row); } };
+      }
+      if (song) {
+        row.style.gridTemplateColumns='minmax(0,1fr)';
+        if (r.kind==='heading') { row.append(cellFor(r,'en')); }
+        else { row.append(songStanza(r,cols,stack)); }
+        frag.append(row); continue;
       }
       // a language with no text in this row gives its space to the others
       // lay out only the formats this slide actually has: three or fewer get a column each (English-letter
@@ -1607,7 +1639,7 @@
       frag.append(row);
     }
     list.append(frag);
-    const container = el('div', { class: 'language-reader' + (stack ? ' stack' : cols.length > 1 ? ' side' : ''), dir: 'ltr', lang: 'en', style: stack ? '' : `--fs:${colFont(cols.length)}px` }, hdr, list);
+    const container = el('div', { class: 'language-reader' + (song ? ' song-document'+(cols.length===1?' song-single':'')+(stack?' song-stack':'') : (stack ? ' stack' : cols.length > 1 ? ' side' : '')), dir: 'ltr', lang: 'en', style: song ? '' : stack ? '' : `--fs:${colFont(cols.length)}px` }, hdr, list);
     const order = nodeDocs(current.node);
     const k = order.indexOf(current.id);
     const prev = order[k - 1], next = order[k + 1];
@@ -1616,7 +1648,7 @@
       next ? el('a', { class: 'nx', href: '#/doc/' + next }, el('small', {}, t('next') + ' ›'), tt(LIB.docs[next].title)) : el('span'));
     const notes = [];
     for (const c of cols.flatMap(parts)) if (!rows.some(r=>r.kind!=='role'&&hasCol(r,c))) notes.push(t('col_'+c)+': text unavailable in this document.');
-    if (cols.flatMap(parts).some(c => ['cop_lat', 'cop_ar', 'ar_lat', 'en_ar'].includes(c))) notes.push(t('phonApprox'));
+    if (!song && cols.flatMap(parts).some(c => ['cop_lat', 'cop_ar', 'ar_lat', 'en_ar'].includes(c))) notes.push(t('phonApprox'));
     if (cols.flatMap(parts).includes('cop') && rows.some(r => r.cop_img && r.cop_img.length)) notes.push(S.copScan ? t('copticImg') : t('copOcrNote'));
     if (rows.some(r => r.cls === 'verse' && r.en)) {
       const sources = new Set(rows.filter(r=>r.cls==='verse' && r.en).map(r=>r.source).filter(Boolean));
@@ -2011,7 +2043,7 @@
     // Excluding standalone markers prevents duplicate slides and incorrect counts.
     pRows = pRows.filter(r => r.kind !== 'role' && r.kind !== 'link');
     // never give a slide to a stray word or two: join it onto the slide before
-    pRows = pRows.reduce((out, r) => {
+    if (!isSongDoc(current.id)) pRows = pRows.reduce((out, r) => {
       const p = out[out.length - 1], has = current.cols.filter(c => hasCol(r, c));
       const small = !r.kind && !r.img && has.length === 1 && colText(r, mainOf(has[0])).trim().split(/\s+/).length <= 3;
       const k = small && mainOf(has[0]);
@@ -2043,6 +2075,16 @@
     let r = pRows[pIdx];
     if (!r) { stage.append(el('div', {class:'p-head'}, 'No visible prayer rows. Expand a section or change display settings.')); return; }
     const cols = current.cols.slice();
+    const song = isSongDoc(current.id);
+    stage.classList.toggle('song-stage',song);
+    if (song) {
+      stage.style.gridTemplateColumns='minmax(0,1fr)';
+      stage.dataset.columns=String(cols.length);
+      if (r.kind==='heading') stage.append(el('div',{class:'song-slide-title'},r.en));
+      else stage.append(songStanza(r,cols,window.innerWidth<700 && cols.length>1));
+      fitSongStage(stage); return;
+    }
+    stage.style.removeProperty('--song-font');
     stage.style.gridTemplateColumns = gridTemplate(cols);
     stage.dataset.columns = String(cols.length);
     let roleRow = null;
@@ -2068,6 +2110,14 @@
   }
   // Make the words as large as the screen allows: the biggest size at which everything fits, then each
   // shorter column grows on its own (up to a third larger) to fill its share of the height.
+  function fitSongStage(stage) {
+    // One shared font size: never independently enlarge columns and lose line alignment.
+    const set = n=>stage.style.setProperty('--song-font',n+'px');
+    const fits = ()=>stage.scrollHeight <= stage.clientHeight+2 && stage.scrollWidth <= stage.clientWidth+2;
+    let lo=14,hi=Math.min(76,stage.clientHeight/3.2);
+    for(let i=0;i<13 && hi-lo>.5;i++) { const m=(lo+hi)/2;set(m);if(fits())lo=m;else hi=m; }
+    set(lo);
+  }
   function fitStage(stage) {
     const tops = [...stage.children].flatMap(ch => ch.classList.contains('cell') ? [ch] : [...ch.querySelectorAll(':scope > .cell')]);
     const scaleOf = c => c.classList.contains('sub') ? .9 : c.classList.contains('ar') || c.classList.contains('cop_ar') || c.classList.contains('en_ar') ? 1.08 : 1;
