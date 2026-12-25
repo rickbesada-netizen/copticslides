@@ -128,7 +128,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = '6932552158';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = 'fd241cb03f';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -1189,9 +1189,10 @@
     return res;
   }
   async function forToday0(id, rows) {
+    // remember each row's place in the book before anything is added or moved, so search results land on it
+    rows = rows.map((r, i) => r._r != null ? r : Object.assign({ _r: i }, r));
     rows = await withDayTheotokia(id, rows);
     rows = await withSaintPraxis(rows);
-    rows = rows.map((r, i) => Object.assign({ _r: i }, r));
     const has = SMART_DOC(id) && rows.some(r => r.w || r.kind === 'slot' || r.sub) || (/^rd-l-(acts|pg|synax)$/.test(id));
     const info = { on: has, hiddenSaints: 0 };
     if (!has || !S.smart) { rows = await withAspasmos(id, rows.filter(r => r.kind !== 'slot')); return { rows, info }; }
@@ -1700,9 +1701,11 @@
     renderDoc();
     buildToc();
     if (rowFocus != null) {
-      const hit = current.rows.find(x => x._r != null && x._r >= rowFocus) || { _i: rowFocus };
-      const r = view.querySelector(`.row[data-i="${hit._i}"]`);
-      if (r) { r.scrollIntoView({ block: 'center' }); r.classList.add('flash'); }
+      const hit = current.rows.find(x => x._r === rowFocus) || current.rows.find(x => x._r != null && x._r >= rowFocus) || { _i: rowFocus };
+      let r = view.querySelector(`.row[data-i="${hit._i}"]`);
+      // open a folded-up hymn so the result can be seen
+      if (r && !r.offsetParent) { view.querySelectorAll('.row.heading.closed').forEach(h => { if (+h.dataset.i < +hit._i) h.click(); }); r = view.querySelector(`.row[data-i="${hit._i}"]`); }
+      if (r) setTimeout(() => { r.scrollIntoView({ block: 'center' }); r.classList.add('flash'); }, 60);
     }
     if ((S.mode === 'slides' || $('#present').classList.contains('on')) && rowFocus == null) presentOpen(0, false);
   }
