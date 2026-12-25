@@ -2176,11 +2176,15 @@
     const setCell = (c, sz) => { if (c.classList.contains('grp')) c.querySelectorAll(':scope > .cell').forEach(x => { x.style.fontSize = sz * scaleOf(x) + 'px'; }); else c.style.fontSize = sz * scaleOf(c) + 'px'; };
     const all = sz => { stage.querySelectorAll('.cell').forEach(c => { if (!c.closest('.grp') || c.classList.contains('grp')) setCell(c, sz); }); };
     const fits = () => stage.scrollHeight <= stage.clientHeight + 2 && [...stage.querySelectorAll('.cell')].every(c => c.scrollWidth <= c.clientWidth + 2);
+    // a verse of short lines (Amen Alleluia, madayeh, psalis…) keeps each line on its own line on the slide
+    const leaves = [...stage.querySelectorAll('.cell')].filter(c => !c.classList.contains('grp'));
+    leaves.forEach(c => { const ls = c.textContent.split('\n').map(x => x.trim()).filter(Boolean); c.classList.toggle('keeplines', ls.length >= 2 && ls.every(x => x.length <= 52)); });
     const min = window.innerWidth <= 600 ? 12.5 : 13, max = Math.max(min, stage.clientHeight / 3.2);
     let lo = min, hi = max;
     all(hi); if (fits()) lo = hi;
     else for (let k = 0; k < 14 && hi - lo > 0.5; k++) { const m = (lo + hi) / 2; all(m); if (fits()) lo = m; else hi = m; }
     all(lo);
+    if (!fits() && stage.querySelector('.keeplines')) { stage.querySelectorAll('.keeplines').forEach(c => c.classList.remove('keeplines')); lo = min; hi = max; for (let k = 0; k < 14 && hi - lo > 0.5; k++) { const m = (lo + hi) / 2; all(m); if (fits()) lo = m; else hi = m; } all(lo); }
     if (tops.length > 1 && lo < max) for (const c of tops) {
       let a = lo, b = Math.min(max, lo * 1.35);
       for (let k = 0; k < 8 && b - a > 0.5; k++) { const m = (a + b) / 2; setCell(c, m); if (fits()) a = m; else b = m; }

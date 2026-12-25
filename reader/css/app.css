@@ -380,3 +380,6 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 .cell .vno { color: var(--head, #e6b85c); font-weight: 600; font-size: .82em; opacity: .9; white-space: nowrap; unicode-bidi: isolate; }
 .row:has(.vno) { border-top: 1px solid color-mix(in srgb, var(--head, #e6b85c) 35%, transparent); }
 .present-stage .cell .vno { color: #e6b85c; opacity: 1; }
+
+/* slides: short-line verses keep one line per line */
+.present-stage .cell.keeplines { white-space: pre; overflow-wrap: normal; line-height: 1.5; }
