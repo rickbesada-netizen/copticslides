@@ -1,12 +1,12 @@
 /* Coptic Slides home site: the home page, calendar, Synaxarium list, Praise & Worship and Bible pages
    are kept for offline use. The reader (/reader/) has its own service worker, which keeps the whole
    library; it is registered from the home page too, so the reader is ready offline even if it was never opened. */
-const CACHE = 'coptic-slides-shell-v5';
+const CACHE = 'coptic-slides-shell-v6';
 const CORE = ['/', '/index.html', '/manifest.webmanifest', '/icons/app-icon.svg',
   '/praise/', '/praise/native/', '/bible/', '/bible/native/', '/readings/',
   '/assets/calendar.js', '/assets/coptic-synaxarium.json', '/assets/sections.json', '/assets/priest-index.json',
   '/reader/theme/coptic.css', '/reader/theme/tapestry.svg', '/reader/theme/mark.svg', '/reader/theme/clavus.svg', '/reader/theme/band.svg', '/reader/theme/roundel.svg',
-  '/reader/data/library.json'];
+  '/reader/data/library.json', '/reader/data/fathers.json', '/reader/js/patristics.js', '/reader/css/fathers.css'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => Promise.all(CORE.map(u => fetch(u, { cache: 'no-store' }).then(r => r.ok && c.put(u, r)).catch(() => {})))).then(() => self.skipWaiting()));
 });
