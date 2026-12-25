@@ -2145,7 +2145,10 @@
       const own = S.extra === 'cols' ? flat
         : S.extra === 'auto' && flat.length <= 3 ? flat.map((c, i) => [c, i]).sort((x, y) => (SIDE[x[0]] ?? 2) - (SIDE[y[0]] ?? 2) || x[1] - y[1]).map(x => x[0])
         : groups.map(v => v.join('+'));
-      stage.style.gridTemplateColumns = gridTemplate(own); stage.dataset.columns = String(own.length);
+      // phone held upright: the languages go one above the other, each across the full width
+      const portrait = own.length > 1 && window.innerHeight > window.innerWidth * 1.15;
+      stage.style.gridTemplateColumns = portrait ? 'minmax(0,1fr)' : gridTemplate(own); stage.dataset.columns = String(portrait ? 1 : own.length);
+      stage.classList.toggle('stacked', portrait);
       own.forEach(c => { const d = cellFor(r, c); (wrap || stage).append(d); });
       if (wrap) stage.append(wrap);
     }

@@ -383,3 +383,7 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 
 /* slides: short-line verses keep one line per line */
 .present-stage .cell.keeplines { white-space: pre; overflow-wrap: normal; line-height: 1.5; }
+
+/* slides in portrait: languages stacked, a faint line between them */
+.present-stage.stacked { align-content: center; row-gap: .2em; }
+.present-stage.stacked > .cell + .cell, .present-stage.stacked > .p-rubric > .cell + .cell { border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent); padding-top: .35em; }
