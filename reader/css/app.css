@@ -372,3 +372,6 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 .song-stage .song-stanza-aligned .song-lyric { text-align:left; }
 .song-stage .song-stanza-aligned .song-lyric-ar { text-align:right; }
 .song-stage.song-fit-nowrap .song-lyric { white-space:nowrap; overflow-wrap:normal; }
+
+.song-lyric-src { color:var(--ink2); }
+.song-stage .song-lyric-src { color:#e0d2dc; }

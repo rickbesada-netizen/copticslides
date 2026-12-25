@@ -82,7 +82,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = '98533ec87f';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '358ad2fefb';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -389,17 +389,17 @@
     async get(k) { const db = await this.open(); return new Promise(res => { const q = db.transaction('kv').objectStore('kv').get(k); q.onsuccess = () => { db.close(); res(q.result); }; q.onerror = () => { db.close(); res(undefined); }; }); }
   };
   let SONGS = null;
-  const norm = s => String(s || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  const norm = s => String(s || '').normalize('NFKC').toLowerCase().replace(/[\u064b-\u065f\u0670\u06d6-\u06ed]/g,'').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
   // Keep older device-only song links and selections intact; catalogue IDs are independent.
   const legacySongs = () => SongDB.get('deck').then(d => d && Array.isArray(d.songs) ? d.songs : []).catch(() => []);
   async function songs() {
-    if (!SONGS) SONGS = Promise.all([getJSON('data/song-catalogue-v2.json'), legacySongs()]).then(([d, legacy]) => {
+    if (!SONGS) SONGS = Promise.all([Promise.all(['data/song-catalogue-v3-1.json','data/song-catalogue-v3-2.json'].map(getJSON)).then(parts=>({songs:parts.flatMap(x=>x.songs)})).catch(()=>getJSON('data/song-catalogue-v2.json')), legacySongs()]).then(([d, legacy]) => {
       const list = d.songs.slice(), titles = new Set(list.map(s => norm(s.title)));
       legacy.forEach((s, i) => {
         if (s.title && Array.isArray(s.slides) && !titles.has(norm(s.title))) list.push({ ...s, id: 'song-' + i, label: s.title, category: 'Personal songs' });
       });
       return { songs: list };
-    }).catch(e => { SONGS = null; cache.delete('data/song-catalogue-v2.json'); throw e; });
+    }).catch(e => { SONGS = null; cache.delete('data/song-catalogue-v3-1.json'); cache.delete('data/song-catalogue-v3-2.json'); cache.delete('data/song-catalogue-v2.json'); throw e; });
     return SONGS;
   }
   const getFavorites = deck => { try { const old=JSON.parse(localStorage.getItem('praise-favorites') || '[]'); return new Set(deck.songs.filter(s=>old.includes(s.id) || old.some(x=>norm(x)===norm(s.title))).map(s=>s.id)); } catch (e) { return new Set(); } };
@@ -421,7 +421,7 @@
     const initial = x => /^[A-Za-z]/.test(x.title) ? x.title[0].toUpperCase() : '#';
     const letters = ['', ...new Set(sorted.map(initial))];
     function draw() {
-      const f = norm(q.value), matched = sorted.filter(s => (!f || norm(s.label + ' ' + s.slides.join(' ') + ' ' + (s.arabicSlides || []).join(' ')).includes(f)) &&
+      const f = norm(q.value), matched = sorted.filter(s => (!f || norm(s.label + ' ' + s.slides.join(' ') + ' ' + (s.arabicSlides || []).join(' ') + ' ' + (s.verses || []).flatMap(v => ['en','ar','ar_lat','src'].flatMap(c => v[c] || [])).join(' ')).includes(f)) &&
         (!cat.value || s.category === cat.value) && (!onlyFav || favorites.has(s.id)) && (!letter || initial(s) === letter));
       count.textContent = ar ? matched.length + ' من ' + sorted.length + ' ترنيمة' : matched.length + ' of ' + sorted.length + ' songs & prayers';
       fav.setAttribute('aria-pressed', String(onlyFav)); fav.classList.toggle('on',onlyFav);
@@ -442,8 +442,12 @@
     view.replaceChildren(el('h2',{class:'ctitle'},ar?'فهرس الترانيم':'Praise & Worship'),el('div',{class:'sbox'},q),el('div',{class:'song-filters'},cat,fav),az,count,box);
   }
   const isSongDoc = id => /^(?:catalog-)?song-\d+$/.test(id || '');
-  const SONG_COLS = ['en','ar_lat','ar'];
-  const songLabel = c => c === 'ar_lat' ? (S.ui === 'ar' ? 'اللفظ بالحروف اللاتينية' : 'Transliteration') : t('col_' + c);
+  const SONG_COLS = ['en','src','ar_lat','ar'];
+  const songLabel = (c, translation = false) => {
+    const name = c === 'ar_lat' ? (S.ui === 'ar' ? 'اللفظ بالحروف اللاتينية' : 'Transliteration') :
+      c === 'src' ? (S.ui === 'ar' ? 'النص الأصلي' : 'Original lyrics') : t('col_' + c);
+    return translation ? name + (S.ui === 'ar' ? ' (ترجمة)' : ' (translation)') : name;
+  };
   const songColumns = rows => SONG_COLS.filter(c => rows.some(r => r.kind !== 'heading' && r[c]));
   function songRows(s) {
     const rows = [{kind:'heading',en:s.label || s.title}];
@@ -454,7 +458,7 @@
         : {en:lines.filter(x=>!hasArabic(x)),ar:lines.filter(hasArabic)};
     });
     for (const verse of verses) {
-      const row={cls:'song',songVerse:true,songAligned:!!verse.aligned};
+      const row={cls:'song',songVerse:true,songAligned:!!verse.aligned,songTranslated:verse.translated || []};
       for (const c of SONG_COLS) if (verse[c] && verse[c].length) row[c]=verse[c].join('\n');
       rows.push(row);
     }
@@ -466,7 +470,7 @@
     const selected = stack ? cols.filter(c=>r[c]) : cols;
     const lyrics = el('div',{class:'song-stanza'+(stack?' song-stanza-stack':r.songAligned&&selected.length>1?' song-stanza-aligned':''),style:'--song-cols:'+selected.length+';'});
     const add = (c, value, label) => {
-      const d=el('div',{class:'song-lyric song-lyric-'+c,dir:c==='ar'?'rtl':'ltr',lang:c==='ar'?'ar':c==='ar_lat'?'ar-Latn':'en','data-label':label?songLabel(c):null},value);
+      const d=el('div',{class:'song-lyric song-lyric-'+c,dir:c==='ar'?'rtl':'ltr',lang:c==='ar'?'ar':c==='ar_lat'?'ar-Latn':c==='src'?null:'en','data-label':label?songLabel(c,(r.songTranslated||[]).includes(c)):null},value);
       lyrics.append(d);
     };
     if (r.songAligned && !stack && selected.length>1) {
@@ -1544,6 +1548,28 @@
   }
 
   // ------------------------------------------------------------------ document
+  // Only fill missing text in documents found in the Melodies category; never
+  // replace existing translations, Coptic text or Scripture.
+  function isMelodyDoc(id,lib=LIB) {
+    const seen=new Set(), visit=node=>{
+      if (seen.has(node)) return false;
+      seen.add(node);
+      return (lib.nodes[node]?.items || []).some(item=>item.doc===id || (item.node && visit(item.node)));
+    };
+    return visit('melodies');
+  }
+  async function addMelodyTranslations(id,rows) {
+    if (!isMelodyDoc(id)) return rows;
+    let map;
+    try { map=await getJSON('data/melody-translations-v1.json'); }
+    catch(e) { cache.delete('data/melody-translations-v1.json'); return rows; }
+    return rows.map(r=>{
+      if (r.kind || r.source || r.img) return r;
+      const own = (d,k)=>k && Object.prototype.hasOwnProperty.call(d,k) ? d[k] : '';
+      const ar=!r.ar && own(map.byEnglish,r.en), en=!r.en && own(map.byArabic,r.ar);
+      return ar ? {...r,ar,melodyTranslated:true} : en ? {...r,en,melodyTranslated:true} : r;
+    });
+  }
   async function viewDoc(id, rowFocus) {
     await library();
     view.replaceChildren(el('div', { class: 'empty' }, t('loading')));
@@ -1554,7 +1580,7 @@
     if (!isStaticText) today.rows = await withReadings(id, today.rows);
     const found = rowFocus != null && (res.sec.rows[rowFocus] || {}).q;      // a search result inside a silent prayer opens with it
     today.rows = leaveQuiet(today.rows, today.info, found).map(r => r.kind === 'rubric' && SPOKEN.test(r.en || '') ? Object.assign({}, r, { cls: ((r.cls || '') + ' spoken').trim() }) : r);
-    res.sec = Object.assign({}, res.sec, { rows: isStaticText ? today.rows : withWorshipVerb(await withExtras(id, today.rows)) });
+    res.sec = Object.assign({}, res.sec, { rows: isStaticText ? today.rows : withWorshipVerb(await addMelodyTranslations(id,await withExtras(id, today.rows))) });
     // the season's Paralex (Mohayar) belongs in the Liturgy, not on the Synaxarium page
     if (id === 'rd-l-synax') { let skip = false; res.sec.rows = res.sec.rows.filter(r => { if (r.kind === 'heading') skip = /^Paralex\b|Mohayar/i.test(r.en || ''); return !skip; }); }
     if (!isStaticText) await translateRows(res.sec.rows);
@@ -1595,7 +1621,7 @@
     const stack = song ? (cols.length>1 && (S.layout==='stack' || window.innerWidth<700)) : useStack(cols);
     const tpl = gridTemplate(cols);
     const head = el('div', { class: 'dhead' }, el('div', { class: 't' }, title.en), el('div', { class: 'a', dir: 'rtl' }, title.ar));
-    const hdr = el('div', { class: 'colhdr', style: `grid-template-columns:${tpl}` }, cols.map(c => el('span', { class: RTL_COLS.has(mainOf(c)) ? 'rtl' : '', title: colLabel(c) }, song ? songLabel(c) : t('col_' + mainOf(c)) + (parts(c).length > 1 ? ' +' + (parts(c).length - 1) : ''))));
+    const hdr = el('div', { class: 'colhdr', style: `grid-template-columns:${tpl}` }, cols.map(c => el('span', { class: RTL_COLS.has(mainOf(c)) ? 'rtl' : '', title: song ? songLabel(c,rows.some(r=>(r.songTranslated||[]).includes(c))) : colLabel(c) }, song ? songLabel(c,rows.some(r=>(r.songTranslated||[]).includes(c))) : t('col_' + mainOf(c)) + (parts(c).length > 1 ? ' +' + (parts(c).length - 1) : ''))));
     const list = el('div', { class: 'rows' });
     const frag = document.createDocumentFragment();
     for (const r of vis) {
@@ -1647,7 +1673,7 @@
       prev ? el('a', { href: '#/doc/' + prev }, el('small', {}, '‹ ' + t('prev')), tt(LIB.docs[prev].title)) : el('span'),
       next ? el('a', { class: 'nx', href: '#/doc/' + next }, el('small', {}, t('next') + ' ›'), tt(LIB.docs[next].title)) : el('span'));
     const notes = [];
-    for (const c of cols.flatMap(parts)) if (!rows.some(r=>r.kind!=='role'&&hasCol(r,c))) notes.push(t('col_'+c)+': text unavailable in this document.');
+    for (const c of song ? [] : cols.flatMap(parts)) if (!rows.some(r=>r.kind!=='role'&&hasCol(r,c))) notes.push(t('col_'+c)+': text unavailable in this document.');
     if (!song && cols.flatMap(parts).some(c => ['cop_lat', 'cop_ar', 'ar_lat', 'en_ar'].includes(c))) notes.push(t('phonApprox'));
     if (cols.flatMap(parts).includes('cop') && rows.some(r => r.cop_img && r.cop_img.length)) notes.push(S.copScan ? t('copticImg') : t('copOcrNote'));
     if (rows.some(r => r.cls === 'verse' && r.en)) {
@@ -1656,6 +1682,8 @@
       if (sources.has('WEB')) notes.push('World English Bible (fallback for unavailable English text).');
       notes.push('Arabic readings: Smith and Van Dyck.');
     }
+    const addedTranslations = rows.some(r => r.melodyTranslated || (r.songTranslated||[]).length);
+    if (addedTranslations) notes.unshift(S.ui==='ar' ? 'الترجمات المضافة تنقل المعنى وتشمل ترجمة آلية قد تحتاج إلى مراجعة؛ ليست نصوصاً معتمدة للترنيم.' : 'Added meaning translations include machine-translated text and may need review; they are not official singable versions.');
     const db = dayBar(current.today);
     view.replaceChildren(head, ...(db ? [db] : []), container, notes.length ? el('p', { class: 'note' }, notes.join(' ')) : '', pager);
     if (/^(?:catalog-)?song-\d+$/.test(current.id)) {
@@ -2038,7 +2066,7 @@
   let pIdx = 0, pRows = [], slideHash = '';
   function presentOpen(startRow = 0, full = true) {
     const collapsed = new Set(Array.from(view.querySelectorAll('.row.collapsed, .row.heading.closed'), n => Number(n.dataset.i)));
-    pRows = current.rows.filter(r => !collapsed.has(r._i) && roleVisible(r) && !(r.kind === 'rubric' && ((!S.comments && isNote(r)) || /scripture passage is displayed below its reference/i.test(r.en || ''))) && (r.img || r.kind === 'role' || r.kind === 'heading' || current.cols.some(c => hasCol(r, c))));
+    pRows = current.rows.filter(r => !collapsed.has(r._i) && roleVisible(r) && !(r.kind === 'rubric' && ((!S.comments && isNote(r)) || /scripture passage is displayed below its reference/i.test(r.en || ''))) && (r.img || r.kind === 'role' || r.kind === 'heading' || current.cols.some(c => isSongDoc(current.id) ? !!r[c] : hasCol(r, c))));
     // Role markers are already carried by prepareRows on each prayer.
     // Excluding standalone markers prevents duplicate slides and incorrect counts.
     pRows = pRows.filter(r => r.kind !== 'role' && r.kind !== 'link');
