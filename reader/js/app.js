@@ -891,7 +891,7 @@
       for (const [c, v] of verseList(spec)) {
         const ar = at(A, c, v), en = at(E, c, v);
         if (!ar && !en) continue;
-        const row = { cls: 'verse', source: E && E.source };
+        const row = { cls: 'verse', source: E && E.source, bibleRef: { book: r.book, chapter: c, verse: v } };
         if (en) row.en = v + ' ' + en;
         if (ar) { row.ar = arNum(String(v)) + ' ' + stripHarakat(ar); row.ar_lat = v + ' ' + (window.ArPhon ? ArPhon.arabicToPhonetic(ar, Translit.arabicToLatin) : Translit.arabicToLatin(ar)); }
         rows.push(row);
@@ -1451,6 +1451,7 @@
       const ctl = devControls('home', arrange('home', lib.home, itemKey).map(itemKey), itemKey(it), it._hidden, false); if (ctl) tl.append(ctl);
       return tl;
     }));
+    tiles.append(tileFor({href:'#/fathers',title:{en:'Sayings of the Fathers',ar:'أقوال الآباء'},icon:'bible'}));
     const guide = el('details',{class:'infopanel guide'},el('summary',{style:'cursor:pointer;font-weight:bold'},'Liturgical service index'),el('p',{},'Browse traditional service categories. Available texts open in the existing reader; categories without texts are marked unavailable.'));
     const categories = [['Agpeya','agpeya'],['Midnight Praise and Psalmody','praises|psalmody'],['Raising of Incense','incense|vespers|matins'],['Divine Liturgies','liturgy|liturgies'],['Daily Readings','readings'],['Holy Pascha','pascha'],['Melodies','melodies'],['Antiphonary','antiphonary'],['Baptism','baptism'],['Crowning','crowning'],['Funeral services','funeral'],['Consecrations','consecration'],['Clergy prayers','clergy'],['Lakkan','lakkan'],['Unction of the sick','unction'],['Prostration','prostration'],['Veneration','veneration'],['Bible','bible']];
     for(const [label,pattern] of categories){
@@ -1626,7 +1627,7 @@
     const title = { en: `${book} ${ch}`, ar: `${BIBLE_AR[book] || book} ${arNum(ch)}` };
     const rows = [{ kind: 'heading', en: title.en, ar: title.ar }];
     for (let v = 0; v < Math.max(E.length, A.length); v++)
-      rows.push({ cls: 'verse', source: en && en.source, en: E[v] ? `${v + 1} ${E[v]}` : '', ar: A[v] ? `${arNum(v + 1)} ${A[v]}` : '' });
+      rows.push({ cls: 'verse', source: en && en.source, bibleRef: { book, chapter: ch, verse: v + 1 }, en: E[v] ? `${v + 1} ${E[v]}` : '', ar: A[v] ? `${arNum(v + 1)} ${A[v]}` : '' });
     const nav = (k, en_, ar_) => ({ kind: 'link', href: '#/doc/' + encodeURIComponent(`bible:${book}:${k}`), en: en_, ar: ar_ });
     if (ch > 1) rows.push(nav(ch - 1, `← ${book} ${ch - 1}`, `${BIBLE_AR[book] || book} ${arNum(ch - 1)} →`));
     if (ch < n) rows.push(nav(ch + 1, `${book} ${ch + 1} →`, `← ${BIBLE_AR[book] || book} ${arNum(ch + 1)}`));
@@ -1646,6 +1647,7 @@
         el('p', { class: 'note', style: 'text-align:start' }, S.ui === 'ar' ? 'الإنجليزية: ترجمة الملك جيمس الجديدة (NKJV)، العربية: فاندايك.' : 'New King James Version (NKJV) is the default English Bible for all 66 books and Scripture-based daily readings. The existing Arabic Van Dyck text is unchanged.'),
         el('p',{class:'note',style:'text-align:start'},S.ui==='ar'?'للدراسة الشخصية، استخدم ملاحظات الكتاب المقدس.':'The additional Coptic Orthodox books remain listed; unavailable texts are not substituted.'),
         el('a',{class:'btn',href:'/bible/native/'},S.ui==='ar'?'ملاحظات الدراسة':'Bible study notes'),
+        el('a',{class:'btn',href:'#/fathers'},S.ui==='ar'?'أقوال الآباء وتفاسير الكتاب المقدس':'Fathers’ sayings and Bible commentary'),
         el('p',{class:'note',style:'text-align:start'},NKJV_CREDIT));
       const links = el('div', { class: 'links' }, BIBLE_BOOKS.map(b => el('a', { href: '#/bible/' + encodeURIComponent(b), class: BIBLE_AR[b] && !['Tobit', 'Judith', 'Wisdom', 'Sirach', 'Baruch'].includes(b) ? '' : 'dim' }, S.ui === 'ar' ? BIBLE_AR[b] || b : b)));
       navPage(masthead(true), navPanel(t('cat_bible'), '#/', el('div', {}, own, el('div', { class: 'plist' }, el('div', { class: 'side' }, el('div', { class: 'art', html: iconOf('bible') })), links))));
@@ -1686,7 +1688,26 @@
       return ar ? {...r,ar,melodyTranslated:true} : en ? {...r,en,melodyTranslated:true} : r;
     });
   }
-  async function viewDoc(id, rowFocus) {
+  let fathersPromise;
+  function loadFathers() {
+    if (!fathersPromise) fathersPromise = getJSON('data/fathers.json').then(d => Patristics.prepare(d)).catch(e => { fathersPromise = null; cache.delete('data/fathers.json'); throw e; });
+    return fathersPromise;
+  }
+  async function viewFathers() {
+    current = { id: null, rows: [], cols: [] };
+    setBar('', {});
+    view.replaceChildren(el('div',{class:'empty'},t('loading')));
+    try {
+      const index = await loadFathers();
+      if (!location.hash.startsWith('#/fathers')) return;
+      navPage(masthead(true),navPanel(S.ui==='ar'?'أقوال الآباء':'Sayings of the Fathers','#/',Patristics.renderLibrary(index,{lang:S.ui})));
+    } catch (e) {
+      console.warn('Fathers catalogue unavailable',e);
+      if(location.hash.startsWith('#/fathers')) navPage(masthead(true),navPanel(S.ui==='ar'?'أقوال الآباء':'Sayings of the Fathers','#/',el('p',{class:'empty'},S.ui==='ar'?'تعذر تحميل الأقوال. حاول مرة أخرى عند الاتصال بالإنترنت.':'The catalogue could not be loaded. Please try again when connected.')));
+    }
+  }
+
+  async function viewDoc(id, rowFocus, verseFocus) {
     await library();
     view.replaceChildren(el('div', { class: 'empty' }, t('loading')));
     const res = await loadDoc(id);
@@ -1706,7 +1727,9 @@
     if (id === 'rd-l-synax') { let skip = false; res.sec.rows = res.sec.rows.filter(r => { if (r.kind === 'heading') skip = /^Paralex\b|Mohayar/i.test(r.en || ''); return !skip; }); }
     if (!isStaticText) await translateRows(res.sec.rows);
     const arr = arrangeSections(id, res.sec.rows);
-    current = { id, title: res.sec.title, rows: prepareRows(arr.rows), cols: [], node: nodeOfDoc(id), today: today.info, blocks: arr.blocks.slice(1).map(b => b.k) };
+    const showFathers = /^(bible:|rd-)/.test(id) && arr.rows.some(r=>r.bibleRef);
+    const fathers = showFathers ? await loadFathers().catch(()=>null) : null;
+    current = { id, title: res.sec.title, rows: prepareRows(arr.rows), cols: [], node: nodeOfDoc(id), today: today.info, blocks: arr.blocks.slice(1).map(b => b.k), fathers };
     setBar(tt(res.sec.title), { back: true, doc: true });
     updateBookmarkIcon();
     try { localStorage.setItem('lr.last', '#/doc/' + id); } catch (e) { /* ignore */ }
@@ -1726,7 +1749,12 @@
         [0, 80, 250, 600, 1200, 2000].forEach(t => setTimeout(() => { if (!moved && document.contains(r)) put(); }, t));
       }
     }
-    if ((S.mode === 'slides' || $('#present').classList.contains('on')) && rowFocus == null) presentOpen(0, false);
+    if (verseFocus != null) {
+      const hit = current.rows.find(r=>r.bibleRef && r.bibleRef.verse === verseFocus);
+      const row = hit && view.querySelector(`.row[data-i="${hit._i}"]`);
+      if(row){row.scrollIntoView({block:'center'});row.classList.add('flash');}
+    }
+    if ((S.mode === 'slides' || $('#present').classList.contains('on')) && rowFocus == null && verseFocus == null) presentOpen(0, false);
   }
 
   function songPicker(docId, has) {
@@ -1793,6 +1821,10 @@
         });
         alignHymnLines(row, r, own, stack);
       } else if (!r.img) continue;
+      if (r.bibleRef && current.fathers) {
+        const teaching = Patristics.versePanel(current.fathers,r.bibleRef,{lang:S.ui});
+        if (teaching) row.append(teaching);
+      }
       frag.append(row);
     }
     list.append(frag);
@@ -1816,7 +1848,15 @@
     const addedTranslations = rows.some(r => r.melodyTranslated || (r.songTranslated||[]).length);
     if (addedTranslations) notes.unshift(S.ui==='ar' ? 'الترجمات المضافة تنقل المعنى وتشمل ترجمة آلية قد تحتاج إلى مراجعة؛ ليست نصوصاً معتمدة للترنيم.' : 'Added meaning translations include machine-translated text and may need review; they are not official singable versions.');
     const db = dayBar(current.today);
-    view.replaceChildren(head, ...(db ? [db] : []), container, notes.length ? el('p', { class: 'note' }, notes.join(' ')) : '', pager);
+    const studySources = [];
+    if(current.fathers) {
+      const seen=new Set();
+      for(const r of current.rows)if(r.bibleRef) {
+        const {book,chapter}=r.bibleRef,k=book+':'+chapter;if(seen.has(k))continue;seen.add(k);
+        const panel=Patristics.chapterPanel(current.fathers,book,chapter,{lang:S.ui});if(panel)studySources.push(panel);
+      }
+    }
+    view.replaceChildren(head, ...(db ? [db] : []), ...studySources, container, notes.length ? el('p', { class: 'note' }, notes.join(' ')) : '', pager);
     if (/^(?:catalog-)?song-\d+$/.test(current.id)) {
       try {
         const saved=JSON.parse(localStorage.getItem('praise-private-slides') || '{}');
@@ -2345,7 +2385,8 @@
       if (p[0] === 'n') await viewNode(p[1]);
       else if (p[0] === 'cat') await viewNode(p[1]);
       else if (p[0] === 'bible') await viewBible(p[1] ? decodeURIComponent(p[1]) : null);
-      else if (p[0] === 'doc') { const m = /r=(\d+)/.exec(query || ''); await viewDoc(decodeURIComponent(p[1]), m ? +m[1] : null); }
+      else if (p[0] === 'fathers') await viewFathers();
+      else if (p[0] === 'doc') { const m = /(?:^|&)r=(\d+)/.exec(query || ''), v = /(?:^|&)v=(\d+)/.exec(query || ''); await viewDoc(decodeURIComponent(p[1]), m ? +m[1] : null, v ? +v[1] : null); }
       else if (p[0] === 'search') await viewSearch(decodeURIComponent(p[1] || ''));
       else if (p[0] === 'date') viewDate();
       else if (p[0] === 'occasion-readings') await viewOccasion();
