@@ -38,7 +38,7 @@
     'labeled labelled','labeling labelling','modeled modelled','modeling modelling','marveled marvelled','marveling marvelling','equaled equalled','equaling equalling','signaled signalled','signaling signalling','quarreled quarrelled','quarreling quarrelling','tunneled tunnelled','tunneling tunnelling',
     'worshiped worshipped','worshiping worshipping','worshiper worshipper','worshipers worshippers',
     'gray grey','grayer greyer','grayest greyest','grayish greyish','mold mould','molds moulds','molded moulded','molding moulding','plow plough','plows ploughs','plowed ploughed','plowing ploughing','smolder smoulder','smolders smoulders','smoldered smouldered','smoldering smouldering',
-    'aging ageing','jewelry jewellery','aluminum aluminium','skeptic sceptic','skeptics sceptics','skeptical sceptical','skepticism scepticism','maneuver manoeuvre','maneuvers manoeuvres','maneuvered manoeuvred','maneuvering manoeuvring',
+    'aging ageing','jewelry jewellery','jeweler jeweller','jewelers jewellers','leukemia leukaemia','estrogen oestrogen','pediatric paediatric','pediatrics paediatrics','encyclopedia encyclopaedia','checkup check-up','airplane aeroplane','airplanes aeroplanes','programed programmed','programing programming','aluminum aluminium','skeptic sceptic','skeptics sceptics','skeptical sceptical','skepticism scepticism','maneuver manoeuvre','maneuvers manoeuvres','maneuvered manoeuvred','maneuvering manoeuvring',
     'analyze analyse','analyzes analyses','analyzed analysed','analyzing analysing','analyzer analyser','paralyze paralyse','paralyzes paralyses','paralyzed paralysed','paralyzing paralysing',
     'catalog catalogue','catalogs catalogues','cataloged catalogued','cataloging cataloguing','dialog dialogue','dialogs dialogues',
     ...['apolog','author','bapt','capital','character','civil','critic','custom','emphas','equal','global','harmon','ideal','idol','legal','local','memor','modern','neutral','normal','organ','personal','priorit','public','real','recogn','special','standard','summar','symbol','synchron','util','visual'].flatMap(root =>
@@ -1306,14 +1306,14 @@
 
   // Hymn translations must share a line track, including when one language wraps.
   // Keep single-language, unpaired and stacked text in the original reading flow.
-  function alignKiahkLines(row, r, own, stack) {
-    if (stack || current.id !== 'mp-kiahk' || r.kind === 'heading' || own.length < 2 ||
+  function alignHymnLines(row, r, own, stack) {
+    if (stack || r.kind === 'heading' || r.kind === 'rubric' || r.kind === 'role' || own.length < 2 ||
         row.children.length !== own.length || row.querySelector('img,.nick') ||
         !CSS.supports('grid-template-rows', 'subgrid')) return;
     const lists = own.map(g => parts(g).filter(c => hasCol(r, c)).map(c =>
       String(colText(r, c)).split(/\r?\n/).map(s => s.trim())));
     const n = lists[0]?.[0]?.length;
-    if (![4,8].includes(n) || lists.some(g => !g.length || g.some(lines => lines.length !== n || lines.some(s => !s)))) return;
+    if (!(n >= 2 && n <= 12) || lists.some(g => !g.length || g.some(lines => lines.length !== n || lines.some(s => !s)))) return;
     const cells = Array.from(row.children);
     if (cells.some((c,j) => c.classList.contains('grp') ? c.children.length !== lists[j].length : lists[j].length !== 1)) return;
     row.classList.add('aligned-lines');
@@ -1769,7 +1769,7 @@
           if (fixed) { const k = cols.indexOf(c); let e = k + 1; while (mainOf(c) === 'cop' && e < cols.length && !own.includes(cols[e])) e++; d.style.gridColumn = `${k + 1} / ${e + 1}`; }
           row.append(d);
         });
-        alignKiahkLines(row, r, own, stack);
+        alignHymnLines(row, r, own, stack);
       } else if (!r.img) continue;
       frag.append(row);
     }
