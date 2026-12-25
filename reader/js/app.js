@@ -12,6 +12,52 @@
     for (const k of kids.flat()) if (k !== null && k !== undefined && k !== false) e.append(k.nodeType ? k : document.createTextNode(k));
     return e;
   };
+
+  // Australian English is the reader's English display dialect.
+  // Deliberately use whole-word forms, not blanket suffix substitution: keep
+  // people's names, Coptic/Arabic phonetics and published Bible editions intact.
+  const AU_SPELLING = Object.fromEntries([
+    'savior saviour','saviors saviours',
+    'honor honour','honors honours','honored honoured','honoring honouring','honorable honourable','honorably honourably',
+    'dishonor dishonour','dishonors dishonours','dishonored dishonoured','dishonoring dishonouring','dishonorable dishonourable','dishonorably dishonourably',
+    'favor favour','favors favours','favored favoured','favoring favouring','favorable favourable','favorably favourably','favorite favourite','favorites favourites','unfavorable unfavourable','unfavored unfavoured',
+    'neighbor neighbour','neighbors neighbours','neighboring neighbouring','neighborhood neighbourhood','neighborhoods neighbourhoods','neighborly neighbourly',
+    'labor labour','labors labours','labored laboured','laboring labouring','laborer labourer','laborers labourers',
+    'color colour','colors colours','colored coloured','coloring colouring','colorful colourful','colorless colourless','discolored discoloured','discolor discolour',
+    'behavior behaviour','behaviors behaviours','behavioral behavioural',
+    'splendor splendour','splendors splendours','fervor fervour','ardor ardour','vigor vigour','valor valour','humor humour','humors humours','humored humoured','humoring humouring','odor odour','odors odours','rumor rumour','rumors rumours','rumored rumoured','clamor clamour','clamored clamoured','clamoring clamouring',
+    'harbor harbour','harbors harbours','harbored harboured','harboring harbouring','armor armour','armors armours','armored armoured','armory armoury',
+    'endeavor endeavour','endeavors endeavours','endeavored endeavoured','endeavoring endeavouring','parlor parlour','parlors parlours',
+    'center centre','centers centres','centered centred','centering centring','theater theatre','theaters theatres','theatergoer theatregoer',
+    'fiber fibre','fibers fibres','liter litre','liters litres','kilometer kilometre','kilometers kilometres',
+    'defense defence','defenses defences','defenseless defenceless','offense offence','offenses offences','pretense pretence','pretenses pretences',
+    'judgment judgement','judgments judgements','acknowledgment acknowledgement','acknowledgments acknowledgements',
+    'fulfill fulfil','fulfills fulfils','fulfillment fulfilment','fulfillments fulfilments',
+    'enroll enrol','enrolls enrols','enrollment enrolment','enrollments enrolments',
+    'traveled travelled','traveling travelling','traveler traveller','travelers travellers','canceled cancelled','canceling cancelling','counselor counsellor','counselors counsellors','counseling counselling','counseled counselled',
+    'labeled labelled','labeling labelling','modeled modelled','modeling modelling','marveled marvelled','marveling marvelling','equaled equalled','equaling equalling','signaled signalled','signaling signalling','quarreled quarrelled','quarreling quarrelling','tunneled tunnelled','tunneling tunnelling',
+    'worshiped worshipped','worshiping worshipping','worshiper worshipper','worshipers worshippers',
+    'gray grey','grayer greyer','grayest greyest','grayish greyish','mold mould','molds moulds','molded moulded','molding moulding','plow plough','plows ploughs','plowed ploughed','plowing ploughing','smolder smoulder','smolders smoulders','smoldered smouldered','smoldering smouldering',
+    'aging ageing','jewelry jewellery','aluminum aluminium','skeptic sceptic','skeptics sceptics','skeptical sceptical','skepticism scepticism','maneuver manoeuvre','maneuvers manoeuvres','maneuvered manoeuvred','maneuvering manoeuvring',
+    'analyze analyse','analyzes analyses','analyzed analysed','analyzing analysing','analyzer analyser','paralyze paralyse','paralyzes paralyses','paralyzed paralysed','paralyzing paralysing',
+    'catalog catalogue','catalogs catalogues','cataloged catalogued','cataloging cataloguing','dialog dialogue','dialogs dialogues',
+    ...['apolog','author','bapt','capital','character','civil','critic','custom','emphas','equal','global','harmon','ideal','idol','legal','local','memor','modern','neutral','normal','organ','personal','priorit','public','real','recogn','special','standard','summar','symbol','synchron','util','visual'].flatMap(root =>
+      ['ize','izes','ized','izing','ization','izations','izer','izers'].map((suffix,i)=>root+suffix+' '+root+['ise','ises','ised','ising','isation','isations','iser','isers'][i]))
+  ].map(pair => pair.split(' ')));
+  function auEnglish(value) {
+    if (typeof value !== 'string') return value;
+    return value.replace(/\b[A-Za-z]+\b/g, word => {
+      const key = word.toLowerCase();
+      const replacement = Object.prototype.hasOwnProperty.call(AU_SPELLING, key) ? AU_SPELLING[key] : null;
+      if (!replacement || /^[a-z]/.test(word) && /[A-Z]/.test(word.slice(1))) return word;
+      if (word === word.toUpperCase()) return replacement.toUpperCase();
+      if (word[0] === word[0].toUpperCase()) return replacement[0].toUpperCase() + replacement.slice(1);
+      return replacement;
+    });
+  }
+  // Canonical Scripture is intentionally exempt: preserve the publisher's text.
+  const displayEnglish = r => /^(NKJV|WEB)$/i.test(r.source || '') ? (r.en || '') : auEnglish(r.en || '');
+
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
   // ------------------------------------------------------------------ settings
@@ -55,15 +101,15 @@
     if (!['book', 'night', 'light', 'sepia'].includes(S.theme)) S.theme = 'book';
   }
   function save() { try { localStorage.setItem('lr.settings', JSON.stringify(S)); } catch (e) { /* ignore */ } }
-  const t = k => { const L = I18N[S.ui] || I18N.en; return (k in L) ? L[k] : (k in I18N.en ? I18N.en[k] : k); };
-  const tt = o => !o ? '' : (S.ui === 'ar' ? (o.ar || o.en) : (o.en || o.ar));
-  const locale = () => S.ui === 'ar' ? 'ar-EG' : S.ui;
+  const t = k => { const L = I18N[S.ui] || I18N.en; return auEnglish((k in L) ? L[k] : (k in I18N.en ? I18N.en[k] : k)); };
+  const tt = o => !o ? '' : (S.ui === 'ar' ? (o.ar || auEnglish(o.en)) : (auEnglish(o.en) || o.ar));
+  const locale = () => S.ui === 'ar' ? 'ar-EG' : S.ui === 'en' ? 'en-AU' : S.ui;
 
   function applyTheme() {
     const r = document.documentElement;
     r.dataset.theme = S.theme;
     r.style.setProperty('--fs', S.fs + 'px');
-    r.lang = S.ui; r.dir = S.ui === 'ar' ? 'rtl' : 'ltr';
+    r.lang = S.ui === 'en' ? 'en-AU' : S.ui; r.dir = S.ui === 'ar' ? 'rtl' : 'ltr';
     document.body.classList.toggle('hide-comments', !S.comments);
     document.title = t('app');
   }
@@ -414,14 +460,14 @@
     const box = el('div', { class: 'list' }), count = el('p', { class: 'note', 'aria-live': 'polite' });
     const q = el('input', { type: 'search', placeholder: ar ? 'ابحث بالعنوان أو الكلمات' : 'Search songs by title or lyrics', 'aria-label': ar ? 'ابحث عن ترنيمة' : 'Search songs' });
     const cat = el('select', { 'aria-label': ar ? 'الفئة' : 'Song category' }, el('option', { value: '' }, ar ? 'جميع الفئات' : 'All categories'), ...[...new Set(deck.songs.map(s=>s.category))].sort().map(x=>el('option',{value:x},x)));
-    const fav = el('button', { class: 'btn', 'aria-pressed': 'false' }, ar ? 'المفضلة' : 'Favorites');
+    const fav = el('button', { class: 'btn', 'aria-pressed': 'false' }, ar ? 'المفضلة' : 'Favourites');
     let onlyFav = false, letter = '';
     const az = el('div', { class: 'song-letters', 'aria-label': ar ? 'فهرس أبجدي' : 'Alphabetical index' });
     const sorted = deck.songs.slice().sort((a,b)=>a.title.localeCompare(b.title,'en',{numeric:true}) || a.id.localeCompare(b.id));
     const initial = x => /^[A-Za-z]/.test(x.title) ? x.title[0].toUpperCase() : '#';
     const letters = ['', ...new Set(sorted.map(initial))];
     function draw() {
-      const f = norm(q.value), matched = sorted.filter(s => (!f || norm(s.label + ' ' + s.slides.join(' ') + ' ' + (s.arabicSlides || []).join(' ') + ' ' + (s.verses || []).flatMap(v => ['en','ar','ar_lat','src'].flatMap(c => v[c] || [])).join(' ')).includes(f)) &&
+      const f = norm(auEnglish(q.value)), matched = sorted.filter(s => (!f || norm(auEnglish(s.label + ' ' + s.slides.join(' ') + ' ' + (s.arabicSlides || []).join(' ') + ' ' + (s.verses || []).flatMap(v => ['en','ar','ar_lat','src'].flatMap(c => v[c] || [])).join(' '))).includes(f)) &&
         (!cat.value || s.category === cat.value) && (!onlyFav || favorites.has(s.id)) && (!letter || initial(s) === letter));
       count.textContent = ar ? matched.length + ' من ' + sorted.length + ' ترنيمة' : matched.length + ' of ' + sorted.length + ' songs & prayers';
       fav.setAttribute('aria-pressed', String(onlyFav)); fav.classList.toggle('on',onlyFav);
@@ -432,8 +478,8 @@
         if (L !== section) { box.append(el('div', { class: 'sh' }, L)); section = L; }
         const starred = favorites.has(song.id);
         box.append(el('div', {class:'song-index-row'},
-          el('a',{class:'li',href:'#/doc/'+song.id},el('span',{class:'t'},song.label || song.title),el('span',{class:'a',style:'direction:ltr;font-family:var(--ui);font-size:13px'},(song.verses || song.slides).length+' slides')),
-          el('button',{class:'song-star','aria-label':(starred?'Remove favorite: ':'Favorite: ')+song.title,'aria-pressed':String(starred),onclick:()=>{const k=song.id;if(favorites.has(k))favorites.delete(k);else favorites.add(k);saveFavorites(favorites);draw();}},starred?'★':'☆')));
+          el('a',{class:'li',href:'#/doc/'+song.id},el('span',{class:'t'},auEnglish(song.label || song.title)),el('span',{class:'a',style:'direction:ltr;font-family:var(--ui);font-size:13px'},(song.verses || song.slides).length+' slides')),
+          el('button',{class:'song-star','aria-label':(starred?'Remove favourite: ':'Favourite: ')+auEnglish(song.title),'aria-pressed':String(starred),onclick:()=>{const k=song.id;if(favorites.has(k))favorites.delete(k);else favorites.add(k);saveFavorites(favorites);draw();}},starred?'★':'☆')));
       }
       if (!matched.length) box.append(el('p',{class:'note'},ar?'لا توجد نتائج':'No songs match your search.'));
     }
@@ -470,7 +516,7 @@
     const selected = stack ? cols.filter(c=>r[c]) : cols;
     const lyrics = el('div',{class:'song-stanza'+(stack?' song-stanza-stack':r.songAligned&&selected.length>1?' song-stanza-aligned':''),style:'--song-cols:'+selected.length+';'});
     const add = (c, value, label) => {
-      const d=el('div',{class:'song-lyric song-lyric-'+c,dir:c==='ar'?'rtl':'ltr',lang:c==='ar'?'ar':c==='ar_lat'?'ar-Latn':c==='src'?null:'en','data-label':label?songLabel(c,(r.songTranslated||[]).includes(c)):null},value);
+      const d=el('div',{class:'song-lyric song-lyric-'+c,dir:c==='ar'?'rtl':'ltr',lang:c==='ar'?'ar':c==='ar_lat'?'ar-Latn':c==='src'?null:'en-AU','data-label':label?songLabel(c,(r.songTranslated||[]).includes(c)):null},value);
       lyrics.append(d);
     };
     if (r.songAligned && !stack && selected.length>1) {
@@ -1244,7 +1290,7 @@
       return d;
     }
     const c = g;
-    const d = el('div', { class: 'cell ' + c, 'data-label': t('col_' + c), lang: c === 'cop' ? 'cop' : RTL_COLS.has(c) ? 'ar' : 'en', dir: RTL_COLS.has(c) ? 'rtl' : null });
+    const d = el('div', { class: 'cell ' + c, 'data-label': t('col_' + c), lang: c === 'cop' ? 'cop' : RTL_COLS.has(c) ? 'ar' : c === 'en' ? 'en-AU' : 'en', dir: RTL_COLS.has(c) ? 'rtl' : null });
     if (row.kind === 'role') { d.textContent = roleLabel(row.role, c); return d; }
     if (c === 'cop' && row.cop_img && row.cop_img.length && (S.copScan || !row.cop)) {
       for (const src of row.cop_img) d.append(el('img', { class: 'copimg', src, alt: 'Coptic text', loading: 'lazy' }));
@@ -1309,7 +1355,7 @@
     return rows.map((r, i) => {
       if (r.kind === 'role') role = r.role;
       else if (r.kind === 'heading') role = null;
-      return Object.assign({ _i: i, _role: r.kind === 'role' ? r.role : role }, r);
+      return Object.assign({ _i: i, _role: r.kind === 'role' ? r.role : role }, r, typeof r.en === 'string' ? {en: displayEnglish(r)} : {});
     });
   }
   const roleVisible = r => !r._role || S.roles[r._role] !== false;
@@ -1667,7 +1713,7 @@
     if (!has) { box.append(el('a', { class: 'btn', href: '#/songs' }, S.ui === 'ar' ? 'فهرس الترانيم' : 'Browse Songs')); return box; }
     songs().then(deck => {
       const sel = el('select', {}, el('option', { value: '' }, S.ui === 'ar' ? 'أضف ترنيمة هنا…' : 'Add a song here…'),
-        ...deck.songs.slice().sort((a,b)=>a.title.localeCompare(b.title)).map(x=>el('option',{value:x.id},x.label || x.title)));
+        ...deck.songs.slice().sort((a,b)=>a.title.localeCompare(b.title)).map(x=>el('option',{value:x.id},auEnglish(x.label || x.title))));
       sel.onchange = () => { if (!sel.value) return; const v = docSongs(docId); v.push(sel.value); setDocSongs(docId, v); viewDoc(docId); };
       box.append(sel);
       if (chosen.length) box.append(' ', el('button', { class: 'btn', onclick: () => { setDocSongs(docId, []); viewDoc(docId); } }, S.ui === 'ar' ? 'إزالة الترانيم من هنا' : 'Remove added songs'));
@@ -1682,7 +1728,7 @@
     current.cols = cols;
     const stack = song ? (cols.length>1 && (S.layout==='stack' || window.innerWidth<700)) : useStack(cols);
     const tpl = gridTemplate(cols);
-    const head = el('div', { class: 'dhead' }, el('div', { class: 't' }, title.en), el('div', { class: 'a', dir: 'rtl' }, title.ar));
+    const head = el('div', { class: 'dhead' }, el('div', { class: 't' }, auEnglish(title.en)), el('div', { class: 'a', dir: 'rtl' }, title.ar));
     const hdr = el('div', { class: 'colhdr', style: `grid-template-columns:${tpl}` }, cols.map(c => el('span', { class: RTL_COLS.has(mainOf(c)) ? 'rtl' : '', title: song ? songLabel(c,rows.some(r=>(r.songTranslated||[]).includes(c))) : colLabel(c) }, song ? songLabel(c,rows.some(r=>(r.songTranslated||[]).includes(c))) : t('col_' + mainOf(c)) + (parts(c).length > 1 ? ' +' + (parts(c).length - 1) : ''))));
     const list = el('div', { class: 'rows' });
     const frag = document.createDocumentFragment();
@@ -1774,7 +1820,7 @@
     const list = $('#tocList'); list.replaceChildren();
     const heads = current.rows.filter(r => r.kind === 'heading');
     heads.forEach((h, n) => list.append(el('a', { class: 'tocn', href: '#', onclick: e => { e.preventDefault(); closeAll(); const r = view.querySelector(`.row[data-i="${h._i}"]`); if (r) { r.scrollIntoView({ block: 'start' }); window.scrollBy(0, -90); r.classList.add('flash'); } } },
-      el('span', { class: 'no' }, String(n + 1)), el('span', { class: 'tx' }, el('span', {}, h.en || h.ar || ''), h.en && h.ar ? el('span', { class: 'sub', dir: 'rtl' }, h.ar) : h.cop && h.en ? el('span', { class: 'sub cop' }, h.cop) : null))));
+      el('span', { class: 'no' }, String(n + 1)), el('span', { class: 'tx' }, el('span', {}, auEnglish(h.en) || h.ar || ''), h.en && h.ar ? el('span', { class: 'sub', dir: 'rtl' }, h.ar) : h.cop && h.en ? el('span', { class: 'sub cop' }, h.cop) : null))));
     if (current.node) {
       list.append(el('div', { class: 'sh', style: 'margin-top:10px' }, tt(current.node.title)));
       for (const d of nodeDocs(current.node)) list.append(el('a', { href: '#/doc/' + d, class: d === current.id ? 'cur' : '', onclick: closeAll }, tt(LIB.docs[d].title)));
@@ -1946,7 +1992,7 @@
     const idx = [];
     for (const f of files) {
       const d = await getJSON('data/' + f);
-      for (const s of d.sections) if (lib.docs[s.id]) s.rows.forEach((r, i) => { if (r.en || r.ar || r.cop) idx.push({ s: s.id, st: s.title, i, en: r.en || '', ar: r.ar || '', cop: r.cop || '' }); });
+      for (const s of d.sections) if (lib.docs[s.id]) s.rows.forEach((r, i) => { if (r.en || r.ar || r.cop) idx.push({ s: s.id, st: s.title, i, en: displayEnglish(r), source:r.source, ar: r.ar || '', cop: r.cop || '' }); });
     }
     return (searchIdx = idx);
   }
@@ -1962,21 +2008,22 @@
     out.append(el('div', { class: 'empty' }, t('loading')));
     const idx = await buildIndex();
     const isAr = /[؀-ۿ]/.test(q), isCop = /[Ⲁ-⳿Ϣ-ϯ]/.test(q);
-    const nq = isAr ? normAr(q) : isCop ? normCop(q) : q.toLowerCase();
+    const nq = isAr ? normAr(q) : isCop ? normCop(q) : auEnglish(q).toLowerCase();
     const hits = [];
     for (const e of idx) {
       const hay = isAr ? normAr(e.ar) : isCop ? normCop(e.cop) : e.en.toLowerCase();
-      const k = hay.indexOf(nq);
-      if (k >= 0) { hits.push([e, k]); if (hits.length >= 300) break; }
+      const needle = !isAr && !isCop && /^(NKJV|WEB)$/i.test(e.source || '') ? q.toLowerCase() : nq;
+      const k = hay.indexOf(needle);
+      if (k >= 0) { hits.push([e, k, needle.length]); if (hits.length >= 300) break; }
     }
     out.replaceChildren();
     if (!hits.length) { out.append(el('div', { class: 'empty' }, t('noResults'))); return; }
     out.append(el('p', { class: 'note', style: 'text-align:start' }, `${t('resultsFor')} “${q}”: ${hits.length}${hits.length >= 300 ? '+' : ''}`));
-    for (const [e, k] of hits) {
+    for (const [e, k, len] of hits) {
       const src = isAr ? e.ar : isCop ? e.cop : e.en;
-      const a = Math.max(0, k - 70), z = Math.min(src.length, k + nq.length + 110);
+      const a = Math.max(0, k - 70), z = Math.min(src.length, k + len + 110);
       let snip = esc(src.slice(a, z));
-      if (!isAr && !isCop) snip = esc(src.slice(a, k)) + '<mark>' + esc(src.slice(k, k + nq.length)) + '</mark>' + esc(src.slice(k + nq.length, z));
+      if (!isAr && !isCop) snip = esc(src.slice(a, k)) + '<mark>' + esc(src.slice(k, k + len)) + '</mark>' + esc(src.slice(k + len, z));
       out.append(el('a', { class: 'hit', href: `#/doc/${e.s}?r=${e.i}` }, el('small', {}, tt(e.st)), el('div', { class: 'x' + (isAr ? ' rtl' : '') + (isCop ? ' copt' : ''), html: (a > 0 ? '… ' : '') + snip + (z < src.length ? ' …' : '') })));
     }
   }
