@@ -1,5 +1,7 @@
 [build]
   publish = "."
+  # the offline file list is rebuilt on every deploy, so phones always learn what changed
+  command = "python3 reader/tools/build-offline-manifest.py"
 
 [[headers]]
   for = "/*.html"

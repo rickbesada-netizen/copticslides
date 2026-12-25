@@ -82,7 +82,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = 'song-layout-20261225b';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '98533ec87f';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -2252,7 +2252,21 @@
       else if (m.state === 'ready') { if (!done() || m.fresh) show(ar() ? 'التطبيق جاهز للعمل بدون إنترنت' : 'Ready to use offline', 3500); try { localStorage.setItem('lr.offline', '1'); } catch (e) { } }
       else if (m.state === 'partial') pill.classList.remove('on');
     });
-    navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(r => { if (navigator.onLine !== false && r.active) r.active.postMessage('precache'); }).catch(() => {});
+    // Updates: look for a new version when the app opens, every 10 minutes, and whenever it comes back to the
+    // front; once the new files are in, reload by itself at a quiet moment (never in the middle of the slides).
+    let reg = null, pendingReload = false; let wasDone = done();
+    const check = () => { if (!reg || navigator.onLine === false) return; reg.update().catch(() => {}); if (reg.active) reg.active.postMessage('precache'); };
+    const quiet = () => !$('#present').classList.contains('on') && !document.querySelector('input:focus, textarea:focus, dialog[open], .sheet.on');
+    const applyUpdate = () => { if (!pendingReload) return; if (quiet() && document.visibilityState !== 'hidden') { pendingReload = false; show(ar() ? 'تم التحديث' : 'Updated', 1500); setTimeout(() => location.reload(), 600); } };
+    navigator.serviceWorker.addEventListener('message', ev => { const m = ev.data; if (!m || m.type !== 'offline' || m.state !== 'ready') return; if (m.fresh && wasDone) { pendingReload = true; applyUpdate(); } wasDone = true; });
+    let hadController = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController) { pendingReload = true; applyUpdate(); } hadController = true; });
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(r => { reg = r; return navigator.serviceWorker.ready; }).then(r => { reg = reg || r; check(); }).catch(() => {});
+    setInterval(check, 10 * 60 * 1000);
+    document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { check(); applyUpdate(); } });
+    window.addEventListener('online', check);
+    window.addEventListener('hashchange', applyUpdate);
+    setInterval(applyUpdate, 20000);
   }
   init();
 })();
