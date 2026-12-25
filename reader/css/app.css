@@ -91,14 +91,14 @@ body.nav .bar { display: none; }
 .tiles { display: grid; grid-template-columns: minmax(0, 1fr); }
 .tile { position: relative; counter-increment: n; display: grid; grid-template-columns: 64px minmax(0, 1fr) minmax(0, auto); column-gap: 20px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--head); }
 .tile .sq, .plist .side { display: none; }
-.tile::before { content: counter(n, coptic); width: 64px; height: 64px; display: grid; place-items: center; background: url(../theme/roundel.svg) center / contain no-repeat; color: #fff; font: 24px/1 var(--num); text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:-.92em;text-decoration-skip-ink:none; }
+.tile::before { content: attr(data-n); content: counter(n, coptic); width: 64px; height: 64px; display: grid; place-items: center; background: url(../theme/roundel.svg) center / contain no-repeat; color: #fff; font: 24px/1 var(--num); text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:-.92em;text-decoration-skip-ink:none; }
 .tile .nm { font-weight: 700; font-size: clamp(21px, 2.5vw, 29px); line-height: 1.15; letter-spacing: -.01em; }
 .tile .na { text-align: end; font-family: var(--ar); font-size: 23px; line-height: 1.4; color: var(--ar-ink); }
 .tile:hover { background: var(--chip); } .tile:hover .nm { color: var(--accent); }
 @media (min-width: 1000px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; } }
 .plist .links a { counter-increment: n; display: flex; align-items: center; flex-wrap: wrap; gap: 4px 12px; position: relative; min-height: 58px; padding: 12px 0 12px 62px; border-bottom: 1px solid var(--line); color: var(--head); font-weight: 600; font-size: 20px; line-height: 1.25; text-decoration: none; }
 [dir="rtl"] .plist .links a { padding: 12px 62px 12px 0; }
-.plist .links a::before { content: counter(n, coptic); position: absolute; inset-inline-start: 0; top: 9px; min-width: 40px; height: 40px; padding: 0 5px; display: grid; place-items: center; background: var(--purple); color: #fff; font: 19px/1 var(--num); text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:-.92em;text-decoration-skip-ink:none; box-shadow: inset 0 -4px 0 var(--saffron); }
+.plist .links a::before { content: attr(data-n); content: counter(n, coptic); position: absolute; left: 0; inset-inline-start: 0; top: 9px; min-width: 40px; height: 40px; padding: 0 5px; display: grid; place-items: center; background: var(--purple); color: #fff; font: 19px/1 var(--num); text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:-.92em;text-decoration-skip-ink:none; box-shadow: inset 0 -4px 0 var(--saffron); }
 .plist .links a:hover { color: var(--accent); background: var(--chip); }
 .plist .links a small { font-family: var(--ar); font-weight: 400; font-size: 18px; color: var(--ar-ink); direction: rtl; }
 .plist .links a.dim { color: var(--muted); font-weight: 400; }

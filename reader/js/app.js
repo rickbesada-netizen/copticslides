@@ -1407,7 +1407,13 @@
         el('button', { class: 'ib', 'aria-label': t('search'), onclick: () => go('#/search/'), html: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg>' })),
       ...content);
   }
-  function navPage(...kids) { document.body.classList.add('nav'); view.replaceChildren(...kids); window.scrollTo(0, 0); }
+  // Coptic numerals for the numbered lists, written out for browsers (Safari) that can't count in Coptic themselves
+  const copNumeral = n => (n >= 100 ? 'ⲣⲥⲧⲩⲫⲭⲯⲱϣ'[Math.floor(n / 100) - 1] || '' : '') + (n % 100 >= 10 ? 'ⲓⲕⲗⲙⲛⲝⲟⲡϥ'[Math.floor(n % 100 / 10) - 1] : '') + (n % 10 ? 'ⲁⲃⲅⲇⲉⲋⲍⲏⲑ'[n % 10 - 1] : '');
+  function numberLists(root) {
+    root.querySelectorAll('.tiles').forEach(c => { let k = 0; c.querySelectorAll(':scope > .tile').forEach(t => t.dataset.n = copNumeral(++k)); });
+    root.querySelectorAll('.plist .links').forEach(c => { let k = 0; c.querySelectorAll(':scope > a').forEach(t => t.dataset.n = copNumeral(++k)); });
+  }
+  function navPage(...kids) { document.body.classList.add('nav'); view.replaceChildren(...kids); numberLists(view); window.scrollTo(0, 0); }
   function itemInfo(it) {
     if (it.node) { const n = LIB.nodes[it.node]; return { href: '#/n/' + n.id, title: n.title, icon: n.icon, holy: n.holy }; }
     if (it.special) return { href: '#/' + it.special, title: it.title, icon: it.icon };
@@ -1705,7 +1711,14 @@
       let r = view.querySelector(`.row[data-i="${hit._i}"]`);
       // open a folded-up hymn so the result can be seen
       if (r && !r.offsetParent) { view.querySelectorAll('.row.heading.closed').forEach(h => { if (+h.dataset.i < +hit._i) h.click(); }); r = view.querySelector(`.row[data-i="${hit._i}"]`); }
-      if (r) setTimeout(() => { r.scrollIntoView({ block: 'center' }); r.classList.add('flash'); }, 60);
+      // keep it in place while the page settles (fonts, pictures, the bar) — iPhones and iPads lay out late
+      if (r) {
+        r.classList.add('flash');
+        const put = () => { const y = r.getBoundingClientRect().top + window.pageYOffset - Math.max(80, window.innerHeight / 2 - r.offsetHeight / 2); window.scrollTo(0, Math.max(0, y)); };
+        let moved = false; const stop = () => { moved = true; };
+        ['touchstart', 'wheel', 'keydown'].forEach(ev => window.addEventListener(ev, stop, { once: true, passive: true }));
+        [0, 80, 250, 600, 1200, 2000].forEach(t => setTimeout(() => { if (!moved && document.contains(r)) put(); }, t));
+      }
     }
     if ((S.mode === 'slides' || $('#present').classList.contains('on')) && rowFocus == null) presentOpen(0, false);
   }
