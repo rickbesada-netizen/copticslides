@@ -1122,9 +1122,23 @@
     if (start >= 0) mark(start, out.length);
     return out;
   }
+  // A hymn verse printed as "line / line / line / line" (English) with ":" (Coptic) or "،" (Arabic) between its
+  // lines is shown one line per line in every language, so the verse's lines line up across the columns.
+  function withVerseLines(rows) {
+    const splitBy = (t, re, n) => { if (!t || t.includes('\n')) return null; const p = t.split(re).map(x => x.trim()).filter(Boolean); return p.length === n ? p : null; };
+    return rows.map(r => {
+      if (r.kind || !r.en || !/ \/ /.test(r.en) || r.en.includes('\n')) return r;
+      const en = r.en.split(/\s+\/\s+/).map(x => x.trim()).filter(Boolean), n = en.length;
+      if (n < 2 || n > 8) return r;
+      const o = Object.assign({}, r, { en: en.join('\n') });
+      const cop = splitBy(r.cop, /(?<=:)\s+/, n); if (cop) o.cop = cop.join('\n');
+      const ar = splitBy(r.ar, /(?<=[،:؛])\s+/, n); if (ar) { o.ar = ar.join('\n'); const al = splitBy(r.ar_lat, /(?<=[,:;])\s+/, n); if (al) o.ar_lat = al.join('\n'); else delete o.ar_lat; }
+      return o;
+    });
+  }
   async function forToday(id, rows) {
     const res = await forToday0(id, rows);
-    res.rows = withHymnNames(res.rows);
+    res.rows = withHymnNames(withVerseLines(res.rows));
     if (/^mp-/.test(id)) res.rows = withVerseNumbers(res.rows);
     return res;
   }
