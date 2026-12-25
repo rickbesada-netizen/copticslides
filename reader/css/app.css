@@ -367,3 +367,8 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 .song-stage .song-lyric-ar_lat { color:#e0d2dc; }
 .song-stage .song-slide-title { font:700 var(--song-font,48px)/1.2 var(--ui); text-align:center; overflow-wrap:anywhere; }
 .song-stage .song-stanza-stack .song-lyric[data-label]::before { color:#d1b9cc; }
+
+.song-stage .song-stanza { font-size:var(--song-font,var(--fs)); }
+.song-stage .song-stanza-aligned .song-lyric { text-align:left; }
+.song-stage .song-stanza-aligned .song-lyric-ar { text-align:right; }
+.song-stage.song-fit-nowrap .song-lyric { white-space:nowrap; overflow-wrap:normal; }

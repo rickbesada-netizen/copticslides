@@ -82,7 +82,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = 'song-layout-20261225';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = 'song-layout-20261225b';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -464,7 +464,7 @@
   // throughout the document, and align individual lines only where the source does.
   function songStanza(r, cols, stack = false) {
     const selected = stack ? cols.filter(c=>r[c]) : cols;
-    const lyrics = el('div',{class:'song-stanza'+(stack?' song-stanza-stack':''),style:'--song-cols:'+selected.length+';'});
+    const lyrics = el('div',{class:'song-stanza'+(stack?' song-stanza-stack':r.songAligned&&selected.length>1?' song-stanza-aligned':''),style:'--song-cols:'+selected.length+';'});
     const add = (c, value, label) => {
       const d=el('div',{class:'song-lyric song-lyric-'+c,dir:c==='ar'?'rtl':'ltr',lang:c==='ar'?'ar':c==='ar_lat'?'ar-Latn':'en','data-label':label?songLabel(c):null},value);
       lyrics.append(d);
@@ -2077,6 +2077,7 @@
     const cols = current.cols.slice();
     const song = isSongDoc(current.id);
     stage.classList.toggle('song-stage',song);
+    stage.classList.remove('song-fit-nowrap');
     if (song) {
       stage.style.gridTemplateColumns='minmax(0,1fr)';
       stage.dataset.columns=String(cols.length);
@@ -2113,8 +2114,17 @@
   function fitSongStage(stage) {
     // One shared font size: never independently enlarge columns and lose line alignment.
     const set = n=>stage.style.setProperty('--song-font',n+'px');
-    const fits = ()=>stage.scrollHeight <= stage.clientHeight+2 && stage.scrollWidth <= stage.clientWidth+2;
-    let lo=14,hi=Math.min(76,stage.clientHeight/3.2);
+    const cells=[...stage.querySelectorAll('.song-lyric')];
+    const fits = ()=>stage.scrollHeight <= stage.clientHeight+2 && stage.scrollWidth <= stage.clientWidth+2 &&
+      cells.every(c=>c.scrollWidth<=c.clientWidth+2);
+    const aligned=!!stage.querySelector('.song-stanza-aligned');
+    const multi=Number(stage.dataset.columns)>1;
+    // Prefer one visual line per lyric on wide screens. If that would require
+    // unreadably small text, allow wrapping but retain the matching row heights.
+    stage.classList.toggle('song-fit-nowrap',aligned);
+    set(22);
+    if (!aligned || !fits()) stage.classList.remove('song-fit-nowrap');
+    let lo=14,hi=Math.max(lo,Math.min(multi?48:76,stage.clientHeight/3.2));
     for(let i=0;i<13 && hi-lo>.5;i++) { const m=(lo+hi)/2;set(m);if(fits())lo=m;else hi=m; }
     set(lo);
   }
