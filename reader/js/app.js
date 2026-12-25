@@ -1111,9 +1111,21 @@
       return r;
     });
   }
+  // Midnight Praises: number the verses of each hymn (1/53, 2/53 …) so it's clear where each one starts
+  function withVerseNumbers(rows) {
+    let start = -1;
+    const out = rows.map(r => Object.assign({}, r)), mark = (a, b) => {
+      const vs = out.slice(a, b).filter(r => !r.kind && !r.img && ((r.en || '').trim() || (r.ar || '').trim()));
+      if (vs.length >= 3) vs.forEach((r, k) => { r.vno = [k + 1, vs.length]; });
+    };
+    out.forEach((r, i) => { if (r.kind === 'heading') { if (start >= 0) mark(start, i); start = i + 1; } });
+    if (start >= 0) mark(start, out.length);
+    return out;
+  }
   async function forToday(id, rows) {
     const res = await forToday0(id, rows);
     res.rows = withHymnNames(res.rows);
+    if (/^mp-/.test(id)) res.rows = withVerseNumbers(res.rows);
     return res;
   }
   async function forToday0(id, rows) {
@@ -1214,7 +1226,7 @@
       const P = parts(g).filter(c => hasCol(row, c)), m = P[0] || mainOf(g);
       const d = el('div', { class: 'cell grp g-' + m, 'data-label': colLabel(g), dir: RTL_COLS.has(m) ? 'rtl' : 'ltr' });
       if (row.kind === 'role') { d.append(cellFor(row, m)); d.firstChild.removeAttribute('data-label'); return d; }
-      P.forEach((c, k) => { const x = cellFor(row, c); x.removeAttribute('data-label'); x.classList.add(k ? 'sub' : 'main'); d.append(x); });
+      P.forEach((c, k) => { const x = cellFor(row, c); x.removeAttribute('data-label'); x.classList.add(k ? 'sub' : 'main'); if (k) x.querySelectorAll('.vno').forEach(v => v.remove()); d.append(x); });
       return d;
     }
     const c = g;
@@ -1225,6 +1237,8 @@
       return d;
     }
     d.textContent = colText(row, c);
+    if (row.vno && (c === 'en' || c === 'ar' || (c === 'cop' && !(row.en || '').trim())) && !d.classList.contains('sub'))
+      d.prepend(el('span', { class: 'vno', dir: 'ltr' }, c === 'ar' ? `(${arNum(row.vno[0])}/${arNum(row.vno[1])})` : `(${row.vno[0]}/${row.vno[1]})`), ' ');
     if (row.nick && row.nick[c] && !Object.values(S.languageSlots).flat().includes(c === 'en' ? 'cop_lat' : 'cop_ar'))
       d.append(el('span', { class: 'nick', dir: c === 'ar' ? 'rtl' : 'ltr' }, row.nick[c].endsWith('…') ? row.nick[c] : row.nick[c]));
     return d;

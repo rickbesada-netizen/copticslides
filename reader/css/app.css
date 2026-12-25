@@ -375,3 +375,8 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 
 .song-lyric-src { color:var(--ink2); }
 .song-stage .song-lyric-src { color:#e0d2dc; }
+
+/* verse numbers in the Midnight Praises: (3/53) */
+.cell .vno { color: var(--head, #e6b85c); font-weight: 600; font-size: .82em; opacity: .9; white-space: nowrap; unicode-bidi: isolate; }
+.row:has(.vno) { border-top: 1px solid color-mix(in srgb, var(--head, #e6b85c) 35%, transparent); }
+.present-stage .cell .vno { color: #e6b85c; opacity: 1; }
