@@ -1182,15 +1182,16 @@
       return o;
     });
   }
-  async function forToday(id, rows) {
-    const res = await forToday0(id, rows);
+  async function forToday(id, rows, full) {
+    const res = await forToday0(id, rows, full);
     res.rows = withHymnNames(withVerseLines(res.rows));
     if (/^mp-/.test(id)) res.rows = withVerseNumbers(res.rows);
     return res;
   }
-  async function forToday0(id, rows) {
+  async function forToday0(id, rows, full) {
     // remember each row's place in the book before anything is added or moved, so search results land on it
     rows = rows.map((r, i) => r._r != null ? r : Object.assign({ _r: i }, r));
+    if (full) return { rows: rows.filter(r => r.kind !== 'slot'), info: { on: false, full: true } };   // opened from search: the whole text, nothing left out for the day
     rows = await withDayTheotokia(id, rows);
     rows = await withSaintPraxis(rows);
     const has = SMART_DOC(id) && rows.some(r => r.w || r.kind === 'slot' || r.sub) || (/^rd-l-(acts|pg|synax)$/.test(id));
@@ -1691,7 +1692,12 @@
     const res = await loadDoc(id);
     if (!res) { view.replaceChildren(el('div', { class: 'empty' }, t('noResults'))); return; }
     const isStaticText = /^(?:catalog-)?song-\d+$/.test(id) || /^bible:/.test(id);
-    const today = isStaticText ? { rows: res.sec.rows, info: { on: false } } : await forToday(id, res.sec.rows);
+    let today = isStaticText ? { rows: res.sec.rows, info: { on: false } } : await forToday(id, res.sec.rows);
+    // a search result that today's arrangement leaves out (another day's Theotokia, a Kiahk hymn…): show the whole text instead
+    if (!isStaticText && rowFocus != null && !today.rows.some(r => r._r === rowFocus)) {
+      today = await forToday(id, res.sec.rows, true);
+      today.rows.unshift({ kind: 'rubric', cls: 'pick spoken', en: 'Opened from search: the whole text is shown, including parts not said today.', ar: 'فُتح من البحث: يظهر النص كاملاً، بما فيه ما لا يقال اليوم.' });
+    }
     if (!isStaticText) today.rows = await withReadings(id, today.rows);
     const found = rowFocus != null && (res.sec.rows[rowFocus] || {}).q;      // a search result inside a silent prayer opens with it
     today.rows = leaveQuiet(today.rows, today.info, found).map(r => r.kind === 'rubric' && SPOKEN.test(r.en || '') ? Object.assign({}, r, { cls: ((r.cls || '') + ' spoken').trim() }) : r);
