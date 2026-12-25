@@ -1257,6 +1257,40 @@
       d.append(el('span', { class: 'nick', dir: c === 'ar' ? 'rtl' : 'ltr' }, row.nick[c].endsWith('…') ? row.nick[c] : row.nick[c]));
     return d;
   }
+
+  // Hymn translations must share a line track, including when one language wraps.
+  // Keep single-language, unpaired and stacked text in the original reading flow.
+  function alignKiahkLines(row, r, own, stack) {
+    if (stack || current.id !== 'mp-kiahk' || r.kind === 'heading' || own.length < 2 ||
+        row.children.length !== own.length || row.querySelector('img,.nick') ||
+        !CSS.supports('grid-template-rows', 'subgrid')) return;
+    const lists = own.map(g => parts(g).filter(c => hasCol(r, c)).map(c =>
+      String(colText(r, c)).split(/\r?\n/).map(s => s.trim())));
+    const n = lists[0]?.[0]?.length;
+    if (![4,8].includes(n) || lists.some(g => !g.length || g.some(lines => lines.length !== n || lines.some(s => !s)))) return;
+    const cells = Array.from(row.children);
+    if (cells.some((c,j) => c.classList.contains('grp') ? c.children.length !== lists[j].length : lists[j].length !== 1)) return;
+    row.classList.add('aligned-lines');
+    row.style.gridTemplateRows = 'repeat(' + n + ',auto)';
+    cells.forEach((cell, j) => {
+      const grouped = cell.classList.contains('grp');
+      const sources = grouped ? Array.from(cell.children) : [cell];
+      const lines = Array.from({length:n}, (_, k) => {
+        const line = el('div', {class:'aligned-line'});
+        sources.forEach((src, i) => {
+          const dest = grouped ? src.cloneNode(false) : line;
+          dest.textContent = lists[j][i][k];
+          const vno = src.querySelector(':scope > .vno');
+          if (k === 0 && vno) dest.prepend(vno.cloneNode(true), ' ');
+          if (grouped) line.append(dest);
+        });
+        return line;
+      });
+      cell.replaceChildren(...lines);
+      cell.style.gridRow = '1 / span ' + n;
+      if (!cell.style.gridColumn) cell.style.gridColumn = String(j+1);
+    });
+  }
   const gridTemplate = cols => cols.map(c => mainOf(c) === 'cop' ? 'minmax(0,1.05fr)' : 'minmax(0,1fr)').join(' ');
   // Languages stand side by side on every screen (English, Coptic, Arabic), portrait phones included,
   // unless "One below the other" is chosen in Settings or there are too many columns to read.
@@ -1689,6 +1723,7 @@
           if (fixed) { const k = cols.indexOf(c); let e = k + 1; while (mainOf(c) === 'cop' && e < cols.length && !own.includes(cols[e])) e++; d.style.gridColumn = `${k + 1} / ${e + 1}`; }
           row.append(d);
         });
+        alignKiahkLines(row, r, own, stack);
       } else if (!r.img) continue;
       frag.append(row);
     }

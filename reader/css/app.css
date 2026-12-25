@@ -387,3 +387,25 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 /* slides in portrait: languages stacked, a faint line between them */
 .present-stage.stacked { align-content: center; row-gap: .2em; }
 .present-stage.stacked > .cell + .cell, .present-stage.stacked > .p-rubric > .cell + .cell { border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent); padding-top: .35em; }
+
+/* Pair matching hymn lines across languages without changing the lyric text. */
+@supports (grid-template-rows: subgrid) {
+  .row.aligned-lines > .cell {
+    display: grid; grid-template-rows: subgrid; align-self: stretch; row-gap: 0;
+  }
+  .row.aligned-lines > .cell > .aligned-line {
+    min-width: 0; align-self: start; overflow-wrap: anywhere;
+  }
+  .row.aligned-lines > .cell:not(.grp), .row.aligned-lines .aligned-line > .cell.main {
+    line-height: calc(var(--fs) * 2.08);
+  }
+  .row.aligned-lines .grp .aligned-line > .cell { font-size: inherit; min-width: 0; }
+  .row.aligned-lines .grp .aligned-line > .cell.main.cop { font-size: calc(var(--fs) * 1.1); }
+  .row.aligned-lines .grp .aligned-line > .cell.main.ar { font-size: calc(var(--fs) * 1.12); }
+  .row.aligned-lines .grp .aligned-line > .cell.sub {
+    font-size: calc(var(--fs) * .92); line-height: 1.45; opacity: .9;
+    padding-top: .2em; padding-bottom: .2em;
+  }
+  .row.aligned-lines .grp .aligned-line > .cell.sub.cop_lat,
+  .row.aligned-lines .grp .aligned-line > .cell.sub.ar_lat { font-style: italic; }
+}
