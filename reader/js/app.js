@@ -2123,6 +2123,8 @@
   function closeAll() {
     for (const d of document.querySelectorAll('.drawer')) { d.classList.remove('open'); d.setAttribute('aria-hidden', 'true'); }
     $('#modal').classList.remove('on'); $('#scrim').classList.remove('on');
+    // back to the slides after changing a setting over them
+    if (document.body.classList.contains('over-slides')) { document.body.classList.remove('over-slides'); document.body.append($('#scrim'), $('#toc'), $('#settings')); if ($('#present').classList.contains('on') && typeof presentShow === 'function') presentShow(); }
   }
 
   // The panel that comes down from the top: the day, its choices, and the buttons of the bar with their names.
@@ -2382,7 +2384,14 @@
     $('#present').addEventListener('touchstart', e => { t0 = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, top: $('#presentStage').scrollTop <= 0 } : null; }, { passive: true });
     $('#present').addEventListener('touchend', e => {
       if (!t0) return;
-      const dx = e.changedTouches[0].clientX - t0.x, dy = e.changedTouches[0].clientY - t0.y;
+      const dx = e.changedTouches[0].clientX - t0.x, dy = e.changedTouches[0].clientY - t0.y, W = window.innerWidth, edge = Math.max(30, W * 0.07);
+      // in from either edge: the settings (right) or the contents (left), drawn over the slides
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) && ((t0.x > W - edge && dx < 0) || (t0.x < edge && dx > 0 && !$('#btnToc').hidden))) {
+        const id = dx < 0 ? 'settings' : 'toc';
+        if (id === 'settings') renderSettings();
+        // the slides may be full screen, where only what is inside them shows: bring the panel in there
+        openDrawer(id); document.body.classList.add('over-slides'); $('#present').append($('#scrim'), $('#' + id)); t0 = null; return;
+      }
       if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) presentStep(dx < 0 ? 1 : -1);
       else if (dy > 90 && t0.top) presentClose();
       t0 = null;

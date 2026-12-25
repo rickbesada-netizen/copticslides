@@ -409,3 +409,6 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
   .row.aligned-lines .grp .aligned-line > .cell.sub.cop_lat,
   .row.aligned-lines .grp .aligned-line > .cell.sub.ar_lat { font-style: italic; }
 }
+
+/* the settings and contents can be pulled in over the slides */
+body.over-slides .drawer { z-index: 70; } body.over-slides .scrim { z-index: 65; }
