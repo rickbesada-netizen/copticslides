@@ -15703,6 +15703,22 @@
         "ar": "العليقة: مديح كيهكي على ثيؤطوكية الخميس"
       },
       "heads": []
+    },
+    "km-virgin-bride": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "I Praise a Virgin and Maiden: A Kiahk Melody on the Fourth Canticle",
+        "ar": "أمدح عذراء وبتول: مديح آدام على الهوس الرابع"
+      },
+      "heads": []
+    },
+    "km-chaste-virgin": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "I Praise a Chaste Virgin: A Kiahk Melody on the Watos Psali",
+        "ar": "أمدح في عذراء وبتول: مديح كيهكي على الإبصالية الواطس"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18191,6 +18207,12 @@
         },
         {
           "doc": "km-bush"
+        },
+        {
+          "doc": "km-virgin-bride"
+        },
+        {
+          "doc": "km-chaste-virgin"
         }
       ]
     },
