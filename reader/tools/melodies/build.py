@@ -18,6 +18,12 @@ for m in chapters:
     cid, cen, car = m.CHAPTER
     node = {'id': 'bm-ch-' + cid, 'title': {'en': cen, 'ar': car}, 'icon': 'melodies', 'view': 'list', 'items': []}
     for x in m.MEL:
+        if x.get('copy'):
+            f, sid, start = x['copy']
+            src = next(t for t in json.load(open(os.path.join(root, 'data', f)))['sections'] if t['id'] == sid)['rows']
+            a = start; b = next((i for i in range(a + 1, len(src)) if src[i].get('kind') == 'heading'), len(src))
+            secs.append({'id': x['id'], 'title': {'en': x['en'], 'ar': x['ar']}, 'when': x.get('when'), 'rows': [dict(r) for r in src[a:b]]})
+            continue
         rows = [{'kind': 'heading', 'en': x['en'], 'ar': x['ar']}]
         if x.get('rubric'): rows.append({'kind': 'rubric', 'en': x['rubric'][0], 'ar': x['rubric'][1]})
         R = x.get('refrain')

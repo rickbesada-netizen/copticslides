@@ -15863,6 +15863,30 @@
         "ar": "تسبحة عشية الصوم الكبير: مديح على قطع ثيئوطوكية السبت"
       },
       "heads": []
+    },
+    "bm-lent-sun1": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The First Sunday of the Great Fast (Preparation Sunday)",
+        "ar": "الأحد الأول من الصوم الكبير (أحد الاستعداد)"
+      },
+      "heads": []
+    },
+    "bm-lent-sun2": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Second Sunday of the Great Fast (Temptation Sunday)",
+        "ar": "الأحد الثاني من الصوم الكبير (أحد التجربة)"
+      },
+      "heads": []
+    },
+    "bm-lent-sun3": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Third Sunday of the Great Fast (The Lost Son)",
+        "ar": "الأحد الثالث من الصوم الكبير (الابن الضال)"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18433,6 +18457,15 @@
         },
         {
           "doc": "bm-lent-sat-theotokia"
+        },
+        {
+          "doc": "bm-lent-sun1"
+        },
+        {
+          "doc": "bm-lent-sun2"
+        },
+        {
+          "doc": "bm-lent-sun3"
         }
       ]
     },
