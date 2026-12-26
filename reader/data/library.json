@@ -15895,6 +15895,30 @@
         "ar": "الأحد الرابع من الصوم الكبير (المرأة السامرية)"
       },
       "heads": []
+    },
+    "bm-lent-sun5": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Fifth Sunday of the Great Fast (The Paralyzed Man)",
+        "ar": "الأحد الخامس من الصوم الكبير (المخلع)"
+      },
+      "heads": []
+    },
+    "bm-lent-sun6": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Sixth Sunday of the Great Fast (The Man Born Blind)",
+        "ar": "الأحد السادس من الصوم الكبير (المولود أعمى)"
+      },
+      "heads": []
+    },
+    "bm-lent-last-friday": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Last Friday of the Great Fast",
+        "ar": "جمعة ختام الصوم الكبير"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18477,6 +18501,15 @@
         },
         {
           "doc": "bm-lent-sun4"
+        },
+        {
+          "doc": "bm-lent-sun5"
+        },
+        {
+          "doc": "bm-lent-sun6"
+        },
+        {
+          "doc": "bm-lent-last-friday"
         }
       ]
     },
