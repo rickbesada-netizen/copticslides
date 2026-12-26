@@ -128,7 +128,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = '541a095c1b';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '761b05f3f6';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -726,20 +726,46 @@
     });
   }
   // Today's saints' melodies (real glorification melodies where we have them, composed otherwise)
-  // Kiahk: the melody of the current Kiahk Sunday (Sunday n = the n-th Sunday of the month so far, up to 4)
-  function kiahkWeekNow() {
-    try { const j = nowJDN(), c = CopticCal.jdnToCoptic(j); if (c.m !== 4) return 0;
-      let n = 0; for (let x = j - c.d + 1; x <= j; x++) if ((x + 1) % 7 === 0) n++;
-      return Math.min(4, Math.max(1, n)); } catch (e) { return 0; }
+  // ------------------------------------------------------------------ melodies from the melody book (data/book-melodies.json)
+  // Each melody carries a "when" rule; the ones that fit the day are shown at the Distribution (saints' melodies
+  // with the saints of the day). Rule fields (any one that matches is enough):
+  //   keys: Rite.day keys · md: [[from,to]] as month*100+day · kiahkWeek · lentWeek (1..6: that Sunday and its week)
+  //   pentWeek (1..6) · toE: [from,to] days before Easter · diff: [from,to] days after Easter · lentWeekday · saint: ids/regex
+  //   standard: shown when no other melody of the season fits
+  let BM = null;
+  const bookMelodies = async () => BM || (BM = await getJSON('data/book-melodies.json').catch(() => ({ sections: [] })));
+  function kiahkWeekNow(j) {
+    const c = CopticCal.jdnToCoptic(j); if (c.m !== 4) return 0;
+    let n = 0; for (let x = j - c.d + 1; x <= j; x++) if ((x + 1) % 7 === 0) n++;
+    return Math.min(4, Math.max(1, n));
   }
-  async function kiahkMelodyToday() {
-    const w = kiahkWeekNow(); if (!w) return [];
-    const d = await getJSON('data/kiahk-melodies.json').catch(() => null);
-    const sec = d && d.sections.find(s => s.id === 'km-' + w);
-    return sec ? sec.rows : [];
+  function melodyFits(w, D, j, saints) {
+    if (!w) return false;
+    const inR = (v, r) => r && v >= r[0] && v <= r[1];
+    const g = CopticCal.jdnToGreg(j), nextE = D.diff > 0 ? CopticCal.easterJDN(g.y + 1) : CopticCal.easterJDN(g.y), toE = j - nextE;
+    if (w.keys && w.keys.some(k => D.keys.includes(k))) return true;
+    if (w.md && w.md.some(r => inR(D.md, r))) return true;
+    if (w.kiahkWeek && kiahkWeekNow(j) === w.kiahkWeek) return true;
+    if (w.lentWeek && inR(toE, [-56 + 7 * w.lentWeek, -50 + 7 * w.lentWeek])) return true;
+    if (w.pentWeek && inR(D.diff, [7 * w.pentWeek, 7 * w.pentWeek + 6]) && D.diff !== 39 && D.diff !== 49) return true;
+    if (w.toE && inR(toE, w.toE)) return true;
+    if (w.diff && inR(D.diff, w.diff)) return true;
+    if (w.lentWeekday && D.lentWeekday && !D.jonah) return true;
+    if (w.lentSunday && D.lentPeriod && D.sunday) return true;
+    if (w.saint && saints.some(x => w.saint.includes(x.id) || (w.saintRe && new RegExp(w.saintRe).test(x.en || '')))) return true;
+    return false;
+  }
+  async function bookMelodiesToday(kind) {
+    try {
+      const j = nowJDN(), D = Rite.day(j), all = (await bookMelodies()).sections;
+      const saints = kind === 'saint' ? await saintsFor(j) : [];
+      const pick = all.filter(s => s.when && (kind === 'saint' ? !!s.when.saint : !s.when.saint && !s.when.standard) && melodyFits(s.when, D, j, saints));
+      const list = pick.length || kind === 'saint' ? pick : all.filter(s => s.when && s.when.standard);
+      return list.flatMap(s => [{ kind: 'heading', en: s.title.en, ar: s.title.ar }, ...s.rows.filter((r, i) => !(i === 0 && r.kind === 'heading'))]);
+    } catch (e) { return []; }
   }
   async function saintMelodiesToday() {
-    const H = await saintHymns(), out = [];
+    const H = await saintHymns(), out = await bookMelodiesToday('saint');
     for (const x of await saintsFor(nowJDN())) { const m = x.composed ? [] : await saintMelody(x); out.push(...(m.length || !H ? m : sxRows(x, H, 'melody'))); }
     return out;
   }
@@ -766,8 +792,8 @@
     let out = withKiahkPs150(rows);
     if (/^dc-liturgy-of-st-basil@dist$/.test(id)) {
       const mel = await saintMelodiesToday();
-      const km = await kiahkMelodyToday();
-      if (km.length) out = [...out, ...km];
+      const km = await bookMelodiesToday('season');
+      if (km.length) out = [...out, { kind: 'heading', en: 'Melodies of the day', ar: 'مدائح اليوم', cls: 'part' }, ...km];
       out = [...out, { kind: 'heading', en: 'Melodies of today’s saints', ar: 'مدائح قديسي اليوم' },
         ...(mel.length ? mel : [{ kind: 'rubric', en: 'No saint’s melody for today.', ar: 'لا يوجد مديح لقديس اليوم.' }]),
         { kind: 'link', href: '#/n/melodies', en: 'Open all Melodies', ar: 'افتح كل الألحان' }];

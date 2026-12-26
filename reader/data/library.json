@@ -15592,8 +15592,72 @@
         ]
       ]
     },
+    "bm-bread-of-life": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Bread of Life (Ⲡⲓⲱⲓⲕ)",
+        "ar": "خبز الحياة (بي أويك)"
+      },
+      "heads": []
+    },
+    "bm-our-father": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Our Father Who Art in Heaven",
+        "ar": "أبانا الذي في السموات"
+      },
+      "heads": []
+    },
+    "bm-listen-congregation": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Listen, O People of Christ",
+        "ar": "اسمعوا يا شعب المسيح"
+      },
+      "heads": []
+    },
+    "bm-have-mercy": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Have Mercy on the Work of Your Hands",
+        "ar": "يارب ارحم صنعة يديك"
+      },
+      "heads": []
+    },
+    "bm-alleluia-ps150": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Alleluia, Alleluia: A Melody on Psalm 150",
+        "ar": "هلليلوياه هلليلوياه: مديحة على المزمور ١٥٠"
+      },
+      "heads": []
+    },
+    "bm-our-redeemer": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Our Redeemer Has Called Us",
+        "ar": "إن فادينا دعانا"
+      },
+      "heads": []
+    },
+    "bm-last-supper": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Night of the Mystical Supper",
+        "ar": "ليل العشاء السري"
+      },
+      "heads": []
+    },
+    "bm-hosanna-son-david": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Hosanna, O Son of David",
+        "ar": "أوصنا يا ابن داود"
+      },
+      "heads": []
+    },
     "km-3": {
-      "file": "kiahk-melodies.json",
+      "file": "book-melodies.json",
       "title": {
         "en": "Melody for the Third Sunday of Kiahk",
         "ar": "مديح الأحد الثالث من شهر كيهك"
@@ -16972,7 +17036,7 @@
           "doc": "saint-melodies-today"
         },
         {
-          "node": "kiahk-melodies"
+          "node": "book-melodies"
         },
         {
           "node": "communion"
@@ -18026,17 +18090,69 @@
         }
       ]
     },
-    "kiahk-melodies": {
-      "id": "kiahk-melodies",
+    "bm-ch-standard": {
+      "id": "bm-ch-standard",
       "title": {
-        "en": "Kiahk Sunday Melodies",
-        "ar": "مدائح آحاد كيهك"
+        "en": "Standard Days",
+        "ar": "الأيام العادية"
+      },
+      "icon": "melodies",
+      "view": "list",
+      "items": [
+        {
+          "doc": "bm-bread-of-life"
+        },
+        {
+          "doc": "bm-our-father"
+        },
+        {
+          "doc": "bm-listen-congregation"
+        },
+        {
+          "doc": "bm-have-mercy"
+        },
+        {
+          "doc": "bm-alleluia-ps150"
+        },
+        {
+          "doc": "bm-our-redeemer"
+        },
+        {
+          "doc": "bm-last-supper"
+        },
+        {
+          "doc": "bm-hosanna-son-david"
+        }
+      ]
+    },
+    "bm-ch-kiahk": {
+      "id": "bm-ch-kiahk",
+      "title": {
+        "en": "The Blessed Month of Kiahk",
+        "ar": "شهر كيهك المبارك"
       },
       "icon": "melodies",
       "view": "list",
       "items": [
         {
           "doc": "km-3"
+        }
+      ]
+    },
+    "book-melodies": {
+      "id": "book-melodies",
+      "title": {
+        "en": "Melody Book",
+        "ar": "كتاب المدائح"
+      },
+      "icon": "melodies",
+      "view": "list",
+      "items": [
+        {
+          "node": "bm-ch-standard"
+        },
+        {
+          "node": "bm-ch-kiahk"
         }
       ]
     }
