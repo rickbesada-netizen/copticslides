@@ -15951,6 +15951,14 @@
         "ar": "مديح آخر لأحد الشعانين"
       },
       "heads": []
+    },
+    "bm-panouti": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "My God, My God (Ⲡⲁⲛⲟⲩϯ Ⲡⲁⲛⲟⲩϯ): Hymn for the Burial",
+        "ar": "إلهي إلهي: لحن الدفنة"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18565,6 +18573,9 @@
         },
         {
           "doc": "bm-hosanna-2"
+        },
+        {
+          "doc": "bm-panouti"
         }
       ]
     },
