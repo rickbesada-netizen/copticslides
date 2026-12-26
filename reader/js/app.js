@@ -112,6 +112,14 @@
     r.lang = S.ui === 'en' ? 'en-AU' : S.ui; r.dir = S.ui === 'ar' ? 'rtl' : 'ltr';
     document.body.classList.toggle('hide-comments', !S.comments);
     document.title = t('app');
+    // the phone's status bar takes the top bar's colour (in the Android app and as the browser's theme colour)
+    requestAnimationFrame(() => {
+      const bar = document.querySelector('.bar'), m = /(\d+),\s*(\d+),\s*(\d+)/.exec(getComputedStyle(bar || document.body).backgroundColor) || [];
+      if (!m[1]) return;
+      const hex = '#' + [m[1], m[2], m[3]].map(v => (+v).toString(16).padStart(2, '0')).join('');
+      const meta = document.querySelector('meta[name="theme-color"]'); if (meta) meta.content = hex;
+      try { window.CopticApp && window.CopticApp.setBarColor(hex); } catch (e) { }
+    });
   }
 
   // ------------------------------------------------------------------ dates

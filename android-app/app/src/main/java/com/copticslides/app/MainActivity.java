@@ -41,7 +41,7 @@ public class MainActivity extends Activity {
 
     @Override public void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        getWindow().setStatusBarColor(Color.rgb(18,42,48));
+        getWindow().setStatusBarColor(Color.rgb(0x15,0x08,0x16));
         getWindow().setNavigationBarColor(Color.BLACK);
         FrameLayout root = new FrameLayout(this);
         root.setBackgroundColor(Color.BLACK);
@@ -53,27 +53,20 @@ public class MainActivity extends Activity {
         root.addView(fullScreenContainer, fill);
         fullScreenContainer.setVisibility(View.GONE);
 
-        LinearLayout toolbar = new LinearLayout(this);
-        toolbar.setGravity(Gravity.CENTER_VERTICAL);
-        toolbar.setBackgroundColor(Color.rgb(18,42,48));
-        addButton(toolbar, "⌂", () -> web.loadUrl(HOME));
-        addButton(toolbar, "‹", () -> { if(web.canGoBack()) web.goBack(); });
-        addButton(toolbar, "↻", () -> web.reload());
-        TextView title = new TextView(this);
-        title.setText("Coptic Slides");
-        title.setTextColor(Color.rgb(245,215,153));
-        title.setTextSize(17);
-        title.setPadding(12,0,0,0);
-        toolbar.addView(title, new LinearLayout.LayoutParams(0, 56 * getResources().getDisplayMetrics().densityDpi / 160, 1));
-        content.addView(toolbar);
-
+        // No toolbar of our own: the website has its own top bar (back, contents, search, settings), and it is
+        // drawn under the phone's status bar in the website's colours. A thin progress line shows over it while loading.
         progress = new ProgressBar(this,null,android.R.attr.progressBarStyleHorizontal);
         progress.setMax(100);
-        content.addView(progress,new LinearLayout.LayoutParams(-1,4));
         web = new WebView(this);
         web.setBackgroundColor(Color.BLACK);
         WebSettings settings = web.getSettings();
         settings.setJavaScriptEnabled(true);
+        // the website tells the app its bar colour, so the phone's status bar matches the page (light or dark icons too)
+        web.addJavascriptInterface(new Object() {
+            @android.webkit.JavascriptInterface public void setBarColor(String hex) {
+                runOnUiThread(() -> { try { setBars(Color.parseColor(hex)); } catch (Exception ignored) {} });
+            }
+        }, "CopticApp");
         settings.setDomStorageEnabled(true);
         settings.setDatabaseEnabled(true);
         settings.setAllowFileAccess(false);
@@ -121,6 +114,7 @@ public class MainActivity extends Activity {
         };
         web.setWebChromeClient(chromeClient);
         content.addView(web,new LinearLayout.LayoutParams(-1,0,1));
+        root.addView(progress, new FrameLayout.LayoutParams(-1, 6, Gravity.TOP));
         setContentView(root);
         if(savedInstanceState!=null) web.restoreState(savedInstanceState);
         else web.loadUrl(HOME);
@@ -159,13 +153,17 @@ public class MainActivity extends Activity {
             return r;
         } catch (Exception e) { return null; }
     }
-    private void addButton(LinearLayout bar,String text,Runnable action) {
-        Button b=new Button(this);
-        b.setText(text);
-        b.setTextColor(Color.WHITE);
-        b.setAllCaps(false);
-        b.setOnClickListener(v->action.run());
-        bar.addView(b,new LinearLayout.LayoutParams(58 * getResources().getDisplayMetrics().densityDpi / 160,-2));
+    private void setBars(int c) {
+        getWindow().setStatusBarColor(c);
+        boolean light = (Color.red(c) * 299 + Color.green(c) * 587 + Color.blue(c) * 114) / 1000 > 150;
+        View d = getWindow().getDecorView();
+        if (android.os.Build.VERSION.SDK_INT >= 30 && d.getWindowInsetsController() != null) {
+            int f = android.view.WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS;
+            d.getWindowInsetsController().setSystemBarsAppearance(light ? f : 0, f);
+        } else {
+            int v = d.getSystemUiVisibility();
+            d.setSystemUiVisibility(light ? v | View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR : v & ~View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR);
+        }
     }
     private void closeFullscreen(LinearLayout content) {
         if(customView==null)return;
