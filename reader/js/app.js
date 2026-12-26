@@ -2332,7 +2332,7 @@
       stage.dataset.columns=String(cols.length);
       if (r.kind==='heading') stage.append(el('div',{class:'song-slide-title'},r.en));
       else stage.append(songStanza(r,cols,window.innerWidth<700 && cols.length>1));
-      fitSongStage(stage); return;
+      fitSongStage(stage); stage.style.touchAction = stage.scrollHeight > stage.clientHeight + 6 ? 'pan-y' : 'none'; return;
     }
     stage.style.removeProperty('--song-font');
     stage.style.gridTemplateColumns = gridTemplate(cols);
@@ -2381,6 +2381,11 @@
     set(lo);
   }
   function fitStage(stage) {
+    fitStageInner(stage);
+    stage.style.touchAction = stage.scrollHeight > stage.clientHeight + 6 ? 'pan-y' : 'none';
+    stage.style.overflowY = stage.scrollHeight > stage.clientHeight + 6 ? 'auto' : 'hidden';
+  }
+  function fitStageInner(stage) {
     const tops = [...stage.children].flatMap(ch => ch.classList.contains('cell') ? [ch] : [...ch.querySelectorAll(':scope > .cell')]);
     const scaleOf = c => c.classList.contains('sub') ? .9 : c.classList.contains('ar') || c.classList.contains('cop_ar') || c.classList.contains('en_ar') ? 1.08 : 1;
     const setCell = (c, sz) => { if (c.classList.contains('grp')) c.querySelectorAll(':scope > .cell').forEach(x => { x.style.fontSize = sz * scaleOf(x) + 'px'; }); else c.style.fontSize = sz * scaleOf(c) + 'px'; };
@@ -2485,10 +2490,14 @@
     $('#modal').onclick = e => { if (e.target.id === 'modal') closeAll(); };
     $('#presentStage').onclick = e => { if (e.target.closest('a')) return; (e.clientX < window.innerWidth / 3) ? presentStep(-1) : presentStep(1); };
     let t0 = null;
-    $('#present').addEventListener('touchstart', e => { t0 = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, top: $('#presentStage').scrollTop <= 0 } : null; }, { passive: true });
-    $('#present').addEventListener('touchend', e => {
+    $('#present').addEventListener('touchstart', e => { t0 = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY, lx: e.touches[0].clientX, ly: e.touches[0].clientY, top: $('#presentStage').scrollTop <= 0 } : null; }, { passive: true });
+    // keep the finger's last place: if the phone takes the gesture over (touchcancel), a sideways swipe still turns the slide
+    $('#present').addEventListener('touchmove', e => { if (t0 && e.touches.length === 1) { t0.lx = e.touches[0].clientX; t0.ly = e.touches[0].clientY; } else t0 = null; }, { passive: true });
+    const presentSwipe = e => {
       if (!t0) return;
-      const dx = e.changedTouches[0].clientX - t0.x, dy = e.changedTouches[0].clientY - t0.y, W = window.innerWidth, edge = Math.max(30, W * 0.07);
+      const ct = e.changedTouches && e.changedTouches[0], ex = ct ? ct.clientX : t0.lx, ey = ct ? ct.clientY : t0.ly;
+      const dx = ex - t0.x, dy = ey - t0.y, W = window.innerWidth, edge = Math.max(30, W * 0.07);
+      if (e.type === 'touchcancel' && !(Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.2)) { t0 = null; return; }
       // in from either edge: the settings (right) or the contents (left), drawn over the slides
       if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) && ((t0.x > W - edge && dx < 0) || (t0.x < edge && dx > 0 && !$('#btnToc').hidden))) {
         const id = dx < 0 ? 'settings' : 'toc';
@@ -2499,7 +2508,8 @@
       if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) presentStep(dx < 0 ? 1 : -1);
       else if (dy > 90 && t0.top) presentClose();
       t0 = null;
-    });
+    };
+    $('#present').addEventListener('touchend', presentSwipe); $('#present').addEventListener('touchcancel', presentSwipe);
     window.addEventListener('popstate', () => { if (location.hash === slideHash && !(history.state && history.state.slides)) presentClose(); });
     let wasFull = false;
     document.addEventListener('fullscreenchange', () => { const f = !!document.fullscreenElement; if (wasFull && !f && document.visibilityState === 'visible') presentClose(); wasFull = f; });
