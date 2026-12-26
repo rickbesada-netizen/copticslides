@@ -15975,6 +15975,22 @@
         "ar": "عيد القيامة المجيد"
       },
       "heads": []
+    },
+    "bm-pent-sun1": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The First Sunday of the Holy Fifty Days",
+        "ar": "الأحد الأول من الخماسين"
+      },
+      "heads": []
+    },
+    "bm-pent-sun2": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Second Sunday of the Holy Fifty Days",
+        "ar": "الأحد الثاني من الخماسين"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18609,6 +18625,12 @@
         },
         {
           "doc": "bm-res-feast"
+        },
+        {
+          "doc": "bm-pent-sun1"
+        },
+        {
+          "doc": "bm-pent-sun2"
         }
       ]
     },
