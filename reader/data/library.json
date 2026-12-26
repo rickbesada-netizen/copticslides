@@ -15719,6 +15719,54 @@
         "ar": "أمدح في عذراء وبتول: مديح كيهكي على الإبصالية الواطس"
       },
       "heads": []
+    },
+    "bm-nayrouz": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Feast of the Nayrouz",
+        "ar": "عيد النيروز"
+      },
+      "heads": []
+    },
+    "bm-cross": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Feast of the Cross",
+        "ar": "عيد الصليب"
+      },
+      "heads": []
+    },
+    "bm-nat-paramoun": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Paramoun of the Nativity",
+        "ar": "برمون عيد الميلاد المجيد"
+      },
+      "heads": []
+    },
+    "bm-nat-vespers": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Paramoun and Vespers of the Nativity",
+        "ar": "برمون وعشية عيد الميلاد المجيد"
+      },
+      "heads": []
+    },
+    "bm-nat-matins": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Matins of the Nativity",
+        "ar": "باكر عيد الميلاد المجيد"
+      },
+      "heads": []
+    },
+    "bm-nativity": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Feast of the Nativity",
+        "ar": "عيد الميلاد المجيد"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18216,6 +18264,35 @@
         }
       ]
     },
+    "bm-ch-feasts": {
+      "id": "bm-ch-feasts",
+      "title": {
+        "en": "The Feasts of the Church",
+        "ar": "أعياد الكنيسة"
+      },
+      "icon": "melodies",
+      "view": "list",
+      "items": [
+        {
+          "doc": "bm-nayrouz"
+        },
+        {
+          "doc": "bm-cross"
+        },
+        {
+          "doc": "bm-nat-paramoun"
+        },
+        {
+          "doc": "bm-nat-vespers"
+        },
+        {
+          "doc": "bm-nat-matins"
+        },
+        {
+          "doc": "bm-nativity"
+        }
+      ]
+    },
     "book-melodies": {
       "id": "book-melodies",
       "title": {
@@ -18230,6 +18307,9 @@
         },
         {
           "node": "bm-ch-kiahk"
+        },
+        {
+          "node": "bm-ch-feasts"
         }
       ]
     }

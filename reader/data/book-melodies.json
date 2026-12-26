@@ -2068,6 +2068,879 @@
      "en": "Peace and blessings to Mary;\nI and all who are in this church\ncry out and say with the loudest voices:\nBlessed are you, O Virgin!"
     }
    ]
+  },
+  {
+   "id": "bm-nayrouz",
+   "title": {
+    "en": "The Feast of the Nayrouz",
+    "ar": "عيد النيروز"
+   },
+   "when": {
+    "keys": [
+     "nayrouz"
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "The Feast of the Nayrouz",
+     "ar": "عيد النيروز"
+    },
+    {
+     "kind": "rubric",
+     "en": "By Deacon Farag Abdelmesih.",
+     "ar": "نظم الشماس فرج عبد المسيح."
+    },
+    {
+     "ar": "المجد لله في علاه\nالذي نزل إلينا برضاه\nليرد آدم من منفاه\nيارب ارفع غضبك عنا",
+     "en": "Glory to God on high,\nwho came down to us of His own will\nto bring Adam back from his exile.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "يا الله تراءف علينا\nوبمعونتك اشملنا\nوأشرق بأنوارك فينا\nيارب ارفع غضبك عنا",
+     "en": "O God, have compassion on us;\nsurround us with Your help,\nand shine Your light within us.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "بارك إكليل هذا العام\nواصفح عن آثامنا\nوجدد قلوبنا والأفهام\nيارب ارفع غضبك عنا",
+     "en": "Bless the crown of this year,\nforgive our sins,\nand renew our hearts and minds.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "عرفنا يارب سبلك\nولعمل شريعتك أهلنا\nأظهر لكل الناس عدلك\nيارب ارفع غضبك عنا",
+     "en": "Teach us Your ways, O Lord;\nmake us worthy to keep Your law;\nshow Your justice to all people.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "نشكرك لحسن أعمالك\nونعترف بجودك علينا\nونمجد عظمتك وجلالك\nيارب ارفع غضبك عنا",
+     "en": "We thank You for Your good works,\nwe confess Your generosity to us,\nand we glorify Your greatness and majesty.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "نفرح بحلولك فينا\nونسبحك في كنائسنا\nلأنك إلهنا وفادينا\nيارب ارفع غضبك عنا",
+     "en": "We rejoice that You dwell in us,\nand praise You in our churches,\nfor You are our God and Redeemer.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "حكمك عدل وحق يا رحمان\nوعدت التائب بالغفران\nلأنك رؤوف على كل الأكوان\nيارب ارفع غضبك عنا",
+     "en": "Your judgment is just and true, O Merciful;\nYou promised forgiveness to the penitent,\nfor You are kind to all creation.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "نصرخ إليك كل الأوقات\nيارب لا تدخلنا\nواترك لنا كل الزلات\nيارب ارفع غضبك عنا",
+     "en": "We cry to You at all times:\nO Lord, lead us not into temptation,\nand forgive us all our faults.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "نتوسل إليك وبابتهال\nأمل أذنيك واسمعنا\nلكي نسبحك ليل ونهار\nيارب ارفع غضبك عنا",
+     "en": "We plead with You earnestly:\nincline Your ears and hear us,\nthat we may praise You night and day.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "سامحنا بكل الأوزار\nتعطف علينا وارحمنا\nطالبين عفوك كبار وصغار\nيارب ارفع غضبك عنا",
+     "en": "Forgive us all our wrongs;\nbe kind to us and have mercy on us;\nold and young, we ask Your pardon.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "طهرنا من كل العيوب\nوإلى الأعداء لا تسلمنا\nواجعل الخاطئ فينا يتوب\nيارب ارفع غضبك عنا",
+     "en": "Cleanse us from every fault;\ndo not hand us over to our enemies,\nand let the sinner among us repent.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "امنع الغلاء وأيضاً الحروب\nوأغن الفقراء وأبطل مطامعنا\nوامنحنا كل المطلوب\nيارب ارفع غضبك عنا",
+     "en": "Keep away high prices and wars;\nenrich the poor and end our greed,\nand grant us all we need.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "عول الأرامل والأيتام\nواشف جميع أسقامنا\nلأنك رجاؤنا على الدوام\nيارب ارفع غضبك عنا",
+     "en": "Care for widows and orphans,\nand heal all our sicknesses,\nfor You are our hope forever.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "وامنع الأوبئة والأوجاع\nوفي الضيق كن عائلنا\nوأكثر خيراتك للجياع\nيارب ارفع غضبك عنا",
+     "en": "Keep away plagues and pains,\nsupport us in hardship,\nand multiply Your gifts to the hungry.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "أوف دين المديونين\nومن جميع الشدائد نجينا\nخلص كل المسبيين\nيارب ارفع غضبك عنا",
+     "en": "Pay the debts of those who owe,\nsave us from every hardship,\nand free all the captives.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "حزاني القلوب عزيهم\nوبصوتك المفرح أسمعنا\nوالذين في الشدة افرج عنهم\nيارب ارفع غضبك عنا",
+     "en": "Comfort those with grieving hearts;\nlet us hear Your joyful voice,\nand relieve those in distress.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "ثبتنا على الإيمان\nبطلبات قديسيك اقبلنا\nوأبعد عنا فكر الشيطان\nيارب ارفع غضبك عنا",
+     "en": "Keep us firm in the faith;\naccept us through the prayers of Your saints,\nand keep the devil's thoughts far from us.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "لك الشكر على الدوام\nونسبحك بأفواهنا\nمتعنا بجزيل الأنعام\nيارب ارفع غضبك عنا",
+     "en": "To You be thanks always;\nwe praise You with our mouths;\nlet us enjoy Your many gifts.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "منك تصدر البركات\nبغلات الأرض تشبعنا\nتسبحك جميع المخلوقات\nيارب ارفع غضبك عنا",
+     "en": "Blessings come from You;\nYou fill us with the harvests of the earth;\nall creatures praise You.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "أخرجت الأثمار من الأشجار\nوأعطيتها طعاماً في أفواهنا\nونسبحك ليل ونهار\nيارب ارفع غضبك عنا",
+     "en": "You brought fruit from the trees\nand gave it as food for our mouths;\nwe praise You night and day.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "يارب املأنا من بركاتك\nوفي كنيستك اجمعنا\nونكون أهلاً لخدمتك\nيارب ارفع غضبك عنا",
+     "en": "O Lord, fill us with Your blessings,\ngather us in Your Church,\nand make us worthy to serve You.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "بطريرك هذا الزمان\nوبصلواته يارب انفعنا\nواحفظه من التجارب والأحزان\nيارب ارفع غضبك عنا",
+     "en": "The patriarch of our time:\nO Lord, help us through his prayers,\nand keep him from trials and sorrows.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "إلهنا يباركنا كل حين\nويشفي أمراضنا وأوجاعنا\nويشبع الفقراء والمحتاجين\nيارب ارفع غضبك عنا",
+     "en": "Our God blesses us at all times,\nheals our sicknesses and pains,\nand fills the poor and the needy.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "باركنا ببركات السموات\nولغيرك لا تحوجنا\nاملأ بيوتنا من الخيرات\nيارب ارفع غضبك عنا",
+     "en": "Bless us with the blessings of heaven,\nlet us need no one but You,\nand fill our homes with good things.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "بارك جميع المسيحيين\nالحاضرين والغائبين عنا\nارحمنا جميعاً يوم الدين\nيارب ارفع غضبك عنا",
+     "en": "Bless all the Christians,\nthose present and those absent,\nand have mercy on us all on the Day of Judgment.\nO Lord, lift Your wrath from us."
+    },
+    {
+     "ar": "فليكن اسمك مخوف ومبارك\nومجدك في جميع الأمم يا إلهنا\nأسكنا نعيمك وديارك\nيارب ارفع غضبك عنا",
+     "en": "May Your name be feared and blessed,\nand Your glory among all nations, our God;\nlet us dwell in Your bliss and Your house.\nO Lord, lift Your wrath from us."
+    }
+   ]
+  },
+  {
+   "id": "bm-cross",
+   "title": {
+    "en": "The Feast of the Cross",
+    "ar": "عيد الصليب"
+   },
+   "when": {
+    "keys": [
+     "cross"
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "The Feast of the Cross",
+     "ar": "عيد الصليب"
+    },
+    {
+     "kind": "rubric",
+     "en": "17–19 Thoout and 10 Paremhat. Sung in the tune of Palm Sunday (Hosanna).",
+     "ar": "١٧ – ١٩ توت و ١٠ برمهات. يقال بلحن الشعانين."
+    },
+    {
+     "ar": "أبدي باسم الثالوث\nالحي رب الصباؤوت\nونصيح جميعاً بأعلى صوت\nشيريه ناك أوبي إستافروس",
+     "en": "I begin in the name of the Trinity,\nthe Living One, Lord of Hosts,\nand we all cry out with a loud voice:\nHail to you, O Cross!"
+    },
+    {
+     "ar": "لما أراد الملك الديان\nأن يظهر صليبه بالإيمان\nدبر تدبيراً بالإحسان\nشيريه ناك أوبي إستافروس",
+     "en": "When the King, the Judge, willed\nto reveal His Cross with faith,\nHe arranged a plan in His goodness.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "فظهر للملك قسطنطينوس\nبعد هلاك دقلديانوس\nوكان محباً لاسم إيسوس\nشيريه ناك أوبي إستافروس",
+     "en": "He appeared to King Constantine\nafter the fall of Diocletian;\nhe loved the name of Jesus.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "أبواب الكنائس فتحهم\nوبيوت البرابي هدمهم\nوأهلك جميع من يتبعهم\nشيريه ناك أوبي إستافروس",
+     "en": "He opened the doors of the churches,\npulled down the houses of the idols,\nand destroyed all who followed them.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "أرسل عساكر في الوديان\nينادوا فيها بالإيمان\nوأهلك جميع عباد الأوثان\nشيريه ناك أوبي إستافروس",
+     "en": "He sent soldiers through the valleys\nto proclaim the faith there,\nand destroyed all the idol worshippers.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "فطار عليه حرب البربر\nفجمع جيوشاً مع عسكر\nوقام بالليل وهو يتفكر\nشيريه ناك أوبي إستافروس",
+     "en": "Then the barbarians rose in war against him;\nhe gathered armies and soldiers,\nand rose in the night, deep in thought.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "فظهر له في السماء علامات\nمثل صليب مع إرشادات\nوأوحي إليه في الرؤيات\nشيريه ناك أوبي إستافروس",
+     "en": "Signs appeared to him in the sky,\nlike a cross, with guidance,\nand it was revealed to him in visions,\nHail to you, O Cross!"
+    },
+    {
+     "ar": "قائلاً يا ملك الأفراح\nاعمل صليب على رؤوس السلاح\nفي بريق الحرب يصير لك فلاح\nشيريه ناك أوبي إستافروس",
+     "en": "saying, “O king of joys,\nput a cross on the tips of your weapons;\nin the flash of battle you will prevail.”\nHail to you, O Cross!"
+    },
+    {
+     "ar": "اعمل هذه العلامة تنال مناك\nبإرادة يسوع تغلب أعداك\nفصنع كما قال له الملاك\nشيريه ناك أوبي إستافروس",
+     "en": "“Make this sign and gain your wish;\nby the will of Jesus you will defeat your enemies.”\nHe did as the angel told him.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "فطلع للبربر وغلبهم\nوهلك أعداءه وبددهم\nوظفر بالقوم وشتتهم\nشيريه ناك أوبي إستافروس",
+     "en": "He went out against the barbarians and beat them;\nhe destroyed his enemies and scattered them,\nand overcame the people and dispersed them.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "فلما رجع من حرب البربر\nجلس بين العظماء يتفكر\nفقال أين صليب المسيح يظهر\nشيريه ناك أوبي إستافروس",
+     "en": "When he returned from the war with the barbarians,\nhe sat among the great men, thinking,\nand said, “Where is the Cross of Christ to be found?”\nHail to you, O Cross!"
+    },
+    {
+     "ar": "قالوا له في مدينة أورشليم\nصليب المسيح فيها مقيم\nوهو صار له زماناً قديم\nشيريه ناك أوبي إستافروس",
+     "en": "They told him, “In the city of Jerusalem\nthe Cross of Christ remains;\nit has been there a long time.”\nHail to you, O Cross!"
+    },
+    {
+     "ar": "والملكة هيلانة أتت إليه\nوهي تخضع ما بين يديه\nقائلة انهض وحارب عليه\nشيريه ناك أوبي إستافروس",
+     "en": "Queen Helena came to him,\nbowing before him,\nsaying, “Rise and fight for it.”\nHail to you, O Cross!"
+    },
+    {
+     "ar": "إذ بالصليب تغلب أعداك\nبالصليب تنال مناك\nالله اختارك واصطفاك\nشيريه ناك أوبي إستافروس",
+     "en": "“For by the Cross you defeat your enemies,\nby the Cross you gain your wish;\nGod has chosen you and set you apart.”\nHail to you, O Cross!"
+    },
+    {
+     "ar": "فجمعت عسكر مع جيش عظيم\nومضت بسرعة إلى أورشليم\nفسمعت بها المدن والأقاليم\nشيريه ناك أوبي إستافروس",
+     "en": "She gathered soldiers with a great army\nand went quickly to Jerusalem,\nand the cities and lands heard of it.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "ولما وصلت المدينة بالإمكان\nوعساكرها ملكوا الأركان\nارتجت المدينة بالسكان\nشيريه ناك أوبي إستافروس",
+     "en": "When she reached the city in strength\nand her soldiers held its corners,\nthe city shook with its people.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "طلعوا أكابر تلك البلدان\nينظروا هذا الأمر الذي كان\nوجدوا جيش ملكة مع سلطان\nشيريه ناك أوبي إستافروس",
+     "en": "The great men of those lands came out\nto see what had happened;\nthey found the army of a queen with authority.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "احتارت المدينة في ذاك الحين\nلما نظروا أم الملك قسطنطين\nسألتهم كلام باللين\nشيريه ناك أوبي إستافروس",
+     "en": "The city was troubled at that time\nwhen they saw the mother of King Constantine;\nshe asked them gently,\nHail to you, O Cross!"
+    },
+    {
+     "ar": "قائلة أخبروني بالصحيح\nعن صليب يسوع المسيح\nأين وضعوه اليهود بالصريح\nشيريه ناك أوبي إستافروس",
+     "en": "saying, “Tell me the truth\nabout the Cross of Jesus Christ:\nwhere exactly did the Jews put it?”\nHail to you, O Cross!"
+    },
+    {
+     "ar": "قالوا لها يا مليكتنا\nهذا شيء قديم عنا\nليس هو في أيام مدتنا\nشيريه ناك أوبي إستافروس",
+     "en": "They told her, “O our queen,\nthis is an old matter to us;\nit was not in our days.”\nHail to you, O Cross!"
+    },
+    {
+     "ar": "قالت الملكة يا حضار\nائتوا لنا أناس أخيار\nليتحققوا تلك الأخبار\nشيريه ناك أوبي إستافروس",
+     "en": "The queen said, “You who are present,\nbring us good men\nto confirm this account.”\nHail to you, O Cross!"
+    },
+    {
+     "ar": "أحضروا لها ثلاث رجال يهود\nيحققوا الأزمان والعهود\nقالت لهم يا قوم جحود\nشيريه ناك أوبي إستافروس",
+     "en": "They brought her three Jewish men\nwho knew the times and the records;\nshe said to them, “O people who deny,\nHail to you, O Cross!"
+    },
+    {
+     "ar": "قائلة أخبروني عن صليب المسيح\nأين وضعوه اليهود بالصريح\nوكان فيهم واحد فصيح\nشيريه ناك أوبي إستافروس",
+     "en": "tell me about the Cross of Christ:\nwhere exactly did the Jews put it?”\nAnd one of them was clever with words.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "قالوا عليها بالإنكار\nلا نعلم ما قد صار\nفألقتهم في دخان ونار\nشيريه ناك أوبي إستافروس",
+     "en": "They answered her with denial:\n“We do not know what happened.”\nSo she put them into smoke and fire.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "قالوا أطلقينا ونحن نقول لك\nعن صليب المسيح ونخبرك\nفي أي مكان نحن نعلمك\nشيريه ناك أوبي إستافروس",
+     "en": "They said, “Release us and we will tell you\nabout the Cross of Christ, and inform you;\nwe will show you the place.”\nHail to you, O Cross!"
+    },
+    {
+     "ar": "قال يهوذا كلام موزون\nالصليب في كوم الجلجثة مدفون\nهاتوا لنا أناس فحاتون\nشيريه ناك أوبي إستافروس",
+     "en": "Judas spoke a careful word:\n“The Cross is buried in the mound of Golgotha;\nbring us men who will dig.”\nHail to you, O Cross!"
+    },
+    {
+     "ar": "فحتوا الكوم والمكان\nظهر منه ثلاثة صلبان\nلم يعلموا أيهما صليب الديان\nشيريه ناك أوبي إستافروس",
+     "en": "They dug the mound and the place,\nand three crosses appeared from it;\nthey did not know which was the Cross of the Judge.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "إلا وميت أتى عليهم\nورجال حاملينه بأيديهم\nأمرت الملكة أن يحضروه إليهم\nشيريه ناك أوبي إستافروس",
+     "en": "Then a dead man was brought past them,\ncarried by men in their hands;\nthe queen ordered them to bring him.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "قالت الملكة أنزلوه\nوهاتوا الصليب عليه أوضعوه\nففرحوا الجميع لما رأوه\nشيريه ناك أوبي إستافروس",
+     "en": "The queen said, “Set him down,\nand bring the cross and lay it on him”;\nand all rejoiced when they saw it.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "وضعوا عليه الأول والثاني\nوالثالث قام بالأكفان\nصاحوا الجميع بالعبراني\nشيريه ناك أوبي إستافروس",
+     "en": "They laid on him the first and the second,\nand at the third he rose in his shroud;\nall cried out in Hebrew:\nHail to you, O Cross!"
+    },
+    {
+     "ar": "حملوه بإكرام وتهليل\nوتراتيل أيضاً مع تبجيل\nهذا اليوم عظيم وجليل\nشيريه ناك أوبي إستافروس",
+     "en": "They carried it with honor and joy,\nwith hymns and reverence:\nthis day is great and glorious.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "هذا هو اليوم الموعود\nالذي تنبأ فيه داود\nفي ذلك اليوم تم المقصود\nشيريه ناك أوبي إستافروس",
+     "en": "This is the promised day\nof which David prophesied;\non that day the purpose was fulfilled.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "السلام للصليب سلاح الغلبة\nالسلام للصليب تاج الملكة\nبعلامة الصليب تحل البركة\nشيريه ناك أوبي إستافروس",
+     "en": "Hail to the Cross, the weapon of victory;\nhail to the Cross, the crown of the queen;\nby the sign of the Cross blessing comes.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "السلام للصليب عمود الدين\nالسلام للصليب فخر المؤمنين\nالسلام للصليب فرح المسيحيين\nشيريه ناك أوبي إستافروس",
+     "en": "Hail to the Cross, the pillar of the faith;\nhail to the Cross, the pride of the faithful;\nhail to the Cross, the joy of Christians.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "السلام للصليب نور الإيمان\nالسلام للصليب نور الإنسان\nبعلامة الصليب جحد الشيطان\nشيريه ناك أوبي إستافروس",
+     "en": "Hail to the Cross, the light of faith;\nhail to the Cross, the light of mankind;\nby the sign of the Cross the devil is renounced.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "السلام للصليب ثمرة الحياة\nالسلام للصليب سفينة النجاة\nالسلام للصليب سفينة الخطاة\nشيريه ناك أوبي إستافروس",
+     "en": "Hail to the Cross, the fruit of life;\nhail to the Cross, the ark of salvation;\nhail to the Cross, the ark of sinners.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "بالصليب رجع آدم للفردوس\nبالصليب غلب أعداءه قسطنطينوس\nبالصليب هلك بي ذيافلوس\nشيريه ناك أوبي إستافروس",
+     "en": "By the Cross Adam returned to Paradise;\nby the Cross Constantine defeated his enemies;\nby the Cross the devil was destroyed.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "السلام للعذراء أم النور\nتخلصنا من كل الشرور\nوتجعل أيامنا في فرح وسرور\nشيريه ناك أوبي إستافروس",
+     "en": "Hail to the Virgin, the Mother of Light;\nmay she save us from every evil\nand make our days joyful and glad.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "بإشارة صليب مخلصنا\nنجحد قوة الشيطان عنا\nوشفاعة العذراء تكون معنا\nشيريه ناك أوبي إستافروس",
+     "en": "By the sign of the Cross of our Savior\nwe renounce the power of the devil,\nand may the Virgin's prayers be with us.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "السلام للملك قسطنطينوس\nالذي أظهر صليب بي إخريستوس\nطوباه ثم طوباه أكسيوس\nشيريه ناك أوبي إستافروس",
+     "en": "Hail to King Constantine,\nwho revealed the Cross of Christ;\nblessed is he, blessed: he is worthy.\nHail to you, O Cross!"
+    },
+    {
+     "ar": "السلام للملكة هيلانة\nالتي جاهدت بأمانة\nنسأل يا الله الإعانة\nشيريه ناك أوبي إستافروس",
+     "en": "Hail to Queen Helena,\nwho strove faithfully;\nwe ask You, O God, for help.\nHail to you, O Cross!"
+    }
+   ]
+  },
+  {
+   "id": "bm-nat-paramoun",
+   "title": {
+    "en": "The Paramoun of the Nativity",
+    "ar": "برمون عيد الميلاد المجيد"
+   },
+   "when": {
+    "eveOf": "nativity"
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "The Paramoun of the Nativity",
+     "ar": "برمون عيد الميلاد المجيد"
+    },
+    {
+     "kind": "rubric",
+     "en": "Sung on the Paramoun (eve) of the Nativity.",
+     "ar": "يقال في برمون عيد الميلاد المجيد."
+    },
+    {
+     "ar": "أنا أول كلامي أصيح السلام\nلفخر الأنام وبدر التمام\nأنا ألقي اهتمامي بطول الدوام\nعلى البكر مريم وبها أستجير\nوأبيح وأتكلم بما في الضمير",
+     "en": "I begin my words by crying, “Peace”\nto the pride of mankind, the full moon;\nI place my care forever\non the Virgin Mary, and in her I seek refuge;\nI open my heart and speak what is in my mind."
+    },
+    {
+     "ar": "بماذا أتكلم وبماذا أقول\nأكل ولا أعلم بسر البتول\nحبل مريم يفوق العقول\nوشرحه عجيباً علينا عسير\nومن كان لبيباً نطق باليسير",
+     "en": "How shall I speak, and what shall I say?\nI am weary and do not know the Virgin's mystery;\nMary's conceiving is beyond all minds,\nits explanation wonderful and hard for us;\nthe wise among us said only a little."
+    },
+    {
+     "ar": "تنبأ عليها النبي حزقيال\nوأهدى إليها سلامه وقال\nيأتي إليها يسوع ذو الجلال\nوهو ربها العزيز القدير\nالذي قد أحبها من قبل أن تصير",
+     "en": "Ezekiel the prophet prophesied of her\nand sent her his greeting, saying:\nJesus, full of majesty, will come to her;\nHe is her Lord, the mighty, the powerful,\nwho loved her before she came to be."
+    },
+    {
+     "ar": "جميع الغرائب وكل الفنون\nعقول اللبايب بها لم يدركون\nيا أهل العجايب لا تتعجبون\nما هو العجب أن رباً قدير\nفي البطن أنتجب مثل طفل صغير",
+     "en": "All the marvels and all the arts:\nthe minds of the wise cannot grasp them.\nO people of wonders, do not marvel;\nwhat wonder is there that a mighty Lord\nwas formed in the womb like a little child?"
+    },
+    {
+     "ar": "حينئذ لما صلب وانتهر\nمات بالإرادة وقام بالسحر\nفمن أجل هذا يا بني البشر\nتعلوا ورفعوا من عمق بير\nجهنم فرجعوا إلى فردوس منير",
+     "en": "Then, when He was crucified and rebuked,\nHe died by His own will and rose at dawn;\nand for this, O children of men,\nyou were raised and lifted from the depth of the pit\nof hell, and returned to a shining Paradise."
+    },
+    {
+     "ar": "خلاص البرية ظهر من قبل\nبتول مصطفية التي هي جبل\nصهيون النقية وسر الحبل\nحير فكر قلبي وفاق الضمير\nوليس عند ربي أمر عسير",
+     "en": "The salvation of creation appeared long before\nin a chosen virgin, who is the mountain,\nthe pure Zion; and the mystery of her conceiving\nbewildered my heart's thought and passed my understanding;\nbut nothing is hard for my Lord."
+    },
+    {
+     "ar": "دعيت صديقة وموسى الكليم\nنطق في العتيقة بأمر عظيم\nوقال بالحقيقة أن الله يقيم\nإليكم نبياً كمثلي نذير\nخلقكم بدياً وإليه المصير",
+     "en": "You were called righteous; and Moses who spoke with God\nsaid a great thing in the old times;\nhe said truly that God would raise\nfor you a prophet like me, a warner,\nwho made you in the beginning, and to whom you return."
+    },
+    {
+     "ar": "رآكِ عوسج أخضر وفيه نار تقيد\nفصار في تحير وعجب شديد\nوجاء البعض فسر ما هو عتيد\nوقال إن هذا لمريم شهير\nوأكرز ونادي يوحنا البشير",
+     "en": "He saw you as a green bush with fire burning in it,\nand he was bewildered and greatly amazed;\nsome came and explained what was to come,\nand said this is a known sign of Mary;\nand John the Evangelist preached and proclaimed it."
+    },
+    {
+     "ar": "زماني جميعه وأنا في المديح\nولم أستطيع لكني أبيح\nبسري جميعه لأم المسيح\nوأكون المبشر بها والنذير\nمهما تيسر قليل من كثير",
+     "en": "All my life I have been in praise,\nand I could not hold back, but must reveal\nall my secret to the Mother of Christ,\nand be her herald and her messenger,\nas much as I can, a little out of much."
+    },
+    {
+     "ar": "سليمان أجابك يقول في النشيد\nأختي مرحباً بكِ وأنا لكِ أريد\nروائح ثيابكِ كعنبر يقيد\nحقاً قد تكلم يوحنا البشير\nعلى البكر مريم كلاماً كثير",
+     "en": "Solomon answered you, saying in the Song:\n“My sister, welcome; I long for you;\nthe scent of your garments is like burning amber.”\nTruly John the Evangelist spoke\nmany words about the Virgin Mary."
+    },
+    {
+     "ar": "شهد وقال أمس رأيت امرأة\nبهية بلباس بهي في ضياء\nمشتملة بشمس وقمر حذاه\nواثني عشر نجم عليها تنير\nوحبلت ووضعت غلاماً صغير",
+     "en": "He testified and said, “Yesterday I saw a woman,\nbeautiful, in a radiant robe of light,\nclothed with the sun, the moon beneath her,\nand twelve stars shining upon her;\nshe conceived and bore a little boy.”"
+    },
+    {
+     "ar": "صحيح إن هذا الكلام المقول\nأما القمر فهو يوحنا البتول\nالاثني عشر نجم هم الاثني عشر رسول\nالشمس المحيطة هو الابن الصغير\nذي قدرة بسيطة ورباً قدير",
+     "en": "This saying is true:\nthe moon is John the chaste;\nthe twelve stars are the twelve apostles;\nthe sun around her is the little Son,\nof humble power, yet the mighty Lord."
+    },
+    {
+     "ar": "ضميري وفكري تعلق بكِ\nوطول عمري لم أرى مثلكِ\nلكني لعمري أقول إنكِ\nكمثل صور حائط وحصناً كبير\nحائط وحاجز وحصناً حصين",
+     "en": "My mind and my thought cling to you;\nall my life I have not seen your like;\nbut by my life I say that you\nare like a walled city and a great fortress,\na wall, a barrier and a strong fortress."
+    },
+    {
+     "ar": "طلبنا وجدنا بلوغ المراد\nهدينا وصرنا لبر الرشاد\nلأننا آمنا بكل اعتقاد\nوصرنا أهل طاعة ونحمل لنير\nيسوع باستطاعة وشعباً منير",
+     "en": "We sought and found what we desired;\nwe were guided and reached the shore of right;\nfor we believed with all conviction,\nand became obedient, carrying the yoke\nof Jesus with strength, a people of light."
+    },
+    {
+     "ar": "ظهر منكِ الكلمة وسر عظيم\nولاهوت وناسوت وجوهر كريم\nوصرتِ كتابوت العهد القديم\nالذي من خشب لا يسوس الكبير\nالمطلي بالذهب المكسي بالحرير",
+     "en": "From you appeared the Word, a great mystery,\nGodhead and manhood, a noble essence;\nyou became like the Ark of the old covenant,\nmade of great wood that does not rot,\noverlaid with gold and covered with silk."
+    },
+    {
+     "ar": "عليتِ وصرتِ في سماء الإله\nوقد ارتفعتِ لأنكِ سماه\nوحقاً فقتِ جميع أصفياه\nوصرتِ منارة وضوءكِ منير\nومدحكِ تجارة وربحه كثير",
+     "en": "You were raised and came to be in the heaven of God;\nyou were lifted up, for you are His heaven;\ntruly you surpassed all His chosen;\nyou became a lampstand, and your light shines;\nyour praise is a trade whose profit is great."
+    },
+    {
+     "ar": "غلاماً وضعتِ وهو اللي أنشاكِ\nوطفلاً حملتِ حل بين يداكِ\nتألم حزنتِ كعاجز وذاكِ\nله الملك وحده ولا له نظير\nالكل بيده الغني والفقير",
+     "en": "You bore a boy, and He is the One who made you;\nyou carried an infant, resting in your hands;\nHe suffered and you grieved, as if He were weak,\nyet His alone is the kingdom, and He has no equal;\nall are in His hand, rich and poor."
+    },
+    {
+     "ar": "فلو كان مدادي كنيل الفرات\nوأوراقي كوادي عظيم الصفات\nوأقلامي تحاكي جميع النبات\nوأمكث لهذا زماناً كبير\nمن الرمل ماذا يشيل البعير",
+     "en": "If my ink were like the river Euphrates,\nmy pages like a great, wide valley,\nand my pens as many as all the plants,\nand I stayed at this a long time,\nhow much sand can a camel carry?"
+    },
+    {
+     "ar": "قديماً بذاته قوي لا يحول\nنزل من سماه لبطن البتول\nوكانت آياته تفوق العقول\nبعلمه تطلع وعرف الضمير\nوأبرأ المخلع وحمل السرير",
+     "en": "Eternal in Himself, mighty, unchanging,\nHe came down from His heaven to the Virgin's womb;\nHis signs were beyond all minds;\nby His knowledge He saw and knew the heart;\nHe healed the paralyzed man, who carried his bed."
+    },
+    {
+     "ar": "كثيرة عجائب يسوع المسيح\nعقول اللبايب بها لم تبيح\nقبل كل تائب وأقام السطيح\nوأبرأ السقيم وأشفى الكسيح\nوأبرأ المعتري من الروح الشرير",
+     "en": "Many are the wonders of Jesus Christ;\nthe minds of the wise cannot tell them;\nHe received every penitent and raised the dead,\nhealed the sick, cured the lame,\nand freed the one possessed by the evil spirit."
+    },
+    {
+     "ar": "لعمري مثالكِ ووصفكِ بعيد\nوطول المسالك لنحوه شديد\nوكوني أصف ذلك وكوني وحيد\nولا لحملي طاقة لجد المسير\nقطعت المسافة ولا لي خبير",
+     "en": "By my life, your likeness and description are far off;\nthe long road toward them is hard;\nI must describe it, and I am alone;\nI have no strength for the effort of the journey;\nI crossed the distance with no guide."
+    },
+    {
+     "ar": "مريم أنتِ سموتِ سماء العلو\nبهذا دعيتِ واسمكِ حلو\nويعجز حديثي عن وصفكِ ولو\nمن أول زماني لليوم الأخير\nويعجز لساني ودهري قصير",
+     "en": "Mary, you rose to the highest heaven;\nso you were called, and your name is sweet;\nmy speech fails to describe you, even if\nfrom my first day to the last;\nmy tongue fails, and my life is short."
+    },
+    {
+     "ar": "نزولي براحة لبحر العلوم\nوجدته إباحة عظيم الرسوم\nولا أقدر سباحة ولا أعرف أعوم\nولا لي سفينة تجوز الغزير\nكي أصل لمينا السلام وأصير",
+     "en": "I went down at ease into the sea of knowledge\nand found it open and very deep;\nI cannot swim, I do not know how;\nI have no ship to cross the depths\nthat I may reach the harbor of peace."
+    },
+    {
+     "ar": "ها الإله الحقيقي صلب فوق عود\nواحتمل بالحقيقة افتراء اليهود\nيا لهذه الجسارة يا لهذا الجحود\nيا لهذه الخطية ليس لها نظير\nسقوه المرارة خلاً وخمير",
+     "en": "Behold, the true God was crucified on a tree\nand truly bore the slander of those who hated Him;\nwhat boldness, what denial!\nWhat a sin, without equal:\nthey gave Him bitterness, vinegar and sour wine."
+    },
+    {
+     "ar": "وعدنا بدياً كمل وعدنا\nنزل مختفياً لبس مثلنا\nوفي كل شيء تشبه بنا\nما خلا الخطية لئلا نصير\nفي هذه القضية للشيطان المكير",
+     "en": "He promised us of old, and fulfilled His promise;\nHe came down hidden and put on our likeness;\nin all things He became like us,\nexcept sin, so that we would not fall\nin this matter to the cunning devil."
+    },
+    {
+     "ar": "والإله تقدم جانا باتضاع\nوالتلميذ يهوذا أسلمه وباع\nوقبل التألم بغير امتناع\nقام وصعد وحطم متاريس الجحيم\nوأخرج آدم من الزمهرير",
+     "en": "God came forward to us in humility;\nJudas the disciple betrayed and sold Him;\nHe accepted suffering without refusing;\nHe rose, ascended, and broke the bars of hell,\nand brought Adam out of the cold of the pit."
+    },
+    {
+     "ar": "يفوق الطبيعة وصف أم الإله\nوهي مستطيعة الشفاعة حذاه\nأيتها الشفيعة في يوم اللقاء\nأبو السعد عبدكِ ذليل وحقير\nمنتظر لوعدكِ كوني لي نصير",
+     "en": "The praise of the Mother of God is beyond nature,\nand she is able to intercede before Him.\nO intercessor on the day of meeting,\nAbu al-Saad your servant is lowly and small,\nwaiting for your promise: be my helper."
+    },
+    {
+     "ar": "السلام لكِ وواجب علينا السلام\nمن أهل المراتب كبار المقام\nوكل أب طالب لنا بالدوام\nبطريرك وأسقف وكاهن مشير\nوالشعب جميعه كبير مع صغير",
+     "en": "Peace to you; it is our duty to greet you,\nfrom all the ranks of high standing,\nand every father who prays for us always:\npatriarch, bishop and priest who counsels,\nand all the people, old with young."
+    }
+   ]
+  },
+  {
+   "id": "bm-nat-vespers",
+   "title": {
+    "en": "Paramoun and Vespers of the Nativity",
+    "ar": "برمون وعشية عيد الميلاد المجيد"
+   },
+   "when": {
+    "eveOf": "nativity"
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Paramoun and Vespers of the Nativity",
+     "ar": "برمون وعشية عيد الميلاد المجيد"
+    },
+    {
+     "kind": "rubric",
+     "en": "May also be sung during the Distribution.",
+     "ar": "يقال أيضاً في التوزيع."
+    },
+    {
+     "ar": "أبدأ باسم الله القدوس\nوأشكر اسمه كل الأيام\nسيدنا إيسوس بي إخرستوس\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "I begin in the name of God, the Holy One,\nand thank His name every day:\nour Lord Jesus Christ,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "آدم كان سباه الشيطان\nخمسة آلاف وخمسمائة عام\nفأتى لخلاصه الديان\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Adam was the devil's captive\nfor five thousand five hundred years,\nand the Judge came to save him,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "بوعده في ذلك الحين\nاطمأن آدم وكل الأنام\nوبمولده صاروا فرحين\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Through His promise at that time\nAdam and all people were reassured,\nand at His birth they rejoiced,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "تسبح كل الطغمات\nللمتجسد من مريم\nيسوع المسيح رب القوات\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "All the ranks give praise\nto the One incarnate of Mary,\nJesus Christ, Lord of hosts,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "جاد علينا ذو الملكوت\nوصار بشرياً بالتمام\nوهو الأزلي رب الصباؤوت\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The King of the kingdom was generous to us\nand became fully man,\nthe Eternal One, Lord of Hosts,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "حين أكمل وعده وأوفى\nوقد تمت عدة الأيام\nولد من عذراء بكر فتاة\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "When He fulfilled His promise and kept it,\nand the days were completed,\nHe was born of a virgin maiden,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "خرج أمر أوغسطس قيصر\nوقد تمت عدة الأيام\nفإلى بيت لحم يوسف حضر\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "A decree went out from Caesar Augustus,\nand the days were completed;\nJoseph came to Bethlehem.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "دخلها ليكتتب مع مريم\nبعمل إحصاء عام\nفتمت أيامها لتلد المعظم\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "He entered it to be registered with Mary\nin a general census,\nand her days were fulfilled to bear the Exalted One,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "ذات الطهارة قد وضعت\nمولاها في أمن وسلام\nوأنواره في الناس سطعت\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The pure one gave birth\nto her Lord in safety and peace,\nand His light shone on the people,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "رب المجد شاء أن يتجسد\nمن المخطوبة العذراء مريم\nوكإنسان كامل يولد\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The Lord of glory willed to take flesh\nof the betrothed Virgin Mary,\nand to be born as a complete man,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "زادت الملائكة في التهليل\nوالتسبيح بأشجى الأنغام\nلولادة عمانوئيل\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The angels increased their rejoicing\nand praise with the sweetest songs\nfor the birth of Emmanuel,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "سمع الرعاة صوت التسابيح\nوالملاك يبشرهم بالفرح العام\nبميلاد مخلصنا المسيح\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The shepherds heard the sound of praise,\nand the angel told them the joy for all\nof the birth of Christ our Savior,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "شاهدوه مضطجعاً في مذود\nوهو خالق الليالي والأيام\nوالخليقة بنعمته تزود\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "They saw Him lying in a manger,\nthe Creator of nights and days,\nwho fills creation with His grace,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "صعد كوكبه نحو المشرق\nفرآه المجوس مبدداً الظلام\nونوره عليهم قد أشرق\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "His star rose toward the east;\nthe Magi saw it scattering the darkness,\nand its light shone upon them.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "ضوء عظيم جليل المقدار\nكان في طريقهم كالإمام\nوهم خلفه بهيبة ووقار\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "A great and glorious light\nwent before them on their way like a leader,\nand they followed it with awe and reverence.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "طلعوا بسرعة سائرين\nلأورشليم مدينة السلام\nوفي طلب المولود مجدين\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "They went quickly on their way\nto Jerusalem, the city of peace,\nearnestly seeking the newborn Child.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "وظل النجم يتقدمهم\nدليلاً لهم أمام\nإلى أن أوصلهم أورشليم وغاب عنهم\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The star kept going before them,\na guide out in front,\nuntil it brought them to Jerusalem and was hidden from them.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "عم هيرودس الرعب وأذهله\nسؤالهم بكل اهتمام\nأين المولود لنسجد له\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Fear seized Herod and astonished him\nat their earnest question:\n“Where is the Child, that we may worship Him?”\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "غلب عليه الحزن والهم\nفسأل الكهنة وذوي الأفهام\nقالوا له يولد في بيت لحم\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Grief and worry overcame him;\nhe asked the priests and the learned;\nthey told him He is born in Bethlehem.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "فقال للمجوس ابحثوا عن المولود\nووعد بالسجود له والإكرام\nولكن وعده يعرفه المعبود\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "He told the Magi, “Search for the Child,”\nand promised to worship and honor Him;\nbut the One worshipped knew his promise.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "قد سار المجوس من ذلك الحين\nمتبعين النجم وهو قدام\nفوصلوا إلى بيت لحم فرحين\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "From that time the Magi went on,\nfollowing the star that went before,\nand they reached Bethlehem with joy.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "كانت هديتهم لمعان\nبصفات المولود ألمت إلمام\nالذهب والمر واللبان\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Their gifts had meaning;\nthey spoke fully of the Child's nature:\ngold, myrrh and frankincense.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "لما نظروا بأعينهم\nالمذود وفيه الغلام\nشعروا بأنه خالقهم\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "When they saw with their eyes\nthe manger with the Child in it,\nthey knew He was their Creator.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "مراً وذهباً قدموا\nولباناً رمزاً للعتيق الأيام\nوقد خروا له وسجدوا\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Myrrh and gold they offered,\nand frankincense, a sign for the Ancient of Days,\nand they fell down and worshipped Him.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "نالوا الحظوة برؤية يسوع\nوأوصاهم الملاك في المنام\nمن طريق أخرى يكون الرجوع\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "They were blessed to see Jesus,\nand the angel told them in a dream\nto return by another way.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "هيرودس لما استبان\nسخرية المجوس غضب وهام\nوفي بيت لحم قتل الصبيان\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "When Herod saw\nthe Magi had fooled him, he raged and was distraught,\nand killed the boys in Bethlehem.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "وأما المجوس فقد عادوا\nإلى بلادهم بسلام\nوأخبروا بما استفادوا\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "As for the Magi, they returned\nto their land in peace\nand told of what they had received.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "وقد كمل قول أشعيا\nإن المسيح يولد كغلام\nويعطى من ذهب أرابيا\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Isaiah's word was fulfilled:\nChrist is born as a child\nand is given the gold of Arabia.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "له المجد والسبح والتعظيم\nتجسد لأجل خلاص آدم\nوهو الرب الأزلي القديم\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "To Him be glory, praise and honor;\nHe took flesh to save Adam,\nHe the Lord, eternal and ancient,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "يا من قد أتى إلينا\nينير الكون بعد الظلام\nوأنار برحمته تحنن علينا\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "O You who came to us\nto light the world after darkness,\nand in Your mercy showed us kindness,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "لك التسابيح من كل الأكوان\nالماء والهواء والأنعام\nنبات الأرض مع الإنسان\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "To You be praise from all creation,\nwater, air and animals,\nthe plants of the earth with mankind,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "سمك البحر وكل الجنوس\nطير السماء مع الهوام\nتسبح الرب كل النفوس\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The fish of the sea and every kind,\nthe birds of the sky with the creeping things:\nlet every soul praise the Lord,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "والأب الفاضل بطركنا\nاحفظه يارب على الدوام\nومن بركته لا تحرمنا\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Our virtuous father, our patriarch:\nkeep him, O Lord, always,\nand do not deprive us of his blessing.\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "والأب أسقفنا هادي النفوس\nوالقسوس والشمامسة والخدام\nاحفظهم يا الله يا قدوس\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "And our father the bishop, guide of souls,\nthe priests, deacons and servants:\nkeep them, O God, O Holy One.\nWho was born in Bethlehem."
+    }
+   ]
+  },
+  {
+   "id": "bm-nat-matins",
+   "title": {
+    "en": "Matins of the Nativity",
+    "ar": "باكر عيد الميلاد المجيد"
+   },
+   "when": {
+    "dayOf": "nativity"
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Matins of the Nativity",
+     "ar": "باكر عيد الميلاد المجيد"
+    },
+    {
+     "kind": "rubric",
+     "en": "Sung after the Doxologies of the Nativity.",
+     "ar": "تقال بعد ذوكصولوجيات الميلاد."
+    },
+    {
+     "kind": "heading",
+     "en": "First Passage",
+     "ar": "القطعة الأولى"
+    },
+    {
+     "ar": "الله الحي المتعالي\nأراد بجوده يحيينا\nوينهض نوعنا البالي\nوإلى الملكوت يرقينا",
+     "en": "The living God Most High\nwilled in His goodness to give us life,\nto raise up our worn-out race\nand lift us to the kingdom."
+    },
+    {
+     "ar": "أرسل ملاكه المتلالئ\nحاملاً البشارة لوادينا\nإلى مريم بالنطق الغالي\nافرحي يا مختارة من بارينا",
+     "en": "He sent His shining angel\ncarrying the good news to our valley,\nto Mary, with a precious word:\n“Rejoice, chosen one of our Maker.”"
+    },
+    {
+     "ar": "وهبت نعمة مع تكريم\nوفضلت على الأبرار\nإذ اختارك إله إبراهيم\nوظللك بقوة ووقار",
+     "en": "“You were given grace and honor,\nand raised above the righteous,\nfor the God of Abraham chose you\nand overshadowed you with power and dignity,"
+    },
+    {
+     "ar": "ليتجسد منك بسر عظيم\nويولد الابن ذو الاقتدار\nويمنح عبيده كل نعيم\nويشرق عليهم بالأنوار",
+     "en": "that He might take flesh of you in a great mystery,\nand the mighty Son be born,\nand give His servants every blessing\nand shine upon them with light.”"
+    },
+    {
+     "ar": "لما قبلت التبشير\nوخضعت للسر الأعظم\nحل الكلمة كالتدبير\nوأخذ جسداً منك يا مريم",
+     "en": "When you received the good news\nand bowed to the greatest mystery,\nthe Word came as was planned\nand took flesh from you, O Mary."
+    },
+    {
+     "cls": "refrain",
+     "ar": "المجد لك يارب الصباؤوت\nالساكن في النور الأعظم\nيا من أتانا في الناسوت\nوولد من العذراء مريم",
+     "en": "Glory to You, O Lord of Hosts,\nwho dwells in the greatest light,\nwho came to us in manhood\nand was born of the Virgin Mary."
+    },
+    {
+     "kind": "heading",
+     "en": "Second Passage",
+     "ar": "القطعة الثانية"
+    },
+    {
+     "ar": "ملك العظمة الممجد\nكلمة الآب الأزلية\nأتانا بحب وتجسد\nمن عذراء عفيفة ونقية",
+     "en": "The glorified King of majesty,\nthe eternal Word of the Father,\ncame to us in love and took flesh\nof a chaste and pure virgin,"
+    },
+    {
+     "ar": "كقول البشير الذي أنشد\nإنجيل الحياة الأبدية\nإن الابن الأزلي الأوحد\nالكائن في الأحضان الأبوية",
+     "en": "as the Evangelist said, who sang\nthe Gospel of eternal life:\nthe eternal, only Son\nwho is in the Father's bosom."
+    },
+    {
+     "ar": "بمسرته حل في العالم\nورأينا مجده بالعيان\nكمجد وحيد معظم\nابن حق للآب الرحمان",
+     "en": "By His good will He dwelt in the world,\nand we saw His glory with our eyes,\nglory as of the exalted Only-begotten,\nthe true Son of the merciful Father."
+    },
+    {
+     "ar": "منحنا عفواً مع نعيم\nوحياة مشرقة بلمعان\nجددنا بمولده الكريم\nودعينا بنين له بالإيمان",
+     "en": "He gave us pardon and bliss\nand a life shining with light;\nHe renewed us by His noble birth,\nand we were called His children by faith."
+    },
+    {
+     "ar": "يا لهذه المكارم السنية\nالمفاضة على جبلة آدم\nلا تدركها أفهام بشرية\nوتحار العقول كيف تفهم",
+     "en": "How lofty these gifts are,\npoured out on the race of Adam!\nHuman minds cannot grasp them,\nand reason wonders how to understand."
+    },
+    {
+     "cls": "refrain",
+     "ar": "المجد لك يارب الصباؤوت\nالساكن في النور الأعظم\nيا من أتانا في الناسوت\nوولد من العذراء مريم",
+     "en": "Glory to You, O Lord of Hosts,\nwho dwells in the greatest light,\nwho came to us in manhood\nand was born of the Virgin Mary."
+    },
+    {
+     "kind": "heading",
+     "en": "Third Passage",
+     "ar": "القطعة الثالثة"
+    },
+    {
+     "ar": "كل اللغات البشرية\nاليوم مبتهجون بالمولود\nيرتلون بأصوات شجية\nمترنمين بتهليل مع داود",
+     "en": "All human tongues\ntoday rejoice in the Newborn,\nsinging with moving voices,\nchanting joyfully with David."
+    },
+    {
+     "ar": "كل الطقوس العلوية\nيخضعون لعظمته بسجود\nهاتفين بأنغام روحية\nلتقديس الرب المعبود",
+     "en": "All the ranks on high\nbow to His majesty in worship,\ncrying out with spiritual songs\nto hallow the Lord who is worshipped."
+    },
+    {
+     "ar": "اليوم ولد الابن المتعال\nمن العذراء نسل الأبرار\nواتضح علانية بكل كمال\nكما أوحي في الأسفار",
+     "en": "Today the exalted Son was born\nof the Virgin, offspring of the righteous,\nand was openly revealed in all fullness,\nas the Scriptures foretold."
+    },
+    {
+     "ar": "إن ملك العظمة والجلال\nيشرق في بيت لحم بالأنوار\nوظهوره القديم قبل الأجيال\nأزلي منزه عن الأبصار",
+     "en": "The King of greatness and majesty\nshines in Bethlehem with light;\nHis ancient appearing is before the ages,\neternal, beyond the sight of eyes."
+    },
+    {
+     "ar": "يا مدينة داود طوباكِ\nيا من فيكِ الخير عم\nمنكِ ظهر الذي يرعاكِ\nفسلام عليكِ يا بيت لحم",
+     "en": "O city of David, blessed are you,\nin whom goodness spread to all;\nfrom you appeared the One who shepherds you:\npeace to you, O Bethlehem!"
+    },
+    {
+     "cls": "refrain",
+     "ar": "المجد لك يارب الصباؤوت\nالساكن في النور الأعظم\nيا من أتانا في الناسوت\nوولد من العذراء مريم",
+     "en": "Glory to You, O Lord of Hosts,\nwho dwells in the greatest light,\nwho came to us in manhood\nand was born of the Virgin Mary."
+    },
+    {
+     "cls": "refrain",
+     "ar": "المجد لك يارب الصباؤوت\nالساكن في النور الأعظم\nيا من أتانا في الناسوت\nوولد من العذراء مريم",
+     "en": "Glory to You, O Lord of Hosts,\nwho dwells in the greatest light,\nwho came to us in manhood\nand was born of the Virgin Mary."
+    }
+   ]
+  },
+  {
+   "id": "bm-nativity",
+   "title": {
+    "en": "The Feast of the Nativity",
+    "ar": "عيد الميلاد المجيد"
+   },
+   "when": {
+    "keys": [
+     "nativity"
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "The Feast of the Nativity",
+     "ar": "عيد الميلاد المجيد"
+    },
+    {
+     "kind": "rubric",
+     "en": "29 Kiahk.",
+     "ar": "٢٩ كيهك."
+    },
+    {
+     "ar": "أنا أفتح فاي بمجد الله\nوأرتل للمسيح على الدوام\nلأنه أكمل وعده وأوفاه\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "I open my mouth to the glory of God\nand sing to Christ always,\nfor He fulfilled His promise and kept it,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "تراءى الملاك بصوت التهليل\nوبشر رعاة الأغنام\nإثفيه إبجين ميسي إن إممانوئيل\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The angel appeared with a voice of joy\nand brought good news to the shepherds\nconcerning the birth of Emmanuel,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "جميع اللغات تصرخ بصياح\nالمجد لله في العلا وعلى الأرض السلام\nوفي الناس بهجة وأفراح\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "All tongues cry out aloud:\nGlory to God in the highest, and on earth peace,\nand among people gladness and joy,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "حينئذ أتوا إليه المجوس\nمن المشرق باهتمام\nوسجدوا لاسمه القدوس\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Then the Magi came to Him\nfrom the east with eagerness\nand worshipped His holy name,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "خروا له بعظم إيمان\nوقدموا قرابين بالتمام\nمراً وذهباً ولبان\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "They fell before Him with great faith\nand offered complete gifts:\nmyrrh, gold and frankincense,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "دانيال أخبرنا ببيان\nحين رأى وحية باستفهام\nحجراً قطع بغير يد إنسان\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Daniel told us clearly\nwhen he saw a vision and asked of it:\na stone cut out without human hands,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "دعيت يا بيت لحم إفراثا\nوتشرفتِ بأسرار عظام\nسيدنا منكِ أتى\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "You were called Ephrathah, O Bethlehem,\nand were honored with great mysteries;\nour Lord came from you,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "رتل فيكِ ميخاؤوس\nونطق بخفيات عظام\nعلى مولد باشويس إيسوس\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Micah sang of you\nand spoke great hidden things\nabout the birth of my Lord Jesus,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "زهرة نبعت من بيت داود\nوكوكب أشرق من أبرآم\nوقد تم الوعد الموعود\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "A flower sprang from the house of David,\na star rose from Abraham,\nand the promise was fulfilled,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "سالومي ويوسف النجار\nقد نالوا كرامات عظام\nومجد الرب عليهما أنار\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Salome and Joseph the carpenter\nreceived great honors,\nand the glory of the Lord shone on them,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "أشعياء نطق بسرور وأفراح\nعذراء في عقب الأيام\nتلد راعي شعبه بصلاح\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Isaiah spoke with gladness and joy:\na virgin, at the end of days,\nwill bear the good Shepherd of His people,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "قد ولد لنا ابن أو ابناً أعطيناه\nوالرئاسة على المسيرة الأعظم\nعلى منكبيه رفعناه\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "“A Child is born to us, a Son is given;\nthe rule is upon the greatest path;\nupon His shoulders we lifted it,”\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "صوفونيوس عنكِ خبر\nبمجدكِ يا مريم\nشمس البر منكِ ظهر\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Zephaniah told of you,\nof your glory, O Mary:\nthe Sun of Righteousness appeared from you,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "ضوء الكوكب أشرق للمجوس\nوصار يرشدهم بالإلهام\nإلى حيث كان الرب إيسوس\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The light of the star shone for the Magi\nand guided them by inspiration\nto where the Lord Jesus was,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "طغمات العرش العلويين\nيسبحون ببهجة ونظام\nبصوت الفرح مبتهجين\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The ranks of the throne on high\npraise with joy and order,\nrejoicing with a voice of gladness,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "ظهر سيدنا وأوفى الوعد\nوجاد علينا بالأنعام\nتواضع وأخذ شكل العبد\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Our Lord appeared and kept the promise,\nwas generous to us with His gifts,\nhumbled Himself and took the form of a servant,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "عمانوئيل نور من نور\nنورنا من بعد ظلام\nوصار معنا إله منظور\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Emmanuel, Light from Light,\ngave us light after darkness\nand became with us a God who is seen,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "غير المرئي ظهر الآن\nلأجل خلاص عبده آدم\nوعتقنا من أسر الشيطان\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The Invisible has now appeared\nfor the salvation of His servant Adam,\nand freed us from the devil's captivity,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "في المذود كان ملفوف\nوسجدت له رعاة الأغنام\nسبحته كل الصفوف\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "In the manger He lay wrapped;\nthe shepherds of the flocks worshipped Him;\nall the ranks praised Him,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "قال المرتل في المزمور\nتسجد له سائر الأنام\nوتقدم له هدايا ونذور\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The psalmist said in the Psalm:\nall people shall worship Him\nand bring Him gifts and offerings,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "كل الأنفس مجتمعين\nاليوم في عيدك الأعظم\nبأصوات الفرح مبتهجين\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "All souls are gathered\ntoday at Your greatest feast,\nrejoicing with voices of gladness,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "لوقا الرسول أخبر بما قيل\nنوراً أشرق للأمم\nومجداً لشعبك إسرائيل\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Luke the Apostle told what was said:\na light that shone for the nations\nand glory for Your people Israel,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "ميلاد إيسوس هكذا كان\nبعجائب وأسرار عظام\nوالكلمة قد صار إنسان\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "So was the birth of Jesus,\nwith wonders and great mysteries:\nthe Word became Man,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "نؤمن باسمه القدوس\nونسبح بمجد أعظم\nنحن ني إخرستيانوس\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "We believe in His holy name\nand praise with greater glory,\nwe the Christians,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "هيرودس ذلك الملعون\nأراد قتل رب الأنام\nأوورو إن إبوراني أون\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Herod, that accursed one,\nwanted to kill the Lord of all,\nthe King of heaven,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "وحكم بالقتل من غوايته المنجوس\nوعصابات وربوات أطفال تمام\nمن شأن سيدنا بي إخرستوس\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "In his unclean folly he ordered killing,\nwhole bands and myriads of children,\nfor the sake of our Lord Christ,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "وظهر ملاك الله في الحين\nليوسف يقول اهرب قوام\nإلى أرض المصريين\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The angel of God appeared at once\nto Joseph, saying, “Flee quickly\nto the land of the Egyptians,”\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "وأتى السيد من أورشليم\nحتى بلغ إلى قسقام\nفوق السحابة الحقيقية مقيم\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "The Lord came from Jerusalem\nuntil He reached Qusqam,\nseated on the true cloud,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "لا تنسي يا أم القدوس\nاشفعي فينا يا مريم\nأمام سيدنا بي إخرستوس\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "Do not forget, O Mother of the Holy One;\nintercede for us, O Mary,\nbefore our Lord Christ,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "يا من أتيت من علو سماك\nوأشرقت من البتول مريم\nتطلع علينا بعين رضاك\nفي إيتاف ماسف خين فيثليئيم",
+     "en": "O You who came from Your heaven on high\nand shone forth from the Virgin Mary,\nlook upon us with the eye of Your favor,\nWho was born in Bethlehem."
+    },
+    {
+     "ar": "والبيعة تكون في طمأنينتكِ\nمحفوظة دائماً يا مريم\nوتكون منصانة بشفاعتكِ\nمحروسة طول الأيام",
+     "en": "And may the Church be at peace through you,\nkept always, O Mary,\nshielded by your intercession,\nguarded all its days."
+    }
+   ]
   }
  ]
 }

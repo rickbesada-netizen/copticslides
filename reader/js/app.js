@@ -128,7 +128,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = 'e8a6f7e283';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '2bf09b85b5';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -747,6 +747,8 @@
     const inR = (v, r) => r && v >= r[0] && v <= r[1];
     const g = CopticCal.jdnToGreg(j), nextE = D.diff > 0 ? CopticCal.easterJDN(g.y + 1) : CopticCal.easterJDN(g.y), toE = j - nextE;
     if (w.keys && w.keys.some(k => D.keys.includes(k))) return true;
+    if (w.dayOf && D.keys.includes(w.dayOf) && !Rite.day(j - 1).keys.includes(w.dayOf)) return true;
+    if (w.eveOf && !D.keys.includes(w.eveOf) && Rite.day(j + 1).keys.includes(w.eveOf)) return true;
     if (w.md && w.md.some(r => inR(D.md, r))) return true;
     if (w.kiahkWeek && kiahkWeekNow(j) === w.kiahkWeek) return true;
     if (w.lentWeek && inR(toE, [-56 + 7 * w.lentWeek, -50 + 7 * w.lentWeek])) return true;
