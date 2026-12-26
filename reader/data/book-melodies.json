@@ -8078,6 +8078,644 @@
      "en": "Ask the Lord for us,\nmy masters, the fathers, the apostles,\nour father Peter and our teacher Paul,\nthat He may forgive us our sins."
     }
    ]
+  },
+  {
+   "id": "bm-mary-hail1",
+   "title": {
+    "en": "Hail to You, O Mary (1): Melody for the Feasts of Saint Mary",
+    "ar": "السلام لك يا مريم: تمجيد لأعياد العذراء مريم"
+   },
+   "when": {
+    "keys": [
+     "maryfast"
+    ],
+    "md": [
+     [
+      901,
+      901
+     ],
+     [
+      403,
+      403
+     ],
+     [
+      521,
+      521
+     ],
+     [
+      1216,
+      1216
+     ],
+     [
+      1021,
+      1021
+     ],
+     [
+      724,
+      724
+     ],
+     [
+      121,
+      121
+     ],
+     [
+      221,
+      221
+     ],
+     [
+      321,
+      321
+     ],
+     [
+      421,
+      421
+     ],
+     [
+      521,
+      521
+     ],
+     [
+      621,
+      621
+     ],
+     [
+      721,
+      721
+     ],
+     [
+      821,
+      821
+     ],
+     [
+      921,
+      921
+     ],
+     [
+      1021,
+      1021
+     ],
+     [
+      1121,
+      1121
+     ],
+     [
+      1221,
+      1221
+     ]
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Hymn “Hail To You O Mary the Mother of the Holy” \"",
+     "ar": "لحن \"السلام لك يا مريم يا أم القدوس",
+     "ar_lat": "Lahn \"es-salam lak ya maryam ya omm el-qoddoos"
+    },
+    {
+     "en": "1. Hail to you O Mary, the mother of the Holy God Hail to you O Mary, the virgin and the bride Hail to you O Mary, the Ark of the era of grace Hail to you O Mary, the delicious tasty fruit 2. Hail to you O Mary, the bliss and paradise Hail to you O Mary, who carried the intangible One Hail to you O Mary, the friend of Solomon Hail to you O Mary, the cure of the troubled",
+     "ar": "السلام لك يا مريم، يا أم الله القدوس السلام لك يا مريم، يا بكر بتول وعروس السلام لك يا مريم، يا تابوت عهد النعمة السلام لك يا مريم، يا ثمرة لذيذة طعمة السلام لك يا مريم، يا جنة وفردوس السلام لك يا مريم، حملت الغير محسوس السلام لك يا مريم، يا صديقة سليمان السلام لك يا مريم، يا دواء يبريء التعبان",
+     "ar_lat": "Es-salam lak ya maryam, ya omm Allah el-qoddoos es-salam lak ya maryam, ya bakr betawal wa aroos es-salam lak ya maryam, ya taboot ahd en-ne'ma es-salam lak ya maryam, ya thamara lazeeza to'ma es-salam lak ya maryam, ya ganna waferdaws es-salam lak ya maryam, hamalt el-ghayr mahsoos es-salam lak ya maryam, ya sadeeqa solayman es-salam lak ya maryam, ya dawa' yobree' et-to'ban"
+    },
+    {
+     "en": "3. Hail to you O Mary, the personification of virginity Hail to you O Mary, the hope of Christianity Hail to you O Mary, the pure and righteous plant Hail to you O Mary, the safeguard of evil 4. Hail to you O Mary, the intercessor for the believers Hail to you O Mary, the righteousness for the sinners Hail to you O Mary, the light in the wilderness Hail to you O Mary, the virtuous and the pure 5. Hail to you O Mary, the clear, distinctive apparition Hail to you O Mary, the bride of the arbitrator Hail to you O Mary, the dear and the precious Hail to you O Mary, the virtuous and the faithful 6. Hail to you O Mary, the strong in battles Hail to you O Mary, the revered treasure of God Hail to you O Mary, the tablet of the New Covenant Hail to you O Mary, the helper of those in need 7. Hail to you O Mary, the pure descent of virtue Hail to you O Mary, the pure honored temple Hail to you O Mary, the mother of God Hail to you O Mary, the worth of Him in His Highest 8. Hail to you O Mary The precious and precious stone Hail to you O Mary The flower in the garden 9. Your name in the mouths Of all the believers They all proclaim saying “O God Of Virgin Mary, Help us all”",
+     "ar": "السلام لك يا مريم، يا ذات البتولية السلام لك يا مريم، يا رجاء المسيحية السلام لك يا مريم، يا زرع طاهر مبرور السلام لك يا مريم، يا سالمة من الشرور السلام لك يا مريم، يا شفيعة في المؤمنين السلام لك يا مريم، يا صلاحا للتائبين السلام لك يا مريم، يا ضياء في البرية السلام لك يا مريم، يا طاهرة ونقية السلام لك يا مريم، يا ظاهرة بأجلي بيان السلام لك يا مريم، يا عروسة للديان السلام لك يا مريم، يا غالية وثمينة السلام لك يا مريم، يا فاضلة وأمينة السلام لك يا مريم، يا قوية في الحروب السلام لك يا مريم، يا كنز الله المرهوب السلام لك يا مريم، يا لوح العهد الجديد السلام لك يا مريم، يا معونة لمن يريد السلام لك يا مريم، يا نسل طاهر مغبوط السلام لك يا مريم، يا هيكل نقي مضبوط السلام لك يا مريم، يا والدة الإله السلام لك يا مريم، يا لائقة له في علاه السلام لك يا مريم يا ياقوت غالي الأثمان السلام لك يا مريم يا وردة في البستان تفسير اسمك في أفواه كل المؤمنين الكل يقولون يا إله العذراء مريم أعنا أجمعين",
+     "ar_lat": "Es-salam lak ya maryam, ya zat el-batawleya es-salam lak ya maryam, ya raga' el-maseeheyya es-salam lak ya maryam, ya zar' taher mabroor es-salam lak ya maryam, ya salema men esh-shoroor es-salam lak ya maryam, ya shafee'a fee el-mo'meneen es-salam lak ya maryam, ya salahan let-ta'ebeen es-salam lak ya maryam, ya deya' fee el-bareyya es-salam lak ya maryam, ya tahera wanaqeyya es-salam lak ya maryam, ya zahera be'aglee bayan es-salam lak ya maryam, ya aroosa led-dayyan es-salam lak ya maryam, ya ghaleya wathameena es-salam lak ya maryam, ya fadela wa ameena es-salam lak ya maryam, ya qaweyya fee el-horoob es-salam lak ya maryam, ya kanz Allah el-marhoob es-salam lak ya maryam, ya lawh el-ahd el-gadeed es-salam lak ya maryam, ya ma'oona leman yoreed es-salam lak ya maryam, ya nasl taher maghboot es-salam lak ya maryam, ya haykal naqeyy madboot es-salam lak ya maryam, ya waleda el-elah es-salam lak ya maryam, ya la'eqa lah fee olah es-salam lak ya maryam ya yaqoot ghaley el-athman es-salam lak ya maryam ya warda fee el-bostan tafseer esmek fee afwah koll el-mo'meneen el-koll yaqooloon ya elah el-azra' maryam a'anna agma'een"
+    }
+   ]
+  },
+  {
+   "id": "bm-mary-hail2",
+   "title": {
+    "en": "Hail to You, O Mary (2): Another Melody for the Feasts of Saint Mary",
+    "ar": "السلام لك يا مريم: تمجيد آخر لأعياد العذراء مريم"
+   },
+   "when": {
+    "keys": [
+     "maryfast"
+    ],
+    "md": [
+     [
+      901,
+      901
+     ],
+     [
+      403,
+      403
+     ],
+     [
+      521,
+      521
+     ],
+     [
+      1216,
+      1216
+     ],
+     [
+      1021,
+      1021
+     ],
+     [
+      724,
+      724
+     ],
+     [
+      121,
+      121
+     ],
+     [
+      221,
+      221
+     ],
+     [
+      321,
+      321
+     ],
+     [
+      421,
+      421
+     ],
+     [
+      521,
+      521
+     ],
+     [
+      621,
+      621
+     ],
+     [
+      721,
+      721
+     ],
+     [
+      821,
+      821
+     ],
+     [
+      921,
+      921
+     ],
+     [
+      1021,
+      1021
+     ],
+     [
+      1121,
+      1121
+     ],
+     [
+      1221,
+      1221
+     ]
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Hymn “Hail to You O Mary”",
+     "ar": "لحن السلام لك يا مريم",
+     "ar_lat": "Lahn es-salam lak ya maryam"
+    },
+    {
+     "en": "1. Hail to you, O Mary",
+     "ar": "السلام لك يا مريم",
+     "ar_lat": "Es-salam lak ya maryam"
+    },
+    {
+     "en": "O beautiful dove who is calling",
+     "ar": "يا يمامة جليلة تصيح",
+     "ar_lat": "Ya yamama galeela taseeh"
+    },
+    {
+     "en": "With a voice full of rejoicing",
+     "ar": "لنا بسر معظم",
+     "ar_lat": "Lana besr mo'zam"
+    },
+    {
+     "en": "Of a great mystery announcing",
+     "ar": "صوتها م ب هج وفريح",
+     "ar_lat": "Sawtoha M b hagg wafareeh"
+    },
+    {
+     "en": "Hail to you, O vine",
+     "ar": "السلام لك يا كرمة",
+     "ar_lat": "Es-salam lak ya karma"
+    },
+    {
+     "en": "Whose fruitful branches blossom",
+     "ar": "عنقودها قد أثمر",
+     "ar_lat": "Onqoodoha qad athmar"
+    },
+    {
+     "en": "With exalted understanding",
+     "ar": "رأس ينبوع الحكمة",
+     "ar_lat": "Ra's yanboo' el-hekma"
+    },
+    {
+     "en": "The beginning of the spring of wisdom",
+     "ar": "وفهم عالي م ع ظ م",
+     "ar_lat": "Wafahm alee M  Z M"
+    },
+    {
+     "en": "2. Hail to the hidden vessel",
+     "ar": "السلام للإناء المستور",
+     "ar_lat": "Es-salam lel-ena' el-mastoor"
+    },
+    {
+     "en": "Before the beginning of time",
+     "ar": "قبل كون العالمين",
+     "ar_lat": "Qabl kawn el-alameen"
+    },
+    {
+     "en": "Containing the Light of light",
+     "ar": "المحتوي نور من نور",
+     "ar_lat": "El-mohtawee noor men noor"
+    },
+    {
+     "en": "In the Father’s bosom at all times",
+     "ar": "في حضن الآب كل حين",
+     "ar_lat": "Fee hadn el-ab koll heen"
+    },
+    {
+     "en": "Hail to you, O hidden treasure",
+     "ar": "السلام لك يا كنز خفي",
+     "ar_lat": "Es-salam lak ya kanz khafee"
+    },
+    {
+     "en": "Carrying all mysteries",
+     "ar": "حامل كل الأسرار",
+     "ar_lat": "Hamel koll el-asrar"
+    },
+    {
+     "en": "Through you, the promise was fulfilled",
+     "ar": "وبك الموعد و ف ي",
+     "ar_lat": "Wabek el-maw'ed wa f Y"
+    },
+    {
+     "en": "To all the pure fore-fathers",
+     "ar": "لسائر الأباء الأبرار",
+     "ar_lat": "Lassa'er el-aba' el-abrar"
+    },
+    {
+     "en": "3. Hail to you, O tabernacle",
+     "ar": "السلام لك يا مظلة",
+     "ar_lat": "Es-salam lak ya mezalla"
+    },
+    {
+     "en": "Of the patriarch Abraham",
+     "ar": "أب الأباء إبراهيم",
+     "ar_lat": "Ab el-aba' ebraheem"
+    },
+    {
+     "en": "A hidden wisdom was revealed",
+     "ar": "حكمة خفية وظهرت",
+     "ar_lat": "Hekma khafeyya wazaharat"
+    },
+    {
+     "en": "That perplexed all wisdom",
+     "ar": "احتار فيها كل فهيم",
+     "ar_lat": "Ehtar feeha koll faheem"
+    },
+    {
+     "en": "Hail to the spring of Isaac",
+     "ar": "السلام لينبوع اسحق",
+     "ar_lat": "Es-salam leyanboo' eshaq"
+    },
+    {
+     "en": "Watering the fruitful plant",
+     "ar": "مروي الزرع المثمر",
+     "ar_lat": "Marweyy ez-zar' el-mothmer"
+    },
+    {
+     "en": "Hail to the bright dawn",
+     "ar": "السلام لفجر مشرق",
+     "ar_lat": "Es-salam lefagr moshreq"
+    },
+    {
+     "en": "Shining in a wasteland",
+     "ar": "أشرق في عالم مقف ر",
+     "ar_lat": "Ashraq fee alem moqaf R"
+    },
+    {
+     "en": "4. Hail to the joy of Jacob",
+     "ar": "السلام لتهليل يعقوب",
+     "ar_lat": "Es-salam letahleel ya'qoob"
+    },
+    {
+     "en": "All of the blessings’ root",
+     "ar": "وأصل كل البركات",
+     "ar_lat": "Wa asl koll el-barakat"
+    },
+    {
+     "en": "The comfort of all people",
+     "ar": "وراحة للشعوب",
+     "ar_lat": "Waraha lesh-sho'oob"
+    },
+    {
+     "en": "Through her, the curse was removed",
+     "ar": "وبها زالت اللعنات",
+     "ar_lat": "Wabeha zalat el-lla'nat"
+    },
+    {
+     "en": "Hail to the famous field",
+     "ar": "السلام لحقل مشهور",
+     "ar_lat": "Es-salam lehaql mashhoor"
+    },
+    {
+     "en": "In its midst was a treasure",
+     "ar": "وفي وسطه الجوهر",
+     "ar_lat": "Wafee wasateh el-gawhar"
+    },
+    {
+     "en": "Joseph found it, so pure",
+     "ar": "وجده يوسف مبرور",
+     "ar_lat": "Wagadah yoosof mabroor"
+    },
+    {
+     "en": "Surpassing all treasures",
+     "ar": "ويفوق كنزا أبهر",
+     "ar_lat": "Wayafooq kanzan abhar"
+    },
+    {
+     "en": "5. O pure chaste field",
+     "ar": "يا حقلا نقي مبرور",
+     "ar_lat": "Ya haqla naqeyy mabroor"
+    },
+    {
+     "en": "Whose Creator is in its midst",
+     "ar": "وفي وسطه خالق لا يرى",
+     "ar_lat": "Wafee wasateh khaleq la yora"
+    },
+    {
+     "en": "To Whom is majesty and might",
+     "ar": "صي ر المشجوب مبرور",
+     "ar_lat": "Seyy R el-mashgoob mabroor"
+    },
+    {
+     "en": "Who made the ashamed righteous",
+     "ar": "له العظمة والقدرة",
+     "ar_lat": "Lah el-azama wel-qodra"
+    },
+    {
+     "en": "Hail to Noah’s ark",
+     "ar": "السلام لسفينة نوح",
+     "ar_lat": "Es-salam lesafeena nooh"
+    },
+    {
+     "en": "And the star, early and bright",
+     "ar": "والنجمة البدرية",
+     "ar_lat": "Wen-nagma el-badreyya"
+    },
+    {
+     "en": "Your shining is the coming dawn",
+     "ar": "اشراقك فجر يلوح",
+     "ar_lat": "Eshraqok fagr yalooh"
+    },
+    {
+     "en": "For all creatures, their light",
+     "ar": "نوره لكل البرية",
+     "ar_lat": "Nooroh lekoll el-bareyya"
+    },
+    {
+     "en": "6. O the unsown field",
+     "ar": "يا حقلا غير م ف ل ح",
+     "ar_lat": "Ya haqlan ghayr M F L H"
+    },
+    {
+     "en": "Which no man has planted",
+     "ar": "من ذاته بغير تفليح",
+     "ar_lat": "Men zateh beghayr tafleeh"
+    },
+    {
+     "en": "Its planting was watered",
+     "ar": "سقاه صار م ف ل ح",
+     "ar_lat": "Saqah sar M F L H"
+    },
+    {
+     "en": "Through the truthful Holy Spirit",
+     "ar": "روحا قدوسا وصريح",
+     "ar_lat": "Roohan qoddoosan wasareeh"
+    },
+    {
+     "en": "Hail to the created one",
+     "ar": "السلام للمصنوعة",
+     "ar_lat": "Es-salam lel-masnoo'a"
+    },
+    {
+     "en": "Whose Creator is in her womb",
+     "ar": "وصانعها هو جنينها",
+     "ar_lat": "Wasane'oha howa ganeenoha"
+    },
+    {
+     "en": "By His hands she was made",
+     "ar": "وهي بيده مبدوعة",
+     "ar_lat": "Wahey beyadeh mabdoo'a"
+    },
+    {
+     "en": "And of her, He was born",
+     "ar": "وولد كصبي منها",
+     "ar_lat": "Wawalad kasabeyy menha"
+    },
+    {
+     "en": "7. Bless you whose mystery",
+     "ar": "طوباك يا من سرك",
+     "ar_lat": "Toobak ya man sarrak"
+    },
+    {
+     "en": "Is exalted, amazing and awesome",
+     "ar": "متعالي عجيب ورهيب",
+     "ar_lat": "Mota'alee ageeb waraheeb"
+    },
+    {
+     "en": "My mind is perplexed",
+     "ar": "احتار عقلي في أمرك",
+     "ar_lat": "Ehtar aqlee fee amrek"
+    },
+    {
+     "en": "Along with all those of wisdom",
+     "ar": "بل وعقل كل نجيب",
+     "ar_lat": "Bal wa aql koll nageeb"
+    },
+    {
+     "en": "How bright is your light",
+     "ar": "ما أبهج نورك في ضياه",
+     "ar_lat": "Ma abhag noorak fee deyah"
+    },
+    {
+     "en": "Shining for those in darkness",
+     "ar": "يضئ على أهل الظلمة",
+     "ar_lat": "Yode' ala ahl ez-zolama"
+    },
+    {
+     "en": "Satan has deceived your servant",
+     "ar": "عبدك إبليس أغواه",
+     "ar_lat": "Abdok eblees aghwah"
+    },
+    {
+     "en": "Making him deserving of Hades",
+     "ar": "صيره من أهل النقمة",
+     "ar_lat": "Sayyarah men ahl en-neqma"
+    },
+    {
+     "en": "8. Therefore, woe to me",
+     "ar": "فيا ويلي ويا أسفاه",
+     "ar_lat": "Faya waylee wayya asfah"
+    },
+    {
+     "en": "Life passed by and I did not perceive",
+     "ar": "فات العمر ولا أدراه",
+     "ar_lat": "Fat el-omor wala adrah"
+    },
+    {
+     "en": "The Vinedresser paid the laborers",
+     "ar": "أجر الكرام أجراه",
+     "ar_lat": "Agr el-keram agrah"
+    },
+    {
+     "en": "But no wage did I receive",
+     "ar": "وأنا خالي من الأ جرة",
+     "ar_lat": "Wa ana khalee men el' garra"
+    },
+    {
+     "en": "Winter and summer have passed",
+     "ar": "عبر الشتاء والصيف",
+     "ar_lat": "Abr esh-sheta' wes-sayf"
+    },
+    {
+     "en": "And I didn’t gain salvation",
+     "ar": "ولم أظفر بخلاص",
+     "ar_lat": "Walam azfar bekhalas"
+    },
+    {
+     "en": "The time of reaping has come",
+     "ar": "قرب الحصاد والهيف",
+     "ar_lat": "Qorb el-hasad wel-hayf"
+    },
+    {
+     "en": "And I am still bound by temptation",
+     "ar": "وأنا مربوط بقصاص",
+     "ar_lat": "Wa ana marboot beqesas"
+    },
+    {
+     "en": "9. The hope of those without hope",
+     "ar": "يا رجاء من خاب رجاه",
+     "ar_lat": "Ya raga' man khab raggah"
+    },
+    {
+     "en": "O Mother, throne, and Virgin",
+     "ar": "أم وعرش وعذرا",
+     "ar_lat": "Omm wa arsh wa ozran"
+    },
+    {
+     "en": "I entreat your Son’s forgiveness",
+     "ar": "عفو ابنك أترجاه",
+     "ar_lat": "Afw ebnek ataraggah"
+    },
+    {
+     "en": "Not to count me with those on the left",
+     "ar": "لا يحسبني من اليسرا",
+     "ar_lat": "La yahsebonee men el-yosra"
+    },
+    {
+     "en": "I delayed in my trading",
+     "ar": "تأخرت في المتجر",
+     "ar_lat": "Ta'akhharat fee el-motagarr"
+    },
+    {
+     "en": "My talent became useless",
+     "ar": "فخابت مني التجرة",
+     "ar_lat": "Fakhabat mennee et-tegra"
+    },
+    {
+     "en": "I came at the eleventh hour",
+     "ar": "جئت في الحادي عشر",
+     "ar_lat": "Ge't fee el-hadey ashar"
+    },
+    {
+     "en": "Hoping to receive wages",
+     "ar": "راجي قبض الأجرة",
+     "ar_lat": "Ragee qabd el-ogra"
+    },
+    {
+     "en": "10. I desire you on Judgment Day",
+     "ar": "طمعان فيك يوم الحشر",
+     "ar_lat": "Tama'an feek yawm el-hashr"
+    },
+    {
+     "en": "To heal my wounds with your power",
+     "ar": "وجرحي بك يبرأ",
+     "ar_lat": "Wagorhee bek yabra'"
+    },
+    {
+     "en": "The time of my departure is nigh",
+     "ar": "وقت خروجي حضر",
+     "ar_lat": "Waqt khoroogee hadar"
+    },
+    {
+     "en": "In that bitter hour",
+     "ar": "وفي الساعة المرة",
+     "ar_lat": "Wafee es-sa'a el-marra"
+    },
+    {
+     "en": "Help me, I am in bondage",
+     "ar": "ج ر يني وأنا في اليسر",
+     "ar_lat": "G R yanee wa ana fee el-yosr"
+    },
+    {
+     "en": "O Virgin, I belong to your goodness",
+     "ar": "في حسبك يا عذراء",
+     "ar_lat": "Fee hasbek ya azra'"
+    },
+    {
+     "en": "Crown me with victory",
+     "ar": "البسيني إكليل الظفر",
+     "ar_lat": "El-boseeneyy ekleel ez-zofr"
+    },
+    {
+     "en": "Grant me tomorrow’s wages",
+     "ar": "وأوفيني أجرة بكرة",
+     "ar_lat": "Wa awfeenee ogra bokra"
+    },
+    {
+     "en": "11. Along with all Christians",
+     "ar": "مع كافة المسيحيين",
+     "ar_lat": "Ma'a kaffa el-maseeheyyeen"
+    },
+    {
+     "en": "We ask for peace and salvation",
+     "ar": "أجمع يكونوا في سلام",
+     "ar_lat": "Agma' yakoonoo fee salam"
+    },
+    {
+     "en": "Your intercession we seek",
+     "ar": "ولشفاعتك طالبين",
+     "ar_lat": "Waleshafa'atek talebeen"
+    },
+    {
+     "en": "O intercessor of all creation",
+     "ar": "يا شفيعة في الأنام",
+     "ar_lat": "Ya shafee'a fee el-anam"
+    },
+    {
+     "en": "Your name in the mouths",
+     "ar": "تفسير اسمك في أفواه",
+     "ar_lat": "Tafseer esmek fee afwah"
+    },
+    {
+     "en": "Of all the believers",
+     "ar": "كل المؤمنين",
+     "ar_lat": "Koll el-mo'meneen"
+    },
+    {
+     "en": "They all proclaim saying",
+     "ar": "الكل يقولون",
+     "ar_lat": "El-koll yaqooloon"
+    },
+    {
+     "en": "“O God Of Virgin Mary, Help us all”",
+     "ar": "يا إله العذراء مريم أعنا أجمعين",
+     "ar_lat": "Ya elah el-azra' maryam a'anna agma'een"
+    }
+   ]
   }
  ]
 }

@@ -18733,6 +18733,16 @@
         }
       ]
     },
+    "bm-ch-mary": {
+      "id": "bm-ch-mary",
+      "title": {
+        "en": "The Holy Mother of God Saint Mary",
+        "ar": "والدة الإله القديسة مريم"
+      },
+      "icon": "melodies",
+      "view": "list",
+      "items": []
+    },
     "book-melodies": {
       "id": "book-melodies",
       "title": {
@@ -18759,6 +18769,9 @@
         },
         {
           "node": "bm-ch-fifty"
+        },
+        {
+          "node": "bm-ch-mary"
         }
       ]
     }
