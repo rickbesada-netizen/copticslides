@@ -15959,6 +15959,22 @@
         "ar": "إلهي إلهي: لحن الدفنة"
       },
       "heads": []
+    },
+    "bm-res-matins": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Matins of the Resurrection",
+        "ar": "باكر عيد القيامة المجيد"
+      },
+      "heads": []
+    },
+    "bm-res-feast": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Glorious Feast of the Resurrection",
+        "ar": "عيد القيامة المجيد"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18579,6 +18595,23 @@
         }
       ]
     },
+    "bm-ch-fifty": {
+      "id": "bm-ch-fifty",
+      "title": {
+        "en": "The Resurrection until the Feast of the Apostles",
+        "ar": "من عيد القيامة إلى عيد الرسل"
+      },
+      "icon": "melodies",
+      "view": "list",
+      "items": [
+        {
+          "doc": "bm-res-matins"
+        },
+        {
+          "doc": "bm-res-feast"
+        }
+      ]
+    },
     "book-melodies": {
       "id": "book-melodies",
       "title": {
@@ -18602,6 +18635,9 @@
         },
         {
           "node": "bm-ch-pascha"
+        },
+        {
+          "node": "bm-ch-fifty"
         }
       ]
     }

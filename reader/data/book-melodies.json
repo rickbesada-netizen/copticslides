@@ -6361,6 +6361,306 @@
      "en": "And glory to God forever.\nAmen."
     }
    ]
+  },
+  {
+   "id": "bm-res-matins",
+   "title": {
+    "en": "Matins of the Resurrection",
+    "ar": "باكر عيد القيامة المجيد"
+   },
+   "when": {
+    "diff": [
+     0,
+     0
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Matins of the Resurrection",
+     "ar": "باكر عيد القيامة المجيد"
+    },
+    {
+     "kind": "rubric",
+     "en": "By Hegumen Philotheos. Sung after the Doxologies of the Resurrection.",
+     "ar": "من نظم القمص فيلوثاوس. تقال بعد ذكصولوجيات القيامة."
+    },
+    {
+     "cls": "refrain",
+     "ar": "المجد والتقديس الأعظم\nيليق بك يا فادي صهيون\nنسبحك بأجل نغم\nإخرستوس أنيستي إيكنكرون",
+     "en": "The greatest glory and holiness\nare fitting for You, O Redeemer of Zion;\nwe praise You with the finest song:\nChrist is risen from the dead."
+    },
+    {
+     "kind": "heading",
+     "en": "First Passage",
+     "ar": "القطعة الأولى"
+    },
+    {
+     "ar": "المجد والعظمة للإله\nذي الحكمة السامية عن الأفهام\nمن أشرق علينا فضله ورضاه\nوخولنا أشرف الأنعام",
+     "en": "Glory and greatness to God,\nwhose wisdom is above understanding,\nwho shone on us His kindness and favor\nand gave us the noblest gifts."
+    },
+    {
+     "ar": "أرشدنا بإنذاره وهداه\nوأبرأنا من أنواع الأسقام\nوحمل عنا الآلام برضاه\nليمحو سطور سجل الآثام",
+     "en": "He guided us with His warnings and direction,\nhealed us of every kind of sickness,\nand willingly bore the sufferings for us\nto erase the record of our sins."
+    },
+    {
+     "ar": "وذاق الموت بناسوته\nليحيينا من موت الذنوب\nوتجلى بعزة لاهوته\nليرد آدم الجد المشجوب",
+     "en": "He tasted death in His manhood\nto give us life from the death of sin,\nand shone forth in the might of His Godhead\nto restore Adam, our condemned forefather."
+    },
+    {
+     "ar": "وفي ثالث يوم لصلبوته\nنهض قائماً بجلال مرهوب\nواستراح آدم في أرض حياته\nوبنوه فازوا بالأمل المرغوب",
+     "en": "On the third day after His crucifixion\nHe rose in awesome majesty;\nAdam found rest in the land of his life,\nand his children won the hope they longed for."
+    },
+    {
+     "ar": "واللص القاتل المجرم\nمنذ تيقن السر المكنون\nوتأمل ببصره وعلم\nأن المصلوب هو ملك الكون",
+     "en": "And the thief, the killer and criminal,\nonce he grasped the hidden mystery,\nlooked with his eyes and knew\nthat the Crucified is King of the universe."
+    },
+    {
+     "ar": "اعترف به جهاراً مع التكريم\nفحظي بنوال نعيم مصون\nوولج حالاً منفذ النعيم\nوفاق فضله رؤساء صهيون",
+     "en": "He confessed Him openly with honor,\nand was granted a secure bliss;\nhe went at once through the gate of Paradise,\nand his worth surpassed the leaders of Zion."
+    },
+    {
+     "cls": "refrain",
+     "ar": "المجد والتقديس الأعظم\nيليق بك يا فادي صهيون\nنسبحك بأجل نغم\nإخرستوس أنيستي إيكنكرون",
+     "en": "The greatest glory and holiness\nare fitting for You, O Redeemer of Zion;\nwe praise You with the finest song:\nChrist is risen from the dead."
+    },
+    {
+     "kind": "heading",
+     "en": "Second Passage",
+     "ar": "القطعة الثانية"
+    },
+    {
+     "ar": "هلموا بتهليل وسرور\nنزور مدينة الأب داود\nونمضي إلى البستان بحبور\nلنشاهد عملاً غير معهود",
+     "en": "Come with joy and gladness;\nlet us visit the city of father David,\nand go to the garden with delight\nto see a deed never seen before."
+    },
+    {
+     "ar": "نسوة معهن طيوب وعطور\nللقبر بحزن غير محدود\nمتوهمات أن المسيح مقبور\nولم يدرين للسر الموعود",
+     "en": "Women with spices and perfumes\nat the tomb with boundless grief,\nimagining that Christ was buried,\nnot knowing the promised mystery."
+    },
+    {
+     "ar": "لمحن الملائكة تبرق\nبلبوس فائقة اللمعان\nبأنوار زهية تشرق\nفصار عقلهن لذا حيران",
+     "en": "They glimpsed the angels shining\nin garments of surpassing brightness,\nwith splendid lights blazing,\nand their minds were bewildered."
+    },
+    {
+     "ar": "والقبر الذي كان مغلق\nمختوم من الرؤساء مصون\nوترتب الحراس محقق\nوهم للضريح حافظون",
+     "en": "And the tomb that was closed,\nsealed by the leaders and secured,\nwith guards surely posted,\nkeeping watch over the grave,"
+    },
+    {
+     "ar": "والحجر الذي كان محكماً موضوع\nقد فض وشاهدته العيون\nوالملائكة تنادي بصوت مسموع\nقد قام الآن الرب المكنون",
+     "en": "and the stone that was firmly set\nwas rolled away before their eyes;\nthe angels called out for all to hear:\n“The hidden Lord has now risen.”"
+    },
+    {
+     "ar": "دهش النسوة بعجب ودموع\nوتحيرت بنات صهيون\nولم يدركن أسرار يسوع\nوصادق وعده المصون",
+     "en": "The women were amazed, with wonder and tears;\nthe daughters of Zion were bewildered;\nthey did not understand the mysteries of Jesus\nand His true and faithful promise."
+    },
+    {
+     "cls": "refrain",
+     "ar": "المجد والتقديس الأعظم\nيليق بك يا فادي صهيون\nنسبحك بأجل نغم\nإخرستوس أنيستي إيكنكرون",
+     "en": "The greatest glory and holiness\nare fitting for You, O Redeemer of Zion;\nwe praise You with the finest song:\nChrist is risen from the dead."
+    },
+    {
+     "kind": "heading",
+     "en": "Third Passage",
+     "ar": "القطعة الثالثة"
+    },
+    {
+     "ar": "ما لكن يا أيتها النسوة\nذاهبات بنوح واكتئاب\nحاملات طيب بعزم وقوة\nليسخن قبره المهاب",
+     "en": "What is the matter, O women,\ngoing with weeping and sorrow,\ncarrying spices with resolve and strength\nto anoint His awesome tomb?"
+    },
+    {
+     "ar": "ألم تدرين عزته القصوى\nووعده الصادق بلا ارتياب\nأنه تألم لشفاء حواء\nوبنيها وبناتها من الأوصاب",
+     "en": "Do you not know His supreme might,\nand His true promise beyond doubt,\nthat He suffered to heal Eve\nand her sons and daughters of their pains?"
+    },
+    {
+     "ar": "وينهض من قبره بقدرة\nفي ثالث يوم بمجد جليل\nوتعم بقيامته المسرة\nوتخزى كهنة إسرائيل",
+     "en": "He will rise from His tomb in power\non the third day with majestic glory;\njoy will spread through His resurrection,\nand the priests of Israel will be put to shame."
+    },
+    {
+     "ar": "وتتهلل أمه العذراء\nويمتلئ فؤادها بالتهليل\nوتذيع الرسل البشرى\nويتأيدوا بحكمة الإنجيل",
+     "en": "His mother the Virgin will rejoice,\nher heart will be filled with gladness;\nthe apostles will spread the good news\nand be strengthened by the wisdom of the Gospel."
+    },
+    {
+     "ar": "إلى متى وقوفكم يا حراس\nوما لكم بالرعب داهشون\nهل تضبطون قدس الأقداس\nقد قام حياً من كان مدفون",
+     "en": "How long will you stand, O guards,\nand why are you struck with terror?\nCan you hold the Holy of Holies?\nThe One who was buried has risen alive."
+    },
+    {
+     "cls": "refrain",
+     "ar": "المجد والتقديس الأعظم\nيليق بك يا فادي صهيون\nنسبحك بأجل نغم\nإخرستوس أنيستي إيكنكرون",
+     "en": "The greatest glory and holiness\nare fitting for You, O Redeemer of Zion;\nwe praise You with the finest song:\nChrist is risen from the dead."
+    }
+   ]
+  },
+  {
+   "id": "bm-kata-nikhoros",
+   "title": {
+    "en": "All the Choirs (Ⲕⲁⲧⲁ ⲛⲓⲭⲟⲣⲟⲥ): Hymn for the Resurrection",
+    "ar": "كل الصفوف: لحن القيامة"
+   },
+   "when": {
+    "keys": [
+     "resurrection"
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "All the Choirs (Ⲕⲁⲧⲁ ⲛⲓⲭⲟⲣⲟⲥ)",
+     "ar": "Ⲕⲁⲧⲁ ⲛⲓⲭⲟⲣⲟⲥ",
+     "pg": 545
+    },
+    {
+     "en": "All the choirs that I hear, O what are these symphonies that are coming to my ears!",
+     "cop": "Ⲕⲁⲧⲁ ⲛⲓⲭⲟⲣⲟⲥ ⲉ̀ϯⲥⲱⲧⲉⲙ ⲉ̀ⲣⲱⲟⲩ: ⲱ̀ⲛⲓⲙ ⲛⲁⲓ ⲥⲩⲙⲫⲱⲛⲓⲁ ⲉⲑⲛⲏⲟⲩ ⲉ̀ⲛⲁⲙⲁϣϫ.",
+     "ar": "كل الصفوف التي اسمعها ياللاتفاقات الآتية إلى أذني.",
+     "pg": 545,
+     "ar_lat": "Koll es-sofoof allati esma'ha yalleattefaqat el-ateya ela ozoneyy."
+    },
+    {
+     "en": "Christ rose from the dead early one Sunday.",
+     "cop": "Ⲡⲓⲭⲣⲓⲥⲧⲟⲥ ⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ: ⲛ̀ϣⲱⲣⲡ ⲙ̀ⲫ̀ⲟⲩⲁⲓ ⲛ̀ⲧⲉ ⲛⲓⲥⲁⲃⲃⲁⲧⲟⲛ.",
+     "ar": "المسيح قام من بين الأموات باكر أحد السبوت.",
+     "pg": 545,
+     "ar_lat": "El-Maseeh qam men bayn el-amwat bakar ahad es-soboot."
+    },
+    {
+     "en": "O soldiers, lie not about the Resurrection of our Savior on the Lord’s Day.",
+     "cop": "Ⲛⲓⲙⲁⲧⲟⲓ ⲙ̀ⲡⲉⲣ ϫⲉ ⲙⲉⲑⲛⲟⲩϫ: ϧⲁ ⲧ̀ⲁ̀ⲛⲁⲥⲧⲁⲥⲓⲥ ⲙ̀Ⲡⲉⲛⲥⲱⲧⲏⲣ: ϧⲉⲛ ⲡⲓⲉ̀ϩⲟⲟⲩ ⲛ̀ⲧⲉ ϯⲕⲩⲣⲓⲁⲕⲏ.",
+     "ar": "أيها الجند لا تكذبوا نحو قيامة مخلصنا في يوم الأحد.",
+     "pg": 545,
+     "ar_lat": "Ayyoha el-gond la takzeboo nahw qeyama mokhallesena fee yawm el-ahad."
+    }
+   ]
+  },
+  {
+   "id": "bm-res-feast",
+   "title": {
+    "en": "The Glorious Feast of the Resurrection",
+    "ar": "عيد القيامة المجيد"
+   },
+   "when": {
+    "keys": [
+     "resurrection"
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "The Glorious Feast of the Resurrection",
+     "ar": "عيد القيامة المجيد"
+    },
+    {
+     "ar": "أنا أفتح فمي وأتكلم\nوأنطق بأسرار عظام\nالرب ملك وجلس وحكم\nالمسيح صلب وقبر ثم قام",
+     "en": "I open my mouth and speak,\nand tell of great mysteries:\nthe Lord is King; He sat and reigned.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "بعد أن وضعوه في المقبرة\nمكث مدفوناً ثلاثة أيام\nثم قام وفضح كل الكفرة\nالمسيح صلب وقبر ثم قام",
+     "en": "After they laid Him in the tomb\nHe remained buried three days,\nthen rose and put all unbelievers to shame.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "تألم ومات ودفن في القبر\nوصار موضوعاً فيه كالنيام\nواستيقظ كالثمل من الخمر\nالمسيح صلب وقبر ثم قام",
+     "en": "He suffered, died and was buried in the tomb;\nHe lay in it like one asleep,\nand woke like one who had been drinking wine.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "جاءته النسوة ومعهن الطيب\nإلى قبره بكل اهتمام\nوازددن في البكاء والنحيب\nالمسيح صلب وقبر ثم قام",
+     "en": "The women came to Him with spices,\nto His tomb, with great care,\nand wept and wailed all the more.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "حينئذ نظرن الحجر دحرج\nوالحراس كانوا قيام\nوملاك الرب لهن ظهر\nالمسيح صلب وقبر ثم قام",
+     "en": "Then they saw the stone rolled away,\nwhile the guards stood there,\nand the angel of the Lord appeared to them.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "خاطبهن من تطلبين\nالحي مع الأموات قد قام\nلكن اذهبن للرسل وقلن\nالمسيح صلب وقبر ثم قام",
+     "en": "He said to them, “Whom do you seek?\nThe Living One among the dead has risen;\nbut go to the apostles and say:\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "داود النبي رتل في المزمور\nقائلاً قم يارب لماذا تنام\nأهلك الأعداء مع شهود الزور\nالمسيح صلب وقبر ثم قام",
+     "en": "David the prophet sang in the Psalm,\nsaying, “Arise, O Lord, why do You sleep?\nDestroy the enemies and the false witnesses.”\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "ربنا جاء وتألم\nوقبل عنا كل الآلام\nلأجل خلاص أبينا آدم\nالمسيح صلب وقبر ثم قام",
+     "en": "Our Lord came and suffered,\nand accepted all the pains for us,\nfor the salvation of our father Adam.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "زمان الضلالة قد انتهى\nوأشرق لنا النور من بعد الظلام\nوالهم والحزن كلاهما قد مضى\nالمسيح صلب وقبر ثم قام",
+     "en": "The time of error has ended;\nlight has shone on us after the darkness;\nworry and sorrow have both passed.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "يقوم الله وتتفرق\nجميع أعدائه من قدام\nونور الحق لنا أشرق\nالمسيح صلب وقبر ثم قام",
+     "en": "God arises, and scattered\nare all His enemies before Him;\nthe light of truth has shone on us.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "شاركنا في الكأس المحتوم\nعلى سائر جنس الأنام\nإذ قال الرب الآن أقوم\nالمسيح صلب وقبر ثم قام",
+     "en": "He shared with us the cup\nappointed for all mankind,\nwhen the Lord said, “Now I will arise.”\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "صدق ما قاله في ذلك الوقت\nداود عن المسيح بإلهام\nأنا اضطجعت ونمت واستيقظت\nالمسيح صلب وقبر ثم قام",
+     "en": "What David said long ago\nabout Christ by inspiration came true:\n“I lay down and slept, and I awoke.”\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "ضل كثيرون رغم الآيات\nولم يؤمنوا برب الأنام\nخالق الأرض والسموات\nالمسيح صلب وقبر ثم قام",
+     "en": "Many went astray despite the signs,\nand did not believe in the Lord of mankind,\nthe Creator of earth and heaven.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "طأطأ الرب سما السموات\nونزل وتجسد وتحمل الآلام\nودفن في القبر مثل الأموات\nالمسيح صلب وقبر ثم قام",
+     "en": "The Lord bowed the high heavens,\ncame down, took flesh and bore the sufferings,\nand was buried in the tomb like the dead.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "ظهرت الأشياء التي خفيت\nمن قديم الدهر والأعوام\nوالمواهب للبشر منحت\nالمسيح صلب وقبر ثم قام",
+     "en": "What was hidden\nfrom ages and years of old has appeared,\nand gifts were given to mankind.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "علا إلى السماء مشتملاً بالبهاء\nوجلس عن يمين الآب بإكرام\nلبس القدرة وتجلبب بها\nالمسيح صلب وقبر ثم قام",
+     "en": "He rose to heaven, clothed in splendor,\nand sat at the Father's right hand in honor;\nHe put on power and was robed in it.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "غفر لأبينا آدم إثمه\nووهب لنا وافر الأنعام\nوأعطانا جسده ودمه\nالمسيح صلب وقبر ثم قام",
+     "en": "He forgave our father Adam his sin,\ngave us abundant gifts,\nand gave us His Body and Blood.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "فليفتضح اليوم أمة اليهود\nحيث عاد عليهم وبال الانتقام\nالذي دبروه لخالقهم المعبود\nالمسيح صلب وقبر ثم قام",
+     "en": "Today let those who plotted be ashamed,\nfor the harm they planned returned on them,\nwhat they schemed against their Creator.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "قدموا للرب يا أبناء الرب\nقربوا للرب أبناء الأغنام\nوخافوه لتحظوا منه بالقرب\nالمسيح صلب وقبر ثم قام",
+     "en": "Offer to the Lord, O children of the Lord;\noffer to the Lord the young of the flock;\nfear Him, that you may be near Him.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "كسر أبواب الجحيم ونزله\nوخلص من كان في الظلام\nخلص أبانا آدم ونسله\nالمسيح صلب وقبر ثم قام",
+     "en": "He broke the gates of Hades and went down into it,\nand saved those who were in darkness;\nHe saved our father Adam and his descendants.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "لأبيه ارتفع وجلس عن اليمين\nوهو جليل القدر عالي المقام\nوأعطى الكلمة للمؤمنين\nالمسيح صلب وقبر ثم قام",
+     "en": "He ascended to His Father and sat at the right hand;\nHe is of great majesty and high rank,\nand gave the word to the faithful.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "من في الآلهة يشبهك يارب\nأنشأت الخليقة بحسن نظام\nوبلغتهم الخير والأرب\nالمسيح صلب وقبر ثم قام",
+     "en": "Who among the gods is like You, O Lord?\nYou made creation in fine order,\nand gave them good and all they need.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "نؤمن بمن أتى وهو آت\nفي مجده على سحاب وغمام\nليدين الأحياء والأموات\nالمسيح صلب وقبر ثم قام",
+     "en": "We believe in Him who came and is coming\nin His glory on the clouds\nto judge the living and the dead.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "هذا هو اليوم الذي صنعه\nربنا الإله وفيه قد قام\nورد الخاطئ عن الضلالة ومنعه\nالمسيح صلب وقبر ثم قام",
+     "en": "This is the day that the Lord God\nhas made, and on it He rose,\nand turned the sinner from error and held him back.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "ومن بعد صعوده أرسل رسله\nفطافوا البقاع ليهدوا الأنام\nويظهروا مجده وعدله\nالمسيح صلب وقبر ثم قام",
+     "en": "After His ascension He sent His apostles;\nthey went through the lands to guide mankind\nand to show His glory and justice.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "لأنه أتاهم في العلية\nوخصهم بالمجد مع الإكرام\nوحلت عليهم الألسنة النارية\nالمسيح صلب وقبر ثم قام",
+     "en": "For He came to them in the upper room,\nand set them apart with glory and honor,\nand the tongues of fire came down on them.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "يا ربنا أنت الكريم المعطي\nالذي منح تلاميذه ما يرام\nيوم عيد البنطيقسطي\nالمسيح صلب وقبر ثم قام",
+     "en": "O our Lord, You are the generous Giver,\nwho gave His disciples all they wished\non the day of the feast of Pentecost.\nChrist was crucified, buried, and then rose."
+    },
+    {
+     "ar": "أفض علينا غيث البركات\nوجميع من في هذا المقام\nومتعنا جميعاً بكامل الخيرات\nوأنلنا الخلود في دار السلام",
+     "en": "Pour on us the rain of blessings,\nand on all who are in this place;\nlet us all enjoy every good thing,\nand grant us eternal life in the home of peace."
+    }
+   ]
   }
  ]
 }
