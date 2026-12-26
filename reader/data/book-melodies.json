@@ -795,6 +795,258 @@
    ]
   },
   {
+   "id": "km-1",
+   "title": {
+    "en": "Melody for the First Sunday of Kiahk",
+    "ar": "مديح الأحد الأول من شهر كيهك"
+   },
+   "when": {
+    "kiahkWeek": 1
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Melody for the First Sunday of Kiahk",
+     "ar": "مديح الأحد الأول من شهر كيهك"
+    },
+    {
+     "kind": "rubric",
+     "en": "Arranged by Cantor Abadeer.",
+     "ar": "من نظم المعلم أبادير."
+    },
+    {
+     "ar": "أمدح فيكِ يا بكر بتول\nماريا تي ثيؤطوكوس\nاختارك ربكِ بقبول\nليخلص كل نفوس",
+     "en": "I praise you, O pure Virgin,\nMary, the Mother of God;\nyour Lord chose you with favor\nto save every soul."
+    },
+    {
+     "ar": "بالبشرى جاكِ جبرائيل\nوقال شيري ني أوتي بارثينوس\nيا مملوءة فرحاً وتهليل\nأوميتاسو كيريوس",
+     "en": "Gabriel came to you with good news\nand said, “Hail to you, O Virgin,\nfull of joy and gladness,\nthe Lord is with you.”"
+    },
+    {
+     "ar": "وتراءى الملاك الرسولي\nنيم إبساجي إفجو إمموس\nجي إتزماروؤت إنثو خين ني هيومي\nإفزماروؤت إنجيه بي كاربوس",
+     "en": "The angel messenger appeared\nand spoke, saying:\n“Blessed are you among women,\nand blessed is the fruit of your womb.”"
+    },
+    {
+     "ar": "تراءى لمريم بالتهليل\nوخاطبها بي أنجيلوس\nتحبل وتلد عمانوئيل\nإبسوتير تيرف إمبي كوزموس",
+     "en": "He appeared to Mary with joy,\nand the angel spoke to her:\n“You will conceive and bear Emmanuel,\nthe Savior of the whole world.”"
+    },
+    {
+     "ar": "تحل عليكِ روح الله\nوتظللكِ قوة باشويس\nوهو ابن العلي يدعى\nالمولود منكِ قدوس",
+     "en": "“The Spirit of God will come upon you,\nthe power of my Lord will overshadow you;\nHe will be called Son of the Most High,\nthe Holy One born of you.”"
+    },
+    {
+     "ar": "جاوبته ست الأكوان\nكيف أحبل من غير لموس\nولم أعرف قط إنسان\nخاطبها بي أنجيلوس",
+     "en": "The Lady of all creation answered him,\n“How shall I conceive without being touched,\nfor I have never known a man?”\nThe angel spoke to her:"
+    },
+    {
+     "ar": "حبيبتكِ أليصابات\nطعنت في السن وشيب الرؤوس\nحبلى ولها ستة شهورات\nليس أمر عسير عند القدوس",
+     "en": "“Your kinswoman Elizabeth,\nadvanced in years and grey-haired,\nis with child, six months now;\nnothing is hard for the Holy One.”"
+    },
+    {
+     "ar": "حملت مريم بأمانتها\nوسكن فيها الرب القدوس\nومضت بسرعة لنسيبتها\nودخلت بيت زخارياس",
+     "en": "Mary conceived in her faithfulness,\nand the holy Lord dwelt in her;\nshe went in haste to her kinswoman\nand entered the house of Zacharias."
+    },
+    {
+     "ar": "سمعت أليصابات\nصوت مريم تي بارثينوس\nارتكض في أحشاها بثبات\nيوأنس بي إبرودروموس",
+     "en": "Elizabeth heard\nthe voice of Mary the Virgin,\nand in her womb leapt firmly\nJohn the Forerunner."
+    },
+    {
+     "ar": "حملت مريم جمر اللاهوت\nوصارت بي إثرونوس\nشالت رب الصباؤوت\nالمسبح له طغمات وطقوس",
+     "en": "Mary carried the coal of the Godhead\nand became the throne;\nshe carried the Lord of Hosts,\npraised by all the ranks and choirs."
+    },
+    {
+     "ar": "خالف أبونا آدم\nبغواية شيطان منجوس\nدخلت فيه الحية بأوهام\nوأطاع مشورة بي ذيافولوس",
+     "en": "Our father Adam disobeyed,\nled astray by the unclean Satan;\nthe serpent filled him with illusions,\nand he followed the counsel of the devil."
+    },
+    {
+     "ar": "خرج لما أطاع الكذاب\nوانطرد برّا باب الفردوس\nخالف قول رب الأرباب\nوطلع عريان من غير ملبوس",
+     "en": "When he obeyed the liar he went out,\ndriven beyond the gate of Paradise;\nhe broke the word of the Lord of lords\nand came out naked, without clothing."
+    },
+    {
+     "ar": "خاف آدم وبقي حيران\nتاه عقله وبقي منقوص\nتحنن الله الديان\nوتجسد من تي بارثينوس",
+     "en": "Adam was afraid and lost,\nhis mind astray and diminished;\nGod the Judge had compassion\nand took flesh of the Virgin."
+    },
+    {
+     "ar": "خلص آدم وذراريه\nوكسر قوة شيطان منجوس\nوفك أبراره ومختاريه\nوأعادهم بسرعة إلى الفردوس",
+     "en": "He saved Adam and his children,\nbroke the power of the unclean Satan,\nset free His righteous and chosen ones\nand quickly brought them back to Paradise."
+    },
+    {
+     "ar": "داوانا ببراهينه\nبوجود مريم تي بارثينوس\nوأعطانا فيض نعيمه\nوفرحنا به من بعد عبوس",
+     "en": "He healed us by His signs\nthrough Mary the Virgin;\nHe gave us the fullness of His bliss,\nand we rejoiced in Him after our gloom."
+    },
+    {
+     "ar": "داود أبوكِ قال عنكِ\nوشرح قوله في إبصالموس\nإله الآلهة ظهر منكِ\nإبسوتير تيرف إمبي كوزموس",
+     "en": "David your father spoke of you\nand explained it in the Psalm:\nthe God of gods appeared from you,\nthe Savior of the whole world."
+    },
+    {
+     "ar": "دعيتِ أم ماسياس\nوفقتِ رتب ني أنجيلوس\nوقد ذكركِ إيصائياس\nوتنبأ عنكِ عاموس",
+     "en": "You were called Mother of the Messiah\nand rose above the ranks of the angels;\nIsaiah spoke of you,\nand Amos prophesied about you."
+    },
+    {
+     "ar": "رآكِ يوحنا شبه امرأة\nبهية تضيء بأفخر ملبوس\nوتمشي فوق سحاب السماء\nوعلى رأسها قمر وشموس",
+     "en": "John saw you like a woman,\nradiant, shining in the finest robe,\nwalking above the clouds of heaven,\nwith moon and suns upon her head."
+    },
+    {
+     "ar": "رآكِ موسى كالعوسج\nولهيب في أغصانه يحوس\nوالنار ما حرقت قط ورق\nالعوسجة هي أم إيسوس",
+     "en": "Moses saw you as the bush\nwith flame running through its branches;\nthe fire never burned a leaf:\nthe bush is the Mother of Jesus."
+    },
+    {
+     "ar": "رآكِ حزقيال نحو المشرق\nباباً مقفولاً ختمه محروس\nدخله إله الحق\nوخرج والباب محروس",
+     "en": "Ezekiel saw you toward the east,\na gate shut, its seal kept safe;\nthe God of truth entered it\nand came out, and the gate stayed sealed."
+    },
+    {
+     "ar": "زالت اللعنة والعار\nبقول إفنوتي بي لوغوس\nوأنتِ من نسل الأبرار\nأووه إبثيليل إنذيكيئوس",
+     "en": "The curse and the shame were taken away\nby the word of God the Word;\nyou are of the line of the righteous,\nand the joy of the just."
+    },
+    {
+     "ar": "أزلت كل الأحزان\nوخلصت من كان محبوس\nوأبطلت وهم الشيطان\nوصار ذليل مخزي معكوس",
+     "en": "You took away all sorrows\nand freed those who were imprisoned;\nYou ended the deceit of Satan,\nand he became humbled, shamed and overturned."
+    },
+    {
+     "ar": "سماء صرتِ رمزاً ومثال\nطاهرة من غير دنوس\nالسلام لكِ يا فرحة الأجيال\nمريم يا أم إيسوس",
+     "en": "You became a heaven, a sign and a likeness,\npure without any stain;\nhail to you, O joy of the generations,\nMary, Mother of Jesus."
+    },
+    {
+     "ar": "شورية ذهب قالوا عنها\nموضوعة في تي كيفوتوس\nكل لسان يبجلها\nتي شيليت إنكاثاروس",
+     "en": "A golden censer, they called her,\nplaced within the Ark;\nevery tongue honors her,\nthe pure Bride."
+    }
+   ]
+  },
+  {
+   "id": "km-2",
+   "title": {
+    "en": "Melody for the Second Sunday of Kiahk",
+    "ar": "مديح الأحد الثاني من شهر كيهك"
+   },
+   "when": {
+    "kiahkWeek": 2
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Melody for the Second Sunday of Kiahk",
+     "ar": "مديح الأحد الثاني من شهر كيهك"
+    },
+    {
+     "kind": "rubric",
+     "en": "Arranged by Patriarch Anba Marcos.",
+     "ar": "من نظم البطريرك الأنبا مرقس."
+    },
+    {
+     "ar": "أبدي باسم الله القدوس\nالابن الكلمة الرب إيسوس\nباسم الثالوث الغير المحسوس\nإكوواب إكوواب أجيوس",
+     "en": "I begin in the name of God, the Holy One,\nthe Son, the Word, the Lord Jesus,\nin the name of the Trinity beyond the senses:\nHoly, holy, holy."
+    },
+    {
+     "ar": "بعد الثلاثة تقاديس ثلاثة أقانيم\nإله واحد من غير تقسيم\nأمدح مريم ابنة يواقيم\nشفيعة في ني إخرستيانوس",
+     "en": "After the three “holies” for three Persons,\none God without division,\nI praise Mary, daughter of Joachim,\nwho intercedes for the Christians."
+    },
+    {
+     "ar": "ثم أن الإله اختار\nإلى مريم طهر الأطهار\nباسم الثالوث من واحد قد صار\nجسداً كاملاً ممسوكاً ملموس",
+     "en": "Then God chose\nMary, the purest of the pure;\nOne of the Trinity became\na complete body, held and touched."
+    },
+    {
+     "ar": "جاء غبريال إلى مريم\nبسلامه إليها وتكلم\nبشرها بالسر الأعظم\nبحلول الكلمة القدوس",
+     "en": "Gabriel came to Mary\nwith his greeting and spoke;\nhe announced to her the greatest mystery,\nthe coming of the Holy Word."
+    },
+    {
+     "ar": "حل الروح عليها وملاها\nوالابن سكن جوا أحشاها\nوقد صار حبلاً جواها\nوهي عذراء بكرة وعروس",
+     "en": "The Spirit came upon her and filled her;\nthe Son dwelt within her womb;\nshe conceived within her,\nand she is a virgin and a bride."
+    },
+    {
+     "ar": "خالق السماء والأرض جميع\nوافانا بسر عجيب رفيع\nالذي له طغمات العرش تطيع\nسكن في أحشاء تي بارثينوس",
+     "en": "The Creator of heaven and all the earth\ncame to us in a wonderful, lofty mystery;\nHe whom the ranks of the throne obey\ndwelt in the womb of the Virgin."
+    },
+    {
+     "ar": "ذلك فضلاً منه وأنعام\nصنع هذا من شأن آدم\nلأجل خلاص من كان في ظلام\nويرده ثاني للفردوس",
+     "en": "This was His kindness and gift;\nHe did it for Adam's sake,\nfor the salvation of those in darkness,\nto bring him back again to Paradise."
+    },
+    {
+     "ar": "رب الأرباب صنع تدبير\nمخلصنا إيسوس بين سوتير\nوأخفى اللاهوت عن الشرير\nالشيطان المخزي المنجوس",
+     "en": "The Lord of lords made a plan:\nour Savior, Jesus our Savior,\nhid His Godhead from the evil one,\nthe shamed and unclean Satan."
+    },
+    {
+     "ar": "ذل آدم بغواية الشيطان\nوخالف وصايا الله الديان\nأكل الثمرة وقد صار عريان\nوخرج مطروداً من الفردوس",
+     "en": "Adam was brought low by the devil's lure;\nhe broke the commands of God the Judge,\nate the fruit and became naked,\nand went out, driven from Paradise."
+    },
+    {
+     "ar": "سيدنا جاء بجسد إنسان\nقد أخذه من فخر الأكوان\nدخل وخرج والخاتم منصان\nفي رؤيا حزقيال منصوص",
+     "en": "Our Master came in a human body\nwhich He took from the pride of creation;\nHe went in and out, and the seal stayed whole,\nas Ezekiel's vision tells."
+    },
+    {
+     "ar": "شهد في الرؤيا حزقيال\nقال رأيت في المشرق أمثال\nباباً مختوماً وعليه أقفال\nدخل فيه الرب القدوس",
+     "en": "Ezekiel bore witness in his vision;\nhe said, “I saw signs in the east:\na sealed gate with locks upon it,\nand the holy Lord entered through it.”"
+    },
+    {
+     "ar": "صنت سر إله عظيم\nيا مريم ابنة يواقيم\nصرت مركبة الشاروبيم\nوحملت خالق كل نفوس",
+     "en": "You kept the mystery of the great God,\nO Mary, daughter of Joachim;\nyou became the chariot of the Cherubim\nand carried the Creator of every soul."
+    },
+    {
+     "ar": "ظهر منك إله وإنسان\nلاهوت وناسوت متحدان\nوولدته في بيت لحم أعيان\nومن المشرق جاءوا إليه المجوس",
+     "en": "From you appeared God and Man,\nGodhead and manhood united;\nyou bore Him in Bethlehem before all eyes,\nand the Magi came to Him from the east."
+    },
+    {
+     "ar": "طغمات العرش العلويين\nوالرعيان صاروا مبتهجين\nوصرخوا بأصواتهم قائلين\nالمجد لله القدوس",
+     "en": "The ranks of the throne on high\nand the shepherds rejoiced,\nand cried out with their voices, saying,\n“Glory to God, the Holy One.”"
+    },
+    {
+     "ar": "ظهر الخلاص للمسبيين\nوعتق من كان في عذاب أليم\nنسل آدم كانوا مسجونين\nفي ظلمة مع إبليس المنجوس",
+     "en": "Salvation appeared to the captives;\nHe freed those in bitter torment;\nAdam's children were imprisoned\nin darkness with the unclean devil."
+    },
+    {
+     "ar": "عمانوئيل وحيد الآب\nجعل مريم قبة وحجاب\nموسى وبصلئيل وأهولياب\nوضعوا فيه بذهب وفصوص",
+     "en": "Emmanuel, the Only-begotten of the Father,\nmade Mary a tabernacle and a veil;\nMoses, Bezalel and Aholiab\nadorned it with gold and precious stones."
+    },
+    {
+     "ar": "غفر الرب خطايانا\nبميلاده الأعظم جانا\nوعتقنا من أسر أعدائنا\nوأعطانا علامة بي إستافروس",
+     "en": "The Lord forgave our sins;\nin His great birth He came to us,\nfreed us from the hold of our enemies\nand gave us the sign of the Cross."
+    },
+    {
+     "ar": "فاقت مريم رؤساء الطغمات\nوكل المراتب والقوات\nمن في جميع المخلوقات\nيشبه مريم تي بارثينوس",
+     "en": "Mary surpassed the leaders of the ranks\nand all the orders and the powers;\nwho, among all created things,\nis like Mary the Virgin?"
+    },
+    {
+     "ar": "قبلت مريم كل التعظيم\nمن الرب الإله عالي وكريم\nإله الكل أزلي وقديم\nالمسبح من ني أنجيلوس",
+     "en": "Mary received all honor\nfrom the Lord God, high and generous,\nthe God of all, eternal and ancient,\npraised by the angels."
+    },
+    {
+     "ar": "كملت كل نبوات وأقوال\nعن مريم ضربوا أمثال\nموسى شاف عوسج وسط جبال\nوالنار لم تحرق قط غروس",
+     "en": "All prophecies and words were fulfilled;\nthey spoke of Mary in figures:\nMoses saw a bush among the mountains,\nand the fire never burned its branches."
+    },
+    {
+     "ar": "لكِ السلام يا أم الإله\nيا مريم صرتِ كسماء\nالرب مسك ثدييك بيداه\nورضع لبنك يا بكرة وعروس",
+     "en": "Peace to you, O Mother of God;\nO Mary, you became like heaven;\nthe Lord held your breasts with His hands\nand drank your milk, O virgin and bride."
+    },
+    {
+     "ar": "من في كل المخلوقات\nيصف لكِ عظم كرامات\nحين قابلتكِ أليصابات\nوهي حامل بي إبرودروموس",
+     "en": "Who among all creatures\ncan tell the greatness of your honor?\nWhen Elizabeth met you,\nshe was carrying the Forerunner."
+    },
+    {
+     "ar": "نور الخالق أشرق بثبات\nليوحنا وأليصابات\nسجد في أحشاها ثلاثة سجدات\nلمن في أحشاء تي بارثينوس",
+     "en": "The light of the Creator shone steadily\non John and Elizabeth;\nhe bowed three times in her womb\nto the One in the womb of the Virgin."
+    },
+    {
+     "ar": "هذا سر عظيم مكنون\nحملتيه يا ابنة صهيون\nوخزيت الشيطان الأركون\nبحبلك في باشويس إيسوس",
+     "en": "This is a great, hidden mystery:\nyou carried Him, O daughter of Zion,\nand shamed Satan the ruler\nby conceiving my Lord Jesus."
+    },
+    {
+     "ar": "وأنا الخاطي معطي الإهمال\nفي حق الإله المتعال\nمرقس بطريركاً بالأقوال\nوالأفعال لا ترضي القدوس",
+     "en": "And I, the sinner given to neglect\nin what I owe to God Most High,\nMarcos, patriarch in name,\nbut my deeds do not please the Holy One."
+    },
+    {
+     "ar": "لا تنسى شعبك يا ديان\nيا حاضر في كل مكان\nأبطل عنا فخاخ الشيطان\nكبار وصغار عبيد إيسوس",
+     "en": "Do not forget Your people, O Judge,\nYou who are present everywhere;\nbreak the devil's snares for us,\nold and young, the servants of Jesus."
+    },
+    {
+     "ar": "يارب أطلب منك وأسأل\nبشفاعة الشهداء الأبطال\nوالقديسين سكان الجبال\nامح عن شعبك كل عكوس",
+     "en": "O Lord, I ask and plead with You,\nthrough the prayers of the heroic martyrs\nand the saints who dwell in the mountains,\nremove all trouble from Your people."
+    },
+    {
+     "ar": "وسلام الرب القدوس\nيحل عليكم يا كل الجلوس\nشمامسة مع كهنة وقسوس\nشعب إنّي إخرستيانوس",
+     "en": "And may the peace of the holy Lord\ncome upon all of you who are seated,\ndeacons with priests and presbyters,\nthe Christian people."
+    }
+   ]
+  },
+  {
    "id": "km-3",
    "title": {
     "en": "Melody for the Third Sunday of Kiahk",
@@ -1034,6 +1286,508 @@
      "cls": "refrain",
      "ar": "خطرت حمامة في بيت زكريا\nوفي أميالها أعطت سلام\nفخرجت ذات العقورية\nللقاء والدة منشئ الأنام",
      "en": "A dove came to the house of Zacharias;\nAs she turned, she gave peace.\nThe one who had been barren went out\nTo meet the Mother of the Maker of all."
+    }
+   ]
+  },
+  {
+   "id": "km-4",
+   "title": {
+    "en": "Melody for the Fourth Sunday of Kiahk",
+    "ar": "مديح الأحد الرابع من شهر كيهك"
+   },
+   "when": {
+    "kiahkWeek": 4
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Melody for the Fourth Sunday of Kiahk",
+     "ar": "مديح الأحد الرابع من شهر كيهك"
+    },
+    {
+     "kind": "rubric",
+     "en": "May also be sung on all the days of Kiahk. Arranged by Hegumen Mettaous El-Bahgoury.",
+     "ar": "يقال أيضاً في كل أيام كيهك. نظم القمص متاؤس البهجوري."
+    },
+    {
+     "ar": "أنا أفتح فاي بالتسبيح\nلسيدنا إيسوس بي إخرستوس\nأمدح مريم وأصرخ وأصيح\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "I open my mouth in praise\nof our Lord Jesus Christ;\nI praise Mary, and I cry aloud:\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "بكِ يا زين البشرية\nرجعنا ثاني إلى الفردوس\nبعد خمسة آلاف وخمسمائة\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "Through you, O beauty of mankind,\nwe returned again to Paradise\nafter five thousand five hundred years.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "تكلم معكِ غبريال\nرئيس رتب ني أنجيلوس\nبشركِ بالسلام وقال\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "Gabriel spoke with you,\nthe chief of the ranks of the angels;\nhe greeted you with peace and said:\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "جئت من عند الآب مرسول إليكِ\nبالنعمة يا بكرة وعروس\nوقوة الآب تظللكِ\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "“I have come from the Father, sent to you\nwith grace, O virgin and bride,\nand the power of the Father will overshadow you.”\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "حملتِ يا عذراء رب المجد\nوالمولود منكِ القدوس\nوبكِ تم كل الوعد\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "You carried, O Virgin, the Lord of glory,\nand the One born of you is holy;\nin you every promise was fulfilled.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "خالق كل البشرية\nفي بطنكِ قد صار مدسوس\nتسعة أشهر متوالية\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "The Creator of all mankind\nwas hidden within your womb\nfor nine months together.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "وبقيتِ عذراء وولدتِ\nخالق كل أرواح ونفوس\nوفوق ذراعيكِ حملتِ\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "You remained a virgin and gave birth\nto the Creator of all spirits and souls,\nand you carried Him in your arms.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "ربيتيه كشبه إنسان\nبشري ظاهر كامل ملموس\nوهو مكون كل الأكوان\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "You raised Him in the likeness of a man,\nhuman, seen, complete and touched,\nyet He is the maker of all worlds.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "زينتِ العالم أجمع\nيا مريم تي بارثينوس\nحتى أن الآب لكِ اطلع\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "You adorned the whole world,\nO Mary the Virgin,\nso that the Father looked upon you.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "سليمان قال في نشيد الأنشاد\nروائح ثيابكِ أفخر الملبوس\nشبه العنبر وأيضاً زاد\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "Solomon said in the Song of Songs:\nthe scent of your garments, the finest of robes,\nis like amber, and even more.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "أشعياء نطق قولاً بثبات\nوقال عنكِ يا بكرة وعروس\nأنكِ تلدين رب الأرباب\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "Isaiah spoke a firm word;\nhe said of you, O virgin and bride,\nthat you would bear the Lord of lords.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "صوفونيوس قال قولاً موصوف\nعن حبلكِ في ابنكِ القدوس\nمثل مطر ينزل على الصوف\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "Zephaniah gave a clear word\nabout your conceiving your holy Son:\nlike rain coming down on wool.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "ضربوا فيكِ كام أمثال\nواحتار الرئيس والمرؤوس\nوأرميا مع دانيال\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "They spoke of you in many figures;\nleader and follower were amazed,\nJeremiah and Daniel too.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "طوباكِ يا من قد رآها\nشبه نار توقد في غروس\nوقد صار حبلكِ جواها\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "Blessed are you, whom he saw\nlike fire burning among the branches;\nand your conceiving was within her.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "ظهر منكِ عنبر مخزون\nمدحكِ داود في إبصالموس\nقال أنتِ هي أبواب صهيون\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "From you came forth a treasured fragrance;\nDavid praised you in the Psalm;\nhe said you are the gates of Zion.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "أنتِ فوق الشاروبيم\nوصرتِ بي إثرونوس\nشرفتِ فوق السيرافيم\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "You are above the Cherubim;\nyou became the throne;\nyou are honored above the Seraphim.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "يحلو مديحكِ وحلى في فاي\nأحلى من السكر في كؤوس\nاشفعي لي في يوم لقاي\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "Your praise is sweet in my mouth,\nsweeter than sugar in cups;\nintercede for me on the day I meet Him.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "خلصتِ آباءكِ المسبيين\nمن حبس إبليس المنجوس\nآدم وبنيه أجمعين\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "You freed your captive fathers\nfrom the prison of the unclean devil:\nAdam and all his children.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "قبة صرتِ للغفران\nمذبح طاهر من غير دنوس\nيعجز في وصفكِ كل لسان\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "You became a tabernacle of forgiveness,\na pure altar without stain;\nevery tongue fails to describe you.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "كل اللغات البشرية\nيصيحوا بحناجر وحسوس\nويقولوا بأصوات بهية\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "All human tongues\ncry out with throats and voices,\nand say with beautiful sound:\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "لوح المرتل هو أنتِ\nالمكتوب بأصبع الله القدوس\nوبكرسي الرب تشبهتِ\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "You are the tablet of the psalmist,\nwritten by the finger of the holy God,\nand you are likened to the Lord's throne.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "مجمرة فضة فيها النار\nفي يد هارون بي إبريسفيتيروس\nوأيضاً عكاز هارون البار\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "A silver censer holding fire\nin the hand of Aaron the priest,\nand the rod of Aaron the righteous.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "نجمة تضيء في الصبحية\nتنور أكثر من الفانوس\nمصباح دين الأرثوذكسية\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "A star shining in the morning,\nbrighter than any lantern,\nthe lamp of the Orthodox faith.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "هيئي لي موضع راحة\nلكي أتنعم في الفردوس\nلأني غارق في الأباحة\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "Prepare for me a place of rest,\nthat I may delight in Paradise,\nfor I am drowning in my faults.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "يا مريم خلصينا\nمن غواية بي ذيافلوس\nونحن شعبكِ جيرينا\nالسلام لكِ يا أم بي إخرستوس",
+     "en": "O Mary, save us\nfrom the lure of the devil;\nwe are your people: protect us.\nHail to you, O Mother of Christ!"
+    },
+    {
+     "ar": "وأقرئ سلامي ليل ونهار\nإليكِ أو تي بارثينوس\nالسلام لكِ يا طهر الأطهار\nشفيعة إنّي إخرستيانوس",
+     "en": "I send you my greeting night and day,\nO Virgin;\nhail to you, purest of the pure,\nintercessor of the Christians."
+    }
+   ]
+  },
+  {
+   "id": "km-hosts",
+   "title": {
+    "en": "All the Heavenly Ranks: A Kiahk Melody on the Wednesday Theotokia",
+    "ar": "كل الطغمات السمائية: مديح كيهكي على ثيؤطوكية الأربعاء"
+   },
+   "when": {
+    "month": [
+     4
+    ],
+    "weekday": [
+     3
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "All the Heavenly Ranks: A Kiahk Melody on the Wednesday Theotokia",
+     "ar": "كل الطغمات السمائية: مديح كيهكي على ثيؤطوكية الأربعاء"
+    },
+    {
+     "ar": "كل الطغمات السمائية\nوعساكر ني أنجيلوس\nيصيحون بأصوات شجية\nطوباكِ يا بكرة وعروس",
+     "en": "All the heavenly ranks\nand the armies of the angels\ncry out with moving voices:\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "بالنغمات العلوية\nالكل يقولون مارين هوس\nويصيحون بلغات بهية\nطوباكِ يا بكرة وعروس",
+     "en": "With songs from on high\nall say, “Let us praise,”\nand cry out in beautiful tongues:\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "تطلع الآب من سماه ولم يجد\nمن يشبه طهركِ في كل طقوس\nأرسل ابنه منكِ تجسد\nطوباكِ يا بكرة وعروس",
+     "en": "The Father looked down from His heaven and found\nnone like your purity in all the ranks;\nHe sent His Son, who took flesh of you.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "جاكِ بالبشرى مرسول\nغبريال بي أنجيلوس\nبشركِ برضى وقبول\nطوباكِ يا بكرة وعروس",
+     "en": "A messenger came to you with good news,\nGabriel the angel;\nhe told you, and you accepted with joy.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "حل بروح قدسه في أحشاكِ\nظهر منكِ باشويس إيسوس\nوصرتِ أماً لمن أنشاكِ\nطوباكِ يا بكرة وعروس",
+     "en": "He dwelt in your womb by His Holy Spirit;\nmy Lord Jesus appeared from you,\nand you became mother of the One who made you.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "خلصتِ آدم وبنيه\nوأعدتيه إلى الفردوس\nومن أسر إبليس عتقتيه\nطوباكِ يا بكرة وعروس",
+     "en": "You saved Adam and his children,\nbrought him back to Paradise,\nand freed him from the devil's captivity.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "دعيتِ يا زهرة الأطياب\nشورية إن نوب إنكاثاروس\nتي إهريري إثؤواب\nطوباكِ يا بكرة وعروس",
+     "en": "You were called, O flower of fragrances,\nthe pure golden censer,\nthe holy flower.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "رب المجد اختار حسنكِ\nكاطا إبساجي إمبي همنودوس\nإله الآلهة صار ابنكِ\nطوباكِ يا بكرة وعروس",
+     "en": "The Lord of glory chose your beauty,\nas the psalmist said;\nthe God of gods became your Son.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "زاد في رؤياه حزقيال\nفي المشرق رأى باباً مقفول\nوقد دخله الملك المتعال\nطوباكِ يا بكرة وعروس",
+     "en": "Ezekiel spoke further in his vision:\nhe saw a gate shut toward the east,\nand the exalted King entered it.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "سلم رآه الأب يعقوب\nوحوله طغمات ني أنجيلوس\nبسجود إلى الملك المرهوب\nطوباكِ يا بكرة وعروس",
+     "en": "A ladder seen by our father Jacob,\nwith the ranks of angels around it,\nbowing to the awesome King.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "شهد موسى وتنبأ أجهار\nوشبهكِ كرمة بغروس\nعوسج أخضر في قلبه نار\nطوباكِ يا بكرة وعروس",
+     "en": "Moses bore witness and prophesied openly;\nhe likened you to a vine with branches,\na green bush with fire at its heart.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "صوفونيوس عنكِ خبر\nبشهادة عن ميلاد إيسوس\nأنه ينزل كندى ومطر\nطوباكِ يا بكرة وعروس",
+     "en": "Zephaniah told of you,\nbearing witness to the birth of Jesus:\nthat He would come down like dew and rain.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "دانيال في رؤياه قال\nأنوك آي ناف إيه أو إثرونوس\nوعليه جالس الملك المتعال\nطوباكِ يا بكرة وعروس",
+     "en": "Daniel said in his vision:\n“I saw a throne,\nand on it sat the exalted King.”\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "طلب موسى ينظر نظرة\nكما رأيتِ يا أم القدوس\nفما طاق من نوره خرم إبرة\nطوباكِ يا بكرة وعروس",
+     "en": "Moses asked to see a glimpse\nas you saw, O Mother of the Holy One,\nbut could not bear even a needle's eye of His light.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "ظهر منكِ وأوفى الميثاق\nلآدم بدخوله إلى الفردوس\nوعتق نسله من كل أوثاق\nطوباكِ يا بكرة وعروس",
+     "en": "He appeared from you and kept the covenant\nwith Adam, to bring him into Paradise,\nand freed his children from every chain.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "غلى قدركِ وحلى نظمه\nكحلاوة أثمار الفردوس\nمن ذاقه لم يسل طعمه\nطوباكِ يا بكرة وعروس",
+     "en": "Your worth is precious, and its verse is sweet\nlike the sweetness of the fruits of Paradise;\nwhoever tastes it never forgets it.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "غلى مدحكِ وحلى ذكركِ\nوزاد رفعة عن كل طقوس\nبحلول الخالق في حجركِ\nطوباكِ يا بكرة وعروس",
+     "en": "Your praise is precious, your memory sweet,\nraised above all the ranks,\nfor the Creator rested in your lap.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "ينال كل قصده وآماله\nويحظى برضى الرب القدوس\nمن جعل مدحكِ رأس ماله\nطوباكِ يا بكرة وعروس",
+     "en": "He gains all he seeks and hopes for,\nand finds favor with the holy Lord,\nwho makes your praise his treasure.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "منايا طول عمري وحياتي\nمدحكِ يا تي بارثينوس\nتكوني عوني عند مماتي\nطوباكِ يا بكرة وعروس",
+     "en": "My wish all my life long\nis to praise you, O Virgin;\nbe my help at my death.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "كرامة مريم من يقدر\nيشبهها بقمر وشموس\nوإن قلنا الكرسي فهي أفخر\nطوباكِ يا بكرة وعروس",
+     "en": "Who can tell the honor of Mary,\nor compare her to moon and suns?\nIf we say the throne, she is greater still.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "الشاروبيم المجد حملتِ\nوقد فقتِ عن كل طقوس\nوزدتِ قدراً وعليتِ\nطوباكِ يا بكرة وعروس",
+     "en": "You carried the One the Cherubim carry in glory;\nyou rose above all the ranks;\nyou grew in honor and were lifted high.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "لولاكِ يا أم النور\nمن كان يعاين مجد إيسوس\nويراه بين العالم مشهور\nطوباكِ يا بكرة وعروس",
+     "en": "Were it not for you, O Mother of Light,\nwho could see the glory of Jesus\nand behold Him openly in the world?\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "من نال ما نلتِ يا مريم\nومن يشبهكِ يا أم القدوس\nوأي إنسان يقدر يتكلم\nطوباكِ يا بكرة وعروس",
+     "en": "Who has received what you received, O Mary?\nWho is like you, O Mother of the Holy One?\nWhat person is able to tell it?\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "نسألكِ يا بكر وبتول\nأريبامفيئي أو باشويس إيسوس\nهينا إنتيف كو إيفول\nطوباكِ يا بكرة وعروس",
+     "en": "We ask you, O virgin and maiden:\n“Remember me, O my Lord Jesus,\nthat He may forgive me.”\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "ها هوذا عبدكِ يترجاكِ\nلا تنسيني يا أم بي إخريستوس\nلأني متوسل بحماكِ\nطوباكِ يا بكرة وعروس",
+     "en": "Here is your servant, pleading with you:\ndo not forget me, O Mother of Christ,\nfor I seek your protection.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "والأب الفاضل راعينا\nأنبا (...) بي أرشي إريفس\nبقبول صلواته تهدينا\nطوباكِ يا بكرة وعروس",
+     "en": "And our virtuous father and shepherd,\nAbba (…), the high priest:\nmay his accepted prayers guide us.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "وشريكه في الإبروشية\nبنيوت إثؤواب إن إي بيسكوبوس\nجيريه يا زين البشرية\nطوباكِ يا بكرة وعروس",
+     "en": "And his partner in the diocese,\nour holy father the bishop:\nprotect him, O beauty of mankind.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "لا تنسي سائر كهنتنا\nوجميع إنّي إخريستيانوس\nوكل مراتب أمتنا\nطوباكِ يا بكرة وعروس",
+     "en": "Do not forget all our priests,\nand all the Christians,\nand every rank of our people.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "يا زين كل البشرية\nوزين كل مراتب وطقوس\nجيري شعب المعمودية\nطوباكِ يا بكرة وعروس",
+     "en": "O beauty of all mankind,\nbeauty of every rank and order,\nprotect the people of baptism.\nBlessed are you, O virgin and bride!"
+    },
+    {
+     "ar": "وأبناء البيعة المسيحية\nالرئيس منهم والمرؤوس\nالسبع طغمات إنتي إكليسيا\nوأواي إنّي إخريستيانوس",
+     "en": "And the children of the Christian Church,\nthe leaders and those they lead,\nthe seven ranks of the Church,\nand every one of the Christians."
+    }
+   ]
+  },
+  {
+   "id": "km-bush",
+   "title": {
+    "en": "The Burning Bush: A Kiahk Melody on the Thursday Theotokia",
+    "ar": "العليقة: مديح كيهكي على ثيؤطوكية الخميس"
+   },
+   "when": {
+    "month": [
+     4
+    ],
+    "weekday": [
+     4
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "The Burning Bush: A Kiahk Melody on the Thursday Theotokia",
+     "ar": "العليقة: مديح كيهكي على ثيؤطوكية الخميس"
+    },
+    {
+     "kind": "rubric",
+     "en": "By Moalem Ghobrial.",
+     "ar": "نظم المعلم غبريال."
+    },
+    {
+     "cls": "refrain",
+     "ar": "العليقة التي رآها\nموسى النبي في البرية\nوالنيران تشعل جواها\nولم تمسسها بأذية\nمثال أم النور طوباها\nحملت جمر اللاهوتية\nتسعة أشهر في أحشاها\nوهي عذراء ببكورية",
+     "en": "The bush that Moses the prophet\nsaw in the wilderness,\nwith fire burning within it\nthat did it no harm,\nis a figure of the Mother of Light, blessed is she:\nshe carried the coal of the Godhead\nnine months in her womb,\nand remained a virgin."
+    },
+    {
+     "ar": "أنا أفتح فاي وأتكلم\nوأنطق بأسرار خفية\nبكرامة أم النور مريم\nطوباكِ يا زين البشرية",
+     "en": "I open my mouth and speak,\nand tell of hidden mysteries,\nof the honor of Mary, Mother of Light.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "بكِ يا زين العالم صرنا\nأحراراً من بعد عبودية\nومن أسر إبليس خلصنا\nطوباكِ يا زين البشرية",
+     "en": "Through you, O beauty of the world, we became\nfree after slavery,\nand from the devil's captivity we were saved.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "تمت عنكِ كل الأقوال\nوكل شهادات نبوية\nإثفيه إب جين ميسي إن إممانوئيل\nطوباكِ يا زين البشرية",
+     "en": "All the sayings about you were fulfilled,\nand every prophetic witness,\nconcerning the birth of Emmanuel.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "جبرائيل الرسول بالبشرى جاها\nبحلول الكلمة الأزلية\nبكر بتول حملت مولاها\nوهي عذراء ببكورية",
+     "en": "Gabriel the messenger came to her with good news\nof the coming of the eternal Word;\na pure virgin carried her Lord,\nand she remained a virgin."
+    },
+    {
+     "cls": "refrain",
+     "ar": "العليقة التي رآها\nموسى النبي في البرية\nوالنيران تشعل جواها\nولم تمسسها بأذية\nمثال أم النور طوباها\nحملت جمر اللاهوتية\nتسعة أشهر في أحشاها\nوهي عذراء ببكورية",
+     "en": "The bush that Moses the prophet\nsaw in the wilderness,\nwith fire burning within it\nthat did it no harm,\nis a figure of the Mother of Light, blessed is she:\nshe carried the coal of the Godhead\nnine months in her womb,\nand remained a virgin."
+    },
+    {
+     "ar": "حل بروح قدسه في أحشاكِ\nوأخذ منكِ الناسوتية\nبشراً كاملاً شلتيه بين يديكِ\nطوباكِ يا زين البشرية",
+     "en": "He dwelt in your womb by His Holy Spirit\nand took from you His manhood;\nyou held Him, fully human, in your hands.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "خلصتِ آدم وبنيه\nوشفيتيه من سم الحية\nوإلى مرتبته رديتيه\nطوباكِ يا زين البشرية",
+     "en": "You saved Adam and his children,\nhealed him of the serpent's poison,\nand brought him back to his rank.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "داود أبوكِ قال عنكِ\nونطق بشهادات نبوية\nإله الآلهة صار ابنكِ\nطوباكِ يا زين البشرية",
+     "en": "David your father spoke of you\nand gave prophetic witness:\nthe God of gods became your Son.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "دعيتِ أماً لمن أنشاها\nلأجل خلاص البشرية\nبكر بتول حملت مولاها\nوالختم مصان ببكورية",
+     "en": "You were called mother of the One who made you,\nfor the salvation of mankind;\na pure virgin carried her Lord,\nand the seal of virginity was kept."
+    },
+    {
+     "cls": "refrain",
+     "ar": "العليقة التي رآها\nموسى النبي في البرية\nوالنيران تشعل جواها\nولم تمسسها بأذية\nمثال أم النور طوباها\nحملت جمر اللاهوتية\nتسعة أشهر في أحشاها\nوهي عذراء ببكورية",
+     "en": "The bush that Moses the prophet\nsaw in the wilderness,\nwith fire burning within it\nthat did it no harm,\nis a figure of the Mother of Light, blessed is she:\nshe carried the coal of the Godhead\nnine months in her womb,\nand remained a virgin."
+    },
+    {
+     "ar": "رب المجد اختار حسنكِ\nوزانكِ باللاهوتية\nوأخذ طبع الناسوت منكِ\nطوباكِ يا زين البشرية",
+     "en": "The Lord of glory chose your beauty\nand adorned you with the Godhead,\nand took the nature of man from you.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "زرع ثامر من غير بذار\nظهر من غير ماء وسقية\nفي حقل نقي طاهر مختار\nطوباكِ يا زين البشرية",
+     "en": "A fruitful plant without sowing,\nit sprang up without water or watering,\nin a clean, pure and chosen field.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "سموكِ الآباء الأبرار\nسماء ثانية جسدانية\nوفيها سكن المولى الجبار\nطوباكِ يا زين البشرية",
+     "en": "The righteous fathers called you\na second heaven, made of flesh,\nin which the mighty Lord dwelt.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "شهد حزقيال ورآها\nباباً مختوماً في الشرقية\nدخل وخرج فيه مولاها\nوالباب مصان ببكورية",
+     "en": "Ezekiel bore witness and saw her:\na sealed gate toward the east;\nher Lord went in and came out through it,\nand the gate stayed sealed in virginity."
+    },
+    {
+     "cls": "refrain",
+     "ar": "العليقة التي رآها\nموسى النبي في البرية\nوالنيران تشعل جواها\nولم تمسسها بأذية\nمثال أم النور طوباها\nحملت جمر اللاهوتية\nتسعة أشهر في أحشاها\nوهي عذراء ببكورية",
+     "en": "The bush that Moses the prophet\nsaw in the wilderness,\nwith fire burning within it\nthat did it no harm,\nis a figure of the Mother of Light, blessed is she:\nshe carried the coal of the Godhead\nnine months in her womb,\nand remained a virgin."
+    },
+    {
+     "ar": "صوفونيوس شرح بكلام\nعن تدبير اللاهوتية\nينزل كالقطر بغير غمام\nطوباكِ يا زين البشرية",
+     "en": "Zephaniah explained in words\nthe plan of the Godhead:\nHe comes down like dew without clouds.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "دانيال عاين بي إثرونوس\nوحوله طغمات نورانية\nوعليه صعد الملك القدوس\nطوباكِ يا زين البشرية",
+     "en": "Daniel beheld the throne\nwith the ranks of light around it,\nand the holy King went up upon it.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "طأطأ سماء السموات ونزل\nوتجسد بالناسوتية\nوهو في حضن أبيه لم يزل\nطوباكِ يا زين البشرية",
+     "en": "He bowed the heaven of heavens and came down,\nand took flesh as man,\nyet never left His Father's bosom.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "شفنا عجائب ورأيناها\nفي كتب البيعة المسيحية\nبكر بتول حملت مولاها\nوهي عذراء ببكورية",
+     "en": "We saw wonders and beheld them\nin the books of the Christian Church:\na pure virgin carried her Lord,\nand she remained a virgin."
+    },
+    {
+     "cls": "refrain",
+     "ar": "العليقة التي رآها\nموسى النبي في البرية\nوالنيران تشعل جواها\nولم تمسسها بأذية\nمثال أم النور طوباها\nحملت جمر اللاهوتية\nتسعة أشهر في أحشاها\nوهي عذراء ببكورية",
+     "en": "The bush that Moses the prophet\nsaw in the wilderness,\nwith fire burning within it\nthat did it no harm,\nis a figure of the Mother of Light, blessed is she:\nshe carried the coal of the Godhead\nnine months in her womb,\nand remained a virgin."
+    },
+    {
+     "ar": "علا قدركِ عن كل طقوس\nوعن الطغمات العلوية\nوعساكر ني أنجيلوس\nطوباكِ يا زين البشرية",
+     "en": "Your honor is above all orders,\nabove the ranks on high\nand the armies of the angels.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "غافر كل خطايا شعبه\nومانحهم كل عطية\nتشبه بالعبد وأحبه\nطوباكِ يا زين البشرية",
+     "en": "He who forgives all the sins of His people\nand gives them every gift\ntook the likeness of a servant and loved him.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "فقتِ عن سائر بي كوزموس\nنيم ني طغما نيم ني ستراتيا\nنيم ني إثمى نيم ني ذيكيئوس\nطوباكِ يا زين البشرية",
+     "en": "You are above all the world,\nwith the ranks and the hosts,\nwith the just and the righteous.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "قولوا يا إخوة طوباها\nأوتين شويس إن نيب ماريا\nأمام من حملت في أحشاها\nهيتين ني طوفه نيم ني إبريسفيا",
+     "en": "Say, brothers, “Blessed is she”:\nO our Lady Mary,\nbefore the One you carried in your womb,\nthrough your prayers and intercessions."
+    },
+    {
+     "cls": "refrain",
+     "ar": "العليقة التي رآها\nموسى النبي في البرية\nوالنيران تشعل جواها\nولم تمسسها بأذية\nمثال أم النور طوباها\nحملت جمر اللاهوتية\nتسعة أشهر في أحشاها\nوهي عذراء ببكورية",
+     "en": "The bush that Moses the prophet\nsaw in the wilderness,\nwith fire burning within it\nthat did it no harm,\nis a figure of the Mother of Light, blessed is she:\nshe carried the coal of the Godhead\nnine months in her womb,\nand remained a virgin."
+    },
+    {
+     "ar": "كاروبيم المجد حملتِ\nمصور كل البشرية\nبكرسي الآب تشبهتِ\nطوباكِ يا زين البشرية",
+     "en": "You carried the One of the Cherubim of glory,\nthe Maker of all mankind;\nyou became like the throne of the Father.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "لبس منكِ طبع الناسوت\nمتحداً باللاهوتية\nوحملتِ الواحد من الثالوث\nطوباكِ يا زين البشرية",
+     "en": "He put on from you the nature of man,\nunited with the Godhead,\nand you carried One of the Trinity.\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "من نال ما نلتِ يا مريم\nفي سائر كل البشرية\nوكل شعوب وكل أمم\nطوباكِ يا زين البشرية",
+     "en": "Who has received what you received, O Mary,\namong all mankind,\namong all peoples and all nations?\nBlessed are you, O beauty of mankind!"
+    },
+    {
+     "ar": "نحن الكل نقول طوباها\nونرتل باكر وعشية\nلمن اختار حسن بهاها\nبحلول الكلمة الأزلية",
+     "en": "We all say, “Blessed is she,”\nand sing morning and evening\nto the One who chose her beauty\nfor the coming of the eternal Word."
+    },
+    {
+     "cls": "refrain",
+     "ar": "العليقة التي رآها\nموسى النبي في البرية\nوالنيران تشعل جواها\nولم تمسسها بأذية\nمثال أم النور طوباها\nحملت جمر اللاهوتية\nتسعة أشهر في أحشاها\nوهي عذراء ببكورية",
+     "en": "The bush that Moses the prophet\nsaw in the wilderness,\nwith fire burning within it\nthat did it no harm,\nis a figure of the Mother of Light, blessed is she:\nshe carried the coal of the Godhead\nnine months in her womb,\nand remained a virgin."
+    },
+    {
+     "ar": "هيئي لي توبة يا مريم\nقبل أن يدنو الوقت علي\nوأستيقظ من غفلة الأيام\nوأنهض من بعد تواني",
+     "en": "Prepare repentance for me, O Mary,\nbefore my time draws near,\nthat I may wake from the sleep of my days\nand rise after my laziness."
+    },
+    {
+     "ar": "وأهيئ الزاد قبل السفر\nوأجهز للحمل مطية\nلتساعدني في أرض قفرة\nبصلاة سيدة البشرية",
+     "en": "That I may prepare provisions before the journey\nand ready a mount for the load,\nto help me in a barren land,\nthrough the prayers of the Lady of mankind."
+    },
+    {
+     "ar": "لأني عاجز وجهدي قليل\nوحملي مشطوط علي\nوحان وقتي لسفر ورحيل\nولا لي ملجأ إلا هي",
+     "en": "For I am weak and my strength is small,\nmy load lies heavy on me,\nthe time has come to travel and depart,\nand I have no refuge but her."
+    },
+    {
+     "ar": "يا من لا نترجى سواها\nنسألها باكر وعشية\nونتعلق في طرف رداها\nوملابسها النورانية",
+     "en": "You besides whom we hope in no one,\nwe ask her morning and evening,\nand we hold on to the hem of her robe,\nher garments of light."
+    },
+    {
+     "cls": "refrain",
+     "ar": "العليقة التي رآها\nموسى النبي في البرية\nوالنيران تشعل جواها\nولم تمسسها بأذية\nمثال أم النور طوباها\nحملت جمر اللاهوتية\nتسعة أشهر في أحشاها\nوهي عذراء ببكورية",
+     "en": "The bush that Moses the prophet\nsaw in the wilderness,\nwith fire burning within it\nthat did it no harm,\nis a figure of the Mother of Light, blessed is she:\nshe carried the coal of the Godhead\nnine months in her womb,\nand remained a virgin."
+    },
+    {
+     "ar": "أقرأ بسلامي لأم النور\nمريم عون كل المسيحية\nالتي الخلاص منها منشور\nلجميع شعب المعمودية",
+     "en": "I send my greeting to the Mother of Light,\nMary, help of all Christians,\nfrom whom salvation spread\nto all the people of baptism."
+    },
+    {
+     "ar": "لتنجينا من كل الشرور\nومن الآفات الزمنية\nوتساعدنا في كل أمور\nوكل شعوب المسيحية",
+     "en": "May she save us from every evil\nand from the troubles of this time,\nand help us in all things,\nand all the Christian peoples."
+    },
+    {
+     "ar": "يقولون الكل طوباها\nويسألونها باكر وعشية\nقدام من حملت في أحشاها\nتشفع في الكل سوية",
+     "en": "All say, “Blessed is she,”\nand ask her morning and evening\nbefore the One she carried in her womb\nto intercede for all together."
+    },
+    {
+     "ar": "والأب الفاضل بطركنا\nتاج الأمة الأرثوذكسية\nراعي صالح ومثبتنا\nبحسن سياسة ورعية",
+     "en": "And our virtuous father, our patriarch,\nthe crown of the Orthodox people,\na good shepherd who keeps us firm\nwith wise care and guidance."
+    },
+    {
+     "cls": "refrain",
+     "ar": "العليقة التي رآها\nموسى النبي في البرية\nوالنيران تشعل جواها\nولم تمسسها بأذية\nمثال أم النور طوباها\nحملت جمر اللاهوتية\nتسعة أشهر في أحشاها\nوهي عذراء ببكورية",
+     "en": "The bush that Moses the prophet\nsaw in the wilderness,\nwith fire burning within it\nthat did it no harm,\nis a figure of the Mother of Light, blessed is she:\nshe carried the coal of the Godhead\nnine months in her womb,\nand remained a virgin."
+    },
+    {
+     "ar": "أب الآباء الخبير الوارث\nكهنوت ملشيصادقية\nبإيمان صحيح ورجاء ثابت\nومحبة أرثوذكسية",
+     "en": "Father of fathers, wise heir\nof the priesthood of Melchizedek,\nwith true faith and firm hope\nand Orthodox love."
+    },
+    {
+     "ar": "حفظ غنمه من يد الديب\nومن كل فخاخ شيطانية\nمبطل عنهم كل أمر غريب\nوكل بدع الأريوسية",
+     "en": "He kept his flock from the wolf's hand\nand from every snare of the devil,\nputting away from them every strange thing\nand all the heresies of Arius."
+    },
+    {
+     "ar": "راعي شعبه بلذيذ صوته\nوتعاليمه الروحانية\nهنيه يارب بكهنوته\nبعمر فسيح وطمأنينة",
+     "en": "He shepherds his people with his sweet voice\nand his spiritual teachings;\nO Lord, give him joy in his priesthood\nwith long life and peace."
+    },
+    {
+     "ar": "الأب العامل بالناموس\nوقوانين الشرعانية\nأفا (...) بارشي إيرفس\nعامود دين النصرانية",
+     "en": "The father who keeps the law\nand the canons of the Church,\nAbba (…), the high priest,\npillar of the Christian faith."
+    },
+    {
+     "cls": "refrain",
+     "ar": "العليقة التي رآها\nموسى النبي في البرية\nوالنيران تشعل جواها\nولم تمسسها بأذية\nمثال أم النور طوباها\nحملت جمر اللاهوتية\nتسعة أشهر في أحشاها\nوهي عذراء ببكورية",
+     "en": "The bush that Moses the prophet\nsaw in the wilderness,\nwith fire burning within it\nthat did it no harm,\nis a figure of the Mother of Light, blessed is she:\nshe carried the coal of the Godhead\nnine months in her womb,\nand remained a virgin."
+    },
+    {
+     "ar": "والأب الفاضل أسقفنا أفا (...)\nشريكه في الخدمة الرسولية\nبقبول صلاته يجعلنا\nأبناء الملكوت الأبدية",
+     "en": "And our virtuous father, our bishop Abba (…),\nhis partner in the apostolic service:\nmay his accepted prayers make us\nchildren of the eternal kingdom."
+    },
+    {
+     "ar": "وثبت سائر كهنتنا\nقمامصة وقسوس سوية\nوأدم عمارة بيعتنا\nبرفع قرابين مرضية",
+     "en": "And keep all our priests firm,\nhegumens and presbyters together,\nand keep our church full\nwith the raising of pleasing offerings."
+    },
+    {
+     "cls": "refrain",
+     "ar": "العليقة التي رآها\nموسى النبي في البرية\nوالنيران تشعل جواها\nولم تمسسها بأذية\nمثال أم النور طوباها\nحملت جمر اللاهوتية\nتسعة أشهر في أحشاها\nوهي عذراء ببكورية",
+     "en": "The bush that Moses the prophet\nsaw in the wilderness,\nwith fire burning within it\nthat did it no harm,\nis a figure of the Mother of Light, blessed is she:\nshe carried the coal of the Godhead\nnine months in her womb,\nand remained a virgin."
     }
    ]
   }

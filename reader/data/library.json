@@ -15656,11 +15656,51 @@
       },
       "heads": []
     },
+    "km-1": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Melody for the First Sunday of Kiahk",
+        "ar": "مديح الأحد الأول من شهر كيهك"
+      },
+      "heads": []
+    },
+    "km-2": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Melody for the Second Sunday of Kiahk",
+        "ar": "مديح الأحد الثاني من شهر كيهك"
+      },
+      "heads": []
+    },
     "km-3": {
       "file": "book-melodies.json",
       "title": {
         "en": "Melody for the Third Sunday of Kiahk",
         "ar": "مديح الأحد الثالث من شهر كيهك"
+      },
+      "heads": []
+    },
+    "km-4": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Melody for the Fourth Sunday of Kiahk",
+        "ar": "مديح الأحد الرابع من شهر كيهك"
+      },
+      "heads": []
+    },
+    "km-hosts": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "All the Heavenly Ranks: A Kiahk Melody on the Wednesday Theotokia",
+        "ar": "كل الطغمات السمائية: مديح كيهكي على ثيؤطوكية الأربعاء"
+      },
+      "heads": []
+    },
+    "km-bush": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Burning Bush: A Kiahk Melody on the Thursday Theotokia",
+        "ar": "العليقة: مديح كيهكي على ثيؤطوكية الخميس"
       },
       "heads": []
     }
@@ -18135,7 +18175,22 @@
       "view": "list",
       "items": [
         {
+          "doc": "km-1"
+        },
+        {
+          "doc": "km-2"
+        },
+        {
           "doc": "km-3"
+        },
+        {
+          "doc": "km-4"
+        },
+        {
+          "doc": "km-hosts"
+        },
+        {
+          "doc": "km-bush"
         }
       ]
     },

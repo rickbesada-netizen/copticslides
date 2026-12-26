@@ -128,7 +128,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = '761b05f3f6';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '901c60fd80';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -741,6 +741,9 @@
   }
   function melodyFits(w, D, j, saints) {
     if (!w) return false;
+    if (w.weekday && !w.weekday.includes(D.wd)) return false;
+    if (w.month && !w.month.includes(D.c.m)) return false;
+    if (w.month && !w.keys && !w.md && !w.kiahkWeek && !w.saint) return true;
     const inR = (v, r) => r && v >= r[0] && v <= r[1];
     const g = CopticCal.jdnToGreg(j), nextE = D.diff > 0 ? CopticCal.easterJDN(g.y + 1) : CopticCal.easterJDN(g.y), toE = j - nextE;
     if (w.keys && w.keys.some(k => D.keys.includes(k))) return true;
