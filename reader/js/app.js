@@ -128,7 +128,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = 'fd241cb03f';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '541a095c1b';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -726,6 +726,18 @@
     });
   }
   // Today's saints' melodies (real glorification melodies where we have them, composed otherwise)
+  // Kiahk: the melody of the current Kiahk Sunday (Sunday n = the n-th Sunday of the month so far, up to 4)
+  function kiahkWeekNow() {
+    try { const j = nowJDN(), c = CopticCal.jdnToCoptic(j); if (c.m !== 4) return 0;
+      let n = 0; for (let x = j - c.d + 1; x <= j; x++) if ((x + 1) % 7 === 0) n++;
+      return Math.min(4, Math.max(1, n)); } catch (e) { return 0; }
+  }
+  async function kiahkMelodyToday() {
+    const w = kiahkWeekNow(); if (!w) return [];
+    const d = await getJSON('data/kiahk-melodies.json').catch(() => null);
+    const sec = d && d.sections.find(s => s.id === 'km-' + w);
+    return sec ? sec.rows : [];
+  }
   async function saintMelodiesToday() {
     const H = await saintHymns(), out = [];
     for (const x of await saintsFor(nowJDN())) { const m = x.composed ? [] : await saintMelody(x); out.push(...(m.length || !H ? m : sxRows(x, H, 'melody'))); }
@@ -754,6 +766,8 @@
     let out = withKiahkPs150(rows);
     if (/^dc-liturgy-of-st-basil@dist$/.test(id)) {
       const mel = await saintMelodiesToday();
+      const km = await kiahkMelodyToday();
+      if (km.length) out = [...out, ...km];
       out = [...out, { kind: 'heading', en: 'Melodies of today’s saints', ar: 'مدائح قديسي اليوم' },
         ...(mel.length ? mel : [{ kind: 'rubric', en: 'No saint’s melody for today.', ar: 'لا يوجد مديح لقديس اليوم.' }]),
         { kind: 'link', href: '#/n/melodies', en: 'Open all Melodies', ar: 'افتح كل الألحان' }];
