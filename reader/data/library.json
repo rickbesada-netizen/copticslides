@@ -15991,6 +15991,30 @@
         "ar": "الأحد الثاني من الخماسين"
       },
       "heads": []
+    },
+    "bm-pent-sun3": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Third Sunday of the Holy Fifty Days",
+        "ar": "الأحد الثالث من الخماسين"
+      },
+      "heads": []
+    },
+    "bm-pent-sun4": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Fourth Sunday of the Holy Fifty Days",
+        "ar": "الأحد الرابع من الخماسين"
+      },
+      "heads": []
+    },
+    "bm-pent-sun5": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Fifth Sunday of the Holy Fifty Days",
+        "ar": "الأحد الخامس من الخماسين"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18631,6 +18655,15 @@
         },
         {
           "doc": "bm-pent-sun2"
+        },
+        {
+          "doc": "bm-pent-sun3"
+        },
+        {
+          "doc": "bm-pent-sun4"
+        },
+        {
+          "doc": "bm-pent-sun5"
         }
       ]
     },
