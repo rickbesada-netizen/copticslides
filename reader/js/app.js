@@ -1842,6 +1842,7 @@
     const frag = document.createDocumentFragment();
     for (const r of vis) {
       const row = el('div', { class: 'row' + (r.kind ? ' ' + r.kind : '') + (r.cls ? ' ' + r.cls : ''), style: `grid-template-columns:${tpl}`, 'data-i': r._i });
+      if (r._role && r.kind !== 'heading' && r.kind !== 'rubric') row.dataset.role = r._role;
       if (r.img) { if (S.slides) row.append(el('div', { class: 'slideimg' }, el('img', { src: r.img, alt: '', loading: 'lazy' }))); else continue; }
       if (r.kind === 'role') { cols.forEach(c => row.append(cellFor(r, c))); frag.append(row); continue; }
       if (r.kind === 'link') { row.style.gridTemplateColumns = '1fr'; row.append(el('div', { class: 'cell', style: 'text-align:center' }, el('a', Object.assign({ class: 'btn', href: r.href }, /^https:/.test(r.href) ? { target: '_blank', rel: 'noopener' } : {}), S.ui === 'ar' ? r.ar : r.en))); frag.append(row); continue; }
@@ -2350,6 +2351,7 @@
     stage.dataset.columns = String(cols.length);
     let roleRow = null;
     if (r.kind === 'role' && pRows[pIdx + 1]) { roleRow = r; }
+    { const who = roleRow ? roleRow.role : r._role, rr = roleRow ? pRows[pIdx + 1] : r; if (who && rr.kind !== 'heading' && rr.kind !== 'rubric') stage.dataset.role = who; else delete stage.dataset.role; }
     if (roleRow) { stage.append(el('div', { class: 'p-role' }, roleLabel(roleRow.role, 'en') + '  ' + roleLabel(roleRow.role, 'cop') + '  ' + roleLabel(roleRow.role, 'ar'))); r = pRows[pIdx + 1]; }
     else if (r._role && r.kind !== 'heading') stage.append(el('div', { class: 'p-role' }, roleLabel(r._role, 'en') + '  ' + roleLabel(r._role, 'cop') + '  ' + roleLabel(r._role, 'ar')));
     if (r.img) stage.append(el('div', { class: 'slideimg', style: 'grid-column:1/-1;text-align:center' }, el('img', { src: r.img, alt: '' })));
@@ -2392,6 +2394,8 @@
     set(lo);
   }
   function fitStage(stage) {
+    // "el-", "er-" stay with the word after them on slides (a word joiner after the hyphen)
+    stage.querySelectorAll('.cell.ar_lat, .cell.cop_lat').forEach(c => { const w = document.createTreeWalker(c, NodeFilter.SHOW_TEXT); for (let n; (n = w.nextNode());) if (/-(?=\S)/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(/-(?=[^\s\u2060])/g, '-\u2060'); });
     fitStageInner(stage);
     stage.style.touchAction = stage.scrollHeight > stage.clientHeight + 6 ? 'pan-y' : 'none';
     stage.style.overflowY = stage.scrollHeight > stage.clientHeight + 6 ? 'auto' : 'hidden';
@@ -2408,7 +2412,7 @@
     const min = window.innerWidth <= 600 ? 12.5 : 13, max = Math.max(min, stage.clientHeight / 3.2);
     // side-by-side columns: each column grows on its own until it fills the slide's height (a column whose
     // lines are kept whole may wrap them instead if that makes it much larger), and none ends up more than
-    // 1.7 times the smallest, so the slide still looks even
+    // 1.35 times the smallest, so the slide still looks even
     if (tops.length > 1 && !stage.classList.contains('stacked') && !stage.querySelector('.p-head') && tops.every(c => c.parentElement === stage || c.parentElement.classList.contains('p-rubric'))) {
       all(min);
       const grow = c => { let a = min, b = max; setCell(c, b); if (fits()) return b; for (let k = 0; k < 14 && b - a > 0.5; k++) { const m = (a + b) / 2; setCell(c, m); if (fits()) a = m; else b = m; } setCell(c, a); return a; };
@@ -2418,7 +2422,7 @@
         if (kept.length) { kept.forEach(x => x.classList.remove('keeplines')); const w = grow(c); if (w > s * 1.25) s = w; else { kept.forEach(x => x.classList.add('keeplines')); setCell(c, s); } }
         return s;
       });
-      const cap = Math.min(...sizes) * 1.7;
+      const cap = Math.min(...sizes) * 1.35;
       tops.forEach((c, i) => setCell(c, Math.min(sizes[i], cap)));
       return;
     }

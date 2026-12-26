@@ -412,3 +412,19 @@ body.director .row .dn-pen { display: block; position: absolute; right: -6px; to
 
 /* the settings and contents can be pulled in over the slides */
 body.over-slides .drawer { z-index: 70; } body.over-slides .scrim { z-index: 65; }
+
+/* Who is speaking shows in the colour of the words: priest, deacon, people (reader, bishop, all) */
+:root { --c-priest: #8a4f00; --c-deacon: #1b5a9a; --c-people: #2b7533; --c-reader: #6a3d9e; --c-bishop: #a8411a; --c-all: var(--ink); }
+:root[data-theme="night"], .present { --c-priest: #ffc96b; --c-deacon: #8fd0ff; --c-people: #9fe39a; --c-reader: #d5b6ff; --c-bishop: #ffab85; --c-all: #f7f2e8; }
+.row[data-role="PRIEST"] { --who: var(--c-priest); } .row[data-role="DEACON"] { --who: var(--c-deacon); } .row[data-role="PEOPLE"] { --who: var(--c-people); }
+.row[data-role="READER"] { --who: var(--c-reader); } .row[data-role="BISHOP"] { --who: var(--c-bishop); } .row[data-role="ALL"] { --who: var(--c-all); }
+.row[data-role] > .cell, .row[data-role] > .cell.grp > .cell, .row[data-role] .aligned-line > .cell { color: var(--who); }
+.row.role[data-role] .cell { color: var(--who); }
+.present-stage[data-role="PRIEST"] { --who: var(--c-priest); } .present-stage[data-role="DEACON"] { --who: var(--c-deacon); } .present-stage[data-role="PEOPLE"] { --who: var(--c-people); }
+.present-stage[data-role="READER"] { --who: var(--c-reader); } .present-stage[data-role="BISHOP"] { --who: var(--c-bishop); } .present-stage[data-role="ALL"] { --who: var(--c-all); }
+.present-stage[data-role] > .cell, .present-stage[data-role] > .cell.grp > .cell, .present-stage[data-role] > .p-role { color: var(--who); }
+.present-stage[data-role] > .cell.cop_lat, .present-stage[data-role] > .cell.ar_lat, .present-stage[data-role] .cell.sub { opacity: .88; }
+/* on slides a word is never split in two: the text gets smaller instead */
+.present-stage .cell, .present-stage .cell.grp > .cell { overflow-wrap: normal; word-break: normal; hyphens: manual; -webkit-hyphens: manual; }
+.present-stage { inset: 0 0 calc(26px + env(safe-area-inset-bottom, 0px)) 0; }
+.present { background-position: 0 calc(100% - env(safe-area-inset-bottom, 0px)); }
