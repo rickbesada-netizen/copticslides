@@ -128,7 +128,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = '5601e5ff7b';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '9dd690917e';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -1078,6 +1078,8 @@
     } else if (part === 'gospel') {
       en = en.replace(/(St\.|Saint) \(\.\.\.\)/, '$1 ' + base);
       ar = ar.replace(/لـ \(\.\.\.\)/, 'لـ' + arBase).replace(/\(متى أو مرقس أو لوقا أو يوحنا\)|متى \(أو مرقس أو لوقا أو يوحنا\)/, arBase);
+      const lat = { Matthew: 'Mata', Mark: 'Merqas', Luke: 'Looqa', John: 'Yoohanna' }[base];
+      if (r.ar_lat && lat) return Object.assign({}, r, { en, ar, ar_lat: r.ar_lat.replace(/\(mata aw merqas aw looqan? aw yoohanna\)/i, lat) });
     }
     return Object.assign({}, r, { en, ar });
   }
