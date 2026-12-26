@@ -16031,6 +16031,38 @@
         "ar": "الأحد السادس من الخماسين"
       },
       "heads": []
+    },
+    "bm-pentecost": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Glorious Feast of Pentecost (Coming of the Holy Spirit)",
+        "ar": "عيد العنصرة المجيد: تمام الخمسين (حلول الروح القدس)"
+      },
+      "heads": []
+    },
+    "bm-apostles-fast": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Fast of the Pure Apostles",
+        "ar": "صوم الرسل الأطهار"
+      },
+      "heads": []
+    },
+    "bm-apostles-peter": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Feast of the Pure Apostles (5 Abib): For Saint Peter the Apostle",
+        "ar": "عيد الرسل الأطهار (٥ أبيب): للقديس بطرس الرسول"
+      },
+      "heads": []
+    },
+    "bm-apostles-paul": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Feast of the Pure Apostles (5 Abib): For Saint Paul the Apostle",
+        "ar": "عيد الرسل الأطهار (٥ أبيب): للقديس بولس الرسول"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18686,6 +18718,18 @@
         },
         {
           "doc": "bm-pent-sun6"
+        },
+        {
+          "doc": "bm-pentecost"
+        },
+        {
+          "doc": "bm-apostles-fast"
+        },
+        {
+          "doc": "bm-apostles-peter"
+        },
+        {
+          "doc": "bm-apostles-paul"
         }
       ]
     },
