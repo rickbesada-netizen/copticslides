@@ -136,7 +136,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = '2724f0ee8d';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '76a93d9796';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -649,28 +649,34 @@
     const c = CopticCal.jdnToCoptic(j), se = CopticCal.seasonInfo(j), d = CopticCal.season(j).diff;
     const adam = [], watos = [], cp = rows => rows.map(r => Object.assign({}, r));
     // split a block of rows at its first "Watos" heading
-    const split = (rows, en, ar) => {
+    // a season whose book gives no Adam of its own (only a note pointing to the annual "Rejoice O Mary") keeps the annual one
+    const split = (rows, en, ar, lat) => {
       const k = rows.findIndex(r => r.kind === 'heading' && /Watos/i.test(r.en || ''));
       const a = k < 0 ? rows : rows.slice(0, k), w = k < 0 ? [] : rows.slice(k);
-      if (a.some(r => !r.kind || r.kind === 'rubric')) adam.push({ kind: 'heading', en: 'Aspasmos Adam for today — ' + en, ar: 'الأسبسمس الآدام لليوم — ' + ar, cls: 'asp' }, ...a.filter(r => !(r.kind === 'heading' && /Aspasmos Adam/i.test(r.en || ''))));
-      if (w.length) watos.push({ kind: 'heading', en: 'Aspasmos Watos for today — ' + en, ar: 'الأسبسمس الواطس لليوم — ' + ar, cls: 'asp' }, ...w.filter(r => !(r.kind === 'heading' && /Watos/i.test(r.en || ''))));
+      if (a.some(r => !r.kind)) adam.push({ kind: 'heading', en: 'Aspasmos Adam for today — ' + en, ar: 'الأسبسمس الآدام لليوم — ' + ar, ar_lat: 'El-asbasmos el-adam lel-yom — ' + lat, cls: 'asp' }, ...a.filter(r => !(r.kind === 'heading' && /Aspasmos Adam/i.test(r.en || ''))));
+      if (w.some(r => !r.kind)) watos.push({ kind: 'heading', en: 'Aspasmos Watos for today — ' + en, ar: 'الأسبسمس الواطس لليوم — ' + ar, ar_lat: 'El-asbasmos el-watos lel-yom — ' + lat, cls: 'asp' }, ...w.filter(r => !(r.kind === 'heading' && /Watos/i.test(r.en || ''))));
     };
     let seasonKey = null;
     if (c.m === 4 && c.d <= 27) {
       let n = 0; for (let x = CopticCal.copticToJDN(c.y, 4, 1); x <= j; x++) { const g = CopticCal.jdnToGreg(x); if (new Date(g.y, g.m - 1, g.d).getDay() === 0) n++; }
       n = Math.min(Math.max(n, 1), 4);
       const ord = ['First', 'Second', 'Third', 'Fourth'][n - 1], aord = ['الأول', 'الثاني', 'الثالث', 'الرابع'][n - 1];
-      split(cp(A.kiahk[n]), `Kiahk, ${ord} Sunday`, `كيهك، الأحد ${aord}`);
+      split(cp(A.kiahk[n]), `Kiahk, ${ord} Sunday`, `كيهك، الأحد ${aord}`, 'Keyahk, el-ahad ' + ['el-awwal', 'eth-thani', 'eth-thaleth', 'er-rabe\''][n - 1]);
     } else {
-      if ((c.m === 4 && c.d >= 28) || (c.m === 5 && c.d <= 6)) seasonKey = 'nativity';
+      if (c.m === 1 && c.d <= 16) seasonKey = 'nayrouz';
+      else if ((c.m === 1 && c.d >= 17 && c.d <= 19) || (c.m === 7 && c.d === 10 && se.key !== 'lent')) seasonKey = 'cross';
+      else if (c.m === 5 && c.d >= 11 && c.d <= 13) seasonKey = 'theophany';
+      else if (c.m === 12 && c.d <= 16) seasonKey = 'mary';
+      else if ((c.m === 4 && c.d >= 28) || (c.m === 5 && c.d <= 6)) seasonKey = 'nativity';
       else if (se.key === 'lent' || (d >= -55 && d < -9)) seasonKey = 'lent';
       else if (d >= 0 && d < 39) seasonKey = 'resurrection';
       else if (d >= 39 && d < 49) seasonKey = 'ascension';
       else if (d === 49) seasonKey = 'pentecost';
       else if (se.key === 'apostles-fast') seasonKey = 'apostles-fast';
       else if (c.m === 11 && c.d === 5) seasonKey = 'apostles';
-      const names = { nativity: ['Nativity', 'الميلاد'], lent: ['Great Lent', 'الصوم الكبير'], resurrection: ['the Holy Fifty Days', 'الخماسين المقدسة'], ascension: ['the Ascension', 'الصعود'], pentecost: ['Pentecost', 'العنصرة'], 'apostles-fast': ['the Apostles’ Fast', 'صوم الرسل'], apostles: ['the Feast of the Apostles', 'عيد الرسل'] };
-      if (seasonKey && A.seasons[seasonKey]) split(cp(A.seasons[seasonKey]), ...names[seasonKey]);
+      const names = { nayrouz: ['the Nayrouz', 'النيروز'], cross: ['the Feast of the Cross', 'عيد الصليب'], theophany: ['Theophany', 'الغطاس'], mary: ['Saint Mary', 'السيدة العذراء'], nativity: ['Nativity', 'الميلاد'], lent: ['Great Lent', 'الصوم الكبير'], resurrection: ['the Holy Fifty Days', 'الخماسين المقدسة'], ascension: ['the Ascension', 'الصعود'], pentecost: ['Pentecost', 'العنصرة'], 'apostles-fast': ['the Apostles’ Fast', 'صوم الرسل'], apostles: ['the Feast of the Apostles', 'عيد الرسل'] };
+      const lats = { nayrouz: 'en-nayrooz', cross: 'eed es-saleeb', theophany: 'el-ghetas', mary: 'es-sayyeda el-azra\'', nativity: 'el-meelad', lent: 'es-som el-kebeer', resurrection: 'el-khamaseen el-moqaddasa', ascension: 'es-so\'ood', pentecost: 'el-ansara', 'apostles-fast': 'som er-rosol', apostles: 'eed er-rosol' };
+      if (seasonKey && A.seasons[seasonKey]) split(cp(A.seasons[seasonKey]), ...names[seasonKey], lats[seasonKey]);
     }
     const md = c.m * 100 + c.d;
     const bless = A.common.bless[(md >= 1012 || md <= 209) ? 'waters' : (md <= 510 ? 'seeds' : 'air')];

@@ -137,6 +137,8 @@
     x.en = (r.en || '').replace(/\(Bless the herbs\)|bless the air of heaven \[[^\]]*\]|Bless waters of the rivers : the seeds and the herbs : and the air of Heaven/, m => cap(m, en));
     x.cop = (r.cop || '').replace(/\(ⲥ̀ⲙⲟⲩ ⲉ̀ⲛⲓⲥⲓⲙ\)|ⲥ̀ⲙⲟⲩ ⲉ̀ⲛⲓⲁ̀ⲏⲣ ⲛ̀ⲧⲉ ⲧ̀ⲫⲉ \(.*\)(?=:)|Ⲥⲙⲟⲩ ⲉ̀ⲛⲓⲙⲱⲟⲩ[^]*?ⲧ̀ⲫⲉ/, m => cap(m, cop));
     x.ar = (r.ar || '').replace(/\(بارك الزروع والعشب\)|بارك أهوية السماء \[[^\]]*\]/, ar);
+    const lat = { waters: 'barek meyah en-nahr', seeds: "barek ez-zoroo' wel-oshb", air: "barek ahweyat es-sama'" }[D.creation];
+    if (r.ar_lat) x.ar_lat = r.ar_lat.replace(/\(barek ez-zoroo' wel-oshb\)/i, '(' + lat + ')');
     return x;
   }
   /* rows -> rows for the day. 'slot' rows become the day's hymns; the Aspasmos slot is left for the caller (o.adamRows). */

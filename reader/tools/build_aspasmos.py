@@ -102,6 +102,26 @@ for k in ('apostles-fast', 'apostles'):
             r['en'] = re.sub(r'\s*\)\s*$', '', r['en']).replace('“Nenio] `n`apoctoloc”', '“Our fathers the Apostles”').replace('“Nenio] e;ouab”', '“Our holy fathers”')
             r['ar'] = re.sub(r'\s*\($', '', r.get('ar', '').strip()) + (')' if r.get('ar', '').count('(') > r.get('ar', '').count(')') else '')
 
+# The seasonal Aspasmos Watos (and the Adam of feasts not covered above) from the deacon's book of chants
+bc = [x for x in dc['sections'] if x['id'] == 'book-chants'][0]['rows']
+def chant(i, kind, name_en, name_ar):
+    assert bc[i].get('kind') == 'heading' and 'Aspasmos' in bc[i]['en'], (i, bc[i].get('en'))
+    out = [{'kind': 'heading', 'en': 'Aspasmos ' + kind + ' — ' + name_en, 'ar': 'الأسبسمس ' + ('الآدام' if kind == 'Adam' else 'الواطس') + ' — ' + name_ar}]
+    for r in bc[i + 1:]:
+        if r.get('kind') == 'heading': break
+        if r.get('en', '').startswith('Holy, holy, holy'): out.append(dict(AGIOS)); continue
+        out.append({k: v for k, v in r.items() if k in ('kind', 'en', 'cop', 'ar', 'ar_lat')})
+    return out
+seasons['nativity'] += chant(221, 'Watos', 'Nativity', 'الميلاد')
+seasons['lent'] += chant(481, 'Watos', 'Great Lent', 'الصوم الكبير')
+seasons['resurrection'] += chant(603, 'Watos', 'the Resurrection', 'القيامة')
+seasons['ascension'] += chant(656, 'Watos', 'the Ascension', 'الصعود')
+seasons['pentecost'] += chant(699, 'Watos', 'Pentecost', 'العنصرة')
+seasons['nayrouz'] = chant(29, 'Adam', 'the Nayrouz', 'النيروز') + chant(32, 'Watos', 'the Nayrouz', 'النيروز')
+seasons['cross'] = chant(72, 'Adam', 'the Feast of the Cross', 'عيد الصليب') + chant(74, 'Watos', 'the Feast of the Cross', 'عيد الصليب')
+seasons['theophany'] = chant(275, 'Adam', 'Theophany', 'الغطاس') + chant(278, 'Watos', 'Theophany', 'الغطاس')
+seasons['mary'] = chant(755, 'Watos', 'Saint Mary', 'السيدة العذراء')
+
 out = {'kiahk': kiahk, 'seasons': seasons, 'common': {'allel': ALLEL, 'agios': AGIOS, 'mercy': MERCY, 'bless': BLESS}}
 json.dump(out, open(os.path.join(D, 'aspasmos.json'), 'w'), ensure_ascii=False, indent=0)
 print({k: len(v) for k, v in seasons.items()})
