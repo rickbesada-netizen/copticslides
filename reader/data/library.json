@@ -15799,6 +15799,46 @@
         "ar": "عيد الغطاس المجيد"
       },
       "heads": []
+    },
+    "bm-cana": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Feast of the Wedding at Cana of Galilee",
+        "ar": "عيد عرس قانا الجليل"
+      },
+      "heads": []
+    },
+    "bm-presentation": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Feast of the Presentation of the Lord in the Temple",
+        "ar": "عيد دخول السيد المسيح الهيكل"
+      },
+      "heads": []
+    },
+    "bm-annunciation": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Feast of the Annunciation",
+        "ar": "عيد البشارة المجيد"
+      },
+      "heads": []
+    },
+    "bm-egypt": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Feast of the Lord's Entry into Egypt",
+        "ar": "عيد دخول السيد المسيح أرض مصر"
+      },
+      "heads": []
+    },
+    "bm-transfiguration": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Feast of the Transfiguration",
+        "ar": "عيد التجلي"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18334,6 +18374,21 @@
         },
         {
           "doc": "bm-theophany"
+        },
+        {
+          "doc": "bm-cana"
+        },
+        {
+          "doc": "bm-presentation"
+        },
+        {
+          "doc": "bm-annunciation"
+        },
+        {
+          "doc": "bm-egypt"
+        },
+        {
+          "doc": "bm-transfiguration"
         }
       ]
     },
