@@ -15887,6 +15887,14 @@
         "ar": "الأحد الثالث من الصوم الكبير (الابن الضال)"
       },
       "heads": []
+    },
+    "bm-lent-sun4": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Fourth Sunday of the Great Fast (The Samaritan Woman)",
+        "ar": "الأحد الرابع من الصوم الكبير (المرأة السامرية)"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18466,6 +18474,9 @@
         },
         {
           "doc": "bm-lent-sun3"
+        },
+        {
+          "doc": "bm-lent-sun4"
         }
       ]
     },
