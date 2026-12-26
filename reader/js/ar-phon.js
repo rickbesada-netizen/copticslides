@@ -94,6 +94,32 @@
     s = s.replace(/،/g, ',').replace(/؛/g, ';').replace(/؟/g, '?').replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d));
     return s.replace(/(^|[.!?:\n]\s*)([a-z])/g, (m, a, b) => a + b.toUpperCase());
   }
-  root.ArPhon = { arabicToPhonetic, word };
+  // Words spoken TO a woman (the Virgin, a woman saint) end in "-ki" (نمجدكِ, لكِ, عليكِ), but the vowel marks the
+  // pronunciation is built from often leave that last vowel out, which makes them sound masculine ("nomaggedok").
+  // femCue tells from the words of a line who it speaks to; feminize writes such endings as said: "nomaggedokee".
+  const bare = t => t.replace(/[\u064B-\u0652\u0670\u0640]/g, '');
+  const FEM = /(^|[\s:،,.!؟])(اسألي|اسالي|اشفعي|اطلبي|افرحي|تهللي|ابتهجي|اذكري|انظري|اسمعي|أميلي|اميلي|انسي|تشفعي|تقبلي|اقبلي|ارحمي|احفظي|ساعدي|أعيني|كوني|تفضلي|تنسي|ابسطي|أيتها|ايتها|يا (مريم|العذراء|عذراء|والدة|أم |ام |بتول|البتول|ابنة|ممتلئة|سيدتي|ملكة|الملكة|حمامة|يمامة|عروس|عروسة|تابوت|منارة|مجمرة|زهرة|وردة|ذات|دميانة|مارينا|بربارة|القديسة|الطاهرة|العفيفة|المملوءة|مملوءة))/;
+  const MASC = /(^|[\s:،,.!؟])(أيها|ايها|اللهم|يا (رب|الرب|ربنا|ربي|الله|إلهنا|الهنا|إلهي|الهي|يسوع|المسيح|ابن|سيدي|سيدنا|مخلص|المخلص|ملك|إله|اله|أبانا|ابانا|أبي|ابي|ميخائيل|جبرائيل|غبريال|يوحنا|مار|القديس|الشهيد|الأنبا|أنبا|انبا|سابق|البشير|الرسول))/;
+  function femCue(ar) { const b = bare(ar || ''); return MASC.test(b) ? 'm' : FEM.test(b) ? 'f' : null; }
+  // words whose last ك is part of the word, not "you": checked with and without و ف ب ل ك ال in front
+  const NOT_YOU = new Set(('ملك ملوك أملاك املاك يملك تملك نملك أملك املك ممالك مالك ملاك ذلك كذلك تلك هناك هنالك أولئك اولئك ' +
+    'مبارك تبارك بارك يبارك نبارك شارك يشارك مشارك مشترك شك ترك يترك تترك نترك اترك سلك يسلك نسلك تسلك مسالك فلك مسك يمسك تمسك ' +
+    'شوك أشواك اشواك هلك يهلك تهلك هلاك سفك سمك أدرك ادرك يدرك ندرك شريك حرك تحرك يحرك ضحك يضحك صك إفك افك هتك دك سبك ديك معارك ' +
+    'سلوك نسك يتحرك تتحرك نتحرك بطريرك بطرك يا بك').split(' '));
+  NOT_YOU.delete('بك');
+  const stems = a => { const out = [a]; let x = a.replace(/^[وف]/, ''); out.push(x); x = x.replace(/^[بلك]/, ''); out.push(x); out.push(x.replace(/^ال/, '')); out.push(x.replace(/^ل/, '')); out.push(a.replace(/^ال/, '')); return out; };
+  function feminize(ar, lat) {
+    const aw = String(ar || '').split(/\s+/).filter(Boolean), lw = String(lat || '').split(/(\s+)/);
+    const words = lw.filter((w, i) => i % 2 === 0 && w);
+    if (aw.length !== words.length) return lat;
+    let k = 0;
+    return lw.map((w, i) => {
+      if (i % 2 || !w) return w;
+      const a = bare(aw[k++]).replace(/[^\u0621-\u064A]/g, '');
+      if (a.length < 2 || !/ك$/.test(a) || stems(a).some(x => NOT_YOU.has(x))) return w;
+      return w.replace(/k([^A-Za-z']*)$/, 'kee$1');
+    }).join('');
+  }
+  root.ArPhon = { arabicToPhonetic, word, femCue, feminize };
   if (typeof module !== 'undefined') module.exports = root.ArPhon;
 })(typeof window !== 'undefined' ? window : globalThis);

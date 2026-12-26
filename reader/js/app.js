@@ -136,7 +136,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = 'eb5e661140';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '2724f0ee8d';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -1318,7 +1318,10 @@
       case 'ar_lat':
         if (row.ar_lat) return row.ar_lat;
         if (S.bookPhon && row.en_ph && !row.cop && !row.cop_img) return row.en_ph;
-        return row.ar ? (window.ArPhon ? ArPhon.arabicToPhonetic(row.ar, T.arabicToLatin) : T.arabicToLatin(row.ar)) : '';
+        if (!row.ar) return '';
+        if (!window.ArPhon) return T.arabicToLatin(row.ar);
+        { const lat = ArPhon.arabicToPhonetic(row.ar, T.arabicToLatin);                  // said to a woman: "-kee" endings
+          return row.fem || ArPhon.femCue(row.ar) === 'f' ? ArPhon.feminize(row.ar, lat) : lat; }
       case 'en_ar': return row.en ? T.latinToArabic(row.en) : '';
     }
     return '';
