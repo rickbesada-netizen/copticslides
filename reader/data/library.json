@@ -15919,6 +15919,38 @@
         "ar": "جمعة ختام الصوم الكبير"
       },
       "heads": []
+    },
+    "bm-lazarus": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Lazarus, Come Forth (Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ): Hymn for Lazarus Saturday",
+        "ar": "لعازر هلم خارجاً: لحن سبت لعازر"
+      },
+      "heads": []
+    },
+    "bm-hosanna-hymn": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Hymn of the Feast of Hosanna Sunday",
+        "ar": "لحن لأحد الشعانين"
+      },
+      "heads": []
+    },
+    "bm-hosanna-1": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Melody for Hosanna Sunday (1)",
+        "ar": "مديح لأحد الشعانين (١)"
+      },
+      "heads": []
+    },
+    "bm-hosanna-2": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Melody for Hosanna Sunday (2)",
+        "ar": "مديح آخر لأحد الشعانين"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18513,6 +18545,29 @@
         }
       ]
     },
+    "bm-ch-pascha": {
+      "id": "bm-ch-pascha",
+      "title": {
+        "en": "Holy Pascha Week",
+        "ar": "أسبوع الآلام"
+      },
+      "icon": "melodies",
+      "view": "list",
+      "items": [
+        {
+          "doc": "bm-lazarus"
+        },
+        {
+          "doc": "bm-hosanna-hymn"
+        },
+        {
+          "doc": "bm-hosanna-1"
+        },
+        {
+          "doc": "bm-hosanna-2"
+        }
+      ]
+    },
     "book-melodies": {
       "id": "book-melodies",
       "title": {
@@ -18533,6 +18588,9 @@
         },
         {
           "node": "bm-ch-lent"
+        },
+        {
+          "node": "bm-ch-pascha"
         }
       ]
     }

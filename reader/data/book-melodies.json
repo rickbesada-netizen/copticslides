@@ -5954,6 +5954,304 @@
      "en": "And the churches in every place:\nkeep them open through all time,\nand the people in them calm and at peace,\nkept and guarded from every blow."
     }
    ]
+  },
+  {
+   "id": "bm-lazarus",
+   "title": {
+    "en": "Lazarus, Come Forth (Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ): Hymn for Lazarus Saturday",
+    "ar": "لعازر هلم خارجاً: لحن سبت لعازر"
+   },
+   "when": {
+    "toE": [
+     -8,
+     -8
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Lazarus, Come Forth (Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ): Hymn for Lazarus Saturday",
+     "ar": "لعازر هلم خارجاً: لحن سبت لعازر"
+    },
+    {
+     "kind": "rubric",
+     "en": "Sung in the tune of “Je ak-smarowout” (Standard Days) or “Pi-oik”.",
+     "ar": "يقال بلحن \"جي أك إسماروؤت\" أو \"بي أويك\"."
+    },
+    {
+     "ar": "لعازر هلم خارجاً، المسيح\nدعاك بصوته المحيي\nقائلاً: لعازر هلم خارجاً.",
+     "en": "“Lazarus, come forth”: Christ\ncalled you with His life-giving voice,\nsaying, “Lazarus, come forth.”",
+     "cop": "Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ: Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲁϥⲙⲟⲩϯ ⲉ̀ⲣⲟⲕ:\nϧⲉⲛ ⲧⲉϥⲫⲱⲛⲏ ⲛ̀ⲣⲉϥⲧⲁⲛϧⲟ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "لعازر مات ووضع في\nالقبر أربعة أيام، صوت\nالرب بلغ إليه: لعازر هلم خارجاً.",
+     "en": "Lazarus died and was laid\nin the tomb four days;\nthe Lord's voice reached him: “Lazarus, come forth.”",
+     "cop": "Ⲗⲁⲍⲁⲣⲟⲥ ⲁϥⲙⲟⲩ ⲟⲩⲟϩ ⲁⲩⲭⲁϥ ϧⲉⲛ ⲡⲓⲙ̀ϩⲁⲩ: ⲛ̀ϥ̀ⲧⲟⲩ ⲛ̀ⲉ̀ϩⲟⲟⲩ:\nⲁ̀ϯⲥ̀ⲙⲏ ⲛ̀ⲧⲉ Ⲡ⳪ ⲫⲟϩ ϣⲁⲣⲟϥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "الجموع الذين اجتمعوا\nهناك ليعزوا أخته سمعوا\nالرب قائلاً: لعازر هلم خارجاً.",
+     "en": "The crowds who gathered there\nto comfort his sister heard\nthe Lord saying, “Lazarus, come forth.”",
+     "cop": "Ⲛⲓⲙⲏϣ ⲉ̀ⲧⲁⲩⲑⲱⲟⲩϯ ⲙ̀ⲙⲁⲩ: ⲉⲑⲣⲟⲩⲛⲟⲙϯ ⲛ̀ⲧⲉϥⲥⲱⲛⲓ:\nⲁⲩⲥⲱⲧⲉⲙ ⲙ̀Ⲡ⳪: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "فقالت مرثا لربنا يسوع: لو\nكنت هنا لم يمت أخي، بل\nأني أعلم أنك تدعوه: لعازر هلم خارجاً.",
+     "en": "Martha said to our Lord Jesus, “Had\nYou been here, my brother would not have died;\nbut I know that You will call him: ‘Lazarus, come forth.’”",
+     "cop": "Ⲡⲉϫⲉ Ⲙⲁⲣⲑⲁ ⲙ̀Ⲡⲉⲛ⳪ Ⲓⲏ̅ⲥ̅: ⲉ̀ⲛⲁⲕⲭⲏ ⲙ̀ⲡⲁⲓⲙⲁ: ⲛⲁⲣⲉⲡⲁⲥⲟⲛ ⲛⲁⲙⲟⲩ ⲁⲛ:\nⲁⲗⲗⲁ ϯⲛⲁⲉ̀ⲙⲓ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "قال لها ربنا: إن آمنت بي\nها أنا أدعوه: لعازر هلم خارجاً.",
+     "en": "Our Lord said to her, “If you believe in Me,\nbehold, I will call him: ‘Lazarus, come forth.’”",
+     "cop": "Ⲡⲉϫⲁϥ ⲛⲁⲥ ⲛ̀ϫⲉ Ⲡⲉⲛ⳪: ϫⲉ ⲁ̀ⲣⲉϣⲁⲛ ⲛⲁϩϯ ⲛ̀ⲥⲏⲓ:\nⲓⲥ ϩⲏⲡⲡⲉ ϯⲛⲁⲙⲟⲩϯ ⲉ̀ⲣⲟϥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "آمنت أنك أنت هو ابن الله\nتستطيع أن تدعوه بقوتك:\nلعازر هلم خارجاً.",
+     "en": "“I believe that You are the Son of God,\nwho can call him by Your power:\n‘Lazarus, come forth.’”",
+     "cop": "Ϯⲛⲁϩϯ ϫⲉ ⲛ̀ⲑⲟⲕ ⲡⲉ Ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫ︦ϯ: ⲫⲏⲉ̀ⲧⲉⲟⲩⲟⲛ ϣ̀ϫⲟⲙ ⲙ̀ⲙⲟⲕ:\nⲉⲑⲣⲉⲕⲙⲟⲩϯ ⲉ̀ⲣⲟϥ ϧⲉⲛ ⲧⲉⲕϫⲟⲙ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "لما قال هذا رفع عينيه إلى\nفوق نحو أبيه الصالح\nصارخاً بصوت عظيم: لعازر هلم خارجاً.",
+     "en": "When He had said this He lifted His eyes\nup to His good Father,\ncrying with a loud voice: “Lazarus, come forth.”",
+     "cop": "Ⲛⲁⲓ ⲉ̀ⲧⲁϥϫⲟⲧⲟⲩ ⲁϥϥⲁⲓ ⲛ̀ⲛⲉϥⲃⲁⲗ: ⲉ̀ⲡ̀ϣⲱⲓ ϩⲁ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ:\nⲉϥⲱϣ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲟⲩⲛⲓϣϯ ⲛ̀ⲥ̀ⲙⲏ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "جنود الشر الذين أوثقوه\nفي عبودية أسفل السافلين\nقائلين: من هو هذا المتكلم: لعازر هلم خارجاً؟",
+     "en": "The evil legions that had bound him\nin slavery in the lowest depths\nsaid, “Who is this who speaks: ‘Lazarus, come forth’?”",
+     "cop": "Ⲛⲓⲗⲉⲅⲉⲱⲛ ⲉⲧϩⲱⲟⲩ ⲉ̀ⲧⲁⲩⲥⲟⲛϩ ⲙ̀ⲙⲟϥ: ϧⲉⲛ ⲟⲩⲙⲉⲧⲃⲱⲕ ⲙ̀ⲡⲓⲧⲁⲣⲧⲁⲣⲟⲥ:\nⲡⲉϫⲱⲟⲩ ϫⲉ ⲛⲓⲙ ⲡⲉ ⲫⲁⲓ ⲉⲑⲛⲁⲥⲁϫⲓ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "من هو الذي صوته كسر\nقيود المربوطين وقال له\nبغير خوف: لعازر هلم خارجاً؟",
+     "en": "“Who is this whose voice broke\nthe chains of the bound, and told him\nwithout fear: ‘Lazarus, come forth’?”",
+     "cop": "Ϫⲉ ⲛⲓⲙ ⲡⲉ ⲫⲁⲓ ⲉ̀ⲧⲁⲧⲉϥⲥ̀ⲙⲏ: ⲁϥⲕⲱϣ ⲛ̀ϩⲁⲛⲡⲉⲇⲏⲥ ⲛ̀ⲛⲓⲣⲉϥⲥⲱⲛϩ:\nϫⲉ ⲁϥϫⲟⲥ ⲛⲁϥ ϧⲉⲛ ⲟⲩⲙⲉⲧⲁⲧϩⲟϯ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "قوموا لنتركه ونهرب، لأن\nهذا هو محيي الأموات،\nأعلن صوته وأمره: لعازر هلم خارجاً.",
+     "en": "“Rise, let us leave him and flee,\nfor this is the Giver of life to the dead;\nHe raised His voice and commanded him: ‘Lazarus, come forth.’”",
+     "cop": "Ⲧⲱⲟⲩⲛⲟⲩ ⲭⲁϥ ⲙ̀ⲙⲟϥ ⲛ̀ⲧⲉⲛⲫⲱⲧ: ⲫⲁⲓ ⲡⲉ ⲫⲏⲉⲧⲧⲁⲛϧⲟ ⲛ̀ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ:\nⲟⲩⲟϩ ⲁϥϯ ⲛ̀ⲧⲉϥⲥ̀ⲙⲏ ⲁϥϩⲟⲛϩⲉⲛ ⲙ̀ⲙⲟϥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "فخرج لعازر لوقته\nمربوطاً بعمامة عندما\nدعاه الرب قائلاً: لعازر هلم خارجاً.",
+     "en": "At once Lazarus came out,\nbound with the burial cloth, when\nthe Lord called him, saying, “Lazarus, come forth.”",
+     "cop": "Ⲥⲁⲧⲟⲧϥ Ⲗⲁⲍⲁⲣⲟⲥ ⲁϥⲓ̀ ⲉ̀ⲃⲟⲗ: ⲉϥⲙⲏⲣ ϧⲉⲛ ⲡⲓⲥⲟⲩⲇⲁⲣⲓⲟⲛ:\nⲉ̀ⲣⲉ Ⲡ⳪ ⲙⲟⲩϯ ⲉ̀ⲣⲟϥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "فأولئك الذين أتوا إلى\nمريم آمنوا من أجل ما\nصنع ومن أجل الصوت الذي سمعوه: لعازر هلم خارجاً.",
+     "en": "Those who had come to\nMary believed because of what\nHe had done, and because of the voice they heard: “Lazarus, come forth.”",
+     "cop": "Ⲛⲏⲉ̀ⲧⲁⲩⲓ̀ ϩⲁ Ⲙⲁⲣⲓⲁ: ⲁⲩⲛⲁϩϯ ⲉⲑⲃⲉ ⲛⲏⲉ̀ⲧⲁϥⲁⲓⲧⲟⲩ:\nⲛⲉⲙ ⲉⲑⲃⲉ ϯⲥ̀ⲙⲏ ⲉ̀ⲧⲁⲩⲥⲟⲑⲙⲉⲥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "فلنجتمع ونسبح ربنا\nيسوع المسيح ونصرخ\nلمن قال: لعازر هلم خارجاً.",
+     "en": "Let us gather and praise our Lord\nJesus Christ, and cry out\nto Him who said, “Lazarus, come forth.”",
+     "cop": "Ⲙⲁⲣⲉⲛⲑⲱⲟⲩϯ ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛϩⲱⲥ ⲙ̀Ⲡⲉⲛ⳪ Ⲓⲏ̅ⲥ̅ Ⲡⲭ︦ⲥ︦:\nⲧⲉⲛⲱϣ ⲉ̀ⲃⲟⲗ ⲙ̀ⲫⲏⲉ̀ⲧⲁϥϫⲟⲥ: ϫⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲁ̀ⲙⲟⲩ ⲉ̀ⲃⲟⲗ."
+    },
+    {
+     "ar": "اغفر لنا آثامنا وأعطنا\nالخلاص بطلبات وشفاعات\nسيدتنا الملكة القديسة مريم.",
+     "en": "Forgive us our sins and grant us\nsalvation, through the prayers and intercessions\nof our Lady, the holy Queen Mary.",
+     "cop": "Ⲭⲱ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲉⲛⲁ̀ⲛⲟⲙⲓⲁ: ⲟⲩⲟϩ ⲙⲟⲓ ⲛⲁⲛ ⲛ̀ⲟⲩⲥⲱⲧⲏⲣⲓⲁ:\nϩⲓⲧⲉⲛ ⲛⲉⲛⲧⲱⲃϩ ⲛⲉⲙ ⲛⲉⲛⲡ̀ⲣⲉⲥⲃⲓⲁ: ⲛ̀ⲧⲉ ⲧⲉⲛϭⲟⲓⲥ ⲛ̀ⲛⲏⲃ ϯⲁ̀ⲅⲓⲁ Ⲙⲁⲣⲓⲁ."
+    }
+   ]
+  },
+  {
+   "id": "bm-hosanna-hymn",
+   "title": {
+    "en": "Hymn of the Feast of Hosanna Sunday",
+    "ar": "لحن لأحد الشعانين"
+   },
+   "when": {
+    "keys": [
+     "palm"
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Hymn of the Feast of Hosanna Sunday",
+     "ar": "لحن لأحد الشعانين"
+    },
+    {
+     "ar": "أوصنا في الأعالي\nهذا هو ملك إسرائيل\nمبارك الآتي\nباسم الرب إله القوات",
+     "en": "Hosanna in the highest:\nthis is the King of Israel;\nblessed is He who comes\nin the name of the Lord, God of hosts."
+    },
+    {
+     "ar": "الجالس فوق الشاروبيم\nاليوم ظهر في أورشليم\nراكباً على جحش بمجد عظيم\nوحوله طقوس ني أنجيلوس",
+     "en": "He who sits above the Cherubim\ntoday appeared in Jerusalem,\nriding on a colt in great glory,\nwith the ranks of the angels around Him."
+    },
+    {
+     "ar": "في الطريق فرشوا القمصان\nومن الشجر قطعوا أغصان\nوهم يصيحون بالألحان\nأوصنا إبشيري إن دافيد",
+     "en": "On the road they spread their garments,\nand cut branches from the trees,\ncrying out with songs:\n“Hosanna to the Son of David.”"
+    },
+    {
+     "ar": "اليوم تمت الأقوال\nمن النبوات والأمثال\nكما تنبأ زكريا وقال\nنبوة عن إيسوس بي إخرستوس",
+     "en": "Today the sayings are fulfilled,\nthe prophecies and the figures,\nas Zechariah prophesied and said\nof Jesus Christ."
+    }
+   ]
+  },
+  {
+   "id": "bm-hosanna-1",
+   "title": {
+    "en": "Melody for Hosanna Sunday (1)",
+    "ar": "مديح لأحد الشعانين (١)"
+   },
+   "when": {
+    "keys": [
+     "palm"
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Melody for Hosanna Sunday (1)",
+     "ar": "مديح لأحد الشعانين (١)"
+    },
+    {
+     "kind": "rubric",
+     "en": "Sung at Vespers after the Doxologies of Hosanna Sunday, and also during the Distribution.",
+     "ar": "يقال أثناء رفع بخور عشية بعد ذكصولوجية أحد الشعانين، وأيضاً أثناء التوزيع."
+    },
+    {
+     "ar": "اليوم قد تمت الأقوال\nمن النبوات والأمثال\nكما تكلم زكريا وقال\nنبوة عن إيسوس بي إخرستوس",
+     "en": "Today the sayings are fulfilled,\nthe prophecies and the figures,\nas Zechariah spoke and said\nprophesying of Jesus Christ."
+    },
+    {
+     "ar": "يا ابنة صهيون سوف يأتيك\nملك عادل ليطهر ساكنيك\nوهو راكب على جحش ويمر فيك\nوهو مخلص سائر النفوس",
+     "en": "O daughter of Zion, there will come to you\na just King to cleanse those who dwell in you;\nHe rides on a colt and passes through you;\nHe is the Savior of all souls."
+    },
+    {
+     "ar": "اليوم صار في شبه إنسان\nراكباً على ابن أتان\nبتواضعه وهو الديان\nوحوله طقوس ني أنجيلوس",
+     "en": "Today He became in the likeness of man,\nriding on the foal of a donkey\nin His humility, though He is the Judge,\nwith the ranks of the angels around Him."
+    },
+    {
+     "ar": "اليوم تفرح أورشليم\nوكل كور نفتاليم\nوهم يصرخون بصوت عظيم\nخلصنا أيها القدوس",
+     "en": "Today Jerusalem rejoices,\nand all the lands of Naphtali,\ncrying out with a loud voice,\n“Save us, O Holy One.”"
+    },
+    {
+     "ar": "في الطريق فرشوا قمصان\nومن الشجر قطعوا أغصان\nوهم يرتلون بالألحان\nويقولون المجد لله القدوس",
+     "en": "On the road they spread garments,\nand cut branches from the trees,\nsinging hymns\nand saying, “Glory to the holy God.”"
+    },
+    {
+     "ar": "وكانت تلك الغصون\nمن النخيل والزيتون\nوجميع الشعوب يصيحون\nهذا ملكنا محيي النفوس",
+     "en": "Those branches were\nof palm and olive,\nand all the peoples cried out,\n“This is our King, the Giver of life.”"
+    },
+    {
+     "ar": "هذا هو اليوم الموعود\nالذي قال عنه داود\nهذا الذي صنعه المعبود\nكما شرح في إبصالموس",
+     "en": "This is the promised day\nof which David spoke:\nthis is the day the One worshipped has made,\nas he explained in the Psalm."
+    },
+    {
+     "ar": "هلم لنسر ونفرح\nونبتهج الأنفس وتنجح\nطلع الفجر ولاح وأصبح\nوأشرق على ني إخرستيانوس",
+     "en": "Come, let us be glad and rejoice;\nlet souls be joyful and prosper;\nthe dawn has risen and shone,\nand light has risen on the Christians."
+    },
+    {
+     "ar": "اليوم أبصرت العميان\nوقد نطق الصبيان\nوهم أطفال رضعان\nكما ذكر داود في إبصالموس",
+     "en": "Today the blind have seen,\nand the children have spoken,\nthough they are nursing infants,\nas David said in the Psalm."
+    },
+    {
+     "ar": "من فم الأطفال الرضعان\nأعددت لك سبحاً بإيمان\nفتم قوله اليوم وبان\nبتسبيحهم باشويس إيسوس",
+     "en": "“Out of the mouths of nursing infants\nYou have prepared praise in faith”;\ntoday his word was fulfilled and shown\nin their praise of my Lord Jesus."
+    },
+    {
+     "ar": "فلما سمع بقدومه القاطنون\nخرجوا لملاقته في جبل الزيتون\nفنظروه وحوله كتبة وفريسيون\nومعه رسله كالشموس",
+     "en": "When the people heard He was coming,\nthey went out to meet Him at the Mount of Olives;\nthey saw Him with scribes and Pharisees around Him,\nand His apostles with Him like suns."
+    },
+    {
+     "ar": "كنا جميعاً في فخ الشيطان\nبخطية آدم أبي الإنسان\nفأتى وخلص ذوي الإيمان\nوهداه الرئيس والمرؤوس",
+     "en": "We were all in the devil's trap\nthrough the sin of Adam, father of mankind;\nHe came and saved the faithful,\nand guided leader and follower."
+    },
+    {
+     "ar": "عباد الأصنام فازوا منه بالقرب\nونال كل منهم ما أحب\nوشعب إسرائيل لم يعرف الرب\nوهذا ضل وخالف الناموس",
+     "en": "The idol-worshippers won nearness to Him,\nand each received what he loved;\nbut the people of Israel did not know the Lord,\nand went astray and broke the law."
+    },
+    {
+     "ar": "قد أصبح الجاهل في اعتدال\nوصار العاقل في ضلال\nوأنكر قدرة ذي الجلال\nوتعامى عن الحق المحسوس",
+     "en": "The ignorant became upright,\nand the wise went astray;\nhe denied the power of the Majestic One\nand closed his eyes to the plain truth."
+    }
+   ]
+  },
+  {
+   "id": "bm-hosanna-2",
+   "title": {
+    "en": "Melody for Hosanna Sunday (2)",
+    "ar": "مديح آخر لأحد الشعانين"
+   },
+   "when": {
+    "keys": [
+     "palm"
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Melody for Hosanna Sunday (2)",
+     "ar": "مديح آخر لأحد الشعانين"
+    },
+    {
+     "kind": "rubric",
+     "en": "Sung at Vespers and during the Distribution.",
+     "ar": "يقال أثناء رفع بخور عشية وأثناء التوزيع."
+    },
+    {
+     "ar": "الجالس فوق الشاروبيم\nاليوم ظهر في أورشليم\nراكباً على جحش بمجد عظيم\nوحوله طقوس ني أنجيلوس",
+     "en": "He who sits above the Cherubim\ntoday appeared in Jerusalem,\nriding on a colt in great glory,\nwith the ranks of the angels around Him."
+    },
+    {
+     "ar": "بتواضعه قد أتانا\nراكباً على جحش وهدانا\nفليفتضح كل أعدانا\nمع الشيطان المنجوس",
+     "en": "In His humility He came to us,\nriding on a colt, and guided us;\nlet all our enemies be put to shame\nwith the unclean devil."
+    },
+    {
+     "ar": "يا للعجب كيف رب العرش\nتواضع وركب فوق الجحش\nوأقام الميت من النعش\nبين الشعوب والرؤوس",
+     "en": "What a wonder: how the Lord of the throne\nhumbled Himself and rode on a colt,\nand raised the dead man from the bier\namong the peoples and their leaders."
+    },
+    {
+     "ar": "يا داود إلى متى الانتظار\nقم وحرك القيثار\nوافرح اليوم بالانتصار\nقد زالت عنا البؤوس",
+     "en": "O David, how long will you wait?\nRise and play the harp,\nand rejoice today in the victory:\nour misery has passed away."
+    },
+    {
+     "ar": "هذا هو اليوم المشهور\nالذي تنبأت به في المزمور\nفلنبتهج بفرح وسرور\nونسبح مع ني أنجيلوس",
+     "en": "This is the famous day\nof which you prophesied in the Psalm;\nlet us be glad with joy and delight\nand praise with the angels."
+    },
+    {
+     "ar": "سبحي الرب يا أورشليم\nسبحي إلهك بالتعظيم\nيا بني لاوي مع نفتاليم\nسبحوا الرب القدوس",
+     "en": "Praise the Lord, O Jerusalem;\npraise your God with honor;\nO children of Levi with Naphtali,\npraise the holy Lord."
+    },
+    {
+     "ar": "لأنه شيد عمد أبوابك\nوجعل السلامة في أبراجك\nمن الحنطة أشبع أولادك\nوقد حصنك بالناموس",
+     "en": "For He set up the pillars of your gates,\nand put peace in your towers;\nwith wheat He filled your children,\nand made you strong with the law."
+    },
+    {
+     "ar": "قومي وبشر صهيون بالنعم\nقد نالت بملكها وافر الكرم\nوزال عنها الهم والنقم\nوأصبح ساكنها في الخير مغموس",
+     "en": "Rise and tell Zion of the gifts:\nthrough her King she has received abundant kindness;\nworry and punishment have left her,\nand her people are immersed in good."
+    },
+    {
+     "ar": "يا أورشليم ماذا أصابك\nقومي وزيني أبوابك\nيا صهيون ادعي أحبابك\nوسبحي الرب القدوس",
+     "en": "O Jerusalem, what has come upon you?\nRise and adorn your gates;\nO Zion, call your loved ones,\nand praise the holy Lord."
+    },
+    {
+     "ar": "أرض يهوذا وكل التخوم\nوبلاد الجليل وكفرناحوم\nوشعوب كثيرة اجتمعوا اليوم\nللفصح المنصوص عنه في الناموس",
+     "en": "The land of Judah and all its borders,\nthe regions of Galilee and Capernaum,\nand many peoples gathered today\nfor the Passover written in the law."
+    },
+    {
+     "ar": "لما سمعوا خرجوا وهم مسرورون\nوبأيديهم سعف النخيل والزيتون\nوهم يصرخون ويقولون\nخلصنا يا محيي النفوس",
+     "en": "When they heard, they went out glad,\nwith palm and olive branches in their hands,\ncrying out and saying,\n“Save us, O Giver of life to souls.”"
+    },
+    {
+     "ar": "خرجوا للقائه من كل صوب\nوهم يصرخون من صميم القلب\nقائلين مبارك الآتي باسم الرب\nأوصنا بينشويس إيسوس",
+     "en": "They went out to meet Him from every side,\ncrying out from the depth of their hearts,\nsaying, “Blessed is He who comes in the name of the Lord;\nHosanna, our Lord Jesus.”"
+    },
+    {
+     "ar": "أولاد العبرانيين فرشوا الثياب\nتحت أرجل الدواب\nالتي ركب عليها رب الأرباب\nمخلصنا إيسوس بي إخرستوس",
+     "en": "The children of the Hebrews spread their garments\nunder the feet of the animal\non which the Lord of lords rode,\nour Savior Jesus Christ."
+    },
+    {
+     "ar": "فليفتخر النخل من الزيتون\nدون سائر الأشجار والغصون\nفافرحي يا ابنة صهيون\nلقد زينك قدوم محيي النفوس",
+     "en": "Let the palm and the olive boast\nabove all other trees and branches;\nrejoice, O daughter of Zion:\nthe coming of the Giver of life has adorned you."
+    },
+    {
+     "ar": "يا شعب إيسوس قم الآن\nخذ سعف النخل مع الأغصان\nوسبح مع الأطفال الرضعان\nوافرح بقدوم الرب إيسوس",
+     "en": "O people of Jesus, rise now;\ntake palm fronds with the branches,\npraise with the nursing infants,\nand rejoice at the coming of the Lord Jesus."
+    },
+    {
+     "ar": "رتلوا له أحسن ترتيل\nبقلوب طاهرة مع تهليل\nوقولوا هذا هو ملك إسرائيل\nمخلصنا الرب القدوس",
+     "en": "Sing to Him the finest hymn,\nwith pure hearts and rejoicing,\nand say, “This is the King of Israel,\nour Savior, the holy Lord.”"
+    }
+   ]
   }
  ]
 }
