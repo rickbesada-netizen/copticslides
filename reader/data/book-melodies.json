@@ -2698,6 +2698,11 @@
      "ar": "تقال بعد ذوكصولوجيات الميلاد."
     },
     {
+     "cls": "refrain",
+     "ar": "المجد لك يارب الصباؤوت\nالساكن في النور الأعظم\nيا من أتانا في الناسوت\nوولد من العذراء مريم",
+     "en": "Glory to You, O Lord of Hosts,\nwho dwells in the greatest light,\nwho came to us in manhood\nand was born of the Virgin Mary."
+    },
+    {
      "kind": "heading",
      "en": "First Passage",
      "ar": "القطعة الأولى"
@@ -2781,11 +2786,6 @@
     {
      "ar": "يا مدينة داود طوباكِ\nيا من فيكِ الخير عم\nمنكِ ظهر الذي يرعاكِ\nفسلام عليكِ يا بيت لحم",
      "en": "O city of David, blessed are you,\nin whom goodness spread to all;\nfrom you appeared the One who shepherds you:\npeace to you, O Bethlehem!"
-    },
-    {
-     "cls": "refrain",
-     "ar": "المجد لك يارب الصباؤوت\nالساكن في النور الأعظم\nيا من أتانا في الناسوت\nوولد من العذراء مريم",
-     "en": "Glory to You, O Lord of Hosts,\nwho dwells in the greatest light,\nwho came to us in manhood\nand was born of the Virgin Mary."
     },
     {
      "cls": "refrain",
@@ -3184,6 +3184,11 @@
      "ar": "تقال بعد ذوكصولوجيات الغطاس."
     },
     {
+     "cls": "refrain",
+     "ar": "المجد لينبوع الحكمة\nالكلي العظمة والتمجيد\nالمجد لمن بسط النعمة\nوأظهر لاهوته في التعميد",
+     "en": "Glory to the Spring of wisdom,\nall-great and all-glorified;\nglory to the One who spread His grace\nand revealed His Godhead at the Baptism."
+    },
+    {
      "kind": "heading",
      "en": "First Passage",
      "ar": "القطعة الأولى"
@@ -3267,11 +3272,6 @@
     {
      "ar": "فالجموع خشعوا لتعليمه\nوقبلوا وعظه بالتأييد\nواذعنوا حقاً لتفهيمه\nوشرعوا يلتمسون التعميد",
      "en": "The crowds bowed to his teaching,\nwelcomed his preaching gladly,\ntruly accepted his explanation,\nand began to ask for baptism."
-    },
-    {
-     "cls": "refrain",
-     "ar": "المجد لينبوع الحكمة\nالكلي العظمة والتمجيد\nالمجد لمن بسط النعمة\nوأظهر لاهوته في التعميد",
-     "en": "Glory to the Spring of wisdom,\nall-great and all-glorified;\nglory to the One who spread His grace\nand revealed His Godhead at the Baptism."
     },
     {
      "cls": "refrain",
@@ -3962,6 +3962,686 @@
     {
      "ar": "يا من تجلى بالأنوار\nأمام تلاميذه الأطهار\nنجنا من شر الأشرار\nوارحمنا واشملنا بالنور",
      "en": "O You who were transfigured in light\nbefore Your pure disciples,\nsave us from the evil of the wicked,\nhave mercy on us and wrap us in light."
+    }
+   ]
+  },
+  {
+   "id": "bm-ninevites",
+   "title": {
+    "en": "The Fast of the Ninevites",
+    "ar": "صوم أهل نينوى"
+   },
+   "when": {
+    "keys": [
+     "jonah"
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "The Fast of the Ninevites",
+     "ar": "صوم أهل نينوى"
+    },
+    {
+     "ar": "الصوم الصوم للنفس ثبات\nالصوم الصوم يطرد الشهوات\nالصوم الصوم يغفر الزلات\nويخلص من كان تعبان",
+     "en": "Fasting gives the soul firmness;\nfasting drives away desires;\nfasting forgives faults\nand saves the one who is weary."
+    },
+    {
+     "ar": "الصوم الصوم يمحي الخطية\nويزيل الأفكار الشيطانية\nلنصوم يا إخوة بطهارة ونية\nصوماً نقياً روحاني",
+     "en": "Fasting wipes away sin\nand removes the devil's thoughts;\nlet us fast, brothers, with purity and intent,\na pure and spiritual fast."
+    },
+    {
+     "ar": "صوموا صوماً طاهراً بخشوع\nكما قد صام الرب يسوع\nبقلب ذليل مع كثرة دموع\nلتنالوا قوة وإيمان",
+     "en": "Fast a pure fast with reverence,\nas the Lord Jesus fasted,\nwith a humble heart and many tears,\nthat you may gain strength and faith."
+    },
+    {
+     "ar": "الله المتحنن الرحمن\nالذي لا يشاء هلاك إنسان\nكلم يونان قائلاً إعلان\nامضِ إلى نينوى يا إنسان",
+     "en": "God, the compassionate and merciful,\nwho does not want anyone to perish,\nspoke to Jonah plainly, saying,\n“Go to Nineveh, O man.”"
+    },
+    {
+     "ar": "أما النبي يونان فكان\nقد مضى إلى ترشيش هربان\nمن وجه الله القوي الديان\nفوجد سفينة يا إخوان",
+     "en": "But Jonah the prophet\nwent off fleeing to Tarshish\nfrom the face of God, the mighty Judge,\nand found a ship, O brothers."
+    },
+    {
+     "ar": "بالنوم فكر يونان وراح\nفي جوف السفينة اضطجع وارتاح\nوأما الرب إله الأرواح\nسلط ريحاً جاء بالعيان",
+     "en": "Jonah thought to sleep, and went\ninto the hold of the ship, lay down and rested;\nbut the Lord, God of spirits,\nsent a wind that came openly."
+    },
+    {
+     "ar": "طرحوا كل النواتية\nما في السفينة بالكلية\nوالرياح كانت قوية\nتقلب عليهم بالعيان",
+     "en": "The sailors threw out\neverything in the ship,\nand the winds were strong,\nturning upon them openly."
+    },
+    {
+     "ar": "ثم إن الرئيس نهض وقام\nأيقظ يونان من المنام\nوقال له قم لماذا تنام\nانهض ولا تكن كسلان",
+     "en": "Then the captain got up\nand woke Jonah from his sleep,\nand said, “Get up, why are you sleeping?\nRise and do not be lazy.”"
+    },
+    {
+     "ar": "جاهد يا أيها الإنسان\nواطلب من إلهك الغفران\nحتى يهدي عنا الهيجان\nلنصير في راحة واطمئنان",
+     "en": "“Strive, O man,\nand ask your God for forgiveness,\nthat He may calm this storm for us,\nand we may be at rest and in peace.”"
+    },
+    {
+     "ar": "حينئذ خافوا الملاحون\nوتشاوروا جميع الحاضرون\nأن يلقوا قرعة ويعرفون\nفأصابت يونان بالمعان",
+     "en": "Then the sailors were afraid,\nand all who were there took counsel\nto cast lots and find out;\nand the lot fell plainly on Jonah."
+    },
+    {
+     "ar": "خرجت القرعة عليه\nبأمر الرب الساكن فيه\nفجاءوا الرجال وطلبوا إليه\nأخبرنا بالأمر الذي كان",
+     "en": "The lot fell on him\nby command of the Lord who dwells in him;\nthe men came and asked him,\n“Tell us what has happened.”"
+    },
+    {
+     "ar": "دهش يونان حين سمع الكلمات\nوقال لهم قولاً بثبات\nأنا هارب من إله السموات\nوالأرض وكل الأكوان",
+     "en": "Jonah was startled when he heard these words,\nand said to them firmly,\n“I am fleeing from the God of heaven\nand earth and all creation.”"
+    },
+    {
+     "ar": "ذنباً فعلت أيها الحضار\nأمام الخالق الجبار\nفقالوا له وماذا تختار\nوكيف العمل فيك يا إنسان",
+     "en": "“I have sinned, you who are here,\nbefore the mighty Creator.”\nThey said, “What do you choose?\nWhat shall we do with you, O man?”"
+    },
+    {
+     "ar": "رد عليهم النبي المختار\nبقلب حزين مملوء أضرار\nخذوني ارموني في التيار\nوالبحر يعود لأصله ثان",
+     "en": "The chosen prophet answered them\nwith a sad heart full of pain:\n“Take me and throw me into the current,\nand the sea will return to calm again.”"
+    },
+    {
+     "ar": "زعقوا الجميع ببكاء وأحزان\nوقالوا يارب يا حنان\nلا تهلكنا بسبب هذا الإنسان\nاغفر لنا يارب يا رحمان",
+     "en": "All cried out with weeping and sorrow\nand said, “O Lord, O Compassionate,\ndo not destroy us because of this man;\nforgive us, O Lord, O Merciful.”"
+    },
+    {
+     "ar": "سمعوا كلام النبي الكريم\nورموه في وسط البحر العميم\nفأعد له الرب حوتاً عظيم\nفبلع يونان وصار هربان",
+     "en": "They heeded the noble prophet's word\nand threw him into the wide sea;\nthe Lord prepared a great fish for him,\nwhich swallowed Jonah and swam away."
+    },
+    {
+     "ar": "شاهدوا جميع النواتية\nالأرياح العظيمة القوية\nهدأت وبقيت مخفية\nوالأمواج صارت تحتان",
+     "en": "All the sailors saw\nthe great and mighty winds\ngrow calm and disappear,\nand the waves settled down."
+    },
+    {
+     "ar": "صاروا الجميع متحيرين\nمن هذا المنظر يا حاضرين\nوقروا بأنهم مؤمنين\nباسم الرب الفوقاني",
+     "en": "All were astonished\nat this sight, O you who are present,\nand confessed that they believed\nin the name of the Lord on high."
+    },
+    {
+     "ar": "في جوف الحوت\nصلى للرب الصباؤوت\nصرخت إليك يا من لا يموت\nاسمعني أنا الغفلان",
+     "en": "In the belly of the fish\nhe prayed to the Lord of Hosts:\n“I cried to You, O You who do not die;\nhear me, the careless one.”"
+    },
+    {
+     "ar": "أطلب منك من عمق الأبحار\nنجني يارب يا غفار\nمن جوف اللجج مع التيار\nلأنك رؤوف لا تنساني",
+     "en": "“I ask You from the depth of the seas:\nsave me, O Lord, who forgives,\nfrom the depths and the current,\nfor You are kind; do not forget me.”"
+    },
+    {
+     "ar": "ظاهر لي لأنك قدير\nليس عندك أمراً عسير\nلأني مترجي أن أصير\nأنظر هيكل قدسك ثان",
+     "en": "“It is clear to me that You are mighty;\nnothing is hard for You;\nI hope that I may\nsee Your holy temple again.”"
+    },
+    {
+     "ar": "علم الإله ضيقة الصديق\nوقال للحوت قولاً وثيق\nقذف يونان يا إخوة بتحقيق\nكمثل ما قال الديان",
+     "en": "God knew the distress of the righteous one\nand gave the fish a firm command;\nit truly cast Jonah out, brothers,\njust as the Judge had said."
+    },
+    {
+     "ar": "غفر ذنبه وخرج بسلام\nمن بعد ما قام ثلاثة أيام\nوثلاثة ليالي بالتمام\nفي بطن الحوت يا إخوان",
+     "en": "His sin was forgiven, and he came out in peace\nafter he had spent three days\nand three full nights\nin the belly of the fish, O brothers."
+    },
+    {
+     "ar": "فنادى الله يونان وقال\nامضِ إلى نينوى باستعجال\nوقل لهم نينوى تخرب في الحال\nمزمع يخسفها الديان",
+     "en": "God called Jonah and said,\n“Go quickly to Nineveh,\nand tell them Nineveh will be destroyed at once;\nthe Judge is about to overthrow it.”"
+    },
+    {
+     "ar": "لما سمعوا أقواله الخاطئين\nالذين في نينوى يا حاضرين\nرجعوا بقلوبهم تائبين\nإليه والتمسوا الغفران",
+     "en": "When the sinners heard his words,\nthose in Nineveh, O you who are present,\nthey turned back with repentant hearts\nto Him and sought forgiveness."
+    },
+    {
+     "ar": "ملك نينوى حين سمع الأخبار\nقام عن كرسيه يا حضار\nلبس مسحاً وشال التراب\nونهض حزيناً دهشان",
+     "en": "When the king of Nineveh heard the news,\nhe rose from his throne, O you who are present,\nput on sackcloth, took up dust,\nand rose up sad and shaken."
+    },
+    {
+     "ar": "نادى المنادي بالأصوام\nإلى كمال ثلاثة أيام\nكبار وصغار وبقر وأغنام\nحتى الأطفال الرضعان",
+     "en": "The herald proclaimed a fast\nfor three full days:\nold and young, cattle and sheep,\neven the nursing infants."
+    },
+    {
+     "ar": "ندم على الشر الذي كان\nبفعله بأهل نينوى باجتهاد\nسبحانه رؤوف رب العباد\nشفوق على جنس الإنسان",
+     "en": "He relented of the evil\nHe had meant to do to Nineveh,\npraise be to Him, kind Lord of His servants,\ncompassionate toward mankind."
+    },
+    {
+     "ar": "هرب يونان وصار مغموم\nحين تمت له أربعين يوم\nوقال يارب أنت رحوم\nلماذا أرسلتني ثان",
+     "en": "Jonah went away and was grieved\nwhen the forty days were over,\nand said, “O Lord, You are merciful;\nwhy did You send me again?”"
+    },
+    {
+     "ar": "هوذا الله كلم يونان\nثاني مرة وبقي غضبان\nوقال يارب موتي كان\nخير من حياتي الآن",
+     "en": "God spoke to Jonah\na second time, and he was still angry,\nand said, “O Lord, my death would be\nbetter than my life now.”"
+    },
+    {
+     "ar": "خرج يونان فطلع برا\nخارج المدينة غضبه عادت مرة\nوالشمس أشرقت بالأحرى\nوضربت في رأسه بالعيان",
+     "en": "Jonah went out and climbed up\noutside the city, his anger returning,\nand the sun rose all the more\nand beat openly on his head."
+    },
+    {
+     "ar": "إن الله سبحانه قدير\nدبر بسر تدبير\nوخلق غصناً من يقطين كبير\nوصار يونان به فرحان",
+     "en": "God, praise be to Him, is mighty;\nHe arranged a plan in His wisdom\nand made a large gourd plant grow,\nand Jonah was glad of it."
+    },
+    {
+     "ar": "ويونان به صار مسرور\nونهاره كله وهو مستور\nثم إن الله العلي الغيور\nأرسل دودة فأكلتها من تحتان",
+     "en": "Jonah was happy with it,\nshaded by it all day long;\nthen God, the Most High and zealous,\nsent a worm that ate it from below."
+    },
+    {
+     "ar": "ولما أصبح الصباح\nوطلوع الشمس أشرق ولاح\nأمر ريحاً من الأرياح\nطرحها إلى أسفل تحتان",
+     "en": "When morning came\nand the sun rose and shone,\nHe commanded a wind\nthat struck it down low."
+    },
+    {
+     "ar": "وإن الشمس أحرقت يونان\nفأتى مرة وبقي غضبان\nوقال يارب موتي كان\nخير من حياتي الآن",
+     "en": "The sun burned Jonah,\nand again he grew angry,\nand said, “O Lord, my death would be\nbetter than my life now.”"
+    },
+    {
+     "ar": "نادى الله يونان وقال\nيا يونان ما بالك حزنت في الحال\nعلى شجرة خلقت بالكمال\nوفي ليلة زالت يا إنسان",
+     "en": "God called Jonah and said,\n“Jonah, why are you grieved at once\nover a plant made whole\nthat vanished in a night, O man?”"
+    },
+    {
+     "ar": "لماذا لا أرحم نينوى\nالتي فيها اثني عشرة ربوة\nومواشي أيضاً بالكثرة\nلماذا أهلكها يا إنسان",
+     "en": "“Why should I not have mercy on Nineveh,\nin which there are twelve myriads,\nand many cattle too?\nWhy should I destroy it, O man?\""
+    },
+    {
+     "ar": "لا تعلم يميناً ولا يسار\nلأني إله رؤوف غفار\nأفرح بالخاطئ إذا تاب وصار\nبكل قلبه يا إنسان",
+     "en": "“They do not know right from left;\nfor I am a kind and forgiving God;\nI rejoice over the sinner who repents\nwith all his heart, O man.”"
+    },
+    {
+     "ar": "لا تنسانا نحن الخطاة\nنصرخ نحوك طالبين نجاة\nاقبلنا يا من هو في حضن أباه\nواصنع معنا إحسان",
+     "en": "Do not forget us sinners;\nwe cry to You asking to be saved;\naccept us, O You who are in Your Father's bosom,\nand be good to us."
+    },
+    {
+     "ar": "يا من صلب عنا أجمعين\nأعطنا رحمة يوم الدين\nواجعلنا من أهل اليمين\nفي فردوس نعيم الجنان",
+     "en": "O You who were crucified for us all,\ngive us mercy on the Day of Judgment,\nand count us among those on the right\nin the Paradise of joy."
+    }
+   ]
+  },
+  {
+   "id": "bm-lent-vespers",
+   "title": {
+    "en": "Vespers of the Great Fast",
+    "ar": "عشية الصوم المقدس"
+   },
+   "when": {
+    "keys": [
+     "lentss"
+    ],
+    "weekday": [
+     6
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Vespers of the Great Fast",
+     "ar": "عشية الصوم المقدس"
+    },
+    {
+     "kind": "rubric",
+     "en": "Sung at the Offering of Evening Incense every Saturday of the Fast. By Hegumen Abd El-Messih.",
+     "ar": "تقال في رفع بخور عشية كل سبت. نظم الإيغومانس عبد المسيح."
+    },
+    {
+     "ar": "أنت يارب تعطيني أغراضي\nوتمحو ذنوبي وإثمي الماضي\nوتشفيني من أمراضي\nناي نان إفنوتي أووه ناي نان",
+     "en": "You, O Lord, grant my desires;\nYou blot out my sins and my past guilt,\nand heal me of my sicknesses.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "باكر في وقت الأسحار\nيظهر كوكب يضيء بالأنوار\nشبيه البتول يوحنا البار\nناي نان إفنوتي أووه ناي نان",
+     "en": "Early at the hour of dawn\na star appears, shining with light,\nlike the chaste and righteous John.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "تلاميذ يسوع كانوا سبعين\nكسبعين نخلة موجودين\nفي نص ناموس موسى معدودين\nناي نان إفنوتي أووه ناي نان",
+     "en": "Jesus' disciples were seventy,\nlike the seventy palm trees\nnumbered in the text of Moses' law.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "جمع يسوع تلاميذه الأطهار\nكسبعين نخلة واثني عشر أبيار\nينابيع منهم تجري الأنهار\nناي نان إفنوتي أووه ناي نان",
+     "en": "Jesus gathered His pure disciples,\nlike seventy palms and twelve wells,\nsprings from which rivers flow.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "حلت البيعة على المينا\nومن دمه وجسده يفدينا\nومن ينبوعه يروينا\nناي نان إفنوتي أووه ناي نان",
+     "en": "The Church has come into harbor;\nwith His Blood and Body He redeems us,\nand from His spring He gives us drink.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "خروف دمه على الأبواب\nفخلص الشعب من الأتعاب\nفدانا بدمه ابن الآب\nناي نان إفنوتي أووه ناي نان",
+     "en": "The lamb's blood on the doors\nsaved the people from their troubles;\nthe Son of the Father redeemed us with His Blood.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "دخل موسى بين الجبلين\nبين طور سيناء ورافازين\nوالله تعالى أعطاه لوحين\nناي نان إفنوتي أووه ناي نان",
+     "en": "Moses went between the two mountains,\nbetween Sinai and Rephidim,\nand God Most High gave him two tablets.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "عشرة وصايا في لوحين\nأربعة موجودة في العهدين\nوستة علينا طلب ودين\nناي نان إفنوتي أووه ناي نان",
+     "en": "Ten commandments on two tablets:\nfour are found in both covenants,\nand six are a duty we owe.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "رتب ستة أيام مباح\nإن كنت تاجر أو فلاح\nواليوم السابع فيه ترتاح\nناي نان إفنوتي أووه ناي نان",
+     "en": "He set six days for work,\nwhether you are a merchant or a farmer,\nand on the seventh day you rest.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "رتب الراحة لكل النفوس\nيوم السبت قراءة الناموس\nورفع الختان فوق كل طقوس\nناي نان إفنوتي أووه ناي نان",
+     "en": "He ordained rest for every soul;\non the Sabbath the Law is read,\nand He raised circumcision above all rites.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "زكا أيضاً كان قصير\nوزكا من ماله الكثير\nفزكاه ابن الله القدير\nناي نان إفنوتي أووه ناي نان",
+     "en": "Zacchaeus was short,\nand gave of his great wealth,\nand the mighty Son of God blessed him.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "صانع البدائع صاحب العظمة\nنزل من السماء لأجل الرحمة\nوأنزل زكا عن الكرمة\nناي نان إفنوتي أووه ناي نان",
+     "en": "The Maker of wonders, Lord of majesty,\ncame down from heaven for mercy's sake\nand brought Zacchaeus down from the tree.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "شفوق كالآباء على البنين\nدخل كورة الجرجسيين\nوحل قيود المسجونين\nناي نان إفنوتي أووه ناي نان",
+     "en": "Tender as fathers toward their children,\nHe entered the country of the Gadarenes\nand loosed the chains of the prisoners.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "صعد يسوع لأورشليم\nيوم التجديد تذكار عظيم\nويوم العيد وضع التعليم\nناي نان إفنوتي أووه ناي نان",
+     "en": "Jesus went up to Jerusalem\non the day of Dedication, a great remembrance,\nand on the feast day He set out His teaching.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "صرخ يسوع في الأسطوان\nوقال عن الروح ونهر الإيمان\nينبوع يخرج يروي العطشان\nناي نان إفنوتي أووه ناي نان",
+     "en": "Jesus cried out in the temple porch\nand spoke of the Spirit and the river of faith,\na spring that flows to give the thirsty drink.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "ضرب مثل بصوت مسموع\nكقول يوئيل في هذا الموضوع\nمن صهيون يخرج ينبوع\nناي نان إفنوتي أووه ناي نان",
+     "en": "He told a parable in a voice all could hear,\nas Joel said on this matter:\nfrom Zion a spring will flow.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "طبيب أيضاً طبيب العميان\nصعد إلى بركة الضأن\nوشفى عليل مقعد مرضان\nناي نان إفنوتي أووه ناي نان",
+     "en": "A physician, the physician of the blind,\nHe went up to the Sheep Pool\nand healed a sick and crippled man.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "ظهرت آية غريبة\nبلمس ثيابه العجيبة\nشفى الأمراض العصيبة\nناي نان إفنوتي أووه ناي نان",
+     "en": "A strange sign appeared:\nby touching His wondrous garments\nHe healed the hardest diseases.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "على أيدي الكهنة الرسمية\nتمحى الذنوب والخطية\nبالاعتراف والتوبة النقية\nناي نان إفنوتي أووه ناي نان",
+     "en": "By the hands of the ordained priests\nsins and transgressions are wiped away\nthrough confession and pure repentance.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "أرسل البرص عشرة بالتمام\nللكهنة ليعترفوا بالآثام\nوقد شفيوا من الأسقام\nناي نان إفنوتي أووه ناي نان",
+     "en": "He sent the ten lepers\nto the priests to confess their sins,\nand they were healed of their sickness.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "غريب الجنس رجع بخضوع\nوشكر وخضع للرب يسوع\nوالتسعة زاغوا عن الرجوع\nناي نان إفنوتي أووه ناي نان",
+     "en": "The foreigner came back humbly,\ngave thanks and bowed to the Lord Jesus,\nand the nine turned aside and did not return.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "غابوا تسعة قال الإنجيل\nوالتسعة من شعب إسرائيل\nشعب خائن خان الجميل\nناي نان إفنوتي أووه ناي نان",
+     "en": "Nine went away, the Gospel says,\nand the nine were of the people of Israel,\na faithless people who betrayed kindness.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "في صرفة صيدا كانت امرأة\nعنها قالت التوراة\nقبلت إيليا رجل الله\nناي نان إفنوتي أووه ناي نان",
+     "en": "In Zarephath of Sidon there was a woman,\nof whom the Scripture speaks;\nshe welcomed Elijah, the man of God.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "قبلته الامرأة إليها بحقيق\nإيلياس النبي الصديق\nيوم بارك الزيت والدقيق\nناي نان إفنوتي أووه ناي نان",
+     "en": "The woman truly welcomed\nElijah, the righteous prophet,\non the day he blessed the oil and flour.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "فسر يسوع آية يونان\nوقال ملكة سبأ أتت بالإيمان\nلتسمع من حكمة سليمان\nناي نان إفنوتي أووه ناي نان",
+     "en": "Jesus explained the sign of Jonah,\nand said the Queen of Sheba came in faith\nto hear the wisdom of Solomon.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "قد عيرهم عمانوئيل\nوقال كن أرامل في إسرائيل\nيشبهون أرامل هذا الجيل\nناي نان إفنوتي أووه ناي نان",
+     "en": "Emmanuel rebuked them\nand spoke of the widows in Israel\nwho are like the widows of this generation.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "برص كثيرون كانوا في إسرائيل\nفي أيام إليشع قال الإنجيل\nوما شفي منهم ولا عليل\nناي نان إفنوتي أووه ناي نان",
+     "en": "There were many lepers in Israel\nin the days of Elisha, the Gospel says,\nand not one of them was healed.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "قال وكلامه في الإنجيل\nنعمان غريب وأتى عليل\nوشفاه النبي في إسرائيل\nناي نان إفنوتي أووه ناي نان",
+     "en": "He said, and His words are in the Gospel:\nNaaman, a foreigner, came sick,\nand the prophet in Israel healed him.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "قال عنهم يهوذا البار\nأشجار خريفية بدون أثمار\nوسحاب يسير بغير أمطار\nناي نان إفنوتي أووه ناي نان",
+     "en": "Jude the righteous said of them:\nautumn trees without fruit,\nclouds that pass without rain.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "كرام يغرس البساتين\nجاء إلى شجرة التين\nفلعنها ويبست في ذاك الحين\nناي نان إفنوتي أووه ناي نان",
+     "en": "A vinedresser who plants gardens\ncame to the fig tree;\nHe cursed it, and it withered at once.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "كان شعب اليهود الكفرة\nيشبهون هذه الشجرة\nخريفية وخالية من الثمرة\nناي نان إفنوتي أووه ناي نان",
+     "en": "The unbelieving Jewish people\nwere like this tree,\nautumn-dry and empty of fruit.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "إن كنت يهودي ومؤمن\nومختون في اليوم الثامن\nامضِ وأري نفسك للكاهن\nناي نان إفنوتي أووه ناي نان",
+     "en": "If you are a Jew and a believer,\ncircumcised on the eighth day,\ngo and show yourself to the priest.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "كاهن أيضاً خادم الأسرار\nوخدم في بيعة الأبكار\nدعته البيعة رئيس الأحبار\nناي نان إفنوتي أووه ناي نان",
+     "en": "A priest, a servant of the Mysteries,\nserved in the church of the firstborn;\nthe Church called him the high priest.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "لبس الحلة واشتمل بالنور\nنام وقام وقت السحور\nوقدم الذبيحة والبخور\nناي نان إفنوتي أووه ناي نان",
+     "en": "He put on the vestment and was wrapped in light;\nhe slept and rose before dawn\nand offered the sacrifice and incense.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "مسحه رئيس الأحبار\nبزيت البهجة والوقار\nكما قال داود النبي البار\nناي نان إفنوتي أووه ناي نان",
+     "en": "The high priest anointed him\nwith the oil of gladness and dignity,\nas David the righteous prophet said.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "نام الرئيس في قدس الأقداس\nوقام باكر وقت الأغلاس\nوفوق المذبح صلى القداس\nناي نان إفنوتي أووه ناي نان",
+     "en": "The high priest slept in the Holy of Holies,\nrose early in the dark of dawn,\nand prayed the liturgy on the altar.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "هدوا الهيكل بالتمام\nقال يسوع رب الأنام\nوأنا أقيمه في ثلاثة أيام\nناي نان إفنوتي أووه ناي نان",
+     "en": "“Destroy this temple completely,”\nsaid Jesus, Lord of all,\n“and I will raise it in three days.”\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "هيكل جسده حجاب الناسوت\nتألم به وذاق الموت\nوانبعث بقوة اللاهوت\nناي نان إفنوتي أووه ناي نان",
+     "en": "The temple of His body, the veil of His manhood,\nsuffered and tasted death,\nand rose by the power of the Godhead.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "هيكل طاهر قلب الإنسان\nالمبني على حجر الإيمان\nأفضل من هيكل سليمان\nناي نان إفنوتي أووه ناي نان",
+     "en": "A pure temple is the human heart\nbuilt on the rock of faith,\nbetter than Solomon's temple.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "واضع أيضاً هذا المديح\nالإيغومانس عبد المسيح\nزينة البيعة هو التسبيح\nناي نان إفنوتي أووه ناي نان",
+     "en": "The one who wrote this praise\nis Hegumen Abd El-Messih;\nthe beauty of the Church is praise.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "لأني طلبت توبة نقية\nإن التوبة تمحي الخطية\nالله يعطينا ساعة مرضية\nناي نان إفنوتي أووه ناي نان",
+     "en": "For I asked for pure repentance;\nrepentance wipes away sin;\nmay God give us an acceptable hour.\nHave mercy, O God, and have mercy!"
+    },
+    {
+     "ar": "يارب احفظ البابا بطركنا\nوالأنبا (...) قدوتنا\nوالكهنة وسائر بيعتنا\nناي نان إفنوتي أووه ناي نان",
+     "en": "O Lord, keep the Pope, our patriarch,\nand Abba (…), our example,\nand the priests and all our Church.\nHave mercy, O God, and have mercy!"
+    }
+   ]
+  },
+  {
+   "id": "bm-lent-sat-theotokia",
+   "title": {
+    "en": "Vespers Praises of the Great Fast: Melody on the Saturday Theotokia",
+    "ar": "تسبحة عشية الصوم الكبير: مديح على قطع ثيئوطوكية السبت"
+   },
+   "when": {
+    "keys": [
+     "lentss"
+    ],
+    "weekday": [
+     6
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Vespers Praises of the Great Fast: Melody on the Saturday Theotokia",
+     "ar": "تسبحة عشية الصوم الكبير: مديح على قطع ثيئوطوكية السبت"
+    },
+    {
+     "kind": "rubric",
+     "en": "By Bishop Anba Youannis. A passage is sung after each part of the Theotokia.",
+     "ar": "من نظم الأنبا يوأنس الأسقف. تقال قطعة بعد كل جزء من الثيئوطوكية."
+    },
+    {
+     "cls": "refrain",
+     "ar": "طوبى للرحماء على المساكين\nفإن الرحمة تحل عليهم\nوالمسيح يرحمهم في يوم الدين\nويحل بروح قدسه فيهم",
+     "en": "Blessed are those who are merciful to the poor,\nfor mercy will come upon them;\nChrist will have mercy on them on the Day of Judgment,\nand dwell in them by His Holy Spirit."
+    },
+    {
+     "kind": "heading",
+     "en": "First Passage",
+     "ar": "القطعة الأولى"
+    },
+    {
+     "ar": "الصوم والصلاة يخزيان الشيطان\nوالزهد يهزم طغيانه\nوالمحبة أساس كل البنيان\nوالتواضع يخمد نيرانه",
+     "en": "Fasting and prayer put the devil to shame;\nself-denial defeats his tyranny;\nlove is the foundation of every building,\nand humility puts out his fires."
+    },
+    {
+     "ar": "قال لا تهتموا للغد بشأن\nفإن الغد يهتم بشأنه\nاطلبوا أولاً ملكوت الله\nوهذا كله تزدادونه",
+     "en": "He said, “Do not worry about tomorrow,\nfor tomorrow will care for itself;\nseek first the kingdom of God,\nand all this will be added to you.”"
+    },
+    {
+     "ar": "أعطوا صدقة للمقطوعين\nلتشاركوهم في الميراث\nوكونوا في الإيمان ثابتين\nوتاجروا في العشرة وزنات",
+     "en": "Give alms to the destitute,\nthat you may share their inheritance;\nstand firm in the faith,\nand trade with the ten talents."
+    },
+    {
+     "ar": "أكاليل معدة للفائزين\nفي دار النعيم لابسين تاجات\nوعذاباً مخلداً للجاحدين\nودوداً لا ينام شبه الحيات",
+     "en": "Crowns are ready for those who win,\nwearing them in the house of bliss;\nbut endless torment for those who deny,\nand a worm that never sleeps, like serpents."
+    },
+    {
+     "ar": "لا تكونوا ذوي لسانين\nوالشرائع لا تحابوا فيها\nولا تمشوا أيضاً بوجهين\nفإن الأثمة أعمالهم تخزيهم",
+     "en": "Do not be double-tongued;\ndo not bend the laws for favor;\ndo not walk with two faces,\nfor the wicked are shamed by their deeds."
+    },
+    {
+     "cls": "refrain",
+     "ar": "طوبى للرحماء على المساكين\nفإن الرحمة تحل عليهم\nوالمسيح يرحمهم في يوم الدين\nويحل بروح قدسه فيهم",
+     "en": "Blessed are those who are merciful to the poor,\nfor mercy will come upon them;\nChrist will have mercy on them on the Day of Judgment,\nand dwell in them by His Holy Spirit."
+    },
+    {
+     "kind": "heading",
+     "en": "Second Passage",
+     "ar": "القطعة الثانية"
+    },
+    {
+     "ar": "دواء يبرئ كل الجراحات\nالصوم والرأفة بالمساكين\nمن بعد العماد سيدنا صام\nأربعين يوماً في الجبل كاملين",
+     "en": "A medicine that heals every wound\nis fasting with kindness to the poor;\nafter His baptism our Master fasted\nforty full days on the mountain."
+    },
+    {
+     "ar": "فجاع في الآخر جوعاً بالآلام\nفجسر المجرب وناداه بيقين\nقال له قل للحجارة أنت بكلام\nتصير خبزاً يحيي الجائعين",
+     "en": "At the end He was painfully hungry;\nthe tempter grew bold and called to Him:\n“Tell the stones with a word\nto become bread to feed the hungry.”"
+    },
+    {
+     "ar": "فرشقه سيدنا من فاه\nقال ليس بالخبز يحيا الإنسان\nبل بكل كلام الله\nاهرب من خلفي يا شيطان",
+     "en": "Our Master struck him with His mouth's word:\n“Man does not live by bread alone,\nbut by every word of God;\nget behind Me, Satan.”"
+    },
+    {
+     "ar": "فلما سمع ذا القول دهاه\nوصار ذاهب مثل الدخان\nفخاب أمله وانقطع رجاه\nوصار مخزي مطرود مهان",
+     "en": "When he heard these words he was stunned,\nand vanished like smoke;\nhis hope failed and his expectation was cut off,\nand he was shamed, driven out, humiliated."
+    },
+    {
+     "ar": "لأنه لص سارق مسكين\nوالسهارى لا يسطو عليهم\nبل يجيء للمتغافلين\nفي وسط إشراكه يرميهم",
+     "en": "For he is a wretched thief;\nhe cannot overcome those who keep watch,\nbut comes to the careless\nand throws them into his snares."
+    },
+    {
+     "cls": "refrain",
+     "ar": "طوبى للرحماء على المساكين\nفإن الرحمة تحل عليهم\nوالمسيح يرحمهم في يوم الدين\nويحل بروح قدسه فيهم",
+     "en": "Blessed are those who are merciful to the poor,\nfor mercy will come upon them;\nChrist will have mercy on them on the Day of Judgment,\nand dwell in them by His Holy Spirit."
+    },
+    {
+     "kind": "heading",
+     "en": "Third Passage",
+     "ar": "القطعة الثالثة"
+    },
+    {
+     "ar": "كلام الكتب يحيي الأرواح\nوالوعظ يمحي كل الذنوب\nوالتوبة مرهم لكل جراح\nوالمحبة تستر كل عيوب",
+     "en": "The words of the Scriptures give life to spirits;\npreaching wipes away all sins;\nrepentance is a balm for every wound,\nand love covers every fault."
+    },
+    {
+     "ar": "أما الفضائل والأفراح\nبها يكمل كل المكتوب\nسيدنا هو رضي بسماح\nبالمحبة صار عنا مصلوب",
+     "en": "As for virtues and joys,\nthrough them all that is written is fulfilled;\nour Master willingly agreed\nto be crucified for us in love."
+    },
+    {
+     "ar": "تجنبوا المكسب المذموم\nوصلوا عشية مع باكر\nواكتفوا بالرزق المقسوم\nكما فعل الابن الشاطر",
+     "en": "Avoid shameful gain;\npray in the evening and the morning;\nbe content with the portion given you,\nas the wise son did."
+    },
+    {
+     "ar": "ارفعوا القرابين في كل حين\nبعقل حريص متيقظين\nوكونوا دائماً سهرانين\nولا تتهاونوا في شروط الدين",
+     "en": "Offer the offerings at all times\nwith careful, watchful minds;\nalways stay awake,\nand do not neglect the duties of faith."
+    },
+    {
+     "ar": "والرؤساء لا تشكوا فيهم\nلأنهم عنكم سهرانين\nيصلوا الليل والنهار طالبين\nالنجاة والخلاص من باريهم",
+     "en": "Do not complain of your leaders,\nfor they keep watch for you,\npraying night and day, asking\ntheir Maker for rescue and salvation."
+    },
+    {
+     "cls": "refrain",
+     "ar": "طوبى للرحماء على المساكين\nفإن الرحمة تحل عليهم\nوالمسيح يرحمهم في يوم الدين\nويحل بروح قدسه فيهم",
+     "en": "Blessed are those who are merciful to the poor,\nfor mercy will come upon them;\nChrist will have mercy on them on the Day of Judgment,\nand dwell in them by His Holy Spirit."
+    },
+    {
+     "kind": "heading",
+     "en": "Fourth Passage",
+     "ar": "القطعة الرابعة"
+    },
+    {
+     "ar": "رب الجيوش العلوية\nاتضع ولبس صورة إنسان\nوتكلم مع امرأة سامرية\nقال لها اسقيني فإني عطشان",
+     "en": "The Lord of the armies on high\nhumbled Himself and put on the form of a man;\nHe spoke with a Samaritan woman\nand said, “Give Me a drink, for I am thirsty.”"
+    },
+    {
+     "ar": "قالت له فارغة الهدية\nوليس لك دلواً يا إنسان\nتعالوا انظروا خالق كل برية\nكيف يعطش وهو الديان",
+     "en": "She said to Him, empty of gifts,\n“You have no bucket, sir.”\nCome and see the Creator of all creation:\nhow He thirsts, though He is the Judge."
+    },
+    {
+     "ar": "ربح جزيل وعزاء ونعيم\nمهيأ لمن يعمل صدقات\nحقاً يصير ابن إبراهيم\nبحسب الإيمان والنيات",
+     "en": "Great profit, comfort and bliss\nare ready for the one who gives alms;\ntruly he becomes a son of Abraham\nby his faith and intentions."
+    },
+    {
+     "ar": "ويصير وارث فردوس النعيم\nويشبع من كل الخيرات\nهذا جزاء من يأوي سقيم\nويكسي العرايا في خفيات",
+     "en": "He will inherit the Paradise of joy\nand be filled with every good thing;\nthis is the reward of the one who shelters the sick\nand clothes the naked in secret."
+    },
+    {
+     "ar": "المحبة هي برج حصين\nوكل الفضائل تتممها\nوسراج مضيء لكل الطالبين\nوهو نور يشرق فيهم",
+     "en": "Love is a strong tower\nthat completes every virtue,\na shining lamp for all who seek it,\na light that rises within them."
+    },
+    {
+     "cls": "refrain",
+     "ar": "طوبى للرحماء على المساكين\nفإن الرحمة تحل عليهم\nوالمسيح يرحمهم في يوم الدين\nويحل بروح قدسه فيهم",
+     "en": "Blessed are those who are merciful to the poor,\nfor mercy will come upon them;\nChrist will have mercy on them on the Day of Judgment,\nand dwell in them by His Holy Spirit."
+    },
+    {
+     "kind": "heading",
+     "en": "Fifth Passage",
+     "ar": "القطعة الخامسة"
+    },
+    {
+     "ar": "يسوع ماشياً في الطريق فوافاه\nطيما ابن طيما في الزحمة\nفصاح ارحمني يا ابن الله\nيا إله الرأفة والرحمة",
+     "en": "Jesus was walking on the road,\nand the son of Timaeus met Him in the crowd\nand cried, “Have mercy on me, Son of God,\nGod of kindness and mercy.”"
+    },
+    {
+     "ar": "فتفل على الأرض من فاه\nوطلى به عيني ذلك الأعمى\nوللوقت انفتحت عيناه\nوأبصر النور بعد الظلمة",
+     "en": "He spat on the ground\nand anointed the blind man's eyes;\nat once his eyes were opened,\nand he saw light after darkness."
+    },
+    {
+     "ar": "كم عجائب لسيدنا ظهرت\nوالنازفة منع عنها الجرايان\nوبلمس ثيابه قد طهرت\nوالخاطية قبلها في بيت سمعان",
+     "en": "How many wonders of our Master appeared!\nHe stopped the bleeding woman's flow;\nby touching His garments she was made clean;\nHe received the sinful woman in Simon's house."
+    },
+    {
+     "ar": "والمياه من هيبته انقلبت\nخمراً طيباً وسط الأدنان\nوالأمانة الصحيحة به ثبتت\nوانتشرت في كل البلدان",
+     "en": "At His majesty the water turned\ninto good wine in the jars;\nthe true faith was established in Him\nand spread through every land."
+    },
+    {
+     "ar": "بموته حل الموثوقين\nوأشرق في الظلمة عليهم\nوخلص كل المسبيين\nمن زلة آدم أبيهم",
+     "en": "By His death He freed those in chains,\nshone on them in the darkness,\nand saved all the captives\nfrom the fall of Adam their father."
+    },
+    {
+     "cls": "refrain",
+     "ar": "طوبى للرحماء على المساكين\nفإن الرحمة تحل عليهم\nوالمسيح يرحمهم في يوم الدين\nويحل بروح قدسه فيهم",
+     "en": "Blessed are those who are merciful to the poor,\nfor mercy will come upon them;\nChrist will have mercy on them on the Day of Judgment,\nand dwell in them by His Holy Spirit."
+    },
+    {
+     "kind": "heading",
+     "en": "Sixth Passage",
+     "ar": "القطعة السادسة"
+    },
+    {
+     "ar": "واظبوا على الكنائس واتلوا القراءة\nودقوا صدوركم في الصلوات\nوأي إنسان لا يحب أخاه\nفهو كائن في وسط الظلمات",
+     "en": "Be faithful to the churches and recite the readings;\nbeat your breasts in the prayers;\nwhoever does not love his brother\nlives in the midst of darkness."
+    },
+    {
+     "ar": "قول الرسائل يا ما أحلاه\nألذ من شهد الخلايات\nبولس رد به كل عصاه\nأحرار وعبيد ذكور وإناث",
+     "en": "How sweet the words of the Epistles,\nsweeter than honey from the comb;\nby them Paul turned back all who disobeyed,\nfree and slave, men and women."
+    },
+    {
+     "ar": "بيت العبادة والإرشاد\nالبيعة الأرثوذكسية\nبيت الملائكة والأجناد\nبيت الأمة النصرانية",
+     "en": "The house of worship and guidance\nis the Orthodox Church,\nthe house of angels and hosts,\nthe house of the Christian people."
+    },
+    {
+     "ar": "موضوع لنا فيها ماء وزاد\nلأجل خلاص البشرية\nيذكر عنه نشيد الأنشاد\nفي المواعظ والدسقولية",
+     "en": "In her are water and food for us\nfor the salvation of mankind;\nthe Song of Songs speaks of it,\nin the homilies and the Didascalia."
+    },
+    {
+     "ar": "أم الأولاد تفرح بالبنين\nيكونوا عطاشى ترويهم\nوأوعيتها دائماً ملآنين\nوالقائمين فيها تسقيهم",
+     "en": "A mother of children rejoices in her sons;\nwhen they thirst she gives them drink;\nher vessels are always full,\nand she gives drink to all who dwell in her."
+    },
+    {
+     "cls": "refrain",
+     "ar": "طوبى للرحماء على المساكين\nفإن الرحمة تحل عليهم\nوالمسيح يرحمهم في يوم الدين\nويحل بروح قدسه فيهم",
+     "en": "Blessed are those who are merciful to the poor,\nfor mercy will come upon them;\nChrist will have mercy on them on the Day of Judgment,\nand dwell in them by His Holy Spirit."
+    },
+    {
+     "kind": "heading",
+     "en": "Seventh Passage",
+     "ar": "القطعة السابعة"
+    },
+    {
+     "ar": "أحبوا الأعداء وسامحوا إخوتكم\nلتصيروا بنين لله المتعال\nوباركوا على من يشتمكم\nكما قال في الإنجيل بكمال",
+     "en": "Love your enemies and forgive your brothers,\nthat you may be children of God Most High;\nbless those who curse you,\nas He said fully in the Gospel."
+    },
+    {
+     "ar": "لا تقاوموا من يطردكم\nلأن الشر آخره قتال\nولا تدعوا شيئاً يشغلكم\nعن ملك نعيم المجد المتعال",
+     "en": "Do not resist those who drive you out,\nfor the end of evil is killing;\nlet nothing distract you\nfrom the kingdom of the bliss of the glory on high."
+    },
+    {
+     "ar": "من يعمل خيراً يلقاه\nيوم القيامة في السموات\nومن يعمل شراً يا شقاه\nدائماً يقاسي في عقوبات",
+     "en": "Whoever does good will find it\non the day of resurrection in heaven;\nwhoever does evil, how wretched he is!\nHe suffers in punishment always."
+    },
+    {
+     "ar": "خف إلهك واعمل وصاياه\nوهو ينجيك من الآفات\nومن نصب الموت بين عيناه\nهانت عليه كل الأشياء",
+     "en": "Fear your God and keep His commandments,\nand He will save you from harm;\nwhoever keeps death before his eyes\nfinds everything else easy to let go."
+    },
+    {
+     "ar": "افتقدوا إخوتكم المحبوسين\nوحنوا بالشفقة عليهم\nفي المصائب كونوا لهم مشاركين\nفإن الأعضاء تساعد بعضهم",
+     "en": "Visit your brothers in prison;\nbe gentle and kind to them;\nshare with them in their troubles,\nfor the members help one another."
+    },
+    {
+     "cls": "refrain",
+     "ar": "طوبى للرحماء على المساكين\nفإن الرحمة تحل عليهم\nوالمسيح يرحمهم في يوم الدين\nويحل بروح قدسه فيهم",
+     "en": "Blessed are those who are merciful to the poor,\nfor mercy will come upon them;\nChrist will have mercy on them on the Day of Judgment,\nand dwell in them by His Holy Spirit."
+    },
+    {
+     "kind": "heading",
+     "en": "Eighth Passage",
+     "ar": "القطعة الثامنة"
+    },
+    {
+     "ar": "نعم ما أحلى طعم الصلوات\nأحلى من عسل الأقراص\nداخل فمي كسكر نبات\nوهي أجمل من حلل الأعراس",
+     "en": "Yes, how sweet is the taste of prayers,\nsweeter than honey from the comb,\nlike sugar in my mouth,\nmore beautiful than wedding garments."
+    },
+    {
+     "ar": "منها يفيض ينبوع البركات\nكقول داويد بي إبروفيتيس\nوهي تكمل القداسات\nوبها تحيا كل نفوس",
+     "en": "From them a spring of blessings flows,\nas David the prophet said;\nthey complete the liturgies,\nand by them every soul lives."
+    },
+    {
+     "ar": "يهوذا اللعين بعد ما صار\nأتاه الشيطان وصبح مفقود\nومضى إلى القوم الأشرار\nوتآمر معهم على المعبود",
+     "en": "After cursed Judas became\na vessel for the devil, he was lost;\nhe went to the wicked people\nand plotted with them against the One worshipped."
+    },
+    {
+     "ar": "في دار الولاية عقله انحدار\nوأخذ ثلاثين فضة بعدود\nوانشطب اسمه دون الأبرار\nوصار من مرتبته مطرود",
+     "en": "In the governor's house his mind fell low;\nhe took thirty counted pieces of silver;\nhis name was struck from among the righteous,\nand he was cast out of his office."
+    },
+    {
+     "ar": "بحب الفضة عدم الدارين\nوالراغبين فيها تعميهم\nحنانيا وسفيرة الطماعين\nدعا بطرس قد حاق فيهم",
+     "en": "Through love of silver he lost both worlds;\nit blinds those who desire it;\nthe greedy Ananias and Sapphira:\nPeter's word fell upon them."
+    },
+    {
+     "cls": "refrain",
+     "ar": "طوبى للرحماء على المساكين\nفإن الرحمة تحل عليهم\nوالمسيح يرحمهم في يوم الدين\nويحل بروح قدسه فيهم",
+     "en": "Blessed are those who are merciful to the poor,\nfor mercy will come upon them;\nChrist will have mercy on them on the Day of Judgment,\nand dwell in them by His Holy Spirit."
+    },
+    {
+     "kind": "heading",
+     "en": "Ninth Passage",
+     "ar": "القطعة التاسعة"
+    },
+    {
+     "ar": "اذكرني يارب في ملكوتك\nكما ذكرت يوسف ونيقوديموس\nواللص اليمين سمع صوتك\nالقائل امضِ إلى الفردوس",
+     "en": "Remember me, O Lord, in Your kingdom,\nas You remembered Joseph and Nicodemus,\nand the thief on the right heard Your voice\nsaying, “Go into Paradise.”"
+    },
+    {
+     "ar": "يا من أحييتنا بصلبوتك\nاخزِ عنا بي ذيافلوس\nواحفظنا بقوة لاهوتك\nبصلاة مريم تي بارثينوس",
+     "en": "O You who gave us life by Your Cross,\ndrive the devil away from us in shame,\nand keep us by the power of Your Godhead,\nthrough the prayers of Mary the Virgin."
+    },
+    {
+     "ar": "شعب المسيح يكون في سلام\nمشمول بالنعمة الإلهية\nيا طبيب المرضى والأسقام\nطهرنا من كل خطية",
+     "en": "May the people of Christ be in peace,\nwrapped in divine grace;\nO Physician of the sick and suffering,\ncleanse us from every sin."
+    },
+    {
+     "ar": "يا من قبل عنا الآلام\nوصلب بين لصين حرامية\nاذكرنا في يوم الزحام\nوهبنا ملكوتك الأبدية",
+     "en": "O You who accepted sufferings for us\nand were crucified between two thieves,\nremember us on the crowded Day\nand give us Your eternal kingdom."
+    },
+    {
+     "ar": "البابا بطركنا عمود الدين\nوالأساقفة والكهنة بأجمعهم\nوالبنين والأخوة والوالدين\nومرضى البيعة اشفيهم",
+     "en": "The Pope, our patriarch, pillar of the faith,\nthe bishops and all the priests,\nchildren, brothers and parents:\nand heal the sick of the Church."
+    },
+    {
+     "ar": "ونسأل من ربنا يسوع\nأن يجعل دعاءنا مسموع\nونتضرع إليه بكل خشوع\nلنفوز بنعيمه السرمدية",
+     "en": "We ask our Lord Jesus\nto let our prayer be heard;\nwe plead with Him in all reverence\nto win His everlasting bliss."
+    },
+    {
+     "cls": "refrain",
+     "ar": "طوبى للرحماء على المساكين\nفإن الرحمة تحل عليهم\nوالمسيح يرحمهم في يوم الدين\nويحل بروح قدسه فيهم",
+     "en": "Blessed are those who are merciful to the poor,\nfor mercy will come upon them;\nChrist will have mercy on them on the Day of Judgment,\nand dwell in them by His Holy Spirit."
     }
    ]
   }

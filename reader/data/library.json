@@ -15839,6 +15839,30 @@
         "ar": "عيد التجلي"
       },
       "heads": []
+    },
+    "bm-ninevites": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Fast of the Ninevites",
+        "ar": "صوم أهل نينوى"
+      },
+      "heads": []
+    },
+    "bm-lent-vespers": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Vespers of the Great Fast",
+        "ar": "عشية الصوم المقدس"
+      },
+      "heads": []
+    },
+    "bm-lent-sat-theotokia": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Vespers Praises of the Great Fast: Melody on the Saturday Theotokia",
+        "ar": "تسبحة عشية الصوم الكبير: مديح على قطع ثيئوطوكية السبت"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18392,6 +18416,26 @@
         }
       ]
     },
+    "bm-ch-lent": {
+      "id": "bm-ch-lent",
+      "title": {
+        "en": "The Great and Holy Fast",
+        "ar": "الصوم الكبير المقدس"
+      },
+      "icon": "melodies",
+      "view": "list",
+      "items": [
+        {
+          "doc": "bm-ninevites"
+        },
+        {
+          "doc": "bm-lent-vespers"
+        },
+        {
+          "doc": "bm-lent-sat-theotokia"
+        }
+      ]
+    },
     "book-melodies": {
       "id": "book-melodies",
       "title": {
@@ -18409,6 +18453,9 @@
         },
         {
           "node": "bm-ch-feasts"
+        },
+        {
+          "node": "bm-ch-lent"
         }
       ]
     }

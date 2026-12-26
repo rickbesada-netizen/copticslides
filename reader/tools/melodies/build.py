@@ -20,10 +20,10 @@ for m in chapters:
     for x in m.MEL:
         rows = [{'kind': 'heading', 'en': x['en'], 'ar': x['ar']}]
         if x.get('rubric'): rows.append({'kind': 'rubric', 'en': x['rubric'][0], 'ar': x['rubric'][1]})
-        rows += x.get('intro', [])
         R = x.get('refrain')
         ref = lambda: {'cls': 'refrain', 'ar': R[0], 'en': R[1], **({'cop': R[2]} if len(R) > 2 else {})}
         if R: rows.append(ref())
+        rows += x.get('intro', [])
         n = x.get('every', 0)
         for i, v in enumerate(x['verses'], 1):
             r = {'ar': v[0], 'en': v[1]}
