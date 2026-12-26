@@ -2941,6 +2941,485 @@
      "en": "And may the Church be at peace through you,\nkept always, O Mary,\nshielded by your intercession,\nguarded all its days."
     }
    ]
+  },
+  {
+   "id": "bm-circumcision",
+   "title": {
+    "en": "The Feast of the Circumcision",
+    "ar": "عيد الختان المجيد"
+   },
+   "when": {
+    "keys": [
+     "circumcision"
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "The Feast of the Circumcision",
+     "ar": "عيد الختان المجيد"
+    },
+    {
+     "kind": "rubric",
+     "en": "6 Tobi. By Hegumen Abdelmesih Al-Masoody.",
+     "ar": "٦ طوبة. من نظم القمص عبد المسيح المسعودي."
+    },
+    {
+     "ar": "المجد لله المولود\nفي بيت لحم مدينة داود\nالذي أتى وأوفى الموعود\nإفشوب إيروف إمبي سيفي",
+     "en": "Glory to God who was born\nin Bethlehem, the city of David,\nwho came and kept the promise:\nHe accepted circumcision."
+    },
+    {
+     "ar": "بدأ الرب بناموس الختان\nوجعله عهداً مع كل إنسان\nوقد دعاه خاتم الإيمان\nإفشوب إيروف إمبي سيفي",
+     "en": "The Lord began the law of circumcision\nand made it a covenant with every man,\nand called it the seal of faith:\nHe accepted circumcision."
+    },
+    {
+     "ar": "تفضل الملك من بلاطه\nوتجلى داخل قماطه\nونور وحياة قد أحاطه\nإفشوب إيروف إمبي سيفي",
+     "en": "The King graciously left His palace\nand was revealed within His swaddling clothes,\nwith light and life surrounding Him:\nHe accepted circumcision."
+    },
+    {
+     "ar": "جاء أيضاً ملء الزمان\nوتجسد وصار إنسان\nوقد دخل بيت الختان\nإفشوب إيروف إمبي سيفي",
+     "en": "He came at the fullness of time,\ntook flesh and became man,\nand entered the house of circumcision:\nHe accepted circumcision."
+    },
+    {
+     "ar": "حينئذ حمله الكاهن سمعان\nوطاف به مذبح القربان\nوقد قدس موضع الغفران\nإفشوب إيروف إمبي سيفي",
+     "en": "Then Simeon the priest carried Him\nand went round the altar of offering,\nand hallowed the place of forgiveness:\nHe accepted circumcision."
+    },
+    {
+     "ar": "ختنوه أيضاً طاعة وتعظيم\nوكمل عهد الأب إبراهيم\nوأيضاً الناموس القديم\nإفشوب إيروف إمبي سيفي",
+     "en": "They circumcised Him in obedience and honor,\nand He fulfilled the covenant of father Abraham\nand also the old law:\nHe accepted circumcision."
+    },
+    {
+     "ar": "دمه أيضاً غالي وثمين\nترياق وقطف البساتين\nموجود في حق الناردين\nإفشوب إيروف إمبي سيفي",
+     "en": "His blood is costly and precious,\na healing balm, the harvest of gardens,\nfound in a jar of spikenard:\nHe accepted circumcision."
+    },
+    {
+     "ar": "ذخيرة مكنونة في الإنجيل\nهي حنة ابنة فنوئيل\nكانت تتكلم في إسرائيل\nإفشوب إيروف إمبي سيفي",
+     "en": "A treasure hidden in the Gospel:\nAnna, the daughter of Phanuel,\nwho spoke in Israel:\nHe accepted circumcision."
+    },
+    {
+     "ar": "رسول أرسله رب الجنود\nوقد دخل جنينة داود\nفقطف فخر العنقود\nإفشوب إيروف إمبي سيفي",
+     "en": "A messenger sent by the Lord of hosts\nentered the garden of David\nand picked the finest cluster:\nHe accepted circumcision."
+    },
+    {
+     "ar": "زرع شجرة الأب إسحق\nفي بستان أرض الميثاق\nطرحت طيباً مع ترياق\nإفشوب إيروف إمبي سيفي",
+     "en": "He planted the tree of father Isaac\nin the garden of the land of the covenant;\nit gave fragrance and healing balm:\nHe accepted circumcision."
+    },
+    {
+     "ar": "سقت أيضاً البتول مريم\nبذور عبير شجرة البلسم\nوصارت دواء مرهم\nإفشوب إيروف إمبي سيفي",
+     "en": "The Virgin Mary also watered\nthe fragrant seeds of the balsam tree,\nand it became a healing ointment:\nHe accepted circumcision."
+    },
+    {
+     "ar": "شجرة في عدن الأصول\nمزروعة في أرض البتول\nفي طريق عبر الوصول\nإفشوب إيروف إمبي سيفي",
+     "en": "A tree in Eden of old,\nplanted in the Virgin's land,\non the way that leads across:\nHe accepted circumcision."
+    },
+    {
+     "ar": "صدق أيضاً ناموس التوراة\nكل ذكر بكر الإمرأة\nيدعى قدوس الله\nإفشوب إيروف إمبي سيفي",
+     "en": "The law of the Torah also said:\nevery firstborn male\nshall be called holy to God:\nHe accepted circumcision."
+    },
+    {
+     "ar": "ضيعة في ملك السلطان\nمن داخل حوض الإيمان\nيفتخروا بقطع الختان\nإفشوب إيروف إمبي سيفي",
+     "en": "An estate in the Sovereign's realm,\nwithin the fold of faith,\nboasts in the cutting of circumcision:\nHe accepted circumcision."
+    },
+    {
+     "ar": "طغمات أيضاً عسكر وجنود\nوأربعة وعشرين قسيس شهود\nاليوم قد شهدوا للمولود\nإفشوب إيروف إمبي سيفي",
+     "en": "The ranks, the armies and hosts,\nand the twenty-four presbyters as witnesses,\ntoday bore witness to the Child:\nHe accepted circumcision."
+    },
+    {
+     "ar": "ظهرت أيضاً الشهود\nبقيثارات وألحان داود\nوسبحوا بالأرغن والعود\nإفشوب إيروف إمبي سيفي",
+     "en": "The witnesses appeared,\nwith harps and the songs of David,\nand praised with organ and lute:\nHe accepted circumcision."
+    },
+    {
+     "ar": "عزم أيضاً الملك المخدوم\nوكمل أمره المرسوم\nناموس الختان في البيعة يدوم\nإفشوب إيروف إمبي سيفي",
+     "en": "The King who is served resolved\nand fulfilled His ordained command:\nthe law of circumcision endures in the Church:\nHe accepted circumcision."
+    },
+    {
+     "ar": "غريب أيضاً وجابي عشار\nوكاتب جميع الأبكار\nليأخذ منهم الدينار\nإفشوب إيروف إمبي سيفي",
+     "en": "A stranger, a tax collector,\nwho registered all the firstborn,\nto take from them the coin:\nHe accepted circumcision."
+    },
+    {
+     "ar": "غلط أيضاً هذا العشار\nإذ سأل الملك الجبار\nوهو يسوع رئيس الأحبار\nإفشوب إيروف إمبي سيفي",
+     "en": "This tax collector erred\nwhen he asked the mighty King,\nJesus, the High Priest:\nHe accepted circumcision."
+    },
+    {
+     "ar": "فريضة وعادة أبوية\nوأنعام ورسوم ناموسية\nدفع عن الناسوتية\nإفشوب إيروف إمبي سيفي",
+     "en": "A duty and a custom of the fathers,\ngifts and fees of the law,\nHe paid for His manhood:\nHe accepted circumcision."
+    },
+    {
+     "ar": "قد جاء الرب يسوع\nفختن بطاعة وخضوع\nوكمل الناموس المشروع\nإفشوب إيروف إمبي سيفي",
+     "en": "The Lord Jesus came\nand was circumcised in obedience and humility,\nand fulfilled the given law:\nHe accepted circumcision."
+    },
+    {
+     "ar": "كان إنسان بأورشليم\nرجل طاهر ذو قلب سليم\nويصنع كل المستقيم\nإفشوب إيروف إمبي سيفي",
+     "en": "There was a man in Jerusalem,\na pure man with a sound heart,\nwho did all that is right:\nHe accepted circumcision."
+    },
+    {
+     "ar": "كاهن كبير في الأيام\nنطق بالروح ونطق بالإلهام\nأطلق عبدك بسلام\nإفشوب إيروف إمبي سيفي",
+     "en": "A priest advanced in days\nspoke by the Spirit and by inspiration:\n“Let Your servant depart in peace”:\nHe accepted circumcision."
+    },
+    {
+     "ar": "ليلة ختان المسيح\nكان بلبل في البيعة يصيح\nهو بولس الفصيح\nإفشوب إيروف إمبي سيفي",
+     "en": "On the night of Christ's circumcision\na nightingale sang in the Church:\nit is Paul the eloquent:\nHe accepted circumcision."
+    },
+    {
+     "ar": "من فم الأطفال الرضعان\nقال النبي داود بالألحان\nقد ددت سبحاً يوم الختان\nإفشوب إيروف إمبي سيفي",
+     "en": "“Out of the mouth of infants and babes,”\nsaid David the prophet in song;\nYou prepared praise on the day of circumcision:\nHe accepted circumcision."
+    },
+    {
+     "ar": "نار في داخل الميثاق\nحرقت قلب المشتاق\nإبراهيم قد ختن إسحق\nإفشوب إيروف إمبي سيفي",
+     "en": "A fire within the covenant\nburned in the longing heart:\nAbraham circumcised Isaac:\nHe accepted circumcision."
+    },
+    {
+     "ar": "هوشع هو نبي معدود\nقال في وعد هو موجود\nأن يسوع يمضي ويعود\nإفشوب إيروف إمبي سيفي",
+     "en": "Hosea, a prophet counted among them,\nspoke of a promise that stands:\nthat Jesus would go and return:\nHe accepted circumcision."
+    },
+    {
+     "ar": "هوذا من مصر دعوت ابني\nلكي يعود هو ويبني\nبيعة وبدمه لها يقتني\nإفشوب إيروف إمبي سيفي",
+     "en": "“Out of Egypt I called My Son,”\nthat He might return and build\na Church, and buy it with His blood:\nHe accepted circumcision."
+    },
+    {
+     "ar": "يا يسوع احفظ البابا بطركنا\nوأنبا (...) أسقفنا\nوبصلواتهم احفظنا\nإفشوب إيروف إمبي سيفي",
+     "en": "O Jesus, keep the Pope, our patriarch,\nand Abba (…), our bishop,\nand keep us through their prayers:\nHe accepted circumcision."
+    },
+    {
+     "ar": "يا يسوع احفظ كهنتنا\nوكل أفراد شمامستنا\nوكافة أبناء طائفتنا\nإفشوب إيروف إمبي سيفي",
+     "en": "O Jesus, keep our priests\nand every one of our deacons\nand all the children of our community:\nHe accepted circumcision."
+    }
+   ]
+  },
+  {
+   "id": "bm-theophany-paramoun",
+   "title": {
+    "en": "John, Son of Zacharias: A Hymn for the Paramoun of the Theophany",
+    "ar": "يوحنا ابن زكريا: لحن برمون الغطاس"
+   },
+   "when": {
+    "eveOf": "theophany"
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "John, Son of Zacharias: A Hymn for the Paramoun of the Theophany",
+     "ar": "يوحنا ابن زكريا: لحن برمون الغطاس"
+    },
+    {
+     "kind": "rubric",
+     "en": "Sung in the tune of “Je aksmarowout” (Standard Days) or “Anok nim”.",
+     "ar": "يقال بلحن \"جي أك إسماروؤت\" (الأيام العادية) أو \"أنوك نيم\"."
+    },
+    {
+     "ar": "يوحنا ابن زكريا،\nتكلموا عنك،\nتلاميذ الرب،\nفي الإنجيل المقدس قائلين.",
+     "en": "John son of Zacharias:\nthe disciples of the Lord\nspoke of you\nin the holy Gospel, saying,",
+     "cop": "Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁⲭⲁⲣⲓⲁⲥ: ⲁⲩⲥⲁϫⲓ ⲉⲑⲃⲏⲧϥ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ:\nⲛ̀ϫⲉ ⲛⲓⲙⲁⲑⲏⲧⲏⲥ ⲛ̀ⲧⲉ Ⲡ⳪: ϧⲉⲛ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉⲑⲟⲩ."
+    },
+    {
+     "ar": "\"إنه لم يقم،\nبين كل مواليد النساء،\nأعظم من يوحنا المعمدان،\nابن زكريا.\"",
+     "en": "“Among all born of women\nnone has arisen\ngreater than John the Baptist,\nthe son of Zacharias.”",
+     "cop": "Ϫⲉ ⲙ̀ⲡⲉⲥⲧⲱⲛϥ ϧⲉⲛ ⲛⲓϫⲓⲛⲙⲓⲥⲓ: ⲛ̀ⲧⲉ ⲛⲓϩⲓⲟⲙⲓ ⲧⲏⲣⲟⲩ:\nⲉ̀ϩⲟⲧⲉ Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥϯⲱⲙⲥ: ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁⲭⲁⲣⲓⲁⲥ."
+    },
+    {
+     "ar": "يوحنا السابق،\nأشعياء تكلم عنه،\n\"ها صوت صارخ في البرية،\nأعدوا طريق الرب الله.\"",
+     "en": "John the Forerunner:\nIsaiah spoke of him:\n“A voice crying in the wilderness:\nprepare the way of the Lord God.”",
+     "cop": "Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲡ̀ⲣⲟⲇ̀ⲣⲟⲙⲟⲥ: Ⲏⲥⲁⲏⲁⲥ ⲥⲁϫⲓ ⲉⲑⲃⲏⲧϥ: ϫⲉ ϯⲥ̀ⲙⲏ ⲙ̀ⲡⲉⲧⲱϣ\nⲉ̀ⲃⲟⲗ ϩⲓⲡ̀ϣⲁϥⲉ: ϫⲉ ⲥⲉⲃⲧⲉ ⲫ̀ⲙⲱⲓⲧ ⲙ̀Ⲡ⳪ Ⲫ̀ⲛⲟⲩϯ."
+    },
+    {
+     "ar": "يوحنا المعمدان،\nسرور البراري،\nوفرح الأردن،\nالمنادي بالخشوع.",
+     "en": "John the Baptist,\nthe gladness of the wilderness\nand the joy of the Jordan,\nthe herald of reverence.",
+     "cop": "Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲃⲁⲡⲧⲓⲥⲧⲏⲥ: ⲡⲉⲣⲟⲩⲟⲧ ⲛ̀ⲧⲉ ⲛⲓϣⲁϥⲉⲩ: ⲟⲩⲟϩ ⲫ̀ⲣⲁϣⲓ ⲛ̀ⲧⲉ\nⲡⲓⲒⲟⲣⲇⲁⲛⲏⲥ: ⲡⲓⲕⲏⲣⲓⲝ ⲛ̀ⲧⲉ ϯⲙⲉⲧⲉⲩⲥⲉⲃⲏⲥ."
+    },
+    {
+     "ar": "يوحنا كاهن الله،\nنسيب المسيح،\nوابن الكاهن،\nابن العاقر.",
+     "en": "John, the priest of God,\nthe kinsman of Christ,\nthe son of the priest,\nthe son of the barren one.",
+     "cop": "Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲟⲩⲏⲃ ⲛ̀ⲧⲉ Ⲫ︦ϯ: ⲡⲓⲥⲩⲅⲅⲉⲛⲏⲥ ⲛ̀ⲧⲉ Ⲡⲭ︦ⲥ︦:\nⲟⲩⲟϩ ⲡ̀ϣⲏⲣⲓ ⲙ̀ⲡⲓⲟⲩⲏⲃ: ⲡ̀ϣⲏⲣⲓ ⲛ̀ϯⲁϭⲣⲏⲛ."
+    },
+    {
+     "ar": "يوحنا المعمدان،\nنبي العلي،\nذو الاسم المكرم،\nأكثر من الأنبياء كلهم.",
+     "en": "John the Baptist,\nthe prophet of the Most High,\nwhose name is honored\nabove all the prophets.",
+     "cop": "Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥϯⲱⲙⲥ: ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲛ̀ⲧⲉ ⲫⲏⲉⲧϭⲟⲥⲓ:\nⲫⲁ ⲡⲓⲣⲁⲛ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ: ⲉ̀ϩⲟⲧⲉ ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲧⲏⲣⲟⲩ."
+    },
+    {
+     "ar": "في وقت الساعة التاسعة،\nليلاً أتى،\nمخلصنا يسوع المسيح،\nإلى يوحنا السابق.",
+     "en": "At the ninth hour\nof the night\nour Savior Jesus Christ came\nto John the Forerunner.",
+     "cop": "Ϧⲉⲛ ⲫ̀ⲛⲁⲩ ⲛ̀ϫⲡ ⲯⲓⲧ (ⲑ): ⲛ̀ⲧⲉ ⲡⲓⲉ̀ϫⲱⲣϩ: ⲁϥⲓ̀ ⲛ̀ϫⲉ ⲡⲉⲛⲤⲱⲧⲏⲣ\nⲒⲎⲤ Ⲡⲭ︦ⲥ︦: ϣⲁ Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲡ̀ⲣⲟⲇ̀ⲣⲟⲙⲟⲥ."
+    },
+    {
+     "ar": "تكلم المسيح معه،\nقائلاً بوداعة،\n\"قم معي يا يوحنا،\nإلى مياه الأردن.\"",
+     "en": "Christ spoke with him\nin meekness, saying,\n“Arise with Me, O John,\nto the waters of the Jordan.”",
+     "cop": "Ⲁϥⲥⲁϫⲓ ⲛⲉⲙⲁϥ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϧⲉⲛ ⲟⲩⲙⲉⲧⲣⲉⲙⲣⲁⲩϣ: ⲛ̀ϫⲉ Ⲡⲭ︦ⲥ︦ ϫⲉ ⲧⲱⲛⲕ\nⲛⲉⲙⲏⲓ ⲱ̀ Ⲓⲱⲁⲛⲛⲏⲥ: ϣⲁ ⲛⲓⲙⲱⲟⲩ ⲛ̀ⲧⲉ ⲡⲓⲒⲟⲣⲇⲁⲛⲏⲥ."
+    },
+    {
+     "ar": "أنا يسوع ابن الله،\nأنت يوحنا ابن زكريا،\nأنا يسوع ابن العذراء،\nأنت يوحنا ابن أليصابات.",
+     "en": "“I am Jesus, the Son of God;\nyou are John, the son of Zacharias;\nI am Jesus, the Son of the Virgin;\nyou are John, the son of Elizabeth.”",
+     "cop": "Ⲁ̀ⲛⲟⲕ ⲡⲉ ⲒⲎⲤ ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫ︦ϯ: ⲛ̀ⲑⲟⲕ ⲡⲉ Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁⲭⲁⲣⲓⲁⲥ:\nⲀ̀ⲛⲟⲕ ⲡⲉ ⲒⲎⲤ ⲡ̀ϣⲏⲣⲓ ⲛ̀ϯⲠⲁⲣⲑⲉⲛⲟⲥ: ⲛ̀ⲑⲟⲕ ⲡⲉ Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲉⲗⲓⲥⲁⲃⲉⲧ."
+    },
+    {
+     "ar": "قال له يوحنا: \"يارب أنا،\nلست مستحقاً أن أعمدك\"،\nقال له: \"ينبغي أن نكمل،\nكل بر، أطعني.\"",
+     "en": "John said, “O Lord,\nI am not worthy to baptize You.”\nJesus said, “We must fulfill\nall righteousness; listen to Me.”",
+     "cop": "Ⲡⲉϫⲉ Ⲓⲱⲁⲛⲛⲏⲥ ϫⲉ Ⲡ⳪ ⲁ̀ⲛⲟⲕ: ⲉⲧⲉⲙ̀ⲡ̀ϣⲁ ⲁⲛ ⲉ̀ϯⲱⲙⲥ ⲙ̀ⲙⲟⲕ:\nⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ϩⲱⲧ ⲉ̀ⲧⲉⲛϫⲱⲕ: ⲙ̀ⲙⲉⲑⲙⲏⲓ ⲛⲓⲃⲉⲛ ⲥⲱⲧⲉⲙ ⲛ̀ⲥⲱⲓ."
+    },
+    {
+     "ar": "اشفع فينا، أيها السابق،\nالصابغ، يوحنا المعمدان،\nليغفر لنا خطايانا.",
+     "en": "Intercede on our behalf,\nO forerunner and baptizer, John the Baptist,\nthat He may forgive us our sins.",
+     "cop": "Ⲁ̀ⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲡ̀ⲣⲟⲇ̀ⲣⲟⲙⲟⲥ ⲙ̀ⲃⲁⲡⲧⲓⲥⲧⲏⲥ:\nⲒⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥϯⲱⲙⲥ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ."
+    }
+   ]
+  },
+  {
+   "id": "bm-theophany-matins",
+   "title": {
+    "en": "Matins of the Theophany",
+    "ar": "باكر عيد الغطاس المجيد"
+   },
+   "when": {
+    "dayOf": "theophany"
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Matins of the Theophany",
+     "ar": "باكر عيد الغطاس المجيد"
+    },
+    {
+     "kind": "rubric",
+     "en": "Sung after the Doxologies of the Theophany.",
+     "ar": "تقال بعد ذوكصولوجيات الغطاس."
+    },
+    {
+     "kind": "heading",
+     "en": "First Passage",
+     "ar": "القطعة الأولى"
+    },
+    {
+     "ar": "المجد لك يارب الصباؤوت\nيا متعالياً عن الأبصار\nيا من أشرقت بالناسوت\nوأظهرت لنا سامي الأسرار",
+     "en": "Glory to You, O Lord of Hosts,\nexalted beyond all sight,\nwho shone forth in the flesh\nand showed us the loftiest mysteries."
+    },
+    {
+     "ar": "ومنحتنا خيرات الملكوت\nووشحت نفوسنا بالأنوار\nوأرشدتنا لسر اللاهوت\nبظهورك الذي أنار الأبصار",
+     "en": "You gave us the good things of the kingdom,\nclothed our souls with light,\nand guided us to the mystery of the Godhead\nby Your appearing, which lit our eyes."
+    },
+    {
+     "ar": "قد كنا في الظلمة حائرين\nمتقلبين في الآثام\nولرجس الأوثان خاضعين\nلا عهد لنا ولا نظام",
+     "en": "We were lost in darkness,\ntossed about in sins,\nbowing to the filth of idols,\nwith no covenant and no order;"
+    },
+    {
+     "ar": "ليس لنا ناموس تجعلنا خاشعين\nولا أحكام\nفي ظل الموت مقيمين\nتابعين لهوى الأجسام",
+     "en": "we had no law to make us reverent,\nno commandments;\nwe dwelt in the shadow of death,\nfollowing the desires of the body."
+    },
+    {
+     "ar": "فظهر ابن العلي الكلمة\nوأوضح لنا السبيل الرشيد\nورفع عنا حجب الظلمة\nوأعاد نفوسنا بالتجديد",
+     "en": "Then the Son of the Most High, the Word, appeared;\nHe showed us the right way,\nlifted the veils of darkness from us,\nand restored our souls by renewal."
+    },
+    {
+     "cls": "refrain",
+     "ar": "المجد لينبوع الحكمة\nالكلي العظمة والتمجيد\nالمجد لمن بسط النعمة\nوأظهر لاهوته في التعميد",
+     "en": "Glory to the Spring of wisdom,\nall-great and all-glorified;\nglory to the One who spread His grace\nand revealed His Godhead at the Baptism."
+    },
+    {
+     "kind": "heading",
+     "en": "Second Passage",
+     "ar": "القطعة الثانية"
+    },
+    {
+     "ar": "ظهر مشرقاً من البتول\nمتجسداً بلاهوت شريف\nبسر يعلو على العقول\nأقنوماً واحداً بلا تكييف",
+     "en": "He appeared shining from the Virgin,\nincarnate with His noble Godhead,\nin a mystery beyond all minds,\none Person without change."
+    },
+    {
+     "ar": "في حضن أمه وهو محمول\nللناس به الشرف المنيف\nوهو مع أبيه دائماً لا يزول\nمعبوداً غنياً عن التعريف",
+     "en": "Carried in His mother's arms,\nHe brings people high honor;\nyet He is ever with His Father, unchanging,\nworshipped, beyond any description."
+    },
+    {
+     "ar": "ولم يزل محجوباً سره\nإلى الوقت الذي ارتضاه\nوتكامل للثلاثين عمره\nوهو مستتر عن براياه",
+     "en": "His mystery stayed hidden\nuntil the time He chose,\nwhen He reached thirty years of age,\nconcealed from His creatures."
+    },
+    {
+     "ar": "وقد أشرق ليعلن قدره\nوأنهض يوحنا فتاه\nفجاء الأردن وأظهر أمره\nونادى بالتوبة إلى الله",
+     "en": "Then He shone forth to reveal His glory,\nand raised up John, His servant;\nJohn came to the Jordan, made Him known,\nand called people to repent to God."
+    },
+    {
+     "ar": "وجعل يقبل إليه الآتين\nويعلمهم الخلاص العتيد\nويتمم توبة المعترفين\nبنزولهم الماء للتعميد",
+     "en": "He received those who came to him,\ntaught them of the salvation to come,\nand completed the repentance of those who confessed\nby their going down into the water to be baptized."
+    },
+    {
+     "cls": "refrain",
+     "ar": "المجد لينبوع الحكمة\nالكلي العظمة والتمجيد\nالمجد لمن بسط النعمة\nوأظهر لاهوته في التعميد",
+     "en": "Glory to the Spring of wisdom,\nall-great and all-glorified;\nglory to the One who spread His grace\nand revealed His Godhead at the Baptism."
+    },
+    {
+     "kind": "heading",
+     "en": "Third Passage",
+     "ar": "القطعة الثالثة"
+    },
+    {
+     "ar": "فاجتمع إليه من الجهات\nالمحيطة جموع جمة\nوأقبلوا زارفين العبرات\nمترقبين استماع الكلمة",
+     "en": "Great crowds gathered to him\nfrom all the regions around;\nthey came shedding tears,\nwaiting to hear the word."
+    },
+    {
+     "ar": "فخاطبهم بهمة وثبات\nوهم يتلقون منه الحكمة\nوهتف عليهم بالعظات\nاصنعوا أثمار النعمة",
+     "en": "He spoke to them with zeal and firmness,\nand they received wisdom from him;\nhe called out to them in exhortation:\n“Bear the fruits of grace.”"
+    },
+    {
+     "ar": "وتوبوا عن فعل العصيان\nواسلكوا المنهج القويم\nوتجنبوا طرق الطغيان\nغير مفتخرين بالسلف القديم",
+     "en": "“Repent of disobedience,\nwalk the straight way,\navoid the paths of wickedness,\nand do not boast in your ancient fathers.”"
+    },
+    {
+     "ar": "لا تفتخروا بالإيمان\nبالآباء والعظم الرميم\nلأن الله قادر أن\nيقيم من الحجر بنين لإبراهيم",
+     "en": "“Do not boast of faith\nin your fathers and their old bones,\nfor God is able\nto raise up children for Abraham from stones.”"
+    },
+    {
+     "ar": "فالجموع خشعوا لتعليمه\nوقبلوا وعظه بالتأييد\nواذعنوا حقاً لتفهيمه\nوشرعوا يلتمسون التعميد",
+     "en": "The crowds bowed to his teaching,\nwelcomed his preaching gladly,\ntruly accepted his explanation,\nand began to ask for baptism."
+    },
+    {
+     "cls": "refrain",
+     "ar": "المجد لينبوع الحكمة\nالكلي العظمة والتمجيد\nالمجد لمن بسط النعمة\nوأظهر لاهوته في التعميد",
+     "en": "Glory to the Spring of wisdom,\nall-great and all-glorified;\nglory to the One who spread His grace\nand revealed His Godhead at the Baptism."
+    },
+    {
+     "cls": "refrain",
+     "ar": "المجد لينبوع الحكمة\nالكلي العظمة والتمجيد\nالمجد لمن بسط النعمة\nوأظهر لاهوته في التعميد",
+     "en": "Glory to the Spring of wisdom,\nall-great and all-glorified;\nglory to the One who spread His grace\nand revealed His Godhead at the Baptism."
+    }
+   ]
+  },
+  {
+   "id": "bm-theophany",
+   "title": {
+    "en": "The Glorious Feast of the Theophany",
+    "ar": "عيد الغطاس المجيد"
+   },
+   "when": {
+    "keys": [
+     "theophany"
+    ],
+    "eveOf": "theophany"
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "The Glorious Feast of the Theophany",
+     "ar": "عيد الغطاس المجيد"
+    },
+    {
+     "kind": "rubric",
+     "en": "11 Tobi. Also sung at the Paramoun in the annual tune.",
+     "ar": "١١ طوبة. أيضاً تقال في البرمون باللحن السنوي."
+    },
+    {
+     "ar": "أنا أفتح فمي بحمد الله\nوأمجد من تواضع وهو الإله\nوقال عمدني يا يوأنس\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "I open my mouth in praise of God,\nand glorify Him who humbled Himself, being God,\nand said, “Baptize Me, O John,”\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "بتدبيره شارك الإنسان\nفي البشرية من غير دنس\nقدوس خالق كل الأكوان\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "By His plan He shared with man\nin human nature without stain,\nthe Holy One, Creator of all worlds,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "تم القسم وأوفى الميعاد\nومن بيت داود تأنس\nوكل الأنفس له عباد\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "The oath was fulfilled, the promise kept;\nHe became man from the house of David;\nall souls are His servants,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "جابل آدم من التراب\nوأول خلقه كل الأنفس\nقدوس هو رب الأرباب\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "He who formed Adam from the dust,\nthe first He made of all souls,\nholy is He, the Lord of lords,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "حمل عنا كل الخطايا\nوأعطانا الرسم المقدس\nقدوس خالق كل البرايا\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "He carried all our sins for us\nand gave us the holy anointing,\nthe Holy One, Creator of all creatures,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "خلصنا من كل الذنوب\nبالعماد المفروض المقدس\nونلنا به كل المطلوب\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "He saved us from all our sins\nby the holy, ordained baptism,\nand through it we received all we ask,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "دائم باقي كل الدهور\nكرم بشرف الأرض بالتأنس\nعظيم شديد نور من نور\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "Everlasting through all ages,\nHe honored the earth by becoming man,\ngreat and mighty, Light from Light,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "رؤوف رحيم عال في مجده\nعلى كرسي العظمة جلس\nتنازل وسأل صنعة يده\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "Kind and merciful, exalted in glory,\nHe sat on the throne of majesty;\nHe stooped and asked the work of His hands,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "زاد الأردن فخراً بجلال\nطلول هيئة خالق الأنفس\nحين تعمد فيه بتواضع وكمال\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "The Jordan grew in glory and majesty\nat the coming of the Creator of souls,\nwhen He was baptized in it in humility and perfection,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "سر الآب رب الصباؤوت\nوشهد بما كان يوأنس\nوحل عليه روح اللاهوت\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "The Father, Lord of Hosts, was pleased;\nJohn bore witness to what happened,\nand the Spirit of the Godhead came upon Him,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "شبه حمامة بلا عيب\nنزل على رأس المتأنس\nوصوت ينادي هذا ابني الحبيب\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "Like a dove without blemish\nHe came down on the head of the Incarnate One,\nand a voice called, “This is My beloved Son,”\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "صار الأردن خاشعاً لربه\nلما نزل فيه وغطس\nليخلص جميع شعبه\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "The Jordan bowed before its Lord\nwhen He went down into it and was immersed\nto save all His people,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "ضياء نور وحيد الآب\nوطهرنا من كل دنس\nعظيم المجد مخوف ومهاب\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "The brightness of the light of the Father's Only-begotten\ncleansed us from every stain;\ngreat in glory, feared and revered,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "طوباك يا يوحنا طوباك\nاختارك من بين الأنفس\nلتهيئ الطريق لمولاك\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "Blessed are you, O John, blessed:\nHe chose you from among all souls\nto prepare the way for your Lord,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "ظهر بناسوته الإله\nبشرياً طاهراً من غير دنس\nلأجل خلاص براياه\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "God appeared in His manhood,\nhuman and pure, without stain,\nfor the salvation of His creatures,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "علم في الهيكل ما في الأسفار\nوحول الماء خمراً في العرس\nواصطفى رسله الأطهار\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "In the temple He taught what is in the Scriptures,\nturned water into wine at the wedding,\nand chose His pure apostles,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "عظيم جداً ومكرم\nسر الخالق المتأنس\nحيث أخذ جسداً من مريم\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "Very great and honored\nis the mystery of the Creator made man,\nwho took flesh of Mary,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "جاءها غبريال رسولاً\nيبشرها بحلول الروح القدس\nوصار الإله في بطنها محمولاً\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "Gabriel came to her as a messenger,\ntelling her the Holy Spirit would come upon her,\nand God was carried in her womb,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "فاض بميلاده نهر الإحسان\nواختار الرسل وبطرس\nوأوضح لنا سر الغفران\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "At His birth a river of goodness overflowed;\nHe chose the apostles and Peter,\nand made plain to us the mystery of forgiveness,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "قدوس رب الصباؤوت\nقديم تمجيده مقدس\nأزلي دائم لا يموت\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "Holy is the Lord of Hosts;\nancient is His holy glory,\neternal, everlasting, deathless,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "كل الخليقة له تتعبد\nببشارة متى ومرقس\nوالطبيب لوقا ويوحنا المحب\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "All creation worships Him\nthrough the Gospel of Matthew and Mark,\nLuke the physician and John the beloved,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "لبس القدرة وتجلبب بها\nضابط كل الأنفس\nواشتمل بالنور والبهاء\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "He put on power and clothed Himself with it,\nthe Ruler of all souls,\nwrapped in light and splendor,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "من أجل زلة آدم أبينا\nوأبرأ الأعمى والأخرس\nوعتقنا من أسر أعدائنا\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "Because of the fall of Adam our father,\nHe healed the blind and the mute,\nand freed us from our enemies' captivity,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "فنزل بالحكمة ابن الإنسان\nإلى الأردن مع يوأنس\nوأخفى لاهوته عن الشيطان\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "In wisdom the Son of Man went down\nto the Jordan with John,\nand hid His Godhead from the devil,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "هرب الأردن إلى خلف\nمن هيبة من فيه غطس\nيسوع الفادي ذي الألطاف\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "The Jordan turned back\nin awe of the One immersed in it,\nJesus the gracious Redeemer,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "وجميع الطغمات العلوية\nتسبح وتقدس\nشكراً لخلاص البشرية\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "All the ranks on high\npraise and hallow Him,\ngiving thanks for the salvation of mankind,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "لأنه إله رؤوف رحيم\nبتحننه طهر الأبرص\nوأعاد آدم إلى النعيم\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "For He is a kind and merciful God;\nin His compassion He cleansed the leper\nand brought Adam back to bliss,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "يارب اغفر ذنبي\nكما غفرت ذنوب اللص\nوفي يوم الدين تلطف بي\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "O Lord, forgive my sin\nas You forgave the thief's sins,\nand be gentle with me on the Day of Judgment,\nWho was baptized in the Jordan."
+    },
+    {
+     "ar": "وارحمنا يا مكون الأكوان\nبشفاعة المعمدان يوأنس\nوبطلبات كل الشجعان\nفي إيتاف إتشي أومس خين بي يوردانيس",
+     "en": "Have mercy on us, O Maker of all worlds,\nthrough the prayers of John the Baptist\nand the prayers of all the courageous,\nWho was baptized in the Jordan."
+    }
+   ]
   }
  ]
 }

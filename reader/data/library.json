@@ -15767,6 +15767,38 @@
         "ar": "عيد الميلاد المجيد"
       },
       "heads": []
+    },
+    "bm-circumcision": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Feast of the Circumcision",
+        "ar": "عيد الختان المجيد"
+      },
+      "heads": []
+    },
+    "bm-theophany-paramoun": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "John, Son of Zacharias: A Hymn for the Paramoun of the Theophany",
+        "ar": "يوحنا ابن زكريا: لحن برمون الغطاس"
+      },
+      "heads": []
+    },
+    "bm-theophany-matins": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Matins of the Theophany",
+        "ar": "باكر عيد الغطاس المجيد"
+      },
+      "heads": []
+    },
+    "bm-theophany": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Glorious Feast of the Theophany",
+        "ar": "عيد الغطاس المجيد"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18290,6 +18322,18 @@
         },
         {
           "doc": "bm-nativity"
+        },
+        {
+          "doc": "bm-circumcision"
+        },
+        {
+          "doc": "bm-theophany-paramoun"
+        },
+        {
+          "doc": "bm-theophany-matins"
+        },
+        {
+          "doc": "bm-theophany"
         }
       ]
     },

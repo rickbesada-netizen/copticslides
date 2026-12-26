@@ -226,3 +226,134 @@ _nfv = [(a + '\n' + _NV_AR, e + '\n' + _NV_EN) for a, e in _nf]
 _nfv.append(("والبيعة تكون في طمأنينتكِ\nمحفوظة دائماً يا مريم\nوتكون منصانة بشفاعتكِ\nمحروسة طول الأيام", "And may the Church be at peace through you,\nkept always, O Mary,\nshielded by your intercession,\nguarded all its days."))
 MEL.append(dict(id='bm-nativity', en='The Feast of the Nativity', ar='عيد الميلاد المجيد', when={'keys': ['nativity']},
   rubric=('29 Kiahk.', '٢٩ كيهك.'), verses=_nfv))
+_CI_AR = 'إفشوب إيروف إمبي سيفي'
+_CI_EN = 'He accepted circumcision.'
+_ci = [
+ ("المجد لله المولود\nفي بيت لحم مدينة داود\nالذي أتى وأوفى الموعود", "Glory to God who was born\nin Bethlehem, the city of David,\nwho came and kept the promise:"),
+ ("بدأ الرب بناموس الختان\nوجعله عهداً مع كل إنسان\nوقد دعاه خاتم الإيمان", "The Lord began the law of circumcision\nand made it a covenant with every man,\nand called it the seal of faith:"),
+ ("تفضل الملك من بلاطه\nوتجلى داخل قماطه\nونور وحياة قد أحاطه", "The King graciously left His palace\nand was revealed within His swaddling clothes,\nwith light and life surrounding Him:"),
+ ("جاء أيضاً ملء الزمان\nوتجسد وصار إنسان\nوقد دخل بيت الختان", "He came at the fullness of time,\ntook flesh and became man,\nand entered the house of circumcision:"),
+ ("حينئذ حمله الكاهن سمعان\nوطاف به مذبح القربان\nوقد قدس موضع الغفران", "Then Simeon the priest carried Him\nand went round the altar of offering,\nand hallowed the place of forgiveness:"),
+ ("ختنوه أيضاً طاعة وتعظيم\nوكمل عهد الأب إبراهيم\nوأيضاً الناموس القديم", "They circumcised Him in obedience and honor,\nand He fulfilled the covenant of father Abraham\nand also the old law:"),
+ ("دمه أيضاً غالي وثمين\nترياق وقطف البساتين\nموجود في حق الناردين", "His blood is costly and precious,\na healing balm, the harvest of gardens,\nfound in a jar of spikenard:"),
+ ("ذخيرة مكنونة في الإنجيل\nهي حنة ابنة فنوئيل\nكانت تتكلم في إسرائيل", "A treasure hidden in the Gospel:\nAnna, the daughter of Phanuel,\nwho spoke in Israel:"),
+ ("رسول أرسله رب الجنود\nوقد دخل جنينة داود\nفقطف فخر العنقود", "A messenger sent by the Lord of hosts\nentered the garden of David\nand picked the finest cluster:"),
+ ("زرع شجرة الأب إسحق\nفي بستان أرض الميثاق\nطرحت طيباً مع ترياق", "He planted the tree of father Isaac\nin the garden of the land of the covenant;\nit gave fragrance and healing balm:"),
+ ("سقت أيضاً البتول مريم\nبذور عبير شجرة البلسم\nوصارت دواء مرهم", "The Virgin Mary also watered\nthe fragrant seeds of the balsam tree,\nand it became a healing ointment:"),
+ ("شجرة في عدن الأصول\nمزروعة في أرض البتول\nفي طريق عبر الوصول", "A tree in Eden of old,\nplanted in the Virgin's land,\non the way that leads across:"),
+ ("صدق أيضاً ناموس التوراة\nكل ذكر بكر الإمرأة\nيدعى قدوس الله", "The law of the Torah also said:\nevery firstborn male\nshall be called holy to God:"),
+ ("ضيعة في ملك السلطان\nمن داخل حوض الإيمان\nيفتخروا بقطع الختان", "An estate in the Sovereign's realm,\nwithin the fold of faith,\nboasts in the cutting of circumcision:"),
+ ("طغمات أيضاً عسكر وجنود\nوأربعة وعشرين قسيس شهود\nاليوم قد شهدوا للمولود", "The ranks, the armies and hosts,\nand the twenty-four presbyters as witnesses,\ntoday bore witness to the Child:"),
+ ("ظهرت أيضاً الشهود\nبقيثارات وألحان داود\nوسبحوا بالأرغن والعود", "The witnesses appeared,\nwith harps and the songs of David,\nand praised with organ and lute:"),
+ ("عزم أيضاً الملك المخدوم\nوكمل أمره المرسوم\nناموس الختان في البيعة يدوم", "The King who is served resolved\nand fulfilled His ordained command:\nthe law of circumcision endures in the Church:"),
+ ("غريب أيضاً وجابي عشار\nوكاتب جميع الأبكار\nليأخذ منهم الدينار", "A stranger, a tax collector,\nwho registered all the firstborn,\nto take from them the coin:"),
+ ("غلط أيضاً هذا العشار\nإذ سأل الملك الجبار\nوهو يسوع رئيس الأحبار", "This tax collector erred\nwhen he asked the mighty King,\nJesus, the High Priest:"),
+ ("فريضة وعادة أبوية\nوأنعام ورسوم ناموسية\nدفع عن الناسوتية", "A duty and a custom of the fathers,\ngifts and fees of the law,\nHe paid for His manhood:"),
+ ("قد جاء الرب يسوع\nفختن بطاعة وخضوع\nوكمل الناموس المشروع", "The Lord Jesus came\nand was circumcised in obedience and humility,\nand fulfilled the given law:"),
+ ("كان إنسان بأورشليم\nرجل طاهر ذو قلب سليم\nويصنع كل المستقيم", "There was a man in Jerusalem,\na pure man with a sound heart,\nwho did all that is right:"),
+ ("كاهن كبير في الأيام\nنطق بالروح ونطق بالإلهام\nأطلق عبدك بسلام", "A priest advanced in days\nspoke by the Spirit and by inspiration:\n“Let Your servant depart in peace”:"),
+ ("ليلة ختان المسيح\nكان بلبل في البيعة يصيح\nهو بولس الفصيح", "On the night of Christ's circumcision\na nightingale sang in the Church:\nit is Paul the eloquent:"),
+ ("من فم الأطفال الرضعان\nقال النبي داود بالألحان\nقد ددت سبحاً يوم الختان", "“Out of the mouth of infants and babes,”\nsaid David the prophet in song;\nYou prepared praise on the day of circumcision:"),
+ ("نار في داخل الميثاق\nحرقت قلب المشتاق\nإبراهيم قد ختن إسحق", "A fire within the covenant\nburned in the longing heart:\nAbraham circumcised Isaac:"),
+ ("هوشع هو نبي معدود\nقال في وعد هو موجود\nأن يسوع يمضي ويعود", "Hosea, a prophet counted among them,\nspoke of a promise that stands:\nthat Jesus would go and return:"),
+ ("هوذا من مصر دعوت ابني\nلكي يعود هو ويبني\nبيعة وبدمه لها يقتني", "“Out of Egypt I called My Son,”\nthat He might return and build\na Church, and buy it with His blood:"),
+ ("يا يسوع احفظ البابا بطركنا\nوأنبا (...) أسقفنا\nوبصلواتهم احفظنا", "O Jesus, keep the Pope, our patriarch,\nand Abba (…), our bishop,\nand keep us through their prayers:"),
+ ("يا يسوع احفظ كهنتنا\nوكل أفراد شمامستنا\nوكافة أبناء طائفتنا", "O Jesus, keep our priests\nand every one of our deacons\nand all the children of our community:"),
+]
+MEL.append(dict(id='bm-circumcision', en='The Feast of the Circumcision', ar='عيد الختان المجيد', when={'keys': ['circumcision']},
+  rubric=('6 Tobi. By Hegumen Abdelmesih Al-Masoody.', '٦ طوبة. من نظم القمص عبد المسيح المسعودي.'),
+  verses=[(a + '\n' + _CI_AR, e + '\n' + _CI_EN) for a, e in _ci]))
+MEL.append(dict(id='bm-theophany-paramoun', en='John, Son of Zacharias: A Hymn for the Paramoun of the Theophany', ar='يوحنا ابن زكريا: لحن برمون الغطاس', when={'eveOf': 'theophany'},
+  rubric=('Sung in the tune of “Je aksmarowout” (Standard Days) or “Anok nim”.', 'يقال بلحن "جي أك إسماروؤت" (الأيام العادية) أو "أنوك نيم".'),
+  verses=[
+   ("يوحنا ابن زكريا،\nتكلموا عنك،\nتلاميذ الرب،\nفي الإنجيل المقدس قائلين.", "John son of Zacharias:\nthe disciples of the Lord\nspoke of you\nin the holy Gospel, saying,",
+    "Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁⲭⲁⲣⲓⲁⲥ: ⲁⲩⲥⲁϫⲓ ⲉⲑⲃⲏⲧϥ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ:\nⲛ̀ϫⲉ ⲛⲓⲙⲁⲑⲏⲧⲏⲥ ⲛ̀ⲧⲉ Ⲡ⳪: ϧⲉⲛ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲉⲑⲟⲩ."),
+   ("\"إنه لم يقم،\nبين كل مواليد النساء،\nأعظم من يوحنا المعمدان،\nابن زكريا.\"", "“Among all born of women\nnone has arisen\ngreater than John the Baptist,\nthe son of Zacharias.”",
+    "Ϫⲉ ⲙ̀ⲡⲉⲥⲧⲱⲛϥ ϧⲉⲛ ⲛⲓϫⲓⲛⲙⲓⲥⲓ: ⲛ̀ⲧⲉ ⲛⲓϩⲓⲟⲙⲓ ⲧⲏⲣⲟⲩ:\nⲉ̀ϩⲟⲧⲉ Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥϯⲱⲙⲥ: ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁⲭⲁⲣⲓⲁⲥ."),
+   ("يوحنا السابق،\nأشعياء تكلم عنه،\n\"ها صوت صارخ في البرية،\nأعدوا طريق الرب الله.\"", "John the Forerunner:\nIsaiah spoke of him:\n“A voice crying in the wilderness:\nprepare the way of the Lord God.”",
+    "Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲡ̀ⲣⲟⲇ̀ⲣⲟⲙⲟⲥ: Ⲏⲥⲁⲏⲁⲥ ⲥⲁϫⲓ ⲉⲑⲃⲏⲧϥ: ϫⲉ ϯⲥ̀ⲙⲏ ⲙ̀ⲡⲉⲧⲱϣ\nⲉ̀ⲃⲟⲗ ϩⲓⲡ̀ϣⲁϥⲉ: ϫⲉ ⲥⲉⲃⲧⲉ ⲫ̀ⲙⲱⲓⲧ ⲙ̀Ⲡ⳪ Ⲫ̀ⲛⲟⲩϯ."),
+   ("يوحنا المعمدان،\nسرور البراري،\nوفرح الأردن،\nالمنادي بالخشوع.", "John the Baptist,\nthe gladness of the wilderness\nand the joy of the Jordan,\nthe herald of reverence.",
+    "Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲃⲁⲡⲧⲓⲥⲧⲏⲥ: ⲡⲉⲣⲟⲩⲟⲧ ⲛ̀ⲧⲉ ⲛⲓϣⲁϥⲉⲩ: ⲟⲩⲟϩ ⲫ̀ⲣⲁϣⲓ ⲛ̀ⲧⲉ\nⲡⲓⲒⲟⲣⲇⲁⲛⲏⲥ: ⲡⲓⲕⲏⲣⲓⲝ ⲛ̀ⲧⲉ ϯⲙⲉⲧⲉⲩⲥⲉⲃⲏⲥ."),
+   ("يوحنا كاهن الله،\nنسيب المسيح،\nوابن الكاهن،\nابن العاقر.", "John, the priest of God,\nthe kinsman of Christ,\nthe son of the priest,\nthe son of the barren one.",
+    "Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲟⲩⲏⲃ ⲛ̀ⲧⲉ Ⲫ︦ϯ: ⲡⲓⲥⲩⲅⲅⲉⲛⲏⲥ ⲛ̀ⲧⲉ Ⲡⲭ︦ⲥ︦:\nⲟⲩⲟϩ ⲡ̀ϣⲏⲣⲓ ⲙ̀ⲡⲓⲟⲩⲏⲃ: ⲡ̀ϣⲏⲣⲓ ⲛ̀ϯⲁϭⲣⲏⲛ."),
+   ("يوحنا المعمدان،\nنبي العلي،\nذو الاسم المكرم،\nأكثر من الأنبياء كلهم.", "John the Baptist,\nthe prophet of the Most High,\nwhose name is honored\nabove all the prophets.",
+    "Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥϯⲱⲙⲥ: ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲛ̀ⲧⲉ ⲫⲏⲉⲧϭⲟⲥⲓ:\nⲫⲁ ⲡⲓⲣⲁⲛ ⲉⲧⲧⲁⲓⲏⲟⲩⲧ: ⲉ̀ϩⲟⲧⲉ ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ ⲧⲏⲣⲟⲩ."),
+   ("في وقت الساعة التاسعة،\nليلاً أتى،\nمخلصنا يسوع المسيح،\nإلى يوحنا السابق.", "At the ninth hour\nof the night\nour Savior Jesus Christ came\nto John the Forerunner.",
+    "Ϧⲉⲛ ⲫ̀ⲛⲁⲩ ⲛ̀ϫⲡ ⲯⲓⲧ (ⲑ): ⲛ̀ⲧⲉ ⲡⲓⲉ̀ϫⲱⲣϩ: ⲁϥⲓ̀ ⲛ̀ϫⲉ ⲡⲉⲛⲤⲱⲧⲏⲣ\nⲒⲎⲤ Ⲡⲭ︦ⲥ︦: ϣⲁ Ⲓⲱⲁⲛⲛⲏⲥ ⲡⲓⲡ̀ⲣⲟⲇ̀ⲣⲟⲙⲟⲥ."),
+   ("تكلم المسيح معه،\nقائلاً بوداعة،\n\"قم معي يا يوحنا،\nإلى مياه الأردن.\"", "Christ spoke with him\nin meekness, saying,\n“Arise with Me, O John,\nto the waters of the Jordan.”",
+    "Ⲁϥⲥⲁϫⲓ ⲛⲉⲙⲁϥ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϧⲉⲛ ⲟⲩⲙⲉⲧⲣⲉⲙⲣⲁⲩϣ: ⲛ̀ϫⲉ Ⲡⲭ︦ⲥ︦ ϫⲉ ⲧⲱⲛⲕ\nⲛⲉⲙⲏⲓ ⲱ̀ Ⲓⲱⲁⲛⲛⲏⲥ: ϣⲁ ⲛⲓⲙⲱⲟⲩ ⲛ̀ⲧⲉ ⲡⲓⲒⲟⲣⲇⲁⲛⲏⲥ."),
+   ("أنا يسوع ابن الله،\nأنت يوحنا ابن زكريا،\nأنا يسوع ابن العذراء،\nأنت يوحنا ابن أليصابات.", "“I am Jesus, the Son of God;\nyou are John, the son of Zacharias;\nI am Jesus, the Son of the Virgin;\nyou are John, the son of Elizabeth.”",
+    "Ⲁ̀ⲛⲟⲕ ⲡⲉ ⲒⲎⲤ ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫ︦ϯ: ⲛ̀ⲑⲟⲕ ⲡⲉ Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲍⲁⲭⲁⲣⲓⲁⲥ:\nⲀ̀ⲛⲟⲕ ⲡⲉ ⲒⲎⲤ ⲡ̀ϣⲏⲣⲓ ⲛ̀ϯⲠⲁⲣⲑⲉⲛⲟⲥ: ⲛ̀ⲑⲟⲕ ⲡⲉ Ⲓⲱⲁⲛⲛⲏⲥ ⲡ̀ϣⲏⲣⲓ ⲛ̀Ⲉⲗⲓⲥⲁⲃⲉⲧ."),
+   ("قال له يوحنا: \"يارب أنا،\nلست مستحقاً أن أعمدك\"،\nقال له: \"ينبغي أن نكمل،\nكل بر، أطعني.\"", "John said, “O Lord,\nI am not worthy to baptize You.”\nJesus said, “We must fulfill\nall righteousness; listen to Me.”",
+    "Ⲡⲉϫⲉ Ⲓⲱⲁⲛⲛⲏⲥ ϫⲉ Ⲡ⳪ ⲁ̀ⲛⲟⲕ: ⲉⲧⲉⲙ̀ⲡ̀ϣⲁ ⲁⲛ ⲉ̀ϯⲱⲙⲥ ⲙ̀ⲙⲟⲕ:\nⲡⲉϫⲁϥ ⲛⲁϥ ϫⲉ ϩⲱⲧ ⲉ̀ⲧⲉⲛϫⲱⲕ: ⲙ̀ⲙⲉⲑⲙⲏⲓ ⲛⲓⲃⲉⲛ ⲥⲱⲧⲉⲙ ⲛ̀ⲥⲱⲓ."),
+   ("اشفع فينا، أيها السابق،\nالصابغ، يوحنا المعمدان،\nليغفر لنا خطايانا.", "Intercede on our behalf,\nO forerunner and baptizer, John the Baptist,\nthat He may forgive us our sins.",
+    "Ⲁ̀ⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲡ̀ⲣⲟⲇ̀ⲣⲟⲙⲟⲥ ⲙ̀ⲃⲁⲡⲧⲓⲥⲧⲏⲥ:\nⲒⲱⲁⲛⲛⲏⲥ ⲡⲓⲣⲉϥϯⲱⲙⲥ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ."),
+  ]))
+_TM_REF = ("المجد لينبوع الحكمة\nالكلي العظمة والتمجيد\nالمجد لمن بسط النعمة\nوأظهر لاهوته في التعميد", "Glory to the Spring of wisdom,\nall-great and all-glorified;\nglory to the One who spread His grace\nand revealed His Godhead at the Baptism.")
+_tm = [
+ ('First Passage', 'القطعة الأولى', [
+  ("المجد لك يارب الصباؤوت\nيا متعالياً عن الأبصار\nيا من أشرقت بالناسوت\nوأظهرت لنا سامي الأسرار", "Glory to You, O Lord of Hosts,\nexalted beyond all sight,\nwho shone forth in the flesh\nand showed us the loftiest mysteries."),
+  ("ومنحتنا خيرات الملكوت\nووشحت نفوسنا بالأنوار\nوأرشدتنا لسر اللاهوت\nبظهورك الذي أنار الأبصار", "You gave us the good things of the kingdom,\nclothed our souls with light,\nand guided us to the mystery of the Godhead\nby Your appearing, which lit our eyes."),
+  ("قد كنا في الظلمة حائرين\nمتقلبين في الآثام\nولرجس الأوثان خاضعين\nلا عهد لنا ولا نظام", "We were lost in darkness,\ntossed about in sins,\nbowing to the filth of idols,\nwith no covenant and no order;"),
+  ("ليس لنا ناموس تجعلنا خاشعين\nولا أحكام\nفي ظل الموت مقيمين\nتابعين لهوى الأجسام", "we had no law to make us reverent,\nno commandments;\nwe dwelt in the shadow of death,\nfollowing the desires of the body."),
+  ("فظهر ابن العلي الكلمة\nوأوضح لنا السبيل الرشيد\nورفع عنا حجب الظلمة\nوأعاد نفوسنا بالتجديد", "Then the Son of the Most High, the Word, appeared;\nHe showed us the right way,\nlifted the veils of darkness from us,\nand restored our souls by renewal."),
+ ]),
+ ('Second Passage', 'القطعة الثانية', [
+  ("ظهر مشرقاً من البتول\nمتجسداً بلاهوت شريف\nبسر يعلو على العقول\nأقنوماً واحداً بلا تكييف", "He appeared shining from the Virgin,\nincarnate with His noble Godhead,\nin a mystery beyond all minds,\none Person without change."),
+  ("في حضن أمه وهو محمول\nللناس به الشرف المنيف\nوهو مع أبيه دائماً لا يزول\nمعبوداً غنياً عن التعريف", "Carried in His mother's arms,\nHe brings people high honor;\nyet He is ever with His Father, unchanging,\nworshipped, beyond any description."),
+  ("ولم يزل محجوباً سره\nإلى الوقت الذي ارتضاه\nوتكامل للثلاثين عمره\nوهو مستتر عن براياه", "His mystery stayed hidden\nuntil the time He chose,\nwhen He reached thirty years of age,\nconcealed from His creatures."),
+  ("وقد أشرق ليعلن قدره\nوأنهض يوحنا فتاه\nفجاء الأردن وأظهر أمره\nونادى بالتوبة إلى الله", "Then He shone forth to reveal His glory,\nand raised up John, His servant;\nJohn came to the Jordan, made Him known,\nand called people to repent to God."),
+  ("وجعل يقبل إليه الآتين\nويعلمهم الخلاص العتيد\nويتمم توبة المعترفين\nبنزولهم الماء للتعميد", "He received those who came to him,\ntaught them of the salvation to come,\nand completed the repentance of those who confessed\nby their going down into the water to be baptized."),
+ ]),
+ ('Third Passage', 'القطعة الثالثة', [
+  ("فاجتمع إليه من الجهات\nالمحيطة جموع جمة\nوأقبلوا زارفين العبرات\nمترقبين استماع الكلمة", "Great crowds gathered to him\nfrom all the regions around;\nthey came shedding tears,\nwaiting to hear the word."),
+  ("فخاطبهم بهمة وثبات\nوهم يتلقون منه الحكمة\nوهتف عليهم بالعظات\nاصنعوا أثمار النعمة", "He spoke to them with zeal and firmness,\nand they received wisdom from him;\nhe called out to them in exhortation:\n“Bear the fruits of grace.”"),
+  ("وتوبوا عن فعل العصيان\nواسلكوا المنهج القويم\nوتجنبوا طرق الطغيان\nغير مفتخرين بالسلف القديم", "“Repent of disobedience,\nwalk the straight way,\navoid the paths of wickedness,\nand do not boast in your ancient fathers.”"),
+  ("لا تفتخروا بالإيمان\nبالآباء والعظم الرميم\nلأن الله قادر أن\nيقيم من الحجر بنين لإبراهيم", "“Do not boast of faith\nin your fathers and their old bones,\nfor God is able\nto raise up children for Abraham from stones.”"),
+  ("فالجموع خشعوا لتعليمه\nوقبلوا وعظه بالتأييد\nواذعنوا حقاً لتفهيمه\nوشرعوا يلتمسون التعميد", "The crowds bowed to his teaching,\nwelcomed his preaching gladly,\ntruly accepted his explanation,\nand began to ask for baptism."),
+ ]),
+]
+_tmrows = []
+for en, ar, vs in _tm:
+    _tmrows.append({'kind': 'heading', 'en': en, 'ar': ar})
+    for a, e in vs: _tmrows.append({'ar': a, 'en': e})
+    _tmrows.append({'cls': 'refrain', 'ar': _TM_REF[0], 'en': _TM_REF[1]})
+MEL.append(dict(id='bm-theophany-matins', en='Matins of the Theophany', ar='باكر عيد الغطاس المجيد', when={'dayOf': 'theophany'},
+  rubric=('Sung after the Doxologies of the Theophany.', 'تقال بعد ذوكصولوجيات الغطاس.'),
+  refrain=_TM_REF, intro=_tmrows, verses=[]))
+_TH_AR = 'في إيتاف إتشي أومس خين بي يوردانيس'
+_TH_EN = 'Who was baptized in the Jordan.'
+_th = [
+ ("أنا أفتح فمي بحمد الله\nوأمجد من تواضع وهو الإله\nوقال عمدني يا يوأنس", "I open my mouth in praise of God,\nand glorify Him who humbled Himself, being God,\nand said, “Baptize Me, O John,”"),
+ ("بتدبيره شارك الإنسان\nفي البشرية من غير دنس\nقدوس خالق كل الأكوان", "By His plan He shared with man\nin human nature without stain,\nthe Holy One, Creator of all worlds,"),
+ ("تم القسم وأوفى الميعاد\nومن بيت داود تأنس\nوكل الأنفس له عباد", "The oath was fulfilled, the promise kept;\nHe became man from the house of David;\nall souls are His servants,"),
+ ("جابل آدم من التراب\nوأول خلقه كل الأنفس\nقدوس هو رب الأرباب", "He who formed Adam from the dust,\nthe first He made of all souls,\nholy is He, the Lord of lords,"),
+ ("حمل عنا كل الخطايا\nوأعطانا الرسم المقدس\nقدوس خالق كل البرايا", "He carried all our sins for us\nand gave us the holy anointing,\nthe Holy One, Creator of all creatures,"),
+ ("خلصنا من كل الذنوب\nبالعماد المفروض المقدس\nونلنا به كل المطلوب", "He saved us from all our sins\nby the holy, ordained baptism,\nand through it we received all we ask,"),
+ ("دائم باقي كل الدهور\nكرم بشرف الأرض بالتأنس\nعظيم شديد نور من نور", "Everlasting through all ages,\nHe honored the earth by becoming man,\ngreat and mighty, Light from Light,"),
+ ("رؤوف رحيم عال في مجده\nعلى كرسي العظمة جلس\nتنازل وسأل صنعة يده", "Kind and merciful, exalted in glory,\nHe sat on the throne of majesty;\nHe stooped and asked the work of His hands,"),
+ ("زاد الأردن فخراً بجلال\nطلول هيئة خالق الأنفس\nحين تعمد فيه بتواضع وكمال", "The Jordan grew in glory and majesty\nat the coming of the Creator of souls,\nwhen He was baptized in it in humility and perfection,"),
+ ("سر الآب رب الصباؤوت\nوشهد بما كان يوأنس\nوحل عليه روح اللاهوت", "The Father, Lord of Hosts, was pleased;\nJohn bore witness to what happened,\nand the Spirit of the Godhead came upon Him,"),
+ ("شبه حمامة بلا عيب\nنزل على رأس المتأنس\nوصوت ينادي هذا ابني الحبيب", "Like a dove without blemish\nHe came down on the head of the Incarnate One,\nand a voice called, “This is My beloved Son,”"),
+ ("صار الأردن خاشعاً لربه\nلما نزل فيه وغطس\nليخلص جميع شعبه", "The Jordan bowed before its Lord\nwhen He went down into it and was immersed\nto save all His people,"),
+ ("ضياء نور وحيد الآب\nوطهرنا من كل دنس\nعظيم المجد مخوف ومهاب", "The brightness of the light of the Father's Only-begotten\ncleansed us from every stain;\ngreat in glory, feared and revered,"),
+ ("طوباك يا يوحنا طوباك\nاختارك من بين الأنفس\nلتهيئ الطريق لمولاك", "Blessed are you, O John, blessed:\nHe chose you from among all souls\nto prepare the way for your Lord,"),
+ ("ظهر بناسوته الإله\nبشرياً طاهراً من غير دنس\nلأجل خلاص براياه", "God appeared in His manhood,\nhuman and pure, without stain,\nfor the salvation of His creatures,"),
+ ("علم في الهيكل ما في الأسفار\nوحول الماء خمراً في العرس\nواصطفى رسله الأطهار", "In the temple He taught what is in the Scriptures,\nturned water into wine at the wedding,\nand chose His pure apostles,"),
+ ("عظيم جداً ومكرم\nسر الخالق المتأنس\nحيث أخذ جسداً من مريم", "Very great and honored\nis the mystery of the Creator made man,\nwho took flesh of Mary,"),
+ ("جاءها غبريال رسولاً\nيبشرها بحلول الروح القدس\nوصار الإله في بطنها محمولاً", "Gabriel came to her as a messenger,\ntelling her the Holy Spirit would come upon her,\nand God was carried in her womb,"),
+ ("فاض بميلاده نهر الإحسان\nواختار الرسل وبطرس\nوأوضح لنا سر الغفران", "At His birth a river of goodness overflowed;\nHe chose the apostles and Peter,\nand made plain to us the mystery of forgiveness,"),
+ ("قدوس رب الصباؤوت\nقديم تمجيده مقدس\nأزلي دائم لا يموت", "Holy is the Lord of Hosts;\nancient is His holy glory,\neternal, everlasting, deathless,"),
+ ("كل الخليقة له تتعبد\nببشارة متى ومرقس\nوالطبيب لوقا ويوحنا المحب", "All creation worships Him\nthrough the Gospel of Matthew and Mark,\nLuke the physician and John the beloved,"),
+ ("لبس القدرة وتجلبب بها\nضابط كل الأنفس\nواشتمل بالنور والبهاء", "He put on power and clothed Himself with it,\nthe Ruler of all souls,\nwrapped in light and splendor,"),
+ ("من أجل زلة آدم أبينا\nوأبرأ الأعمى والأخرس\nوعتقنا من أسر أعدائنا", "Because of the fall of Adam our father,\nHe healed the blind and the mute,\nand freed us from our enemies' captivity,"),
+ ("فنزل بالحكمة ابن الإنسان\nإلى الأردن مع يوأنس\nوأخفى لاهوته عن الشيطان", "In wisdom the Son of Man went down\nto the Jordan with John,\nand hid His Godhead from the devil,"),
+ ("هرب الأردن إلى خلف\nمن هيبة من فيه غطس\nيسوع الفادي ذي الألطاف", "The Jordan turned back\nin awe of the One immersed in it,\nJesus the gracious Redeemer,"),
+ ("وجميع الطغمات العلوية\nتسبح وتقدس\nشكراً لخلاص البشرية", "All the ranks on high\npraise and hallow Him,\ngiving thanks for the salvation of mankind,"),
+ ("لأنه إله رؤوف رحيم\nبتحننه طهر الأبرص\nوأعاد آدم إلى النعيم", "For He is a kind and merciful God;\nin His compassion He cleansed the leper\nand brought Adam back to bliss,"),
+ ("يارب اغفر ذنبي\nكما غفرت ذنوب اللص\nوفي يوم الدين تلطف بي", "O Lord, forgive my sin\nas You forgave the thief's sins,\nand be gentle with me on the Day of Judgment,"),
+ ("وارحمنا يا مكون الأكوان\nبشفاعة المعمدان يوأنس\nوبطلبات كل الشجعان", "Have mercy on us, O Maker of all worlds,\nthrough the prayers of John the Baptist\nand the prayers of all the courageous,"),
+]
+MEL.append(dict(id='bm-theophany', en='The Glorious Feast of the Theophany', ar='عيد الغطاس المجيد', when={'keys': ['theophany'], 'eveOf': 'theophany'},
+  rubric=('11 Tobi. Also sung at the Paramoun in the annual tune.', '١١ طوبة. أيضاً تقال في البرمون باللحن السنوي.'),
+  verses=[(a + '\n' + _TH_AR, e + '\n' + _TH_EN) for a, e in _th]))
