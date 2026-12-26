@@ -16015,6 +16015,22 @@
         "ar": "الأحد الخامس من الخماسين"
       },
       "heads": []
+    },
+    "bm-ascension": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Glorious Feast of the Ascension",
+        "ar": "عيد الصعود المجيد"
+      },
+      "heads": []
+    },
+    "bm-pent-sun6": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Sixth Sunday of the Holy Fifty Days",
+        "ar": "الأحد السادس من الخماسين"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18664,6 +18680,12 @@
         },
         {
           "doc": "bm-pent-sun5"
+        },
+        {
+          "doc": "bm-ascension"
+        },
+        {
+          "doc": "bm-pent-sun6"
         }
       ]
     },
