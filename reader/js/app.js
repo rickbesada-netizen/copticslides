@@ -128,7 +128,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = 'ba89338dd6';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '5601e5ff7b';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
@@ -2388,6 +2388,22 @@
     const leaves = [...stage.querySelectorAll('.cell')].filter(c => !c.classList.contains('grp'));
     leaves.forEach(c => { const ls = c.textContent.split('\n').map(x => x.trim()).filter(Boolean); c.classList.toggle('keeplines', ls.length >= 2 && ls.every(x => x.length <= 52)); });
     const min = window.innerWidth <= 600 ? 12.5 : 13, max = Math.max(min, stage.clientHeight / 3.2);
+    // side-by-side columns: each column grows on its own until it fills the slide's height (a column whose
+    // lines are kept whole may wrap them instead if that makes it much larger), and none ends up more than
+    // 1.7 times the smallest, so the slide still looks even
+    if (tops.length > 1 && !stage.classList.contains('stacked') && !stage.querySelector('.p-head') && tops.every(c => c.parentElement === stage || c.parentElement.classList.contains('p-rubric'))) {
+      all(min);
+      const grow = c => { let a = min, b = max; setCell(c, b); if (fits()) return b; for (let k = 0; k < 14 && b - a > 0.5; k++) { const m = (a + b) / 2; setCell(c, m); if (fits()) a = m; else b = m; } setCell(c, a); return a; };
+      const sizes = tops.map(c => {
+        const kept = [c, ...c.querySelectorAll('.cell')].filter(x => x.classList.contains('keeplines'));
+        let s = grow(c);
+        if (kept.length) { kept.forEach(x => x.classList.remove('keeplines')); const w = grow(c); if (w > s * 1.25) s = w; else { kept.forEach(x => x.classList.add('keeplines')); setCell(c, s); } }
+        return s;
+      });
+      const cap = Math.min(...sizes) * 1.7;
+      tops.forEach((c, i) => setCell(c, Math.min(sizes[i], cap)));
+      return;
+    }
     let lo = min, hi = max;
     all(hi); if (fits()) lo = hi;
     else for (let k = 0; k < 14 && hi - lo > 0.5; k++) { const m = (lo + hi) / 2; all(m); if (fits()) lo = m; else hi = m; }
