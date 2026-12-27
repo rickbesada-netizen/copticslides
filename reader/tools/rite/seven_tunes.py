@@ -34,8 +34,7 @@ TUNES = [('Ⲡⲓⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲁⲫⲙⲏⲓ', 'First tune — th
          ('Ⲉⲑⲣⲉⲛⲉⲣⲡ̀ⲉⲙⲡ̀ϣⲁ', 'Fourth tune — to the tune of Ⲙⲁⲣⲉⲛⲟⲩⲱⲛϩ ⲉ̀ⲃⲟⲗ (the second Lobsh)', 'الطريقة الرابعة — على وزن مارين أوؤنه (لبش الهوس الثاني)', "Et-taree'a er-rabe'a — 'ala wazn Maren-ouonh (lobsh el-hoos eth-thanee)"),
          ('Ϩⲏⲡⲡⲉ ⲟⲩⲡⲉⲑⲛⲁⲛⲉϥ', 'Fifth tune — to the tune of Ϧⲉⲛ ⲟⲩϣⲱⲧ (the first Lobsh)', 'الطريقة الخامسة — على وزن خين أوشوت (لبش الهوس الأول)', "Et-taree'a el-khamesa — 'ala wazn Khen oushot (lobsh el-hoos el-awwal)"),
          ('Ⲛⲁⲓ ⲉ̀ⲧⲁϥϩⲟⲧⲡⲟⲩ', 'Sixth tune — to the tune of Ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ', 'الطريقة السادسة — على وزن إيفول هيتين', "Et-taree'a es-sadesa — 'ala wazn Evol-heeten"),
-         ('Ϧⲉⲛ ϩⲁⲛⲯⲁⲗⲙⲟⲥ', 'Seventh tune — to the tune of Ⲡⲟⲩⲣⲟ', 'الطريقة السابعة — على وزن بؤرو', "Et-taree'a es-sabe'a — 'ala wazn Ep-ouro"),
-         ('Ⲛⲑⲟ ⲑ̀ⲙⲁⲩ ⲙ̀ⲡⲓⲟⲩⲱⲓⲛⲓ', 'From here to the end in the annual tune', 'ومن هنا إلى النهاية باللحن السنوي', "Wa men hona ela en-nehaya bel-lahn es-sanawee")]
+         ('Ⲛⲑⲟ ⲑ̀ⲙⲁⲩ ⲙ̀ⲡⲓⲟⲩⲱⲓⲛⲓ', 'Continue with the rest of the morning doxology in the annual tune', 'ثم يكمل باقي ذكصولوجية باكر باللحن السنوي', "Thomma yokmel baqee zoksolojeyyet baker bel-lahn es-sanawee")]
 def with_tunes(rows):
     rows = [r for r in rows if r.get('cls') != 'tune']; out = []
     for r in rows:
