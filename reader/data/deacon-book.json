@@ -1278,6 +1278,7 @@
       "category": "melody",
       "key": "gabriel",
       "saintIds": [
+        "gabriel",
         "sx-4-22-1",
         "sx-7-30-1",
         "sx-10-13-2",
@@ -1285,14 +1286,14 @@
       ],
       "pages": "973–974",
       "title": {
-        "en": "Melody for Archangel Gabriel — Al-Asas",
-        "ar": "مديح رئيس الملائكة غبريال — الأساس"
+        "en": "Melody for Archangel Gabriel",
+        "ar": "مديح رئيس الملائكة غبريال"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Melody for Archangel Gabriel — Al-Asas",
-          "ar": "مديح رئيس الملائكة غبريال — الأساس"
+          "en": "Melody for Archangel Gabriel",
+          "ar": "مديح رئيس الملائكة غبريال"
         },
         {
           "kind": "rubric",
@@ -1366,18 +1367,19 @@
       "category": "melody",
       "key": "theodore",
       "saintIds": [
+        "theodore-shotep",
         "sx-11-20-1"
       ],
       "pages": "986–987",
       "title": {
-        "en": "Melody for St Theodore of Shotep — Al-Asas",
-        "ar": "مديح الشهيد تادرس الشطبي — الأساس"
+        "en": "Melody for St Theodore of Shotep",
+        "ar": "مديح الشهيد تادرس الشطبي"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Melody for St Theodore of Shotep — Al-Asas",
-          "ar": "مديح الشهيد تادرس الشطبي — الأساس"
+          "en": "Melody for St Theodore of Shotep",
+          "ar": "مديح الشهيد تادرس الشطبي"
         },
         {
           "kind": "rubric",
@@ -1493,18 +1495,19 @@
       "category": "melody",
       "key": "abanoub",
       "saintIds": [
+        "abanoub-nehisa",
         "sx-11-24-3"
       ],
       "pages": "988–990",
       "title": {
-        "en": "Melody for St Abanoub of Nehisa (Apa-Noub) — Al-Asas",
-        "ar": "مديح الشهيد أبانوب النهيسي — الأساس"
+        "en": "Melody for St Abanoub of Nehisa (Apa-Noub)",
+        "ar": "مديح الشهيد أبانوب النهيسي"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Melody for St Abanoub of Nehisa (Apa-Noub) — Al-Asas",
-          "ar": "مديح الشهيد أبانوب النهيسي — الأساس"
+          "en": "Melody for St Abanoub of Nehisa (Apa-Noub)",
+          "ar": "مديح الشهيد أبانوب النهيسي"
         },
         {
           "kind": "rubric",
@@ -1668,18 +1671,19 @@
       "category": "melody",
       "key": "marina",
       "saintIds": [
+        "marina-antioch",
         "sx-11-23-2"
       ],
       "pages": "993–995",
       "title": {
-        "en": "Melody for St Marina of Antioch — Al-Asas",
-        "ar": "مديح الشهيدة مارينا الأنطاكية — الأساس"
+        "en": "Melody for St Marina of Antioch",
+        "ar": "مديح الشهيدة مارينا الأنطاكية"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Melody for St Marina of Antioch — Al-Asas",
-          "ar": "مديح الشهيدة مارينا الأنطاكية — الأساس"
+          "en": "Melody for St Marina of Antioch",
+          "ar": "مديح الشهيدة مارينا الأنطاكية"
         },
         {
           "kind": "rubric",
@@ -1819,14 +1823,14 @@
       ],
       "pages": "999–1000",
       "title": {
-        "en": "Melody for Abba Bishoy (Pishoy) — Al-Asas",
-        "ar": "مديح الأنبا بيشوي — الأساس"
+        "en": "Melody for Abba Bishoy (Pishoy)",
+        "ar": "مديح الأنبا بيشوي"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Melody for Abba Bishoy (Pishoy) — Al-Asas",
-          "ar": "مديح الأنبا بيشوي — الأساس"
+          "en": "Melody for Abba Bishoy (Pishoy)",
+          "ar": "مديح الأنبا بيشوي"
         },
         {
           "kind": "rubric",
@@ -1953,14 +1957,14 @@
       ],
       "pages": "996–998",
       "title": {
-        "en": "Melody for Abba Antony (Anthony), father of the monks — Al-Asas",
-        "ar": "مديح أنبا أنطونيوس أب الرهبان — الأساس"
+        "en": "Melody for Abba Antony (Anthony), father of the monks",
+        "ar": "مديح أنبا أنطونيوس أب الرهبان"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Melody for Abba Antony (Anthony), father of the monks — Al-Asas",
-          "ar": "مديح أنبا أنطونيوس أب الرهبان — الأساس"
+          "en": "Melody for Abba Antony (Anthony), father of the monks",
+          "ar": "مديح أنبا أنطونيوس أب الرهبان"
         },
         {
           "kind": "rubric",
@@ -2095,6 +2099,7 @@
       "key": "gabriel",
       "rite": "praxis",
       "saintIds": [
+        "gabriel",
         "sx-4-22-1",
         "sx-7-30-1",
         "sx-10-13-2",
@@ -2102,14 +2107,14 @@
       ],
       "pages": "1016",
       "title": {
-        "en": "Praxis response — Archangel Gabriel (Al-Asas)",
-        "ar": "مرد الإبركسيس — رئيس الملائكة غبريال (الأساس)"
+        "en": "Praxis response — Archangel Gabriel",
+        "ar": "مرد الإبركسيس — رئيس الملائكة غبريال"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Praxis response — Archangel Gabriel (Al-Asas)",
-          "ar": "مرد الإبركسيس — رئيس الملائكة غبريال (الأساس)"
+          "en": "Praxis response — Archangel Gabriel",
+          "ar": "مرد الإبركسيس — رئيس الملائكة غبريال"
         },
         {
           "kind": "rubric",
@@ -2130,6 +2135,7 @@
       "key": "gabriel",
       "rite": "gospel",
       "saintIds": [
+        "gabriel",
         "sx-4-22-1",
         "sx-7-30-1",
         "sx-10-13-2",
@@ -2137,14 +2143,14 @@
       ],
       "pages": "1016",
       "title": {
-        "en": "Gospel response — Archangel Gabriel (Al-Asas)",
-        "ar": "مرد الإنجيل — رئيس الملائكة غبريال (الأساس)"
+        "en": "Gospel response — Archangel Gabriel",
+        "ar": "مرد الإنجيل — رئيس الملائكة غبريال"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Gospel response — Archangel Gabriel (Al-Asas)",
-          "ar": "مرد الإنجيل — رئيس الملائكة غبريال (الأساس)"
+          "en": "Gospel response — Archangel Gabriel",
+          "ar": "مرد الإنجيل — رئيس الملائكة غبريال"
         },
         {
           "kind": "rubric",
@@ -2165,6 +2171,7 @@
       "key": "gabriel",
       "rite": "adam",
       "saintIds": [
+        "gabriel",
         "sx-4-22-1",
         "sx-7-30-1",
         "sx-10-13-2",
@@ -2172,14 +2179,14 @@
       ],
       "pages": "1016–1017",
       "title": {
-        "en": "Aspasmos Adam — Archangel Gabriel (Al-Asas)",
-        "ar": "الأسبسمس الآدام — رئيس الملائكة غبريال (الأساس)"
+        "en": "Aspasmos Adam — Archangel Gabriel",
+        "ar": "الأسبسمس الآدام — رئيس الملائكة غبريال"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Aspasmos Adam — Archangel Gabriel (Al-Asas)",
-          "ar": "الأسبسمس الآدام — رئيس الملائكة غبريال (الأساس)"
+          "en": "Aspasmos Adam — Archangel Gabriel",
+          "ar": "الأسبسمس الآدام — رئيس الملائكة غبريال"
         },
         {
           "kind": "rubric",
@@ -2206,18 +2213,19 @@
       "key": "theodore",
       "rite": "praxis",
       "saintIds": [
+        "theodore-shotep",
         "sx-11-20-1"
       ],
       "pages": "1042",
       "title": {
-        "en": "Praxis response — St Theodore of Shotep (Al-Asas)",
-        "ar": "مرد الإبركسيس — الشهيد تادرس الشطبي (الأساس)"
+        "en": "Praxis response — St Theodore of Shotep",
+        "ar": "مرد الإبركسيس — الشهيد تادرس الشطبي"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Praxis response — St Theodore of Shotep (Al-Asas)",
-          "ar": "مرد الإبركسيس — الشهيد تادرس الشطبي (الأساس)"
+          "en": "Praxis response — St Theodore of Shotep",
+          "ar": "مرد الإبركسيس — الشهيد تادرس الشطبي"
         },
         {
           "kind": "rubric",
@@ -2238,18 +2246,19 @@
       "key": "theodore",
       "rite": "gospel",
       "saintIds": [
+        "theodore-shotep",
         "sx-11-20-1"
       ],
       "pages": "1043",
       "title": {
-        "en": "Gospel response — St Theodore of Shotep (Al-Asas)",
-        "ar": "مرد الإنجيل — الشهيد تادرس الشطبي (الأساس)"
+        "en": "Gospel response — St Theodore of Shotep",
+        "ar": "مرد الإنجيل — الشهيد تادرس الشطبي"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Gospel response — St Theodore of Shotep (Al-Asas)",
-          "ar": "مرد الإنجيل — الشهيد تادرس الشطبي (الأساس)"
+          "en": "Gospel response — St Theodore of Shotep",
+          "ar": "مرد الإنجيل — الشهيد تادرس الشطبي"
         },
         {
           "kind": "rubric",
@@ -2275,14 +2284,14 @@
       ],
       "pages": "1064",
       "title": {
-        "en": "Praxis response — Abba Antony (Anthony), father of the monks (Al-Asas)",
-        "ar": "مرد الإبركسيس — أنبا أنطونيوس أب الرهبان (الأساس)"
+        "en": "Praxis response — Abba Antony (Anthony), father of the monks",
+        "ar": "مرد الإبركسيس — أنبا أنطونيوس أب الرهبان"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Praxis response — Abba Antony (Anthony), father of the monks (Al-Asas)",
-          "ar": "مرد الإبركسيس — أنبا أنطونيوس أب الرهبان (الأساس)"
+          "en": "Praxis response — Abba Antony (Anthony), father of the monks",
+          "ar": "مرد الإبركسيس — أنبا أنطونيوس أب الرهبان"
         },
         {
           "kind": "rubric",
@@ -2308,14 +2317,14 @@
       ],
       "pages": "1064",
       "title": {
-        "en": "Gospel response — Abba Antony (Anthony), father of the monks (Al-Asas)",
-        "ar": "مرد الإنجيل — أنبا أنطونيوس أب الرهبان (الأساس)"
+        "en": "Gospel response — Abba Antony (Anthony), father of the monks",
+        "ar": "مرد الإنجيل — أنبا أنطونيوس أب الرهبان"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Gospel response — Abba Antony (Anthony), father of the monks (Al-Asas)",
-          "ar": "مرد الإنجيل — أنبا أنطونيوس أب الرهبان (الأساس)"
+          "en": "Gospel response — Abba Antony (Anthony), father of the monks",
+          "ar": "مرد الإنجيل — أنبا أنطونيوس أب الرهبان"
         },
         {
           "kind": "rubric",
@@ -2341,14 +2350,14 @@
       ],
       "pages": "1064",
       "title": {
-        "en": "Aspasmos Adam — Abba Antony (Anthony), father of the monks (Al-Asas)",
-        "ar": "الأسبسمس الآدام — أنبا أنطونيوس أب الرهبان (الأساس)"
+        "en": "Aspasmos Adam — Abba Antony (Anthony), father of the monks",
+        "ar": "الأسبسمس الآدام — أنبا أنطونيوس أب الرهبان"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Aspasmos Adam — Abba Antony (Anthony), father of the monks (Al-Asas)",
-          "ar": "الأسبسمس الآدام — أنبا أنطونيوس أب الرهبان (الأساس)"
+          "en": "Aspasmos Adam — Abba Antony (Anthony), father of the monks",
+          "ar": "الأسبسمس الآدام — أنبا أنطونيوس أب الرهبان"
         },
         {
           "kind": "rubric",
@@ -2374,14 +2383,14 @@
       ],
       "pages": "1065",
       "title": {
-        "en": "Aspasmos Watos — Abba Antony (Anthony), father of the monks (Al-Asas)",
-        "ar": "الأسبسمس الواطس — أنبا أنطونيوس أب الرهبان (الأساس)"
+        "en": "Aspasmos Watos — Abba Antony (Anthony), father of the monks",
+        "ar": "الأسبسمس الواطس — أنبا أنطونيوس أب الرهبان"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Aspasmos Watos — Abba Antony (Anthony), father of the monks (Al-Asas)",
-          "ar": "الأسبسمس الواطس — أنبا أنطونيوس أب الرهبان (الأساس)"
+          "en": "Aspasmos Watos — Abba Antony (Anthony), father of the monks",
+          "ar": "الأسبسمس الواطس — أنبا أنطونيوس أب الرهبان"
         },
         {
           "kind": "rubric",
@@ -2408,14 +2417,14 @@
       ],
       "pages": "1065",
       "title": {
-        "en": "Praxis response — Abba Bishoy (Pishoy) (Al-Asas)",
-        "ar": "مرد الإبركسيس — الأنبا بيشوي (الأساس)"
+        "en": "Praxis response — Abba Bishoy (Pishoy)",
+        "ar": "مرد الإبركسيس — الأنبا بيشوي"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Praxis response — Abba Bishoy (Pishoy) (Al-Asas)",
-          "ar": "مرد الإبركسيس — الأنبا بيشوي (الأساس)"
+          "en": "Praxis response — Abba Bishoy (Pishoy)",
+          "ar": "مرد الإبركسيس — الأنبا بيشوي"
         },
         {
           "kind": "rubric",
@@ -2442,14 +2451,14 @@
       ],
       "pages": "1066",
       "title": {
-        "en": "Gospel response — Abba Bishoy (Pishoy) (Al-Asas)",
-        "ar": "مرد الإنجيل — الأنبا بيشوي (الأساس)"
+        "en": "Gospel response — Abba Bishoy (Pishoy)",
+        "ar": "مرد الإنجيل — الأنبا بيشوي"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Gospel response — Abba Bishoy (Pishoy) (Al-Asas)",
-          "ar": "مرد الإنجيل — الأنبا بيشوي (الأساس)"
+          "en": "Gospel response — Abba Bishoy (Pishoy)",
+          "ar": "مرد الإنجيل — الأنبا بيشوي"
         },
         {
           "kind": "rubric",
@@ -2476,14 +2485,14 @@
       ],
       "pages": "1066",
       "title": {
-        "en": "Aspasmos Adam — Abba Bishoy (Pishoy) (Al-Asas)",
-        "ar": "الأسبسمس الآدام — الأنبا بيشوي (الأساس)"
+        "en": "Aspasmos Adam — Abba Bishoy (Pishoy)",
+        "ar": "الأسبسمس الآدام — الأنبا بيشوي"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Aspasmos Adam — Abba Bishoy (Pishoy) (Al-Asas)",
-          "ar": "الأسبسمس الآدام — الأنبا بيشوي (الأساس)"
+          "en": "Aspasmos Adam — Abba Bishoy (Pishoy)",
+          "ar": "الأسبسمس الآدام — الأنبا بيشوي"
         },
         {
           "kind": "rubric",
@@ -2510,14 +2519,14 @@
       ],
       "pages": "1066",
       "title": {
-        "en": "Aspasmos Watos — Abba Bishoy (Pishoy) (Al-Asas)",
-        "ar": "الأسبسمس الواطس — الأنبا بيشوي (الأساس)"
+        "en": "Aspasmos Watos — Abba Bishoy (Pishoy)",
+        "ar": "الأسبسمس الواطس — الأنبا بيشوي"
       },
       "rows": [
         {
           "kind": "heading",
-          "en": "Aspasmos Watos — Abba Bishoy (Pishoy) (Al-Asas)",
-          "ar": "الأسبسمس الواطس — الأنبا بيشوي (الأساس)"
+          "en": "Aspasmos Watos — Abba Bishoy (Pishoy)",
+          "ar": "الأسبسمس الواطس — الأنبا بيشوي"
         },
         {
           "kind": "rubric",
@@ -2530,6 +2539,174 @@
           "en": "For truly, my tongue never tires when I remember your blessedness, Abba Bishoy, the righteous and perfect man. Alleluia...",
           "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
         }
+      ]
+    },
+    {
+      "id": "deacon-rite-gabriel-hiten",
+      "category": "rite",
+      "key": "gabriel",
+      "rite": "hiten",
+      "saintIds": [
+        "gabriel",
+        "sx-4-22-1",
+        "sx-7-30-1",
+        "sx-10-13-2",
+        "sx-10-26-2"
+      ],
+      "pages": "1016",
+      "title": {
+        "en": "Intercession (Hiten) — Archangel Gabriel",
+        "ar": "الهيتينية — رئيس الملائكة غبريال"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Intercession (Hiten) — Archangel Gabriel",
+          "ar": "الهيتينية — رئيس الملائكة غبريال"
+        },
+        {
+          "kind": "rubric",
+          "en": "Al-Asas, printed p. 1016 (PDF p. 1042). English meaning translation; the standard abbreviated ending is expanded from the existing Basil intercessions.",
+          "ar": "المصدر: الأساس، ص 1016. تكملة الاختصار من مرد الهيتينيات في القداس الباسيلي."
+        },
+        {
+          "en": "Through the intercessions of the holy Archangel Gabriel the Announcer, O Lord, grant us the forgiveness of our sins.",
+          "ar": "بشفاعات رئيس الملائكة الطاهر غبريال المبشر، يا رب أنعم لنا بمغفرة خطايانا.",
+          "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ⲡⲓⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓϥⲁⲓϣⲉⲛⲛⲟⲩϥⲓ: Ⲡ̀ϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas",
+          "sourcePage": 1016,
+          "saintCategory": "angel"
+        }
+      ],
+      "printedPages": [
+        1016
+      ],
+      "pdfPages": [
+        1042
+      ]
+    },
+    {
+      "id": "deacon-rite-theodore-hiten",
+      "category": "rite",
+      "key": "theodore",
+      "rite": "hiten",
+      "saintIds": [
+        "theodore-shotep",
+        "sx-11-20-1"
+      ],
+      "pages": "1042",
+      "title": {
+        "en": "Intercession (Hiten) — Saint Theodore of Shotep",
+        "ar": "الهيتينية — الشهيد تادرس الشطبي"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Intercession (Hiten) — Saint Theodore of Shotep",
+          "ar": "الهيتينية — الشهيد تادرس الشطبي"
+        },
+        {
+          "kind": "rubric",
+          "en": "Al-Asas, printed p. 1042 (PDF p. 1068). English meaning translation; the standard abbreviated ending is expanded from the existing Basil intercessions.",
+          "ar": "المصدر: الأساس، ص 1042. تكملة الاختصار من مرد الهيتينيات في القداس الباسيلي."
+        },
+        {
+          "en": "Through the prayers of the victorious martyr Theodore the General, O Lord, grant us the forgiveness of our sins.",
+          "ar": "بصلوات المجاهد الشهيد ثيؤدوروس الإسفهسلار، يا رب أنعم لنا بمغفرة خطايانا.",
+          "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲡⲓⲁⲑⲗⲟⲫⲟⲣⲟⲥ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ Ⲑⲉⲟ̀ⲇⲱⲣⲟⲥ ⲡⲓⲥⲧⲣⲁⲧⲓⲗⲁⲧⲏⲥ: Ⲡ̀ϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas",
+          "sourcePage": 1042,
+          "saintCategory": "martyr"
+        }
+      ],
+      "printedPages": [
+        1042
+      ],
+      "pdfPages": [
+        1068
+      ]
+    },
+    {
+      "id": "deacon-rite-antony-hiten",
+      "category": "rite",
+      "key": "antony",
+      "rite": "hiten",
+      "saintIds": [
+        "antony",
+        "sx-5-22-1"
+      ],
+      "pages": "1064",
+      "title": {
+        "en": "Intercession (Hiten) — Abba Antony",
+        "ar": "الهيتينية — الأنبا أنطونيوس"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Intercession (Hiten) — Abba Antony",
+          "ar": "الهيتينية — الأنبا أنطونيوس"
+        },
+        {
+          "kind": "rubric",
+          "en": "Al-Asas, printed p. 1064 (PDF p. 1090). English meaning translation; the standard abbreviated ending is expanded from the existing Basil intercessions.",
+          "ar": "المصدر: الأساس، ص 1064. تكملة الاختصار من مرد الهيتينيات في القداس الباسيلي."
+        },
+        {
+          "en": "Through the prayers of our holy righteous father Abba Antony, the leader of the monks, O Lord, grant us the forgiveness of our sins.",
+          "ar": "بصلوات أبينا القديس البار أنبا أنطونيوس قائد الرهبان، يا رب أنعم لنا بمغفرة خطايانا.",
+          "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲇⲓⲕⲉⲟⲥ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ ⲡⲓⲁⲣⲭⲏⲅⲟⲥ ⲛ̀ⲧⲉ ⲛⲓⲙⲟⲛⲁⲭⲟⲥ: Ⲡ̀ϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas",
+          "sourcePage": 1064,
+          "saintCategory": "monk"
+        }
+      ],
+      "printedPages": [
+        1064
+      ],
+      "pdfPages": [
+        1090
+      ]
+    },
+    {
+      "id": "deacon-rite-bishoy-hiten",
+      "category": "rite",
+      "key": "bishoy",
+      "rite": "hiten",
+      "saintIds": [
+        "bishoy",
+        "sx-11-8-1",
+        "sx-11-8-5"
+      ],
+      "pages": "1065",
+      "title": {
+        "en": "Intercession (Hiten) — Abba Bishoy",
+        "ar": "الهيتينية — الأنبا بيشوي"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Intercession (Hiten) — Abba Bishoy",
+          "ar": "الهيتينية — الأنبا بيشوي"
+        },
+        {
+          "kind": "rubric",
+          "en": "Al-Asas, printed p. 1065 (PDF p. 1091). English meaning translation; the standard abbreviated ending is expanded from the existing Basil intercessions.",
+          "ar": "المصدر: الأساس، ص 1065. تكملة الاختصار من مرد الهيتينيات في القداس الباسيلي."
+        },
+        {
+          "en": "Through the prayers of our holy righteous father Abba Bishoy, the perfect man, O Lord, grant us the forgiveness of our sins.",
+          "ar": "بصلوات أبينا القديس البار أنبا بيشوي الرجل الكامل، يا رب أنعم لنا بمغفرة خطايانا.",
+          "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲇⲓⲕⲉⲟⲥ ⲁⲃⲃⲁ Ⲡⲓϣⲱⲓ ⲡⲓⲣⲱⲙⲓ ⲛ̀ⲧⲉⲗⲓⲟⲥ: Ⲡ̀ϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas",
+          "sourcePage": 1065,
+          "saintCategory": "monk"
+        }
+      ],
+      "printedPages": [
+        1065
+      ],
+      "pdfPages": [
+        1091
       ]
     }
   ]
