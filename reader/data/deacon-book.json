@@ -1,0 +1,2536 @@
+{
+  "book": {
+    "title": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas",
+    "compiler": "Deacon Alber Gamal Mikhail",
+    "printedToPDFOffset": 26,
+    "coverage": "Selected madeeh and liturgical responses transcribed; other contents indexed, not verified."
+  },
+  "sections": [
+    {
+      "id": "deacon-index",
+      "category": "index",
+      "title": {
+        "en": "Al-Asas — book reference and coverage",
+        "ar": "الأساس — فهرس الكتاب والمراجعة"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Al-Asas fi Khidmat al-Shammas (The Foundation of Deacon Service)",
+          "ar": "الأساس في خدمة الشماس"
+        },
+        {
+          "kind": "rubric",
+          "en": "Compiled by Deacon Alber Gamal Mikhail; supplied scanned edition. Printed page numbers below are 26 pages before the PDF viewer page number. The index is a guide to the book; entries labelled “reference only” have not been transcribed or verified line by line. Related app links point to existing material, not necessarily the same edition.",
+          "ar": "إعداد الشماس ألبير جمال ميخائيل؛ النسخة المصورة المقدمة. رقم صفحة الملف يزيد ٢٦ عن الصفحة المطبوعة. هذا فهرس مرجعي؛ ما كتب أمامه «مرجع فقط» لم يراجع نصه سطراً بسطر. الروابط إلى محتوى التطبيق الحالي، وليس بالضرورة إلى النسخة نفسها."
+        },
+        {
+          "kind": "heading",
+          "en": "Glorification melodies (printed pp. 961–1000)",
+          "ar": "مدائح التماجيد (ص ٩٦١–١٠٠٠)"
+        },
+        {
+          "en": "Virgin Mary — first madeeh — pp. 961–962 · reference only",
+          "ar": "السيدة العذراء — المديح الأول — ص 961–962 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app version",
+          "ar": "النسخة الحالية ذات الصلة",
+          "href": "#/doc/glor-mary"
+        },
+        {
+          "en": "Virgin Mary — second madeeh — pp. 963–965 · reference only",
+          "ar": "السيدة العذراء — المديح الثاني — ص 963–965 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app version",
+          "ar": "النسخة الحالية ذات الصلة",
+          "href": "#/doc/glor-mary"
+        },
+        {
+          "en": "Virgin Mary — third madeeh — pp. 966–967 · reference only",
+          "ar": "السيدة العذراء — المديح الثالث — ص 966–967 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app version",
+          "ar": "النسخة الحالية ذات الصلة",
+          "href": "#/doc/glor-mary"
+        },
+        {
+          "en": "Archangel Michael — first madeeh — pp. 968–970 · reference only",
+          "ar": "رئيس الملائكة ميخائيل — المديح الأول — ص 968–970 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app version",
+          "ar": "النسخة الحالية ذات الصلة",
+          "href": "#/doc/glor-mary-michael"
+        },
+        {
+          "en": "Archangel Michael — second madeeh — pp. 971–972 · reference only",
+          "ar": "رئيس الملائكة ميخائيل — المديح الثاني — ص 971–972 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app version",
+          "ar": "النسخة الحالية ذات الصلة",
+          "href": "#/doc/glor-mary-michael"
+        },
+        {
+          "kind": "link",
+          "en": "Archangel Gabriel — pp. 973–974 · transcribed",
+          "ar": "رئيس الملائكة غبريال — ص 973–974 · نُقل النص",
+          "href": "#/doc/deacon-melody-gabriel"
+        },
+        {
+          "en": "St Mark the Apostle — pp. 974–977 · reference only",
+          "ar": "القديس مارمرقس الرسول — ص 974–977 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app version",
+          "ar": "النسخة الحالية ذات الصلة",
+          "href": "#/doc/glor-mark"
+        },
+        {
+          "en": "St George — pp. 978–979 · reference only",
+          "ar": "الشهيد مارجرجس — ص 978–979 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app version",
+          "ar": "النسخة الحالية ذات الصلة",
+          "href": "#/doc/glor-george"
+        },
+        {
+          "en": "St Mina — pp. 980–982 · reference only",
+          "ar": "الشهيد مارمينا — ص 980–982 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app version",
+          "ar": "النسخة الحالية ذات الصلة",
+          "href": "#/doc/glor-mina"
+        },
+        {
+          "en": "St Philopateer Mercurius — pp. 983–985 · reference only",
+          "ar": "الشهيد فيلوباتير مرقوريوس أبي سيفين — ص 983–985 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app version",
+          "ar": "النسخة الحالية ذات الصلة",
+          "href": "#/doc/glor-philopateer"
+        },
+        {
+          "kind": "link",
+          "en": "St Theodore of Shotep — pp. 986–987 · transcribed",
+          "ar": "الشهيد تادرس الشطبي — ص 986–987 · نُقل النص",
+          "href": "#/doc/deacon-melody-theodore"
+        },
+        {
+          "kind": "link",
+          "en": "St Abanoub of Nehisa (Apa-Noub) — pp. 988–990 · transcribed",
+          "ar": "الشهيد أبانوب النهيسي — ص 988–990 · نُقل النص",
+          "href": "#/doc/deacon-melody-abanoub"
+        },
+        {
+          "en": "St Demiana — pp. 991–993 · reference only",
+          "ar": "الشهيدة دميانة — ص 991–993 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app version",
+          "ar": "النسخة الحالية ذات الصلة",
+          "href": "#/doc/glor-demiana"
+        },
+        {
+          "kind": "link",
+          "en": "St Marina of Antioch — pp. 993–995 · transcribed",
+          "ar": "الشهيدة مارينا الأنطاكية — ص 993–995 · نُقل النص",
+          "href": "#/doc/deacon-melody-marina"
+        },
+        {
+          "kind": "link",
+          "en": "Abba Antony (Anthony), father of the monks — pp. 996–998 · transcribed",
+          "ar": "أنبا أنطونيوس أب الرهبان — ص 996–998 · نُقل النص",
+          "href": "#/doc/deacon-melody-antony"
+        },
+        {
+          "kind": "link",
+          "en": "Abba Bishoy (Pishoy) — pp. 999–1000 · transcribed",
+          "ar": "الأنبا بيشوي — ص 999–1000 · نُقل النص",
+          "href": "#/doc/deacon-melody-bishoy"
+        },
+        {
+          "kind": "heading",
+          "en": "Book contents — remaining sections",
+          "ar": "فهرس الكتاب — بقية الأبواب"
+        },
+        {
+          "kind": "heading",
+          "en": "Introduction and Divine Liturgy",
+          "ar": "المقدمة والقداس الإلهي"
+        },
+        {
+          "en": "Coptic hymns — p. 1 · reference only",
+          "ar": "الألحان القبطية — ص 1 · مرجع فقط"
+        },
+        {
+          "en": "Guidance for deacons — p. 5 · reference only",
+          "ar": "إرشادات للشمامسة — ص 5 · مرجع فقط"
+        },
+        {
+          "en": "Order of church services and rites — p. 6 · reference only",
+          "ar": "ترتيب خدمات الكنيسة وطقوسها — ص 6 · مرجع فقط"
+        },
+        {
+          "en": "Offering of Vespers and Matins incense — p. 13 · reference only",
+          "ar": "رفع بخور عشية وباكر — ص 13 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/vespers"
+        },
+        {
+          "en": "Liturgy of the Catechumens — p. 71 · reference only",
+          "ar": "قداس الموعوظين — ص 71 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/basil"
+        },
+        {
+          "en": "Anaphora of St Basil — p. 106 · reference only",
+          "ar": "قداس القديس باسيليوس — ص 106 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/basil"
+        },
+        {
+          "en": "Spiritual songs for Communion (seasonal) — p. 151 · reference only",
+          "ar": "مدائح التوزيع الموسمية — ص 151 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/communion"
+        },
+        {
+          "en": "Anaphora of St Gregory — p. 168 · reference only",
+          "ar": "قداس القديس غريغوريوس — ص 168 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/gregory"
+        },
+        {
+          "en": "Anaphora of St Cyril — p. 175 · reference only",
+          "ar": "قداس القديس كيرلس — ص 175 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/cyril"
+        },
+        {
+          "en": "Liturgy of the restoration of the Cup — p. 186 · reference only",
+          "ar": "طقس رد الكأس — ص 186 · مرجع فقط"
+        },
+        {
+          "kind": "heading",
+          "en": "Seasons and feasts",
+          "ar": "المواسم والأعياد"
+        },
+        {
+          "en": "Nayrouz (Coptic New Year) — p. 190 · reference only",
+          "ar": "عيد النيروز — ص 190 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/book-chants"
+        },
+        {
+          "en": "Feasts of St John the Baptist — p. 198 · reference only",
+          "ar": "أعياد القديس يوحنا المعمدان — ص 198 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/book-chants"
+        },
+        {
+          "en": "Feasts of the Cross — p. 203 · reference only",
+          "ar": "أعياد الصليب — ص 203 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/book-chants"
+        },
+        {
+          "en": "Month of Kiahk — p. 218 · reference only",
+          "ar": "شهر كيهك — ص 218 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-kiahk"
+        },
+        {
+          "en": "Nativity and Paramoun — p. 252 · reference only",
+          "ar": "عيد الميلاد والبرامون — ص 252 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-feasts"
+        },
+        {
+          "en": "Nativity Vespers — p. 267 · reference only",
+          "ar": "عشية عيد الميلاد — ص 267 · مرجع فقط"
+        },
+        {
+          "en": "Nativity Matins — p. 269 · reference only",
+          "ar": "باكر عيد الميلاد — ص 269 · مرجع فقط"
+        },
+        {
+          "en": "Nativity Liturgy — p. 291 · reference only",
+          "ar": "قداس عيد الميلاد — ص 291 · مرجع فقط"
+        },
+        {
+          "en": "Feast of the Circumcision — p. 303 · reference only",
+          "ar": "عيد الختان — ص 303 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-feasts"
+        },
+        {
+          "en": "Epiphany (Theophany) — p. 309 · reference only",
+          "ar": "عيد الغطاس — ص 309 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-feasts"
+        },
+        {
+          "en": "Paramoun of the Epiphany — p. 312 · reference only",
+          "ar": "برامون الغطاس — ص 312 · مرجع فقط"
+        },
+        {
+          "en": "Epiphany Vespers — p. 317 · reference only",
+          "ar": "عشية عيد الغطاس — ص 317 · مرجع فقط"
+        },
+        {
+          "en": "Epiphany Laqqan — p. 327 · reference only",
+          "ar": "لقان الغطاس — ص 327 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/lakkan-epiphany"
+        },
+        {
+          "en": "Epiphany Matins — p. 342 · reference only",
+          "ar": "باكر عيد الغطاس — ص 342 · مرجع فقط"
+        },
+        {
+          "en": "Epiphany Liturgy — p. 343 · reference only",
+          "ar": "قداس عيد الغطاس — ص 343 · مرجع فقط"
+        },
+        {
+          "en": "Wedding at Cana of Galilee — p. 351 · reference only",
+          "ar": "عيد عرس قانا الجليل — ص 351 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-feasts"
+        },
+        {
+          "en": "Fast and Feast of Nineveh — p. 362 · reference only",
+          "ar": "صوم وفصح يونان — ص 362 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-lent"
+        },
+        {
+          "en": "Entry of the Lord into the Temple — p. 374 · reference only",
+          "ar": "عيد دخول السيد المسيح الهيكل — ص 374 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-feasts"
+        },
+        {
+          "en": "Great Lent — p. 382 · reference only",
+          "ar": "الصوم الكبير — ص 382 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-lent"
+        },
+        {
+          "en": "Great Lent incense services — p. 385 · reference only",
+          "ar": "رفع بخور الصوم الكبير — ص 385 · مرجع فقط"
+        },
+        {
+          "en": "Great Lent Liturgy — p. 403 · reference only",
+          "ar": "قداس الصوم الكبير — ص 403 · مرجع فقط"
+        },
+        {
+          "en": "Annunciation — p. 416 · reference only",
+          "ar": "عيد البشارة — ص 416 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-feasts"
+        },
+        {
+          "en": "Lazarus Saturday — p. 426 · reference only",
+          "ar": "سبت لعازر — ص 426 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/lazarus"
+        },
+        {
+          "en": "Palm Sunday — p. 442 · reference only",
+          "ar": "أحد الشعانين — ص 442 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/palm"
+        },
+        {
+          "en": "Palm Sunday Vespers — p. 444 · reference only",
+          "ar": "عشية أحد الشعانين — ص 444 · مرجع فقط"
+        },
+        {
+          "en": "Palm Sunday Matins — p. 461 · reference only",
+          "ar": "باكر أحد الشعانين — ص 461 · مرجع فقط"
+        },
+        {
+          "en": "Palm Sunday Liturgy — p. 474 · reference only",
+          "ar": "قداس أحد الشعانين — ص 474 · مرجع فقط"
+        },
+        {
+          "en": "General Funeral — p. 485 · reference only",
+          "ar": "الجناز العام — ص 485 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/funeral"
+        },
+        {
+          "kind": "heading",
+          "en": "Holy Week and the Holy Fifty Days",
+          "ar": "أسبوع الآلام والخمسين المقدسة"
+        },
+        {
+          "en": "Passion Week — p. 493 · reference only",
+          "ar": "أسبوع الآلام — ص 493 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/pascha"
+        },
+        {
+          "en": "Psalms of the Passion Week — p. 512 · reference only",
+          "ar": "مزامير أسبوع الآلام — ص 512 · مرجع فقط"
+        },
+        {
+          "en": "Covenant Thursday — p. 545 · reference only",
+          "ar": "خميس العهد — ص 545 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/pascha-thursday"
+        },
+        {
+          "en": "Covenant Thursday Prime — p. 548 · reference only",
+          "ar": "باكر خميس العهد — ص 548 · مرجع فقط"
+        },
+        {
+          "en": "Covenant Thursday Third Hour — p. 556 · reference only",
+          "ar": "الساعة الثالثة — ص 556 · مرجع فقط"
+        },
+        {
+          "en": "Covenant Thursday Sixth Hour — p. 557 · reference only",
+          "ar": "الساعة السادسة — ص 557 · مرجع فقط"
+        },
+        {
+          "en": "Covenant Thursday Ninth Hour — p. 558 · reference only",
+          "ar": "الساعة التاسعة — ص 558 · مرجع فقط"
+        },
+        {
+          "en": "Covenant Thursday Laqqan — p. 560 · reference only",
+          "ar": "لقان خميس العهد — ص 560 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/lakkan-thursday"
+        },
+        {
+          "en": "Covenant Thursday Liturgy — p. 576 · reference only",
+          "ar": "قداس خميس العهد — ص 576 · مرجع فقط"
+        },
+        {
+          "en": "Covenant Thursday Eleventh Hour — p. 579 · reference only",
+          "ar": "الساعة الحادية عشرة — ص 579 · مرجع فقط"
+        },
+        {
+          "en": "Eve of Good Friday — p. 581 · reference only",
+          "ar": "ليلة الجمعة العظيمة — ص 581 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/pascha-friday-eve"
+        },
+        {
+          "en": "Good Friday — p. 588 · reference only",
+          "ar": "الجمعة العظيمة — ص 588 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/pascha-friday"
+        },
+        {
+          "en": "Good Friday Prime — p. 594 · reference only",
+          "ar": "باكر الجمعة العظيمة — ص 594 · مرجع فقط"
+        },
+        {
+          "en": "Good Friday Third Hour — p. 603 · reference only",
+          "ar": "الساعة الثالثة — ص 603 · مرجع فقط"
+        },
+        {
+          "en": "Good Friday Sixth Hour — p. 610 · reference only",
+          "ar": "الساعة السادسة — ص 610 · مرجع فقط"
+        },
+        {
+          "en": "Good Friday Ninth Hour — p. 632 · reference only",
+          "ar": "الساعة التاسعة — ص 632 · مرجع فقط"
+        },
+        {
+          "en": "Good Friday Eleventh Hour — p. 643 · reference only",
+          "ar": "الساعة الحادية عشرة — ص 643 · مرجع فقط"
+        },
+        {
+          "en": "Good Friday Twelfth Hour — p. 648 · reference only",
+          "ar": "الساعة الثانية عشرة — ص 648 · مرجع فقط"
+        },
+        {
+          "en": "Bright Saturday — p. 658 · reference only",
+          "ar": "سبت النور — ص 658 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/pascha-saturday"
+        },
+        {
+          "en": "Bright Saturday evening praises — p. 662 · reference only",
+          "ar": "تسبحة ليلة سبت النور — ص 662 · مرجع فقط"
+        },
+        {
+          "en": "Bright Saturday Matins — p. 704 · reference only",
+          "ar": "باكر سبت النور — ص 704 · مرجع فقط"
+        },
+        {
+          "en": "Bright Saturday Third Hour — p. 737 · reference only",
+          "ar": "الساعة الثالثة — ص 737 · مرجع فقط"
+        },
+        {
+          "en": "Bright Saturday Sixth Hour — p. 739 · reference only",
+          "ar": "الساعة السادسة — ص 739 · مرجع فقط"
+        },
+        {
+          "en": "Apocalypse (Revelation) — p. 741 · reference only",
+          "ar": "سفر الرؤيا — ص 741 · مرجع فقط"
+        },
+        {
+          "en": "Bright Saturday Ninth Hour — p. 746 · reference only",
+          "ar": "الساعة التاسعة — ص 746 · مرجع فقط"
+        },
+        {
+          "en": "Bright Saturday Liturgy — p. 748 · reference only",
+          "ar": "قداس سبت النور — ص 748 · مرجع فقط"
+        },
+        {
+          "en": "Feast of the Resurrection — p. 759 · reference only",
+          "ar": "عيد القيامة — ص 759 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/resurrection"
+        },
+        {
+          "en": "Resurrection Matins — p. 761 · reference only",
+          "ar": "باكر عيد القيامة — ص 761 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/res-matins"
+        },
+        {
+          "en": "Resurrection Liturgy — p. 769 · reference only",
+          "ar": "قداس عيد القيامة — ص 769 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/res-liturgy"
+        },
+        {
+          "en": "Easter Monday — p. 792 · reference only",
+          "ar": "اثنين شم النسيم — ص 792 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-fifty"
+        },
+        {
+          "en": "Thomas Sunday — p. 793 · reference only",
+          "ar": "أحد توما — ص 793 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-fifty"
+        },
+        {
+          "en": "Entry of the Lord into Egypt — p. 798 · reference only",
+          "ar": "عيد دخول السيد المسيح أرض مصر — ص 798 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-feasts"
+        },
+        {
+          "en": "Entry into Egypt: incense services — p. 802 · reference only",
+          "ar": "رفع بخور عيد دخول المسيح أرض مصر — ص 802 · مرجع فقط"
+        },
+        {
+          "en": "Entry into Egypt: Liturgy — p. 807 · reference only",
+          "ar": "قداس عيد دخول المسيح أرض مصر — ص 807 · مرجع فقط"
+        },
+        {
+          "en": "Ascension — p. 814 · reference only",
+          "ar": "عيد الصعود — ص 814 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-fifty"
+        },
+        {
+          "en": "Pentecost — p. 830 · reference only",
+          "ar": "عيد حلول الروح القدس — ص 830 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-fifty"
+        },
+        {
+          "en": "Pentecost incense services — p. 832 · reference only",
+          "ar": "رفع بخور عيد العنصرة — ص 832 · مرجع فقط"
+        },
+        {
+          "en": "Pentecost Liturgy — p. 836 · reference only",
+          "ar": "قداس عيد العنصرة — ص 836 · مرجع فقط"
+        },
+        {
+          "en": "Kneeling prayers — p. 849 · reference only",
+          "ar": "صلوات السجدة — ص 849 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/prostration"
+        },
+        {
+          "en": "First kneeling prayer — p. 850 · reference only",
+          "ar": "السجدة الأولى — ص 850 · مرجع فقط"
+        },
+        {
+          "en": "Second kneeling prayer — p. 862 · reference only",
+          "ar": "السجدة الثانية — ص 862 · مرجع فقط"
+        },
+        {
+          "en": "Third kneeling prayer — p. 868 · reference only",
+          "ar": "السجدة الثالثة — ص 868 · مرجع فقط"
+        },
+        {
+          "kind": "heading",
+          "en": "Apostles and Virgin Mary",
+          "ar": "الرسل والسيدة العذراء"
+        },
+        {
+          "en": "Fast and Feasts of the Apostles — p. 876 · reference only",
+          "ar": "صوم وأعياد الرسل — ص 876 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/apostles"
+        },
+        {
+          "en": "Fast of the Apostles — p. 878 · reference only",
+          "ar": "صوم الرسل — ص 878 · مرجع فقط"
+        },
+        {
+          "en": "Apostles incense services — p. 886 · reference only",
+          "ar": "رفع بخور عيد الرسل — ص 886 · مرجع فقط"
+        },
+        {
+          "en": "Apostles Laqqan — p. 889 · reference only",
+          "ar": "لقان عيد الرسل — ص 889 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/lakkan"
+        },
+        {
+          "en": "Apostles Liturgy — p. 904 · reference only",
+          "ar": "قداس عيد الرسل — ص 904 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/apostles"
+        },
+        {
+          "en": "St John the Beloved — p. 906 · reference only",
+          "ar": "عيد القديس يوحنا الحبيب — ص 906 · مرجع فقط"
+        },
+        {
+          "en": "Transfiguration — p. 907 · reference only",
+          "ar": "عيد التجلي — ص 907 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-feasts"
+        },
+        {
+          "en": "Fast and Feasts of the Virgin Mary — p. 913 · reference only",
+          "ar": "صوم وأعياد السيدة العذراء — ص 913 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/bm-ch-mary"
+        },
+        {
+          "en": "29th of the Coptic month — p. 933 · reference only",
+          "ar": "تذكار التاسع والعشرين من الشهر القبطي — ص 933 · مرجع فقط"
+        },
+        {
+          "en": "Glorification rites and hymns — p. 939 · reference only",
+          "ar": "طقس وألحان التماجيد — ص 939 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/tamgeed"
+        },
+        {
+          "en": "Rite of the Maymer — p. 1001 · reference only",
+          "ar": "طقس الميمر — ص 1001 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/saints"
+        },
+        {
+          "kind": "heading",
+          "en": "Saints' liturgical hymns and responses",
+          "ar": "ألحان ومردات القديسين"
+        },
+        {
+          "en": "Four Incorporeal Creatures — p. 1002 · reference only",
+          "ar": "الأربعة الكائنات غير المتجسدين — ص 1002 · مرجع فقط"
+        },
+        {
+          "en": "Archangel Michael — p. 1005 · reference only",
+          "ar": "رئيس الملائكة ميخائيل — ص 1005 · مرجع فقط"
+        },
+        {
+          "en": "Twenty-Four Heavenly Presbyters — p. 1010 · reference only",
+          "ar": "الأربعة والعشرون قسيساً — ص 1010 · مرجع فقط"
+        },
+        {
+          "en": "Archangel Raphael — p. 1013 · reference only",
+          "ar": "رئيس الملائكة رافائيل — ص 1013 · مرجع فقط"
+        },
+        {
+          "en": "Archangel Gabriel — p. 1016 · selected responses transcribed",
+          "ar": "رئيس الملائكة غبريال — ص 1016 · نُقلت بعض المردات"
+        },
+        {
+          "kind": "link",
+          "en": "Praxis response — Archangel Gabriel (Al-Asas)",
+          "ar": "مرد الإبركسيس — رئيس الملائكة غبريال (الأساس)",
+          "href": "#/doc/deacon-rite-gabriel-praxis"
+        },
+        {
+          "kind": "link",
+          "en": "Gospel response — Archangel Gabriel (Al-Asas)",
+          "ar": "مرد الإنجيل — رئيس الملائكة غبريال (الأساس)",
+          "href": "#/doc/deacon-rite-gabriel-gospel"
+        },
+        {
+          "kind": "link",
+          "en": "Aspasmos Adam — Archangel Gabriel (Al-Asas)",
+          "ar": "الأسبسمس الآدام — رئيس الملائكة غبريال (الأساس)",
+          "href": "#/doc/deacon-rite-gabriel-adam"
+        },
+        {
+          "en": "Archangel Suriel — p. 1019 · reference only",
+          "ar": "رئيس الملائكة سوريال — ص 1019 · مرجع فقط"
+        },
+        {
+          "en": "All Heavenly Creatures — p. 1020 · reference only",
+          "ar": "جميع السمائيين — ص 1020 · مرجع فقط"
+        },
+        {
+          "en": "Any martyr — p. 1022 · reference only",
+          "ar": "أي شهيد — ص 1022 · مرجع فقط"
+        },
+        {
+          "en": "St Mark the Apostle — p. 1029 · reference only",
+          "ar": "القديس مارمرقس الرسول — ص 1029 · مرجع فقط"
+        },
+        {
+          "en": "St Stephen, first martyr — p. 1032 · reference only",
+          "ar": "القديس استفانوس أول الشهداء — ص 1032 · مرجع فقط"
+        },
+        {
+          "en": "Sergius and Bacchus — p. 1034 · reference only",
+          "ar": "الشهيدان سرجيوس وواخس — ص 1034 · مرجع فقط"
+        },
+        {
+          "en": "St George, prince of martyrs — p. 1036 · reference only",
+          "ar": "الشهيد مارجرجس — ص 1036 · مرجع فقط"
+        },
+        {
+          "en": "St Mina the wonderworker — p. 1040 · reference only",
+          "ar": "الشهيد مارمينا العجائبي — ص 1040 · مرجع فقط"
+        },
+        {
+          "en": "St Theodore of Shotep — p. 1042 · selected responses transcribed",
+          "ar": "الشهيد تادرس الشطبي — ص 1042 · نُقلت بعض المردات"
+        },
+        {
+          "kind": "link",
+          "en": "Praxis response — St Theodore of Shotep (Al-Asas)",
+          "ar": "مرد الإبركسيس — الشهيد تادرس الشطبي (الأساس)",
+          "href": "#/doc/deacon-rite-theodore-praxis"
+        },
+        {
+          "kind": "link",
+          "en": "Gospel response — St Theodore of Shotep (Al-Asas)",
+          "ar": "مرد الإنجيل — الشهيد تادرس الشطبي (الأساس)",
+          "href": "#/doc/deacon-rite-theodore-gospel"
+        },
+        {
+          "en": "St Philopateer Mercurius — p. 1045 · reference only",
+          "ar": "الشهيد فيلوباتير مرقوريوس أبي سيفين — ص 1045 · مرجع فقط"
+        },
+        {
+          "en": "Saints Cosmas, Damian, their brothers and mother — p. 1048 · reference only",
+          "ar": "القديسان قزمان ودميان وإخوتهما وأمهما — ص 1048 · مرجع فقط"
+        },
+        {
+          "en": "144,000 virgins — p. 1052 · reference only",
+          "ar": "المئة والأربعة والأربعون ألفاً البتوليون — ص 1052 · مرجع فقط"
+        },
+        {
+          "en": "Abba Kyr and John his brother — p. 1053 · reference only",
+          "ar": "أباكير ويوحنا أخوه — ص 1053 · مرجع فقط"
+        },
+        {
+          "en": "Female martyrs — p. 1056 · reference only",
+          "ar": "الشهيدات — ص 1056 · مرجع فقط"
+        },
+        {
+          "en": "Any saint — p. 1060 · reference only",
+          "ar": "أي قديس — ص 1060 · مرجع فقط"
+        },
+        {
+          "en": "Abba Antony, father of all monks — p. 1064 · selected responses transcribed",
+          "ar": "الأنبا أنطونيوس أب الرهبان — ص 1064 · نُقلت بعض المردات"
+        },
+        {
+          "kind": "link",
+          "en": "Praxis response — Abba Antony (Anthony), father of the monks (Al-Asas)",
+          "ar": "مرد الإبركسيس — أنبا أنطونيوس أب الرهبان (الأساس)",
+          "href": "#/doc/deacon-rite-antony-praxis"
+        },
+        {
+          "kind": "link",
+          "en": "Gospel response — Abba Antony (Anthony), father of the monks (Al-Asas)",
+          "ar": "مرد الإنجيل — أنبا أنطونيوس أب الرهبان (الأساس)",
+          "href": "#/doc/deacon-rite-antony-gospel"
+        },
+        {
+          "kind": "link",
+          "en": "Aspasmos Adam — Abba Antony (Anthony), father of the monks (Al-Asas)",
+          "ar": "الأسبسمس الآدام — أنبا أنطونيوس أب الرهبان (الأساس)",
+          "href": "#/doc/deacon-rite-antony-adam"
+        },
+        {
+          "kind": "link",
+          "en": "Aspasmos Watos — Abba Antony (Anthony), father of the monks (Al-Asas)",
+          "ar": "الأسبسمس الواطس — أنبا أنطونيوس أب الرهبان (الأساس)",
+          "href": "#/doc/deacon-rite-antony-watos"
+        },
+        {
+          "en": "Abba Bishoy — p. 1065 · selected responses transcribed",
+          "ar": "الأنبا بيشوي — ص 1065 · نُقلت بعض المردات"
+        },
+        {
+          "kind": "link",
+          "en": "Praxis response — Abba Bishoy (Pishoy) (Al-Asas)",
+          "ar": "مرد الإبركسيس — الأنبا بيشوي (الأساس)",
+          "href": "#/doc/deacon-rite-bishoy-praxis"
+        },
+        {
+          "kind": "link",
+          "en": "Gospel response — Abba Bishoy (Pishoy) (Al-Asas)",
+          "ar": "مرد الإنجيل — الأنبا بيشوي (الأساس)",
+          "href": "#/doc/deacon-rite-bishoy-gospel"
+        },
+        {
+          "kind": "link",
+          "en": "Aspasmos Adam — Abba Bishoy (Pishoy) (Al-Asas)",
+          "ar": "الأسبسمس الآدام — الأنبا بيشوي (الأساس)",
+          "href": "#/doc/deacon-rite-bishoy-adam"
+        },
+        {
+          "kind": "link",
+          "en": "Aspasmos Watos — Abba Bishoy (Pishoy) (Al-Asas)",
+          "ar": "الأسبسمس الواطس — الأنبا بيشوي (الأساس)",
+          "href": "#/doc/deacon-rite-bishoy-watos"
+        },
+        {
+          "en": "Abba Shenouda the Archimandrite — p. 1067 · reference only",
+          "ar": "الأنبا شنودة رئيس المتوحدين — ص 1067 · مرجع فقط"
+        },
+        {
+          "en": "Abba Teji — p. 1071 · reference only",
+          "ar": "الأنبا تيجي — ص 1071 · مرجع فقط"
+        },
+        {
+          "en": "Abba Parsouma — p. 1072 · reference only",
+          "ar": "الأنبا برسوم — ص 1072 · مرجع فقط"
+        },
+        {
+          "en": "Any prophet — p. 1074 · reference only",
+          "ar": "أي نبي — ص 1074 · مرجع فقط"
+        },
+        {
+          "kind": "heading",
+          "en": "Sacraments and special rites",
+          "ar": "الأسرار والطقوس الخاصة"
+        },
+        {
+          "en": "Seventh Day prayers — p. 1077 · reference only",
+          "ar": "صلوات اليوم السابع — ص 1077 · مرجع فقط"
+        },
+        {
+          "en": "Holy Baptism — p. 1079 · reference only",
+          "ar": "المعمودية المقدسة — ص 1079 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/baptism"
+        },
+        {
+          "en": "Consecration of the baptistery — p. 1092 · reference only",
+          "ar": "تدشين المعمودية — ص 1092 · مرجع فقط"
+        },
+        {
+          "en": "Betrothal — p. 1094 · reference only",
+          "ar": "الخطوبة — ص 1094 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/crowning"
+        },
+        {
+          "en": "Holy Matrimony — p. 1095 · reference only",
+          "ar": "الإكليل المقدس — ص 1095 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/crowning"
+        },
+        {
+          "en": "Holy Ordination and duties of deacons — p. 1115 · reference only",
+          "ar": "السيامات المقدسة وواجبات الشمامسة — ص 1115 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/clergy"
+        },
+        {
+          "en": "Ordination of deacons — p. 1117 · reference only",
+          "ar": "سيامة الشمامسة — ص 1117 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/clergy"
+        },
+        {
+          "en": "Ordination of the Psaltos — p. 1118 · reference only",
+          "ar": "سيامة الإبصالتس — ص 1118 · مرجع فقط"
+        },
+        {
+          "en": "Ordination of the Archpsaltos — p. 1119 · reference only",
+          "ar": "سيامة الأرش إبصالتس — ص 1119 · مرجع فقط"
+        },
+        {
+          "en": "Ordination of the Oghnostos — p. 1121 · reference only",
+          "ar": "سيامة الأغنسطس — ص 1121 · مرجع فقط"
+        },
+        {
+          "en": "Ordination of the Epidiakon — p. 1123 · reference only",
+          "ar": "سيامة الإيبوذياكون — ص 1123 · مرجع فقط"
+        },
+        {
+          "en": "Ordination of the Diakon — p. 1125 · reference only",
+          "ar": "سيامة الدياكون — ص 1125 · مرجع فقط"
+        },
+        {
+          "en": "Ordination of the Archdiakon — p. 1127 · reference only",
+          "ar": "سيامة الأرشيدياكون — ص 1127 · مرجع فقط"
+        },
+        {
+          "en": "Untying the Zennar — p. 1129 · reference only",
+          "ar": "حل الزنار — ص 1129 · مرجع فقط"
+        },
+        {
+          "en": "Consecration of deaconesses and servants — p. 1130 · reference only",
+          "ar": "تكريس الشماسات والمكرسات — ص 1130 · مرجع فقط"
+        },
+        {
+          "en": "Consecration of the subdeaconess — p. 1134 · reference only",
+          "ar": "تكريس مساعدة الشماسة — ص 1134 · مرجع فقط"
+        },
+        {
+          "en": "Consecration of the deaconess — p. 1136 · reference only",
+          "ar": "تكريس الشماسة — ص 1136 · مرجع فقط"
+        },
+        {
+          "en": "Ordination of presbyters — p. 1141 · reference only",
+          "ar": "سيامة القسوس — ص 1141 · مرجع فقط"
+        },
+        {
+          "en": "Welcoming a new presbyter — p. 1144 · reference only",
+          "ar": "استقبال القس الجديد في كنيسته — ص 1144 · مرجع فقط"
+        },
+        {
+          "en": "Ordination of hegumens — p. 1156 · reference only",
+          "ar": "سيامة القمامصة — ص 1156 · مرجع فقط"
+        },
+        {
+          "en": "Consecration of monks — p. 1158 · reference only",
+          "ar": "رهبنة الرهبان — ص 1158 · مرجع فقط"
+        },
+        {
+          "en": "Consecration of nuns — p. 1167 · reference only",
+          "ar": "رهبنة الراهبات — ص 1167 · مرجع فقط"
+        },
+        {
+          "en": "Ordination of bishops — p. 1174 · reference only",
+          "ar": "سيامة الأساقفة — ص 1174 · مرجع فقط"
+        },
+        {
+          "en": "Ordination of metropolitans — p. 1186 · reference only",
+          "ar": "سيامة المطارنة — ص 1186 · مرجع فقط"
+        },
+        {
+          "en": "Ordination of the Patriarch — p. 1189 · reference only",
+          "ar": "سيامة البطريرك — ص 1189 · مرجع فقط"
+        },
+        {
+          "en": "Wearing of the Great Schema — p. 1207 · reference only",
+          "ar": "لبس الإسكيم الكبير — ص 1207 · مرجع فقط"
+        },
+        {
+          "en": "Rites and hymns in the presence of hierarchs — p. 1225 · reference only",
+          "ar": "طقوس وألحان حضور الآباء الرؤساء — ص 1225 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/clergy"
+        },
+        {
+          "en": "When the Patriarch is travelling — p. 1242 · reference only",
+          "ar": "عند سفر البطريرك — ص 1242 · مرجع فقط"
+        },
+        {
+          "en": "Departure of the Patriarch — p. 1245 · reference only",
+          "ar": "نياحة البطريرك — ص 1245 · مرجع فقط"
+        },
+        {
+          "en": "Funeral services — p. 1252 · reference only",
+          "ar": "الجنازات — ص 1252 · مرجع فقط"
+        },
+        {
+          "en": "Funerals of youth, men and women — p. 1256 · reference only",
+          "ar": "جناز الشباب والرجال والنساء — ص 1256 · مرجع فقط"
+        },
+        {
+          "en": "Funerals of children — p. 1262 · reference only",
+          "ar": "جناز الأطفال — ص 1262 · مرجع فقط"
+        },
+        {
+          "en": "Funerals of monks and nuns — p. 1263 · reference only",
+          "ar": "جناز الرهبان والراهبات — ص 1263 · مرجع فقط"
+        },
+        {
+          "en": "Funerals of deacons — p. 1264 · reference only",
+          "ar": "جناز الشمامسة — ص 1264 · مرجع فقط"
+        },
+        {
+          "en": "Funerals of priests and hegumens — p. 1265 · reference only",
+          "ar": "جناز القسوس والقمامصة — ص 1265 · مرجع فقط"
+        },
+        {
+          "en": "Funerals of patriarchs, metropolitans and bishops — p. 1267 · reference only",
+          "ar": "جناز البطاركة والمطارنة والأساقفة — ص 1267 · مرجع فقط"
+        },
+        {
+          "en": "Funerals during Passion Week — p. 1269 · reference only",
+          "ar": "الجناز في أسبوع الآلام — ص 1269 · مرجع فقط"
+        },
+        {
+          "en": "Third Day prayers — p. 1270 · reference only",
+          "ar": "صلوات اليوم الثالث — ص 1270 · مرجع فقط"
+        },
+        {
+          "en": "Foundation stone of a new church — p. 1271 · reference only",
+          "ar": "وضع حجر أساس كنيسة جديدة — ص 1271 · مرجع فقط"
+        },
+        {
+          "en": "Blessing new homes — p. 1272 · reference only",
+          "ar": "تبريك المنازل الجديدة — ص 1272 · مرجع فقط"
+        },
+        {
+          "en": "Holy Unction of the Sick — p. 1273 · reference only",
+          "ar": "مسحة المرضى — ص 1273 · مرجع فقط"
+        },
+        {
+          "en": "Anointing of kings — p. 1275 · reference only",
+          "ar": "مسحة الملوك — ص 1275 · مرجع فقط"
+        },
+        {
+          "en": "Rite of the jars — p. 1280 · reference only",
+          "ar": "طقس الجرار — ص 1280 · مرجع فقط"
+        },
+        {
+          "en": "Sanctification of the Holy Chrism — p. 1287 · reference only",
+          "ar": "تقديس الميرون المقدس — ص 1287 · مرجع فقط"
+        },
+        {
+          "en": "Sanctification of the oil of gladness — p. 1308 · reference only",
+          "ar": "تقديس زيت الغاليلاون — ص 1308 · مرجع فقط"
+        },
+        {
+          "en": "Reservation of pre-sanctified Chrism — p. 1318 · reference only",
+          "ar": "حفظ الميرون المقدس سابقاً — ص 1318 · مرجع فقط"
+        },
+        {
+          "kind": "heading",
+          "en": "References and appendices",
+          "ar": "المراجع والملاحق"
+        },
+        {
+          "en": "References — p. 1319 · reference only",
+          "ar": "المراجع — ص 1319 · مرجع فقط"
+        },
+        {
+          "en": "Coptic calendar — p. 1324 · reference only",
+          "ar": "التقويم القبطي — ص 1324 · مرجع فقط"
+        },
+        {
+          "en": "Coptic abbreviations and numbers — p. 1332 · reference only",
+          "ar": "الاختصارات والأرقام القبطية — ص 1332 · مرجع فقط"
+        },
+        {
+          "en": "Coptic language — p. 1336 · reference only",
+          "ar": "اللغة القبطية — ص 1336 · مرجع فقط"
+        },
+        {
+          "en": "Readings of the Church — p. 1338 · reference only",
+          "ar": "قراءات الكنيسة — ص 1338 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/readings"
+        },
+        {
+          "en": "Old rite of the General Funeral — p. 1342 · reference only",
+          "ar": "طقس الجناز العام القديم — ص 1342 · مرجع فقط"
+        },
+        {
+          "kind": "link",
+          "en": "Related existing app section",
+          "ar": "قسم التطبيق الحالي ذو الصلة",
+          "href": "#/n/funeral"
+        }
+      ]
+    },
+    {
+      "id": "deacon-melody-gabriel",
+      "category": "melody",
+      "key": "gabriel",
+      "saintIds": [
+        "sx-4-22-1",
+        "sx-7-30-1",
+        "sx-10-13-2",
+        "sx-10-26-2"
+      ],
+      "pages": "973–974",
+      "title": {
+        "en": "Melody for Archangel Gabriel — Al-Asas",
+        "ar": "مديح رئيس الملائكة غبريال — الأساس"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Melody for Archangel Gabriel — Al-Asas",
+          "ar": "مديح رئيس الملائكة غبريال — الأساس"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 973–974 (PDF pp. 999–1000). Arabic text transcribed from the supplied scan; English is a new meaning translation, not the printed text or a singable translation. Abbreviated refrains are expanded where clear.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 973–974 (صفحات الملف 999–1000). النص العربي من الكتاب، والإنجليزية ترجمة للمعنى وليست نصاً معتمداً للترنيم. تكررت اللازمة في مواضع اختصارها."
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام لك يا غبريال\nيا عظيم جند السموات\nملاك السلام والبهجات\nخادم رب القوات",
+          "en": "Hail to you, O Gabriel\nGreat among the heavenly hosts\nAngel of peace and joys\nServant of the Lord of hosts",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "ألبسك حلة وإكليل\nشرفك بأعلى الدرجات\nوسماك غبريال\nتفسيره حامل البشارات",
+          "en": "He clothed you with a robe and a crown\nHonoured you with the highest ranks\nAnd named you Gabriel\nMeaning bearer of glad tidings",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "بشرت زكريا\nبميلاد المعمدان\nعندما كان في الهيكل\nيبخر للديان",
+          "en": "You announced to Zacharias\nThe birth of the Baptist\nWhen he was in the temple\nOffering incense to the Judge",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "بعد ذلك بشهور\nبشرت أم النور\nبميلاد عمانوئيل\nوتجسد غير المنظور",
+          "en": "Months after that\nYou announced to the Mother of Light\nThe birth of Emmanuel\nAnd the incarnation of the Invisible One",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "جئت لعذراء مخطوبة\nليوسف البار الأمين\nعذراء اسمها مريم\nمن بيت داود العظيم",
+          "en": "You came to a betrothed virgin\nTo righteous, faithful Joseph\nA virgin named Mary\nOf the house of the great David",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "أعطيتها التحية\nبكل وقار وجلال\nالسلام لك يا مريم\nنلت النعمة بكمال",
+          "en": "You greeted her\nWith all reverence and majesty\nHail to you, O Mary\nYou have received fullness of grace",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "قلت لها لا تخافي\nيا مطوبة من الأجيال\nتلدين ابناً قديراً\nاسمه ابن المتعال",
+          "en": "You said to her, Do not fear\nO blessed one of all generations\nYou shall bear a mighty Son\nCalled the Son of the Most High",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "وبصوتك الجليل\nبشرت الرعاة\nبميلاد عمانوئيل\nمخلص كل الخطاة",
+          "en": "With your majestic voice\nYou announced to the shepherds\nThe birth of Emmanuel\nThe Saviour of all sinners",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "صاحت الملائكة معك\nبسرور وبكل حماس\nالمجد لله في الأعالي\nوالسرور لكل الناس",
+          "en": "The angels cried out with you\nWith joy and zeal\nGlory to God in the highest\nAnd joy to all people",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "تفسير اسمك في أفواه\nكل المؤمنين\nالكل يقولون يا إله\nالملاك غبريال أعنا أجمعين",
+          "en": "The meaning of your name is on the lips\nOf all the faithful\nAll say, O God\nOf the Archangel Gabriel, help us all",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-melody-theodore",
+      "category": "melody",
+      "key": "theodore",
+      "saintIds": [
+        "sx-11-20-1"
+      ],
+      "pages": "986–987",
+      "title": {
+        "en": "Melody for St Theodore of Shotep — Al-Asas",
+        "ar": "مديح الشهيد تادرس الشطبي — الأساس"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Melody for St Theodore of Shotep — Al-Asas",
+          "ar": "مديح الشهيد تادرس الشطبي — الأساس"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 986–987 (PDF pp. 1012–1013). Arabic text transcribed from the supplied scan; English is a new meaning translation, not the printed text or a singable translation. Abbreviated refrains are expanded where clear.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 986–987 (صفحات الملف 1012–1013). النص العربي من الكتاب، والإنجليزية ترجمة للمعنى وليست نصاً معتمداً للترنيم. تكررت اللازمة في مواضع اختصارها."
+        },
+        {
+          "cls": "stanza",
+          "ar": "أنا أفتح فاي وأصيح\nوأنادي يا تاؤدورس\nالسلام لشهيد المسيح\nپي إثؤواب تاؤدورس",
+          "en": "I open my mouth and cry aloud\nAnd call to you, O Theodore\nHail to the martyr of Christ\nThe holy Theodore",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "مشهور بين الوزراء\nمحمي باسم القدوس\nمسمى بين الأمراء\nپي إثؤواب تاؤدورس",
+          "en": "Renowned among the ministers\nProtected in the name of the Holy One\nDistinguished among the princes\nThe holy Theodore",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "أصله من بين الأمراء\nواسم أبيه يؤانس\nبلده شطب الحمرة\nپي إثؤواب تاؤدورس",
+          "en": "He came from among the princes\nHis father was named John\nHis town was Shotep al-Hamra\nThe holy Theodore",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "مركوبه سرج ذهب\nمن القصعة للكربوس\nوحصانه أحمر أشهب\nپي إثؤواب تاؤدورس",
+          "en": "His mount bore a golden saddle\nFrom the saddle seat to the saddle bow\nAnd his horse was reddish grey\nThe holy Theodore",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "جاءت له امرأة تشكي\nمن مدينة أوخيطوس\nوقالت له ارحمني\nيا أمير تاؤدورس",
+          "en": "A woman came to him with her complaint\nFrom the city of Euchaita\nAnd said to him, Have mercy on me\nO Prince Theodore",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "سألتك يا أستاذي\nباسم الرب القدوس\nتخلص لي أولادي\nيا أمير تاؤدورس",
+          "en": "I ask you, my master\nIn the name of the holy Lord\nDeliver my children for me\nO Prince Theodore",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "أخذوا أولادي مني\nللتنين المنجوس\nوأسألك تنقذني\nيا أمير تاؤدورس",
+          "en": "They took my children from me\nFor the unclean dragon\nI ask you to deliver me\nO Prince Theodore",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "لما سمعها القديس\nشفق قلبه عليها\nقتل التنين إبليس\nوخلص ولديها",
+          "en": "When the saint heard her\nHis heart had compassion on her\nHe slew the dragon, the devil\nAnd delivered her two children",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "شكاه كل الكهنة\nلدقلديانوس\nوقالوا عظيم الآلهة\nقتله تاؤدورس",
+          "en": "All the priests accused him\nBefore Diocletian\nAnd said, The great one of the gods\nTheodore has slain him",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "غضب دقلديانوس\nوأرسل ساعي مخصوص\nفحضر عنده القديس\nپي إثؤواب تاؤدورس",
+          "en": "Diocletian became angry\nAnd sent a special messenger\nThen the saint appeared before him\nThe holy Theodore",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "نزل وسط الميدان\nإنتيه تي ميت مارتيروس\nوأهلك عباد الأوثان\nپي إثؤواب تاؤدورس",
+          "en": "He went down into the arena\nOf martyrdom\nAnd overcame the worshippers of idols\nThe holy Theodore",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "تلطف به الأمراء\nودقلديانوس\nوأعطوه شيئاً بكثرة\nفلم يرضى تاؤدورس",
+          "en": "The princes treated him favourably\nAs did Diocletian\nAnd gave him many things\nBut Theodore did not accept",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "رمى سلاحه في الحضرة\nواعترف باسم القدوس\nأنا مسيحي يا كفرة\nپي إثؤواب تاؤدورس",
+          "en": "He cast down his weapon in their presence\nAnd confessed the name of the Holy One\nI am a Christian, O unbelievers\nThe holy Theodore",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "أخيراً قطعوا رأسه\nباسم الرب القدوس\nوانقهر جلاسه\nپي إثؤواب تاؤدورس",
+          "en": "Finally they beheaded him\nFor the name of the holy Lord\nAnd his opponents were overcome\nThe holy Theodore",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "يسوع المسيح جاء له\nبإكليل مخصوص\nوالملائكة تهلل له\nأكسيوس أكسيوس أكسيوس",
+          "en": "Jesus Christ came to him\nWith a special crown\nAnd the angels rejoiced for him\nWorthy, worthy, worthy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام لتاؤدورس\nابن يوحنا الشطبي\nالسلام لتاؤدورس\nإيشوشو إنتي مارتيروس",
+          "en": "Hail to Theodore\nSon of John of Shotep\nHail to Theodore\nThe glory of the martyrs",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "تفسير اسمك في أفواه\nكل المؤمنين\nالكل يقولون يا إله\nالشهيد تادرس أعنا أجمعين",
+          "en": "The meaning of your name is on the lips\nOf all the faithful\nAll say, O God\nOf the martyr Theodore, help us all",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-melody-abanoub",
+      "category": "melody",
+      "key": "abanoub",
+      "saintIds": [
+        "sx-11-24-3"
+      ],
+      "pages": "988–990",
+      "title": {
+        "en": "Melody for St Abanoub of Nehisa (Apa-Noub) — Al-Asas",
+        "ar": "مديح الشهيد أبانوب النهيسي — الأساس"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Melody for St Abanoub of Nehisa (Apa-Noub) — Al-Asas",
+          "ar": "مديح الشهيد أبانوب النهيسي — الأساس"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 988–990 (PDF pp. 1014–1016). Arabic text transcribed from the supplied scan; English is a new meaning translation, not the printed text or a singable translation. Abbreviated refrains are expanded where clear.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 988–990 (صفحات الملف 1014–1016). النص العربي من الكتاب، والإنجليزية ترجمة للمعنى وليست نصاً معتمداً للترنيم. تكررت اللازمة في مواضع اختصارها."
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام لقديس عظيم\nكامل طاهر حكيم\nيليق له التكريم\nالسلام للشهيد أبانوب",
+          "en": "Hail to a great saint\nPerfect, pure and wise\nWorthy of honour\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "ولد بنهيسة\nمن بيت هو كنيسة\nمقاره ومريم القديسة\nالسلام للشهيد أبانوب",
+          "en": "He was born in Nehisa\nOf a household like a church\nMacarius and the holy Mary\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "في أوج صباه\nأي ابن ١٢ سنة\nانتقل للسماء\nالسلام للشهيد أبانوب",
+          "en": "In the spring of his youth\nAt the age of twelve\nHe departed to heaven\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "هذا كله قد كان\nلأنه أحد الشجعان\nالذين حفظوا الإيمان\nالسلام للشهيد أبانوب",
+          "en": "All this came to pass\nBecause he was one of the courageous\nWho kept the faith\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "سمع عن دقلديانوس\nابن بي ذياڤولوس\nواضطهاده لشعب إيسوس\nالسلام للشهيد أبانوب",
+          "en": "He heard about Diocletian\nThe son of the devil\nAnd his persecution of the people of Jesus\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "ذهب القديس وباع\nالذهب والمتاع\nوأعطاه للجياع\nالسلام للشهيد أبانوب",
+          "en": "The saint went and sold\nHis gold and possessions\nAnd gave them to the hungry\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "صلى أبانوب بلجاجة\nوطلب بكل وداعة\nينال إكليل شهادة\nالسلام للشهيد أبانوب",
+          "en": "Abanoub prayed earnestly\nAnd asked with all meekness\nTo receive the crown of martyrdom\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "ظهر له ميخائيل\nمن قبل عمانوئيل\nووعده بالإكليل\nالسلام للشهيد أبانوب",
+          "en": "Michael appeared to him\nSent by Emmanuel\nAnd promised him the crown\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "أمر الوالي بجلده\n٤ مرات على بطنه\nفخرجت أحشاؤه\nالسلام للشهيد أبانوب",
+          "en": "The governor ordered him to be scourged\nFour times upon his abdomen\nAnd his entrails came out\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "أتى الملاك وشفاه\nومن الوالي نجاه\nوقام بكل قواه\nالسلام للشهيد أبانوب",
+          "en": "The angel came and healed him\nAnd saved him from the governor\nHe arose with all his strength\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "صار الوالي كالمجنون\nوقال ألقوه في السجون\nمع أخوته المسيحيون\nالسلام للشهيد أبانوب",
+          "en": "The governor became like a madman\nAnd said to cast him into prison\nWith his Christian brethren\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "شجع المسجونين\nفتمسكوا بالدين\nوقالوا نحن مسيحيين\nالسلام للشهيد أبانوب",
+          "en": "He encouraged the prisoners\nAnd they held fast to the faith\nAnd said, We are Christians\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "أمر الوالي بتجميعهم\nوقتلهم بأجمعهم\nأكثر من ألف عددهم\nالسلام للشهيد أبانوب",
+          "en": "The governor ordered them gathered\nAnd all put to death\nThey numbered more than a thousand\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "وعلق أبانوب الصغير\nعلى صاري مركب يسير\nإلى أتريب تسير\nالسلام للشهيد أبانوب",
+          "en": "Young Abanoub was hung\nUpon the mast of a sailing boat\nBound for Athribis\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "شل والي سمنود\nوعمي كل الجنود\nوآمنوا بالحي الموجود\nالسلام للشهيد أبانوب",
+          "en": "The governor of Samanoud was paralysed\nAnd all the soldiers were blinded\nAnd they believed in the Living One\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "صلى القديس عنهم\nلما أعلنوا إيمانهم\nفعفا الرب عنهم\nالسلام للشهيد أبانوب",
+          "en": "The saint prayed for them\nWhen they declared their faith\nAnd the Lord pardoned them\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "اغتاظ والي أتريب\nمن إيمانهم العجيب\nفعذب الشاب مع الشيب\nالسلام للشهيد أبانوب",
+          "en": "The governor of Athribis was enraged\nAt their wondrous faith\nAnd tortured young and old alike\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "وأتى بالقديس ودعاه\nأن يقف وسط الولاة\nفلم يخش أمره\nالسلام للشهيد أبانوب",
+          "en": "He brought the saint and summoned him\nTo stand among the governors\nBut he did not fear his command\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "حينئذ أمر أعداءه\nبتمزيق أحشائه\nوحرق أعضائه\nالسلام للشهيد أبانوب",
+          "en": "Then he ordered his enemies\nTo tear his entrails\nAnd burn his limbs\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "فأتى يسوع وشفاه\nومن الحرق نجاه\nوبالملائكة قواه\nالسلام للشهيد أبانوب",
+          "en": "Jesus came and healed him\nAnd saved him from the burning\nAnd strengthened him through the angels\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "وقطعوا رجليه\nوأيضاً يديه\nليقضوا عليه\nالسلام للشهيد أبانوب",
+          "en": "They cut off his feet\nAnd also his hands\nTo put an end to him\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "أتى الملاك وشفاه\nومن الوالي نجاه\nوقام بكل قواه\nالسلام للشهيد أبانوب",
+          "en": "The angel came and healed him\nAnd saved him from the governor\nHe arose with all his strength\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "وبعد عذابات شديدة\nوقسوة مريرة\nنال إكليل الشهادة\nالسلام للشهيد أبانوب",
+          "en": "After severe sufferings\nAnd bitter cruelty\nHe received the crown of martyrdom\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "وذهب لكنيسة الأبكار\nفي حضن أبي الأنوار\nليتكلل مع الأبرار\nالسلام للشهيد أبانوب",
+          "en": "He went to the Church of the Firstborn\nIn the bosom of the Father of lights\nTo be crowned with the righteous\nHail to the martyr Abanoub",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "تفسير اسمك في أفواه\nكل المؤمنين\nالكل يقولون يا إله\nالشهيد أبانوب أعنا أجمعين",
+          "en": "The meaning of your name is on the lips\nOf all the faithful\nAll say, O God\nOf the martyr Abanoub, help us all",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-melody-marina",
+      "category": "melody",
+      "key": "marina",
+      "saintIds": [
+        "sx-11-23-2"
+      ],
+      "pages": "993–995",
+      "title": {
+        "en": "Melody for St Marina of Antioch — Al-Asas",
+        "ar": "مديح الشهيدة مارينا الأنطاكية — الأساس"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Melody for St Marina of Antioch — Al-Asas",
+          "ar": "مديح الشهيدة مارينا الأنطاكية — الأساس"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 993–995 (PDF pp. 1019–1021). Arabic text transcribed from the supplied scan; English is a new meaning translation, not the printed text or a singable translation. Abbreviated refrains are expanded where clear.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 993–995 (صفحات الملف 1019–1021). النص العربي من الكتاب، والإنجليزية ترجمة للمعنى وليست نصاً معتمداً للترنيم. تكررت اللازمة في مواضع اختصارها."
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام للقديسة\nالشهيدة مارينا\nالسلام للمختارة\nالقديسة الأمينة",
+          "en": "Hail to the saint\nThe martyr Marina\nHail to the chosen one\nThe faithful saint",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "رائحة الطيب تفوح\nيشتمها الأبرار\nيا بكرة يا عروس\nيا زهرة الأزهار",
+          "en": "The fragrance of perfume spreads\nThe righteous breathe it in\nO virgin, O bride\nO flower of flowers",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "كاسيوس هو أبوك\nمن كهنة الأصنام\nمتمسك بعبادته\nفي شدة واهتمام",
+          "en": "Cassius was your father\nOne of the priests of idols\nClinging to his worship\nWith severity and zeal",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "كم أنت جريئة\nلم تنكري المسيح\nعلمينا بصلاتك\nالإيمان الصحيح",
+          "en": "How courageous you are\nYou did not deny Christ\nTeach us by your prayers\nThe true faith",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "حققت آمالك\nواستوجبت العذاب\nوأصبحت شهيدة\nفي كنيسة الله الآب",
+          "en": "You fulfilled your hopes\nAnd endured suffering\nAnd became a martyr\nIn the Church of God the Father",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "احتملت بصبرك\nالكثير من العذابات\nوأخضعت جسدك\nبشكر مع ثبات",
+          "en": "You patiently endured\nMany sufferings\nAnd disciplined your body\nWith thanksgiving and steadfastness",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "لقد أعلمتهم\nأنك مسيحية\nبأمانة أخبرتهم\nعن مبادئك الروحية",
+          "en": "You made known to them\nThat you were a Christian\nFaithfully you told them\nOf your spiritual principles",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "قوية في جهادك\nمنتصرة بإلهك\nلا الوالي ولا العذاب\nقد هزوا إيمانك",
+          "en": "Strong in your struggle\nVictorious through your God\nNeither the governor nor the suffering\nShook your faith",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "بمعونة المسيح\nتشددت يا عروس\nوصرت قدوة لنا\nولصغار النفوس",
+          "en": "With Christ's help\nYou were strengthened, O bride\nAnd became an example for us\nAnd for the faint-hearted",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "ذهبت يا نقية\nلعريسك الحبيب\nفي يوم ثلاثة وعشرين\nمن شهر أبيب",
+          "en": "You went, O pure one\nTo your beloved Bridegroom\nOn the twenty-third day\nOf the month of Abib",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "عجائبك عظيمة\nلم ترفضي السؤال\nمعينة لكل الناس\nفي كافة الأحوال",
+          "en": "Your wonders are great\nYou did not refuse requests\nA helper to all people\nIn every circumstance",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "تركت الأرضيات\nوكل الأمور الفانية\nوتطلعت للسمائيات\nواشتهيت الحياة الأبدية",
+          "en": "You left earthly things\nAnd all passing things\nYou looked towards heavenly things\nAnd desired eternal life",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "أحببت الطهارة\nأيتها القديسة\nوصرت كمنارة\nلأولاد الكنيسة",
+          "en": "You loved purity\nO holy saint\nAnd became like a beacon\nFor the children of the Church",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "تحليت بالكمال\nكالطقوس النورانية\nلما تبعت المعبود\nيا بكر ونقية",
+          "en": "You were adorned with perfection\nLike the luminous orders\nWhen you followed the One who is worshipped\nO virgin and pure one",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "انجدينا يا حنونة\nيا قديسة مارينا\nفي حروبنا ضد إبليس\nدائماً لا تنسينا",
+          "en": "Come to our aid, O compassionate one\nO Saint Marina\nIn our battles against the devil\nAlways remember us",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام لك يا طاهرة\nيا عون المسيحيين\nأنت افتخارنا\nفي جهاد القديسين",
+          "en": "Hail to you, O pure one\nO help of Christians\nYou are our pride\nIn the struggle of the saints",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام لك يا عفيفة\nمارينا المختارة\nالجنود العنيفة\nمنك صارت محتارة",
+          "en": "Hail to you, O chaste one\nChosen Marina\nThe violent soldiers\nWere bewildered by you",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "طوباك يا مسمية\nمارينا القديسة\nعذاباتك قوية\nوأكاليلك نفيسة",
+          "en": "Blessed are you who are named\nSaint Marina\nYour sufferings were severe\nAnd your crowns are precious",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "طوباك يا مارينا\nيا من قد انتصرت\nاقبلينا في حماك\nلأنك ظفرت",
+          "en": "Blessed are you, O Marina\nYou who have overcome\nReceive us into your protection\nFor you have prevailed",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "تفسير اسمك في أفواه\nكل المؤمنين\nالكل يقولون يا إله\nالشهيدة مارينا أعنا أجمعين",
+          "en": "The meaning of your name is on the lips\nOf all the faithful\nAll say, O God\nOf the martyr Marina, help us all",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-melody-bishoy",
+      "category": "melody",
+      "key": "bishoy",
+      "saintIds": [
+        "bishoy",
+        "sx-11-8-1",
+        "sx-11-8-5"
+      ],
+      "pages": "999–1000",
+      "title": {
+        "en": "Melody for Abba Bishoy (Pishoy) — Al-Asas",
+        "ar": "مديح الأنبا بيشوي — الأساس"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Melody for Abba Bishoy (Pishoy) — Al-Asas",
+          "ar": "مديح الأنبا بيشوي — الأساس"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 999–1000 (PDF pp. 1025–1026). Arabic text transcribed from the supplied scan; English is a new meaning translation, not the printed text or a singable translation. Abbreviated refrains are expanded where clear.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 999–1000 (صفحات الملف 1025–1026). النص العربي من الكتاب، والإنجليزية ترجمة للمعنى وليست نصاً معتمداً للترنيم. تكررت اللازمة في مواضع اختصارها."
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام لك يا قديس\nيا من غلبت إبليس\nونلت إكليل نفيس\nپي منريت أفا بيشوي",
+          "en": "Hail to you, O saint\nWho overcame the devil\nAnd received a precious crown\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "الرب قد اختارك\nكأرميا من بطن أمك\nفوهبت له قلبك\nپي منريت أفا بيشوي",
+          "en": "The Lord chose you\nLike Jeremiah from your mother's womb\nAnd you gave Him your heart\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "ذهبت للبرية\nبقوة إيليا\nومحبة إلهية\nپي منريت أفا بيشوي",
+          "en": "You went to the wilderness\nWith the strength of Elijah\nAnd divine love\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام لينبوع الدموع\nفذاب مثل الشموع\nوجذب نحوه الجموع\nپي منريت أفا بيشوي",
+          "en": "Hail to the fountain of tears\nWho melted like candles\nAnd drew the crowds to himself\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "طردت الشياطين\nكإيليا مع البعليم\nونجيت المأسورين\nپي منريت أفا بيشوي",
+          "en": "You drove out demons\nLike Elijah with the prophets of Baal\nAnd rescued those held captive\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "غسلت بتهليل\nقدمي عمانوئيل\nفصرت كإبراهيم الخليل\nپي منريت أفا بيشوي",
+          "en": "You washed with rejoicing\nThe feet of Emmanuel\nAnd became like Abraham, the friend of God\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "كل الرسل الأطهار\nغسلهم يسوع البار\nفغسلت قدميه بوقار\nپي منريت أفا بيشوي",
+          "en": "All the pure apostles\nWere washed by righteous Jesus\nAnd you washed His feet with reverence\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "طوباك حملت ربك\nفلم يفسد جسدك\nكوعد يسوع إلهك\nپي منريت أفا بيشوي",
+          "en": "Blessed are you who carried your Lord\nAnd your body did not decay\nAccording to the promise of Jesus your God\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "دعيت حبيب يسوع\nلتواضعك بخشوع\nوصلاتك بالدموع\nپي منريت أفا بيشوي",
+          "en": "You were called the beloved of Jesus\nFor your humility and reverence\nAnd your prayers with tears\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "قسطنطين البار أتاك\nبنعيم أبدي هناك\nواشتاق يكون معك\nپي منريت أفا بيشوي",
+          "en": "Righteous Constantine came to you\nFrom eternal bliss there\nAnd longed to be with you\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام لمن دعاك\nأنبا بموا أباك\nالأب المشرق هناك\nپي منريت أفا بيشوي",
+          "en": "Hail to him who called you\nAbba Pambo, your father\nThe father shining there\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام للعمود المنير\nأنار برية شيهيت\nوأيضاً جبل الصعيد\nپي منريت أفا بيشوي",
+          "en": "Hail to the shining pillar\nWho illuminated the wilderness of Scetis\nAnd the mountain of Upper Egypt\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "غرست البرية أشجار\nآباء رهبان أطهار\nسهارى ليل ونهار\nپي منريت أفا بيشوي",
+          "en": "You planted trees in the wilderness\nPure monastic fathers\nKeeping vigil night and day\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "ضوءك قد نظروه\nوأولادك تبعوه\nوقولك صدقوه\nپي منريت أفا بيشوي",
+          "en": "They saw your light\nAnd your children followed it\nAnd believed your words\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام للرجل الكامل\nقديس بتول طاهر\nصاحب الشيبة الزاهر\nپي منريت أفا بيشوي",
+          "en": "Hail to the perfect man\nA pure and chaste saint\nWith radiant grey hair\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "لا تنسى في أمجادك\nأن تذكر أولادك\nليسيروا في خطواتك\nپي منريت أفا بيشوي",
+          "en": "Do not forget amid your glories\nTo remember your children\nSo they may walk in your footsteps\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام لك يا أنبا بيشوي\nأرجوك سوتيم إيه روي\nإشليل إيه إهري إيه جوي\nپي منريت أفا بيشوي",
+          "en": "Hail to you, O Abba Bishoy\nI implore you, hear me\nPray for me\nThe beloved Abba Bishoy",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "تفسير اسمك في أفواه\nكل المؤمنين\nالكل يقولون يا إله\nالأنبا بيشوي أعنا أجمعين",
+          "en": "The meaning of your name is on the lips\nOf all the faithful\nAll say, O God\nOf Abba Bishoy, help us all",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-melody-antony",
+      "category": "melody",
+      "key": "antony",
+      "saintIds": [
+        "antony",
+        "sx-5-22-1"
+      ],
+      "pages": "996–998",
+      "title": {
+        "en": "Melody for Abba Antony (Anthony), father of the monks — Al-Asas",
+        "ar": "مديح أنبا أنطونيوس أب الرهبان — الأساس"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Melody for Abba Antony (Anthony), father of the monks — Al-Asas",
+          "ar": "مديح أنبا أنطونيوس أب الرهبان — الأساس"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 996–998 (PDF pp. 1022–1024). Arabic text transcribed from the supplied scan; English is a new meaning translation, not the printed text or a singable translation. Abbreviated refrains are expanded where clear.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 996–998 (صفحات الملف 1022–1024). النص العربي من الكتاب، والإنجليزية ترجمة للمعنى وليست نصاً معتمداً للترنيم. تكررت اللازمة في مواضع اختصارها."
+        },
+        {
+          "cls": "stanza",
+          "ar": "أبدأ بالتمجيد والوقار\nلإلهنا القدوس\nالذي بنعمته اختار\nالقديس أنبا أنطونيوس",
+          "en": "I begin with glorification and reverence\nFor our holy God\nWho by His grace chose\nSaint Abba Antony",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "نشأ نشأة مسيحية\nمع درس الكتاب\nوابتعد عن الخطية\nوأحب الله الآب",
+          "en": "He received a Christian upbringing\nWith study of the Scriptures\nHe kept away from sin\nAnd loved God the Father",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "بعد انتقال والديه\nللأمجاد السماوية\nوزع للفقراء ما لديه\nمن المقتنيات الأرضية",
+          "en": "After his parents departed\nTo the heavenly glories\nHe distributed to the poor what he had\nOf his earthly possessions",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "في العشرين من عمره\nسكن في الجبال\nمتعبداً لربه\nذي العظمة والجلال",
+          "en": "At the age of twenty\nHe dwelt in the mountains\nWorshipping his Lord\nOf greatness and majesty",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "عاش في أصوام\nوعبادة نسكية\nحباً في رب الأنام\nوصلوات متوالية",
+          "en": "He lived in fasting\nAnd ascetic worship\nFor love of the Lord of all people\nAnd in continual prayers",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "حاربه الشيطان\nبحروب قاسية\nوظهر له عيان\nفي أشكال مخزية",
+          "en": "Satan fought against him\nIn fierce battles\nAnd appeared openly to him\nIn shameful forms",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "احتمل نير الصليب\nوصبر على الضيقات\nحباً في الإله الحبيب\nيسوع رب القوات",
+          "en": "He bore the yoke of the cross\nAnd endured tribulations patiently\nFor love of the beloved God\nJesus, Lord of hosts",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "ضربته الشياطين\nضرباً موجع كثير\nوكالسباع والتنانين\nفحفظه الإله القدير",
+          "en": "The demons struck him\nWith many painful blows\nLike wild beasts and dragons\nBut almighty God preserved him",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "ويقول لهم إن كان\nلكم علي سلطان\nفواحد منكم يكفي\nلمحاربتي يا شيطان",
+          "en": "He said to them, If you have\nAuthority over me\nThen one of you is enough\nTo fight me, O Satan",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "عند ذلك كانوا\nيتلاشوا كالدخان\nهاربين من أمامه\nبقدرة الديان",
+          "en": "Then they would\nVanish like smoke\nFleeing from before him\nBy the power of the Judge",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "كان الناس يأتون إليه\nيسمعوا منه الكلام\nيباركهم بفمه\nوينصرفوا بسلام",
+          "en": "People would come to him\nTo hear his words\nHe would bless them with his mouth\nAnd they would depart in peace",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "حفظه الرب الإله\nلمنفعة الكثيرين\nالذين حفظوا وصاياه\nوفي طريقه سائرين",
+          "en": "The Lord God preserved him\nFor the benefit of many\nWho kept His commandments\nAnd walked in His way",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "ظهر له ملاك عظيم\nمن قبل الإله\nلابساً شكل الاسكيم\nيقوم ويصلي لله",
+          "en": "A great angel appeared to him\nSent by God\nWearing the form of the schema\nStanding and praying to God",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "ثم يضفر الخوص\nويعود للصلاة\nوعبادة القدوس\nففرح لما رآه",
+          "en": "Then he braided palm leaves\nAnd returned to prayer\nAnd worship of the Holy One\nAnd Antony rejoiced when he saw him",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "لبس أنطونيوس الاسكيم\nوأجهد نفسه في الصلاة\nفي نسك عظيم\nومخافة الإله",
+          "en": "Antony put on the schema\nAnd exerted himself in prayer\nIn great asceticism\nAnd fear of God",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "وبعد حياة الجهاد\nفي العبادة الحقيقية\nتحقق لك المراد\nوظهرت لك ملائكة نورانية",
+          "en": "After a life of struggle\nIn true worship\nYour desire was fulfilled\nAnd luminous angels appeared to you",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "وأسلمت روحك بسرور\nبين صفوف الملائكة\nوتمتعت بالبهاء والنور\nوذكرك دائماً للبركة",
+          "en": "You surrendered your soul with joy\nAmong the ranks of angels\nAnd enjoyed splendour and light\nAnd your remembrance is always a blessing",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام لك يا أبانا\nالقديس أنبا أنطونيوس\nذكرك فيه عزاؤنا\nومعرفة الإله القدوس",
+          "en": "Hail to you, O our father\nSaint Abba Antony\nIn your remembrance is our consolation\nAnd knowledge of the holy God",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "السلام لك يا زاهد\nيا من أرضيت الإله\nالسلام لك يا عابد\nيا من ظفرت بالحياة",
+          "en": "Hail to you, O ascetic\nWho pleased God\nHail to you, O worshipper\nWho attained life",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cls": "stanza",
+          "ar": "تفسير اسمك في أفواه\nكل المؤمنين\nالكل يقولون يا إله\nالأنبا أنطونيوس أعنا أجمعين",
+          "en": "The meaning of your name is on the lips\nOf all the faithful\nAll say, O God\nOf Abba Antony, help us all",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-gabriel-praxis",
+      "category": "rite",
+      "key": "gabriel",
+      "rite": "praxis",
+      "saintIds": [
+        "sx-4-22-1",
+        "sx-7-30-1",
+        "sx-10-13-2",
+        "sx-10-26-2"
+      ],
+      "pages": "1016",
+      "title": {
+        "en": "Praxis response — Archangel Gabriel (Al-Asas)",
+        "ar": "مرد الإبركسيس — رئيس الملائكة غبريال (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Praxis response — Archangel Gabriel (Al-Asas)",
+          "ar": "مرد الإبركسيس — رئيس الملائكة غبريال (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1016 (PDF pp. 1042). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1016 (صفحات الملف 1042). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲭⲉⲣⲉ Ⲅⲁⲃⲣⲓⲏⲗ: ⲡⲓⲛⲓϣϯ ⲛ̀ⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ: ⲭⲉⲣⲉ ⲫⲏⲉⲧⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ: ⲙ̀Ⲙⲁⲣⲓⲁ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+          "ar": "السلام لغبريال رئيس الملائكة العظيم، السلام للذي بشر مريم العذراء.",
+          "en": "Hail to Gabriel the great archangel. Hail to him who brought the glad tidings to Mary the Virgin.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-gabriel-gospel",
+      "category": "rite",
+      "key": "gabriel",
+      "rite": "gospel",
+      "saintIds": [
+        "sx-4-22-1",
+        "sx-7-30-1",
+        "sx-10-13-2",
+        "sx-10-26-2"
+      ],
+      "pages": "1016",
+      "title": {
+        "en": "Gospel response — Archangel Gabriel (Al-Asas)",
+        "ar": "مرد الإنجيل — رئيس الملائكة غبريال (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Gospel response — Archangel Gabriel (Al-Asas)",
+          "ar": "مرد الإنجيل — رئيس الملائكة غبريال (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1016 (PDF pp. 1042). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1016 (صفحات الملف 1042). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲁ̀ⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲁⲣⲭⲁⲅⲅⲉⲗⲟⲥ ⲉⲑⲟⲩⲁⲃ: Ⲅⲁⲃⲣⲓⲏⲗ ⲡⲓϥⲁⲓϣⲉⲛⲛⲟⲩϥⲓ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+          "ar": "اشفع فينا يا رئيس الملائكة الطاهر غبريال المبشر، ليغفر لنا خطايانا.",
+          "en": "Intercede on our behalf, O holy Archangel Gabriel the bearer of glad tidings, that He may forgive us our sins.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-gabriel-adam",
+      "category": "rite",
+      "key": "gabriel",
+      "rite": "adam",
+      "saintIds": [
+        "sx-4-22-1",
+        "sx-7-30-1",
+        "sx-10-13-2",
+        "sx-10-26-2"
+      ],
+      "pages": "1016–1017",
+      "title": {
+        "en": "Aspasmos Adam — Archangel Gabriel (Al-Asas)",
+        "ar": "الأسبسمس الآدام — رئيس الملائكة غبريال (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Aspasmos Adam — Archangel Gabriel (Al-Asas)",
+          "ar": "الأسبسمس الآدام — رئيس الملائكة غبريال (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1016–1017 (PDF pp. 1042–1043). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1016–1017 (صفحات الملف 1042–1043). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲛ̀ⲑⲟⲕ ⲟⲛ ⲁⲕϩⲱⲗ: ϣⲁ ⲑⲏ ⲉⲑⲟⲩⲁⲃ Ⲙⲁⲣⲓⲁ: ⲁⲕϩⲓϣⲉⲛⲛⲟⲩϥⲓ ⲛⲁⲥ: ⲙ̀ⲫ̀ⲣⲁϣⲓ ⲙ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
+          "ar": "أنت أيضاً طرت إلى القديسة مريم، وبشرتها بفرح العالم.",
+          "en": "You also flew to Saint Mary and announced to her the joy of the world.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        },
+        {
+          "cop": "Ⲟⲩⲟϩ ⲁⲕⲱϣ ⲉ̀ⲃⲟⲗ ⲉ̀ⲣⲟⲥ ϧⲉⲛ ⲟⲩⲥ̀ⲙⲏ ⲛ̀ⲑⲉⲗⲏⲗ: ϫⲉ ⲭⲉⲣⲉ ⲑⲏⲉⲑⲙⲉϩ ⲛ̀ϩ̀ⲙⲟⲧ Ⲡ̀ϭⲟⲓⲥ ϣⲟⲡ ⲛⲉⲙⲉ.",
+          "ar": "وصرخت إليها بصوت التهليل قائلاً: السلام لك يا ممتلئة نعمة، الرب معك.",
+          "en": "And you cried out to her with a voice of rejoicing, saying: Hail to you, full of grace, the Lord is with you.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-theodore-praxis",
+      "category": "rite",
+      "key": "theodore",
+      "rite": "praxis",
+      "saintIds": [
+        "sx-11-20-1"
+      ],
+      "pages": "1042",
+      "title": {
+        "en": "Praxis response — St Theodore of Shotep (Al-Asas)",
+        "ar": "مرد الإبركسيس — الشهيد تادرس الشطبي (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Praxis response — St Theodore of Shotep (Al-Asas)",
+          "ar": "مرد الإبركسيس — الشهيد تادرس الشطبي (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1042 (PDF pp. 1068). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1042 (صفحات الملف 1068). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ: ⲭⲉⲣⲉ ⲡⲓϣⲱⲓϫ ⲛ̀ⲅⲉⲛⲛⲉⲟⲥ: ⲭⲉⲣⲉ ⲡⲓⲁⲑⲗⲟⲫⲟⲣⲟⲥ: Ⲑⲉⲟ̀ⲇⲱⲣⲟⲥ ⲡⲓⲥⲧⲣⲁⲧⲓⲗⲁⲧⲏⲥ.",
+          "ar": "السلام لك أيها الشهيد، السلام للبطل الشجاع، السلام للمجاهد، ثيؤدوروس الإسفهسلار.",
+          "en": "Hail to you, O martyr. Hail to the courageous hero. Hail to the struggle-bearer, Theodore the commander.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-theodore-gospel",
+      "category": "rite",
+      "key": "theodore",
+      "rite": "gospel",
+      "saintIds": [
+        "sx-11-20-1"
+      ],
+      "pages": "1043",
+      "title": {
+        "en": "Gospel response — St Theodore of Shotep (Al-Asas)",
+        "ar": "مرد الإنجيل — الشهيد تادرس الشطبي (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Gospel response — St Theodore of Shotep (Al-Asas)",
+          "ar": "مرد الإنجيل — الشهيد تادرس الشطبي (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1043 (PDF pp. 1069). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1043 (صفحات الملف 1069). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲧⲱⲃϩ ⲙ̀Ⲡ̀ϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲁⲑⲗⲟⲫⲟⲣⲟⲥ ⲙ̀ⲙⲁⲣⲧⲩⲣⲟⲥ: Ⲑⲉⲟ̀ⲇⲱⲣⲟⲥ ⲡⲓⲥⲧⲣⲁⲧⲓⲗⲁⲧⲏⲥ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+          "ar": "اطلب من الرب عنا أيها المجاهد الشهيد ثيؤدوروس الإسفهسلار، ليغفر لنا خطايانا.",
+          "en": "Pray to the Lord on our behalf, O struggle-bearing martyr Theodore the commander, that He may forgive us our sins.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-antony-praxis",
+      "category": "rite",
+      "key": "antony",
+      "rite": "praxis",
+      "saintIds": [
+        "antony",
+        "sx-5-22-1"
+      ],
+      "pages": "1064",
+      "title": {
+        "en": "Praxis response — Abba Antony (Anthony), father of the monks (Al-Asas)",
+        "ar": "مرد الإبركسيس — أنبا أنطونيوس أب الرهبان (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Praxis response — Abba Antony (Anthony), father of the monks (Al-Asas)",
+          "ar": "مرد الإبركسيس — أنبا أنطونيوس أب الرهبان (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1064 (PDF pp. 1090). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1064 (صفحات الملف 1090). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲭⲉⲣⲉ ⲡⲉⲛⲓⲱⲧ Ⲁⲛⲧⲱⲛⲓⲟⲥ ⲡⲓϧⲏⲃⲥ ⲛ̀ⲧⲉ ϯⲙⲉⲧⲙⲟⲛⲁⲭⲟⲥ: ⲭⲉⲣⲉ ⲡⲉⲛⲓⲱⲧ ⲛ̀ⲇⲓⲕⲉⲟⲥ ⲡⲓⲙⲉⲛⲣⲓⲧ ⲛ̀ⲧⲉ Ⲡⲭ̅ⲥ̅.",
+          "ar": "السلام لأبينا أنطونيوس مصباح الرهبنة، السلام لأبينا البار حبيب المسيح.",
+          "en": "Hail to our father Antony, the lamp of monasticism. Hail to our righteous father, the beloved of Christ.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-antony-gospel",
+      "category": "rite",
+      "key": "antony",
+      "rite": "gospel",
+      "saintIds": [
+        "antony",
+        "sx-5-22-1"
+      ],
+      "pages": "1064",
+      "title": {
+        "en": "Gospel response — Abba Antony (Anthony), father of the monks (Al-Asas)",
+        "ar": "مرد الإنجيل — أنبا أنطونيوس أب الرهبان (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Gospel response — Abba Antony (Anthony), father of the monks (Al-Asas)",
+          "ar": "مرد الإنجيل — أنبا أنطونيوس أب الرهبان (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1064 (PDF pp. 1090). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1064 (صفحات الملف 1090). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲧⲱⲃϩ ⲙ̀Ⲡ̀ϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲇⲓⲕⲉⲟⲥ: ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ ⲡⲓⲁⲣⲭⲏⲙⲟⲛⲁⲭⲟⲥ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+          "ar": "اطلب من الرب عنا يا أبانا القديس البار أنبا أنطونيوس أب الرهبان، ليغفر لنا خطايانا.",
+          "en": "Pray to the Lord on our behalf, O our holy righteous father Abba Antony, the father of the monks, that He may forgive us our sins.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-antony-adam",
+      "category": "rite",
+      "key": "antony",
+      "rite": "adam",
+      "saintIds": [
+        "antony",
+        "sx-5-22-1"
+      ],
+      "pages": "1064",
+      "title": {
+        "en": "Aspasmos Adam — Abba Antony (Anthony), father of the monks (Al-Asas)",
+        "ar": "الأسبسمس الآدام — أنبا أنطونيوس أب الرهبان (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Aspasmos Adam — Abba Antony (Anthony), father of the monks (Al-Asas)",
+          "ar": "الأسبسمس الآدام — أنبا أنطونيوس أب الرهبان (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1064 (PDF pp. 1090). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1064 (صفحات الملف 1090). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲱ̀ⲟⲩⲛⲓⲁⲧⲕ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲇⲓⲕⲉⲟⲥ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ ⲡⲓⲁⲣⲭⲏⲙⲟⲛⲁⲭⲟⲥ ⲡⲓⲙⲉⲛⲣⲓⲧ ⲛ̀ⲧⲉ Ⲡⲭ̅ⲥ̅.",
+          "ar": "طوباك بالحقيقة يا أبانا القديس البار أنبا أنطونيوس أب الرهبان وحبيب المسيح.",
+          "en": "Truly blessed are you, our holy righteous father Abba Antony, father of the monks and beloved of Christ.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-antony-watos",
+      "category": "rite",
+      "key": "antony",
+      "rite": "watos",
+      "saintIds": [
+        "antony",
+        "sx-5-22-1"
+      ],
+      "pages": "1065",
+      "title": {
+        "en": "Aspasmos Watos — Abba Antony (Anthony), father of the monks (Al-Asas)",
+        "ar": "الأسبسمس الواطس — أنبا أنطونيوس أب الرهبان (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Aspasmos Watos — Abba Antony (Anthony), father of the monks (Al-Asas)",
+          "ar": "الأسبسمس الواطس — أنبا أنطونيوس أب الرهبان (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1065 (PDF pp. 1091). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1065 (صفحات الملف 1091). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲁ̀ⲗⲏⲑⲱⲥ ⲅⲁⲣ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ ⲡⲁⲗⲁⲥ ⲛⲁϧⲓⲥⲓ ⲁⲛ ⲉ̀ⲛⲉϩ ⲁⲓϣⲁⲛ ⲉⲣⲡⲁⲙⲉⲩⲓ̀ ⲙ̀ⲡⲉⲕⲙⲁⲕⲁⲣⲓⲟⲥ ⲁⲃⲃⲁ Ⲁⲛⲧⲱⲛⲓⲟⲥ ⲡⲓⲁⲣⲭⲏⲙⲟⲛⲁⲭⲟⲥ: ⲁⲗ...",
+          "ar": "لأنه حقاً بالحقيقة لساني لا يتعب أبداً إذا ما ذكرت طوباويتك يا أنبا أنطونيوس أب الرهبان، هلليلويا...",
+          "en": "For truly, my tongue never tires when I remember your blessedness, Abba Antony, father of the monks. Alleluia...",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-bishoy-praxis",
+      "category": "rite",
+      "key": "bishoy",
+      "rite": "praxis",
+      "saintIds": [
+        "bishoy",
+        "sx-11-8-1",
+        "sx-11-8-5"
+      ],
+      "pages": "1065",
+      "title": {
+        "en": "Praxis response — Abba Bishoy (Pishoy) (Al-Asas)",
+        "ar": "مرد الإبركسيس — الأنبا بيشوي (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Praxis response — Abba Bishoy (Pishoy) (Al-Asas)",
+          "ar": "مرد الإبركسيس — الأنبا بيشوي (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1065 (PDF pp. 1091). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1065 (صفحات الملف 1091). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲭⲉⲣⲉ ⲡⲉⲛⲓⲱⲧ ⲛ̀ⲇⲓⲕⲉⲟⲥ ⲡⲓϧⲏⲃⲥ ⲛ̀ⲧⲉ ϯⲙⲉⲧⲙⲟⲛⲁⲭⲟⲥ: ⲭⲉⲣⲉ ⲡⲓⲙⲉⲛⲣⲓⲧ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲁⲃⲃⲁ Ⲡⲓϣⲱⲓ ⲡⲓⲣⲱⲙⲓ ⲛ̀ⲧⲉⲗⲓⲟⲥ.",
+          "ar": "السلام لأبينا البار مصباح الرهبنة، السلام لحبيب المسيح أنبا بيشوي الرجل الكامل.",
+          "en": "Hail to our righteous father, the lamp of monasticism. Hail to the beloved of Christ, Abba Bishoy, the perfect man.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-bishoy-gospel",
+      "category": "rite",
+      "key": "bishoy",
+      "rite": "gospel",
+      "saintIds": [
+        "bishoy",
+        "sx-11-8-1",
+        "sx-11-8-5"
+      ],
+      "pages": "1066",
+      "title": {
+        "en": "Gospel response — Abba Bishoy (Pishoy) (Al-Asas)",
+        "ar": "مرد الإنجيل — الأنبا بيشوي (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Gospel response — Abba Bishoy (Pishoy) (Al-Asas)",
+          "ar": "مرد الإنجيل — الأنبا بيشوي (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1066 (PDF pp. 1092). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1066 (صفحات الملف 1092). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲧⲱⲃϩ ⲙ̀Ⲡ̀ϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲇⲓⲕⲉⲟⲥ: ⲁⲃⲃⲁ Ⲡⲓϣⲱⲓ ⲡⲓⲑ̀ⲙⲏⲓ ⲡⲓⲣⲱⲙⲓ ⲛ̀ⲧⲉⲗⲓⲟⲥ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+          "ar": "اطلب من الرب عنا يا أبانا القديس البار أنبا بيشوي الرجل البار الكامل، ليغفر لنا خطايانا.",
+          "en": "Pray to the Lord on our behalf, O our holy righteous father Abba Bishoy, the righteous and perfect man, that He may forgive us our sins.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-bishoy-adam",
+      "category": "rite",
+      "key": "bishoy",
+      "rite": "adam",
+      "saintIds": [
+        "bishoy",
+        "sx-11-8-1",
+        "sx-11-8-5"
+      ],
+      "pages": "1066",
+      "title": {
+        "en": "Aspasmos Adam — Abba Bishoy (Pishoy) (Al-Asas)",
+        "ar": "الأسبسمس الآدام — الأنبا بيشوي (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Aspasmos Adam — Abba Bishoy (Pishoy) (Al-Asas)",
+          "ar": "الأسبسمس الآدام — الأنبا بيشوي (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1066 (PDF pp. 1092). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1066 (صفحات الملف 1092). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲱ̀ⲟⲩⲛⲓⲁⲧⲕ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲇⲓⲕⲉⲟⲥ ⲁⲃⲃⲁ Ⲡⲓϣⲱⲓ ⲡⲓⲑ̀ⲙⲏⲓ ⲡⲓⲣⲱⲙⲓ ⲛ̀ⲧⲉⲗⲓⲟⲥ: ⲡⲓⲙⲉⲛⲣⲓⲧ ⲛ̀ⲧⲉ Ⲡⲭ̅ⲥ̅.",
+          "ar": "طوباك بالحقيقة يا أبانا القديس البار الأنبا بيشوي الرجل البار الكامل حبيب المسيح.",
+          "en": "Truly blessed are you, our holy righteous father Abba Bishoy, the righteous and perfect man, the beloved of Christ.",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    },
+    {
+      "id": "deacon-rite-bishoy-watos",
+      "category": "rite",
+      "key": "bishoy",
+      "rite": "watos",
+      "saintIds": [
+        "bishoy",
+        "sx-11-8-1",
+        "sx-11-8-5"
+      ],
+      "pages": "1066",
+      "title": {
+        "en": "Aspasmos Watos — Abba Bishoy (Pishoy) (Al-Asas)",
+        "ar": "الأسبسمس الواطس — الأنبا بيشوي (الأساس)"
+      },
+      "rows": [
+        {
+          "kind": "heading",
+          "en": "Aspasmos Watos — Abba Bishoy (Pishoy) (Al-Asas)",
+          "ar": "الأسبسمس الواطس — الأنبا بيشوي (الأساس)"
+        },
+        {
+          "kind": "rubric",
+          "en": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas, printed pp. 1066 (PDF pp. 1092). Coptic and Arabic transcribed from the printed text; English is a meaning translation. Abbreviations and indicated continuations are retained where appropriate.",
+          "ar": "المصدر: الأساس في خدمة الشماس، ص 1066 (صفحات الملف 1092). النص القبطي والعربي من الكتاب، والإنجليزية ترجمة للمعنى. احتُفظ بالاختصارات والإشارات إلى التكملة حيث وردت."
+        },
+        {
+          "cop": "Ⲁ̀ⲗⲏⲑⲱⲥ ⲅⲁⲣ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ ⲡⲁⲗⲁⲥ ⲛⲁϧⲓⲥⲓ ⲁⲛ ⲉ̀ⲛⲉϩ ⲁⲓϣⲁⲛ ⲉⲣⲫ̀ⲙⲉⲩⲓ̀ ⲙ̀ⲡⲉⲕⲙⲁⲕⲁⲣⲓⲥⲙⲟⲥ ⲁⲃⲃⲁ Ⲡⲓϣⲱⲓ ⲡⲓⲑ̀ⲙⲏⲓ ⲡⲓⲣⲱⲙⲓ ⲛ̀ⲧⲉⲗⲓⲟⲥ: ⲁⲗ...",
+          "ar": "لأنه حقاً بالحقيقة لساني لا يتعب أبداً إذا ما ذكرت طوباويتك يا أنبا بيشوي الرجل البار الكامل، هلليلويا...",
+          "en": "For truly, my tongue never tires when I remember your blessedness, Abba Bishoy, the righteous and perfect man. Alleluia...",
+          "source": "الأساس في خدمة الشماس — Al-Asas fi Khidmat al-Shammas"
+        }
+      ]
+    }
+  ]
+}

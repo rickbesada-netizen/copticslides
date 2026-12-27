@@ -138,13 +138,68 @@
   const cache = new Map();
   const DATA_V = '5cd57bb416';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
-  async function library() { if (!LIB) { LIB = await getJSON('data/library.json'); addReadingNodes(LIB); applyKiahk(LIB); addSaintYearNodes(LIB); } return LIB; }
+  // The supplied Al-Asas book is a separate, attributed source. A failed or
+  // unavailable source download must not remove any existing prayer text.
+  let deaconBookPromise;
+  function deaconBook() {
+    if (!deaconBookPromise) deaconBookPromise = getJSON('data/deacon-book.json')
+      .then(b => b && Array.isArray(b.sections) ? b : null)
+      .catch(() => null);
+    return deaconBookPromise;
+  }
+  async function addDeaconBookNodes(lib) {
+    if (lib.nodes['deacon-book']) return;
+    const b = await deaconBook();
+    if (!b) return;
+    for (const s of b.sections) {
+      lib.docs[s.id] = { file: 'deacon-book.json', title: s.title, heads: s.rows
+        .map((r, i) => r.kind === 'heading' ? [i, r.en] : null).filter(Boolean) };
+    }
+    const make = (id, title, icon, items) => { lib.nodes[id] = { id, title, icon, view: 'list', items }; };
+    const melodies = b.sections.filter(s => s.category === 'melody').map(s => ({ doc: s.id }));
+    const rites = b.sections.filter(s => s.category === 'rite').map(s => ({ doc: s.id }));
+    make('deacon-book-melodies', { en: 'Book-sourced glorification melodies', ar: 'مدائح من كتاب الأساس' }, 'melodies', melodies);
+    make('deacon-book-rites', { en: 'Book-sourced saint responses and Aspasmos', ar: 'مردات وأسبسمسات القديسين من الأساس' }, 'psalmody', rites);
+    make('deacon-book', { en: 'Al-Asas — Deacon Service Book', ar: 'الأساس في خدمة الشماس' }, 'index', [
+      { node: 'deacon-book-melodies' }, { node: 'deacon-book-rites' }, { doc: 'deacon-index' }
+    ]);
+    const attach = (parent, child, index = 0) => {
+      const n = lib.nodes[parent];
+      if (n && !n.items.some(x => x.node === child)) n.items.splice(index, 0, { node: child });
+    };
+    attach('melodies', 'deacon-book', 1);
+    attach('saints', 'deacon-book-melodies');
+    attach('tamgeed', 'deacon-book-melodies');
+    attach('saint-doxologies', 'deacon-book-rites');
+  }
+  async function library() {
+    if (!LIB) {
+      const lib = await getJSON('data/library.json');
+      addReadingNodes(lib); applyKiahk(lib); addSaintYearNodes(lib);
+      await addDeaconBookNodes(lib);
+      LIB = lib;
+    }
+    return LIB;
+  }
+  // Strict identity and rite matching: no name substring, no approximate saint
+  // substitution and no replacement of a different rite by a madeeh.
+  async function bookSaintRows(x, kind) {
+    const b = await deaconBook();
+    if (!b) return [];
+    const s = b.sections.find(s => Array.isArray(s.saintIds) && s.saintIds.includes(x.id) &&
+      (kind === 'melody' ? s.category === 'melody' : s.category === 'rite' && s.rite === kind));
+    return s ? s.rows.map(r => ({ ...r })) : [];
+  }
+  async function sourcedSaintRows(x, H, kind) {
+    const rows = await bookSaintRows(x, kind);
+    return rows.length ? rows : H ? sxRows(x, H, kind) : [];
+  }
   // Saints of the year: one document per Coptic month with every Synaxarium saint's composed hymns.
   function addSaintYearNodes(lib) {
     if (lib.nodes['saints-year']) return;
     const M = CopticCal.MONTHS, AR = M.ar || [];
     const ids = M.en.map((m, i) => { const id = 'sxm-' + (i + 1); lib.docs[id] = { virtual: true, title: { en: m + ' — saints’ hymns', ar: (AR[i] || m) + ' — ألحان القديسين' }, heads: [] }; return id; });
-    lib.nodes['saints-year'] = { id: 'saints-year', title: { en: 'Saints of the Year — hymns (composed)', ar: 'قديسو السنة — ألحان (مؤلفة)' }, icon: 'psalmody', view: 'list', items: ids.map(doc => ({ doc })) };
+    lib.nodes['saints-year'] = { id: 'saints-year', title: { en: 'Saints of the Year — hymns', ar: 'قديسو السنة — ألحان' }, icon: 'psalmody', view: 'list', items: ids.map(doc => ({ doc })) };
     const host = lib.nodes['saint-doxologies'] || lib.nodes.psalmody;
     if (host && !host.items.some(x => x.node === 'saints-year')) host.items.push({ node: 'saints-year' });
   }
@@ -154,9 +209,12 @@
     for (const x of L) {
       const d = x.day.split('-')[1];
       rows.push({ kind: 'heading', en: d + ' ' + CopticCal.MONTHS.en[n - 1] + ' — ' + x.en.replace(/^the /, ''), ar: d + ' ' + ((CopticCal.MONTHS.ar || [])[n - 1] || '') + ' — ' + x.ar }, { kind: 'rubric', en: x.title, ar: '' });
-      for (const k of ['adam', 'watos', 'praxis', 'gospel', 'melody']) rows.push(...sxRows(x, H, k).map(r => r.kind === 'heading' ? Object.assign({}, r, { kind: 'rubric', cls: 'sxsub' }) : r).filter(r => r.en !== H.note.en));
+      for (const k of ['adam', 'watos', 'praxis', 'gospel', 'melody']) {
+        const hymn = await sourcedSaintRows(x, H, k);
+        rows.push(...hymn.map(r => r.kind === 'heading' ? Object.assign({}, r, { kind: 'rubric', cls: 'sxsub' }) : r).filter(r => !H || r.en !== H.note.en));
+      }
     }
-    rows.splice(0, 0, { kind: 'rubric', en: H.note.en, ar: H.note.ar });
+    rows.splice(0, 0, { kind: 'rubric', en: 'Entries labelled Al-Asas use the cited printed source. Other entries retain the existing composed or general responses. ' + (H?.note?.en || ''), ar: 'ما يحمل اسم الأساس من المصدر المطبوع المشار إليه. وبقية النصوص هي المردات العامة أو المؤلفة الموجودة سابقاً. ' + (H?.note?.ar || '') });
     return { id, title: LIB.docs[id].title, rows };
   }
   // Month of Kiahk (Koiak, 4th Coptic month): the Midnight Praises open the Annual & Kiahk Psalmody automatically.
@@ -577,7 +635,16 @@
     let year = []; try { year = (await getJSON('data/saints-year.json')).saints.filter(x => x.day === key); } catch (e) { }
     const curNames = list.filter(x => x.days.includes(key) || x.monthly === c.d).map(x => (x.en.match(/([A-Z][a-z]+)(?!.*[A-Z][a-z])/) || [])[1]).filter(Boolean);
     year = year.filter(y => !curNames.some(n => y.en.includes(n)));
-    return [...cur, ...year.map(y => Object.assign({ composed: true }, y))];
+    const all = [...cur, ...year.map(y => Object.assign({ composed: true }, y))];
+    // The calendar sometimes has two spellings/records for the same saint.
+    // Deduplicate ONLY positively identified book matches, never other saints.
+    const b = await deaconBook(), seen = new Set();
+    return all.filter(x => {
+      const key = b?.sections.find(s => s.category === 'melody' && s.saintIds.includes(x.id))?.key;
+      if (!key) return true;
+      if (seen.has(key)) return false;
+      seen.add(key); return true;
+    });
   }
   const sxG = x => x.pl ? 'p' : (x.fem ? 'f' : 'm');
   const sxFill = (t, x) => { const E = x.en.replace(/^the /, ''), A = x.arv || x.ar, C = x.cop; const f = v => v && v.replace(/\{C\}/g, C).replace(/\{E\}/g, E).replace(/\{A\}/g, A); return { cop: f(t.cop), en: f(t.en), ar: f(t.ar) }; };
@@ -617,7 +684,7 @@
     if (kind === 'praxis') return [{ kind: 'heading', en: 'Praxis response — ' + name, ar: 'مرد الإبركسيس — ' + x.ar }, note, praxisHail(x), F(H.tobh[g])];
     return [{ kind: 'heading', en: 'Gospel response — ' + name, ar: 'مرد الإنجيل — ' + x.ar }, note, F(H.hiten)];
   }
-  const saintResponse = (x, kind) => x.composed && x.H ? sxRows(x, x.H, kind === 'praxis' ? 'praxis' : 'gospel') : kind === 'praxis'
+  const saintResponseFallback = (x, kind) => x.composed && x.H ? sxRows(x, x.H, kind === 'praxis' ? 'praxis' : 'gospel') : kind === 'praxis'
     ? [{ kind: 'heading', en: 'Praxis response — ' + x.en, ar: 'مرد الإبركسيس — ' + x.ar },
        { kind: 'rubric', en: 'The Church’s general response for the saints, with the saint’s name.', ar: 'المرد العام للقديسين باسم القديس.' },
        praxisHail(x),
@@ -625,6 +692,10 @@
     : [{ kind: 'heading', en: 'Gospel response — ' + x.en, ar: 'مرد الإنجيل — ' + x.ar },
        { kind: 'rubric', en: 'The Church’s general response for the saints, with the saint’s name.', ar: 'المرد العام للقديسين باسم القديس.' },
        { cop: 'Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ' + x.cop + ': Ⲡ̀ϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.', en: 'Through the intercessions of ' + x.en + ', O Lord, grant us the forgiveness of our sins.', ar: 'بشفاعات ' + x.ar + '، يا رب أنعم لنا بمغفرة خطايانا.' }];
+  async function saintResponse(x, kind) {
+    const rows = await bookSaintRows(x, kind);
+    return rows.length ? rows : saintResponseFallback(x, kind);
+  }
   async function saintMelody(x) {
     try {
       const G = await getJSON('data/glorifications.json');
@@ -682,8 +753,8 @@
     const bless = A.common.bless[(md >= 1012 || md <= 209) ? 'waters' : (md <= 510 ? 'seeds' : 'air')];
     const H = await saintHymns();
     if (H && S.saintAsp) for (const x of await saintsFor(j)) {
-      adam.push(...sxRows(x, H, 'adam'));
-      watos.push(...sxRows(x, H, 'watos'), Object.assign({}, bless), Object.assign({}, A.common.mercy), Object.assign({}, A.common.agios));
+      adam.push(...(await sourcedSaintRows(x, H, 'adam')));
+      watos.push(...(await sourcedSaintRows(x, H, 'watos')), Object.assign({}, bless), Object.assign({}, A.common.mercy), Object.assign({}, A.common.agios));
     }
     return { adam, watos };
   }
@@ -785,7 +856,12 @@
   }
   async function saintMelodiesToday() {
     const H = await saintHymns(), out = await bookMelodiesToday('saint');
-    for (const x of await saintsFor(nowJDN())) { const m = x.composed ? [] : await saintMelody(x); out.push(...(m.length || !H ? m : sxRows(x, H, 'melody'))); }
+    for (const x of await saintsFor(nowJDN())) {
+      const book = await bookSaintRows(x, 'melody');
+      if (book.length) { out.push(...book); continue; }
+      const existing = x.composed ? [] : await saintMelody(x);
+      out.push(...(existing.length || !H ? existing : sxRows(x, H, 'melody')));
+    }
     return out;
   }
   // My Songs that the user chose to add to this document (kept on this device)
@@ -1064,7 +1140,7 @@
     }
     rows = await fillPassages(rows);
     if (!R.pascha && S.saintVerses && def.part === 'pg')      // (the saints' Praxis responses go in after the Catholic Epistle, at its response)
-      { const H = await saintHymns(); for (const x of await saintsFor(j)) rows.push(...saintResponse(Object.assign({ H }, x), 'gospel')); }
+      { const H = await saintHymns(); for (const x of await saintsFor(j)) rows.push(...(await saintResponse(Object.assign({ H }, x), 'gospel'))); }
     return { id, title: { en: tt(def.title), ar: def.title.ar }, rows: [...head, ...rows] };
   }
 
@@ -1149,7 +1225,7 @@
     if (at < 0) return rows;
     const j = nowJDN(); try { if ((await readingsFor(j)).pascha) return rows; } catch (e) { }
     const H = await saintHymns(), add = [];
-    for (const x of await saintsFor(j)) add.push(...saintResponse(Object.assign({ H }, x), 'praxis'));
+    for (const x of await saintsFor(j)) add.push(...(await saintResponse(Object.assign({ H }, x), 'praxis')));
     return add.length ? [...rows.slice(0, at + 1), ...add, ...rows.slice(at + 1)] : rows;
   }
   // The Psali and Theotokia of the day of the week (Sunday … Saturday), in the Adam tune Sunday–Tuesday and Watos Wednesday–Saturday.
@@ -1776,8 +1852,8 @@
     view.replaceChildren(el('div', { class: 'empty' }, t('loading')));
     const res = await loadDoc(id);
     if (!res) { view.replaceChildren(el('div', { class: 'empty' }, t('noResults'))); return; }
-    const isStaticText = /^(?:catalog-)?song-\d+$/.test(id) || /^bible:/.test(id);
-    let today = isStaticText ? { rows: res.sec.rows, info: { on: false } } : await forToday(id, res.sec.rows);
+    const isStaticText = /^(?:catalog-)?song-\d+$/.test(id) || /^bible:|^deacon-/.test(id);
+    let today = isStaticText ? { rows: res.sec.rows.map((r, i) => ({ _r: i, ...r })), info: { on: false } } : await forToday(id, res.sec.rows);
     // a search result that today's arrangement leaves out (another day's Theotokia, a Kiahk hymn…): show the whole text instead
     if (!isStaticText && rowFocus != null && !today.rows.some(r => r._r === rowFocus)) {
       today = await forToday(id, res.sec.rows, true);
