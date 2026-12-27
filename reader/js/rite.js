@@ -44,6 +44,7 @@
     const saintsDay = { 102: 'john', 630: 'john', 1002: 'john', 1020: 'john', 1303: 'raphael', 527: 'souriel' };
     if (saintsDay[md]) keys.push(saintsDay[md]);
     D.keys = keys;
+    D.seven = natDay || md === 511 || diff === 0;   // the Hymn of the Seven Tunes: Matins of the Nativity, Theophany and Resurrection only
     const paramoun = (c.m === 4 && c.d === 28 && !natDay) || md === 510;
     const longFast = (md >= 316 && c.m <= 4 && !natDay && md < 430) || (diff >= 50 && md < 1105 && c.m >= 8) || (c.m === 12 && c.d <= 15) || paramoun;
     const wedFri = (wd === 3 || wd === 5) && !D.fifty;
@@ -152,11 +153,12 @@
     const SL = { 'i:mary': 'mary', 'i:angels': 'angels', 'i:apostles': 'apostles', 'i:mark': 'mark', 'i:martyrs': 'martyrs' };
     const LABEL = { fay: ['After the Hymn of the Censer', 'بعد لحن المجمرة'], catholic: ['Before the Catholic Epistle', 'قبل الكاثوليكون'], acts: ['Before the Praxis', 'قبل الإبركسيس'], actsResp: ['Praxis response', 'مرد الإبركسيس'], tris: ['Trisagion', 'الثلاثة تقديسات'],
       psalm: ['Psalm response', 'مرد المزمور'], gosp: ['Gospel response', 'مرد الإنجيل'], ps150: ['Response between the verses of Psalm 150', 'مرد المزمور ١٥٠'], concl: ['Concluding verse', 'ختام الصلوات'],
-      cymb: ['Verses of the cymbals', 'أرباع الناقوس'], cymbEnd: ['The verses of the cymbals end', 'ختام أرباع الناقوس'], doxo: ['Doxologies', 'الذكصولوجيات'], incGosp: ['Gospel response', 'مرد الإنجيل'], dist: ['During the Distribution', 'أثناء التوزيع'] };
+      cymb: ['Verses of the cymbals', 'أرباع الناقوس'], cymbEnd: ['The verses of the cymbals end', 'ختام أرباع الناقوس'], doxo: ['Doxologies', 'الذكصولوجيات'], incGosp: ['Gospel response', 'مرد الإنجيل'], dist: ['During the Distribution', 'أثناء التوزيع'], seven: ['After the morning litanies', 'بعد أواشي باكر'] };
     for (const r0 of rows) {
       if (r0.kind === 'slot') {
         if (r0.slot === 'adam') { out.push(...(o.adamRows || [])); continue; }
         const s = SL[r0.slot] || r0.slot, v = slots[s]; if (!v) continue;
+        if (s === 'seven' && (!D.seven || !said(r0.w, D, o))) continue;
         if (LABEL[s]) out.push({ kind: 'rubric', cls: 'pick', en: LABEL[s][0] + ' for ' + v.en + ':', ar: LABEL[s][1] + ' — ' + v.ar + ':' });
         // The Communion refrain is sung after each Psalm verse, not as a single block before it.
         // On the monthly 29th (Al-Asas p. 933) cycle Annunciation, Nativity, Resurrection.

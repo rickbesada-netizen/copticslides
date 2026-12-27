@@ -1276,6 +1276,351 @@
             "ar_lat": "Haza allazi yanbaghee lah el-magd, ma'a abeeh es-saleh, wer-rooh el-qodos, men el-an wa ela el-abad.",
             "w": "morning"
           }
+        ],
+        "seven": [
+          {
+            "kind": "heading",
+            "cls": "sub",
+            "en": "The Hymn of the Seven Tunes",
+            "ar": "لحن السبع طرائق",
+            "ar_lat": "Lahn es-sab' tara'eq"
+          },
+          {
+            "kind": "rubric",
+            "en": "The rest of the Adam morning doxology, sung in the seven tunes.",
+            "ar": "وهو باقي ذكصولوجية باكر الآدام.",
+            "ar_lat": "Wa howa baqee zoksolojeyyet baker el-adam."
+          },
+          {
+            "en": "O True Light, that gives light, to every man, that comes in the world.",
+            "cop": "Ⲡⲓⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲁⲫⲙⲏⲓ : ⲫⲏⲉⲧⲉⲣⲟⲩⲱⲓⲛⲓ : ⲉ̀ⲣⲱⲙⲓ ⲛⲓⲃⲉⲛ : ⲉⲑⲛⲏⲟⲩ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
+            "ar": "أيها النور الحقيقى الذى يضيء لكل انسان آت إلى العالم .",
+            "ar_lat": "Ayyoha en-noor el-haqeeqee allazi yodee' lekoll ensan at ela el-alam ."
+          },
+          {
+            "en": "Thou came into the world, through Thy Love for man, and all the creation, rejoiced at Thy coming.",
+            "cop": "Ⲁⲕⲓ̀ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ : ϩⲓⲧⲉⲛ ⲧⲉⲕⲙⲉⲧⲙⲁⲓⲣⲱⲙⲓ : ⲁ̀ϯⲕ̀ⲧⲏⲥⲓⲥ ⲧⲏⲣⲥ ⲑⲉⲗⲉⲗ : ϧⲁ ⲡⲉⲕϫⲓⲛⲓ̀.",
+            "ar": "أتيت إلى العالم بمحبتك للبشر وكل الخليقة تهللت بمجيئك .",
+            "ar_lat": "Atayt ela el-alam bemahabbatek lel-bashar wakoll el-khaleeqa tahallalt bemagee'ek ."
+          },
+          {
+            "en": "Thou hast saved Adam, from seduction, and delivered Eve, from the pangs of death.",
+            "cop": "Ⲁⲕⲥⲱϯ ⲛ̀Ⲁⲇⲁⲙ : ⲉ̀ⲃⲟⲗ ϧⲉⲛ ϯⲁⲡⲁⲧⲏ : ⲁⲕⲉⲣ Ⲉⲩⲁ ⲛ̀ⲣⲉⲙϩⲉ : ϧⲉⲛ ⲛⲓⲛⲁⲕϩⲓ ⲛ̀ⲧⲉ ⲫ̀ⲙⲟⲩ.",
+            "ar": "خلصت آدم من الغواية وعتقت حواء من طلقات الموت .",
+            "ar_lat": "Khallasat adam men el-ghawaya wa ataqat hawwa' men talqat el-mawt ."
+          },
+          {
+            "en": "Thou gave unto us, the Spirit of Sonship, we praise and bless Thee, with Thine angels.",
+            "cop": "Ⲁⲕϯ ⲛⲁⲛ ⲙ̀Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ: ⲛ̀ⲧⲉ ϯⲙⲉⲧϣⲏⲣⲓ : ⲉⲛϩⲱⲥ ⲉⲛⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ : ⲛⲉⲙ ⲛⲉⲕⲁⲅⲅⲉⲗⲟⲥ.",
+            "ar": "أعطيتنا روح البنوة نسبحك ونباركك مع ملائكتك .",
+            "ar_lat": "A'taytana rooh en-bonowwa nosabbehok wanobarekok ma'a mala'ekatek ."
+          },
+          {
+            "en": "When the morning hour, comes upon us, O Christ our God, the True Light.",
+            "cop": "Ϧⲉⲛ ⲡ̀ϫⲓⲛⲑ̀ⲣⲉϥⲓ̀ ⲛⲁⲛ : ⲉ̀ϧⲟⲩⲛ ⲛ̀ϫⲉ ⲫ̀ⲙⲁⲩ ⲛ̀ϣⲱⲣⲡ : ⲱ̀ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲛⲟⲩϯ : ⲱⲓⲛⲓ ⲁ̀ⲏ̀ⲓ",
+            "ar": "عندما يدخل وقت باكر الينا أيها المسيح الهنا النور الحقيقى .",
+            "ar_lat": "Endama yadkhol waqt baker el-yana ayyoha el-Maseeh el-hana en-noor el-haqeeqa ."
+          },
+          {
+            "en": "Let the thought of light, shine within us, and let not the darkness, of pain cover us.",
+            "cop": "Ⲙⲁⲣⲟⲩϣⲁⲓ ⲛ̀ϧⲏⲧⲉⲛ : ⲛ̀ϫⲉ ⲛⲓⲗⲟⲅⲓⲥⲙⲟⲥ ⲛ̀ⲧⲉ ⲡⲓⲟⲩⲱⲓⲛⲓ : ⲟⲩⲟϩ ⲙ̀ⲡⲉⲛⲑ̀ⲣⲉϥϩⲟⲃⲥⲧⲉⲛ : ⲛ̀ϫⲉ ⲡ̀ⲭⲁⲕⲓ ⲛ̀ⲓⲡⲁⲑⲟⲥ.",
+            "ar": "فلتشرق فينا حواس النور ولا تغطينا ظلمة الآلام .",
+            "ar_lat": "Faltoshreq feena hawass en-noor wala toghatteena zolma el-alam ."
+          },
+          {
+            "en": "That we may praise Thee, with understanding, proclaiming and saying, with David.",
+            "cop": "Ϩⲓⲛⲁ ⲛ̀ⲧⲉⲛϩⲱⲥ ⲉ̀ⲣⲟⲕ : ⲛ̀ⲛⲟⲏ̀ⲧⲟⲥ ⲛⲉⲙ Ⲇⲁⲩⲓⲇ : ⲉⲛⲱϣ ⲟⲩⲃⲏⲕ : ⲟⲩⲟϩ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ .",
+            "ar": "لكى نسبحك عقلياً مع داود صارخين نحوك قائلين .",
+            "ar_lat": "Laka nosabbehok aqleyyan ma'a dawod sarekheen nahwak qa'eleen ."
+          },
+          {
+            "en": "My eyes have reached, the morning watch, that I might meditate, upon all Thy words.",
+            "cop": "Ϫⲉ ⲁⲩⲉⲣϣⲟⲣⲡ ⲙ̀ⲫⲟϩ : ⲛ̀ϫⲉ ⲛⲁⲃⲁⲗ ⲙ̀ⲫ̀ⲛⲁⲩ ⲛ̀ϣⲱⲣⲡ : ⲉ̀ⲉⲣⲙⲉⲗⲉⲧⲁⲛ : ϧⲉⲛ ⲥⲁϫⲏⲣⲩ.",
+            "ar": "سبق أن بلغت عيناى وقت السحر لأتلو جميع أقوالك .",
+            "ar_lat": "Sabaq an balaghat ayna waqt es-sehar le'atlow gamee' aqwalek ."
+          },
+          {
+            "en": "Hear our voices, according to Thy great mercy, save us O Lord our God, according to Thy compassion.",
+            "cop": "Ⲥⲱⲧⲉⲙ ⲉ̀ⲧⲉⲛⲥ̀ⲙⲏ : ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲛⲁⲓ : ⲛⲁϩⲙⲉⲛ Ⲡϭⲟⲓⲥ Ⲡⲉⲛⲛⲟⲩϯ : ⲕⲁⲧⲁ ⲛⲉⲕⲙⲉⲧϣⲉⲛϩⲏⲧ.",
+            "ar": "اسمع صوتنا كعظيم رحمتك ونجنا أيها الرب إلهنا حسب رأفاتك .",
+            "ar_lat": "Esma' sawtana ka'azeem rahmatek wanaggena ayyoha er-rabb elhana hasab ra'fatek ."
+          },
+          {
+            "en": "O Caring God, the Maker of all good things, who governs well, with His chosen ones.",
+            "cop": "Ⲫϯ ⲡⲓϥⲁⲓⲣⲱⲟⲩϣ : ⲛ̀ⲣⲉϥⲉⲣⲡⲉⲑⲛⲁⲛⲉϥ : ⲡⲓⲣⲉϥⲉⲣⲟⲓⲕⲟⲛⲟⲙⲓⲛ : ⲛ̀ⲛⲉϥⲥⲱⲧⲡ ⲛ̀ⲕⲁⲗⲱⲥ.",
+            "ar": "ياالله المهتم صانع الخيرات مدبر مختاريه حسناً .",
+            "ar_lat": "Yalllah el-mohtamm sane' el-khayrat modabber mokhtareeh hasana ."
+          },
+          {
+            "en": "The strong governor for those, who take refuge in Him, who longs for the salvation, and deliverance of everyone.",
+            "cop": "Ⲡⲓⲣⲉϥⲉⲣϩⲉⲙⲓ ⲉⲧϫⲟⲣ : ⲛ̀ⲛⲏⲉ̀ⲧⲁⲩⲫⲱⲧ ϩⲁⲣⲟϥ : ⲫ̀ⲣⲉϥϭⲓϣϣⲱⲟⲩ ⲛ̀ⲧⲉ ⲟⲩⲟⲛ ⲛⲓⲃⲉⲛ : ⲛⲟϩⲉⲙ ⲛ̀ⲧⲟⲩⲟⲩϫⲁⲓ.",
+            "ar": "المدبر القوى للملتجئين المتشوق لخلاص ونجاة كل أحد .",
+            "ar_lat": "El-modabbar el-qowa lel-moltage'een el-motashawweq lekhalas wanaga koll ahad ."
+          },
+          {
+            "en": "Through Thy goodness, Though provided for us the night, grant us to pass, this day without sin.",
+            "cop": "Ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲭ̀ⲣⲏⲥⲧⲟⲥ : ⲁⲕⲥⲟⲃϯ ⲛⲁⲛ ⲙ̀ⲡⲓⲉ̀ϫⲱⲣϩ : ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲁⲓⲉ̀ϩⲟⲟⲩ : ⲉⲛⲟⲓ ⲛ̀ⲁⲑⲛⲟⲃⲓ.",
+            "ar": "بصلاحك هيأت لنا الليل . انعم لنا بهذا اليوم ونحن بغير خطية .",
+            "ar_lat": "Besalahek hayya't lana el-llayl . En'am lana behaza el-yawm wa nahno beghayr khateyya ."
+          },
+          {
+            "en": "That we may be worthy, to lift up our hands, before Thee without anger, or evil thoughts.",
+            "cop": "Ⲉⲑⲣⲉⲛⲉⲣⲡ̀ⲉⲙⲡ̀ϣⲁ : ⲉ̀ϥⲁⲓ ⲛ̀ⲛⲉⲛϫⲓϫ ⲉ̀ⲡ̀ϣⲱⲓ : ϩⲁⲣⲟⲕ ⲙ̀ⲡⲉⲕⲙ̀ⲑⲟ ⲭⲱⲣⲓⲥ ϫⲱⲛⲧ : ⲛⲉⲙ ⲙⲟⲕⲙⲉⲕ ⲉϥϩⲱⲟⲩ.",
+            "ar": "لنستحق أن نرفع أيدينا اليك أمامك بغير غضب ولا فكر ردئ .",
+            "ar_lat": "Lenastaheqq an narfa' aydeyana El-eek amamak beghayr ghadab wala fekr rade' ."
+          },
+          {
+            "en": "At this dawn, make straight our coming in, and our going out, in the joy T",
+            "cop": "Ϧⲉⲛ ⲧⲁⲓ ϩⲁⲛⲁ̀ⲧⲟⲟⲩⲓ̀ : ⲥⲟⲩⲧⲱⲛ ⲛⲉⲙⲱⲓⲧ ⲉ̀ϧⲟⲩⲛ : ⲛⲉⲙ ⲙⲱⲓⲟ̀",
+            "ar": "فى هذا السحر سًهل طرقنا الداخلية والخارجية بسترك",
+            "ar_lat": "Fee haza es-sehr sahl toroqena ed-dakheleyya wel-kharegeyya besetrek"
+          },
+          {
+            "en": "That we may proclaim, Thy righteousness daily, and praise Thy power, with David the prophet.",
+            "cop": "Ⲉⲑⲣⲉⲛϫⲱ ⲛ̀ⲧⲉⲕⲙⲉⲑⲙⲏⲓ : ⲛ̀ⲉ̀ϩⲟⲟⲩ ⲛⲓⲃⲉⲛ : ⲛ̀ⲧⲉⲛϩⲱⲥ ⲉ̀ⲧⲉⲕϫⲟⲙ : ⲛⲉⲙ Ⲇⲁⲩⲓⲇ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ.",
+            "ar": "لننطق بعدلك كل يوم ونمجد قوتك مع داود النبى .",
+            "ar_lat": "Lenonteq be'adlek koll yawm wanomagged qowwatak ma'a dawod en-nabee ."
+          },
+          {
+            "en": "Saying \"In Thy peace, O Christ our Savior, we slept and arose, for we have hoped in Thee.",
+            "cop": "Ϫⲉ ϧⲉⲛ ⲧⲉⲕϩⲓⲣⲏⲛⲏ : Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲥⲱⲧⲏⲣ: ⲁⲛⲉⲛⲕⲟⲧ ⲁⲛⲧⲱⲟⲩⲛ : ϫⲉ ⲁⲛⲉⲣϩⲉⲗⲡⲓⲥ ⲉ̀ⲣⲟⲕ.",
+            "ar": "قائلين بسلامك أيها المسيح مخلصنا رقدنا وقمنا لاننا توكلنا عليك .",
+            "ar_lat": "Qa'eleen besalamek ayyoha el-Maseeh mokhallesona raqadna waqomna lannana tawakkalna alayk ."
+          },
+          {
+            "en": "Behold how beneficent, and how pleasant, it is for brethren, to dwell together in unity.\"",
+            "cop": "Ϩⲏⲡⲡⲉ ⲟⲩⲡⲉⲑⲛⲁⲛⲉϥ : ⲓⲉ ⲟⲩⲡⲉⲧϩⲟⲗϫ ⲉ̀ⲃⲏⲗ : ⲉ̀ⲡ̀ϯⲙⲁϯ ⲛ̀ϩⲁⲛⲥ̀ⲛⲏⲟⲩ : ⲉⲩϣⲟⲡ ϩⲓ ⲟⲩⲙⲁ.",
+            "ar": "هاما هو الحسن وما هو الحلو الا اتفاق اخوة ساكنين معاً .",
+            "ar_lat": "Hama howa el-hosn wama howa el-holw ala attefaq ekhwa sakeneen ma'an ."
+          },
+          {
+            "en": "United, in the True, evangelic love, like the apostles.",
+            "cop": "Ⲉⲩⲉⲣⲥⲩⲙⲫⲱⲛⲓⲛ : ϧⲉⲛ ⲟⲩⲁⲅⲁⲡⲏ ⲙ̀ⲙⲏⲓ : ⲛ̀ⲉⲩⲁⲅⲅⲉⲗⲓⲕⲏ : ⲕⲁⲧⲁ ⲛⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ.",
+            "ar": "متفقين بمحبة حقيقية انجيلية كمثل الرسل .",
+            "ar_lat": "Mottafeqeen bemahabba haqeeqeyya engeeleyya kamathal er-rosol ."
+          },
+          {
+            "en": "It is like the fragment oil, on the head of Christ, running down the beard, down to the feet.",
+            "cop": "Ⲙⲫ̀ⲣⲏϯ ⲙ̀ⲡⲓⲥⲟϫⲉⲛ : ⲉ̀ϯⲁ̀ⲫⲉ ⲙ̀Ⲡⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲉϥⲛⲏⲟⲩ ⲉ̀ϫⲉⲛ ϯⲙⲟⲣⲧ : ϣⲁ ⲉ̀ϧ̀ⲣⲏⲓ ⲉ̀ⲛⲓϭⲁⲗⲁⲩϫ.",
+            "ar": "مثل الطيب على رأس المسيح النازل على اللحية إلى أسفل الرجلين.",
+            "ar_lat": "Methl et-teeb ala ra's el-Maseeh en-nazel ala el-llehya ela asfal er-reglayn."
+          },
+          {
+            "en": "That anoints ever day, the elders, the children and young men, and the deacons.",
+            "cop": "Ⲉϥⲑⲱϩⲥ ⲙ̀ⲙⲏⲛⲓ ⲛⲓⲃⲉⲛ : ⲛⲓϧⲉⲗⲗⲟⲓ ⲛⲉⲙ ⲛⲓⲁⲗⲱⲟⲩⲓ̀ : ⲛⲉⲙ ⲛⲓϧⲉⲗϣⲓⲣⲓ : ⲛⲉⲙ ⲛⲓⲇⲓⲁ̀ⲕⲟⲛⲓⲥⲧⲏⲥ.",
+            "ar": "يمسح كل يوم الشيوخ والصبيان والفتيان والخدام .",
+            "ar_lat": "Yamsah koll yawm esh-shoyookh wes-sebyan wel-fetyan wel-khoddam ."
+          },
+          {
+            "en": "Those whom the Holy Spirit, has attuned together, as a stringed instrument, always blessing God.",
+            "cop": "Ⲛⲁⲓ ⲉ̀ⲧⲁϥϩⲟⲧⲡⲟⲩ ⲉⲩⲥⲟⲡ : ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ⲟⲩⲕⲩⲑⲁⲣⲁ : ⲉⲩⲥ̀ⲙⲟⲩ ⲉ̀Ⲫϯ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ.",
+            "ar": "هؤلاء الذين ألفهم الروح القدس معاً مثل قيثارة مسبحين الله كل حين .",
+            "ar_lat": "Ha'ola' allazeen alefahom er-rooh el-qodos ma'an methl qeethara mosabbeheen Allah koll heen ."
+          },
+          {
+            "en": "By psalms and hymns, and spiritual songs, by day and by night, with an incessant heart.",
+            "cop": "Ϧⲉⲛ ϩⲁⲛⲯⲁⲗⲙⲟⲥ ⲛⲉⲙ ϩⲁⲛϩⲱⲥ : ⲛⲉⲙ ϩⲁⲛϩⲱⲇⲏ ⲙ̀ⲡ̀ⲛⲉⲩⲙⲁⲧⲓⲕⲟⲛ : ⲙ̀ⲡⲓⲉ̀ϩⲟⲟⲩ ⲛⲉⲙ ⲡⲓⲉ̀ϫⲱⲣϩ : ϧⲉⲛ ⲟⲩϩⲏⲧ ⲛ̀ⲁⲧⲭⲁⲣⲱϥ.",
+            "ar": "بمزامير وتسابيح وترانيم روحية النهار والليل بقلب لايفتر .",
+            "ar_lat": "Bemazameer watasabeeh wataraneem rooheyya en-nahar wel-llayl beqalb layaftar ."
+          },
+          {
+            "en": "You are the Mother of Light, the honored Mother of y",
+            "cop": "Ⲛⲑⲟ ⲑ̀ⲙⲁⲩ ⲙ̀ⲡⲓⲟⲩⲱⲓⲛⲓ : ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ⲙ̀ⲙⲁⲥⲛⲟⲩⲁⲣⲉϥ ϧⲁ ⲓⲗⲟ",
+            "ar": "أنت ياأم النور المكرمة والدة الاله حملت الكلمة",
+            "ar_lat": "Anta ya'om en-noor el-mokarrama waleda el-alh homalat el-kalema"
+          },
+          {
+            "en": "After you gave birth to him, you remained a virgin, with praises and blessings, we magnify you.",
+            "cop": "Ⲙⲉⲛⲉⲛⲥⲁ ⲑ̀ⲣⲉⲙⲁⲥϥ : ⲁ̀ⲣⲉⲟ̀ϩⲓ ⲉ̀ⲣⲉⲟⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ : ϧⲉⲛ ϩⲁⲛϩⲱⲥ ⲛⲉⲙ ϩⲁⲛⲥ̀ⲙⲟⲩ : ⲧⲉⲛϭⲓⲥⲓ ⲙ̀ⲙⲟ.",
+            "ar": "ومن بعد أن ولدته بقيت عذراء . نعظمك بتسابيح وبركات .",
+            "ar_lat": "Wamen ba'd an waladath baqeyat azra' . No'azzemok betasabeeh wabarakat ."
+          },
+          {
+            "en": "For of His own will, and the pleasure of His Father, and the Holy Spirit, He came and saved us.",
+            "cop": "Ϫⲉ ⲛ̀ⲑⲟϥ ϧⲉⲛ ⲡⲉϥⲟⲩⲱϣ : ⲛⲉⲙ ⲡ̀ϯⲙⲁϯ ⲙ̀Ⲡⲉϥⲓⲱⲧ : ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ : ⲁϥⲓ̀ ⲁϥⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+            "ar": "لانه بارادته ومسرة أبيه والروح القدس أتى وخلصنا .",
+            "ar_lat": "Lannah baradatoh wamasarra abeeh wer-rooh el-qodos ata wakhallasna ."
+          },
+          {
+            "en": "And we too, hope to win mercy, trough your intercessions, with the Lover of mankind.",
+            "cop": "Ⲁⲛⲟⲛ ϩⲱⲛ ⲧⲉⲛⲧⲱⲃϩ : ⲉⲑⲣⲉⲛϣⲁϣⲛⲓ ⲉⲩⲛⲁⲓ : ϩⲓⲧⲉⲛ ⲛⲉⲡ̀ⲣⲉⲥⲃⲓⲁ̀: ⲛ̀ⲧⲟⲧϥ ⲙ̀ⲡⲓⲙⲙⲓ.",
+            "ar": "ونحن أيضاً نطلب أن نفوز برحمة بشفاعاتك لدى محب البشر .",
+            "ar_lat": "Wa nahno aydan natlob an nafooz berahma beshafa'atek lada mohebb el-bashar ."
+          },
+          {
+            "en": "The select incense, of your virginity, ascended to the throne, of the father.",
+            "cop": "Ⲁⲡⲓⲥ̀ⲑⲟⲓⲛⲟϥⲓ ⲉⲧⲥⲱⲧⲡ : ⲛ̀ⲧⲉ ⲧⲉⲡⲁⲣⲑⲉⲛⲓⲁ̀ : ⲁϥϣⲉⲛⲁϥ ⲉ̀ⲡ̀ϣⲱⲓ : ϣⲁ ⲡⲓⲑ̀ⲣⲟⲛⲟⲥ ⲙ̀Ⲫⲓⲱⲧ.",
+            "ar": "البخور المختار الذى لبتوليتك صعد إلى كرسى الآب .",
+            "ar_lat": "El-bakhoor el-mokhtar allazi lebatawleyatek sa'ed ela korsee el-ab ."
+          },
+          {
+            "en": "Better than the incense, of the cherubim, and the seraphim, O Virgin Mary.",
+            "cop": "Ⲉϩⲟⲧⲉ ⲡⲓⲥ̀ⲑⲟⲓⲛⲟϥⲓ : ⲛ̀ⲧⲉ Ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ : ⲛⲉⲙ Ⲛⲓⲥⲉⲣⲁⲫⲓⲙ : Ⲙⲁⲣⲓⲁ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+            "ar": "أفضل من بخور الشاروبيم والسارافيم يامريم العذراء .",
+            "ar_lat": "Afdal men bokhoor esh-sharoobeem wes-sarafeem yamareem el-azra' ."
+          },
+          {
+            "en": "Hail to the New heaven, whom the Father has created, and made a place of rest, for His beloved Son.",
+            "cop": "Ⲭⲉⲣⲉ ϯⲫⲉ ⲙ̀ⲃⲉⲣⲓ : ⲑⲏⲉ̀ⲧⲁ ⲫⲓⲱⲧ ⲑⲁⲙⲓⲟⲥ : ⲁϥⲭⲁⲥ ⲛ̀ⲟⲩⲙⲁⲛ̀ⲉⲙⲧⲟⲛ : ⲙ̀Ⲡⲉϥϣⲏⲣⲓ ⲙ̀ⲙⲉⲛⲣⲓⲧ",
+            "ar": "السلام للسماء الجديدة التى صنعها الآب وجعلها موضع راحة لابنه الحبيب.",
+            "ar_lat": "Es-salam les-sama' el-gadeeda allati sana'aha el-ab waga'alaha mawde' raha leabneh el-habeeb."
+          },
+          {
+            "en": "Hail to the Royal throne, of Him who is, carried by, the cherubim.",
+            "cop": "Ⲭⲉⲣⲉ ⲡⲓⲑ̀ⲣⲉⲛⲟⲥ : ⲙ̀ⲃⲁⲥⲓⲗⲓⲕⲟⲛ : ⲙ̀ⲫⲏⲉ̀ⲧⲟⲩϥⲁⲓ ⲙ̀ⲙⲟϥ : ϩⲓϫⲉⲛ Ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ.",
+            "ar": "السلام للكرسى الملوكى الذى للمحمول على الشاروبيم .",
+            "ar_lat": "Es-salam lel-korsee el-molookee allazi lel-mahmool ala esh-sharoobeem ."
+          },
+          {
+            "en": "Hail to the advocate, of our souls, you are indeed, the pride of our race.",
+            "cop": "Ⲭⲉⲣⲉ ϯⲡ̀ⲣⲟⲥⲧⲁⲧⲏⲥ : ⲛ̀ⲧⲉ ⲛⲉⲛⲯⲩⲭⲏ : ⲛ̀ⲑⲟ ⲅⲁⲣ ⲁ̀ⲗⲏⲑⲱⲥ : ⲡⲉ ⲡ̀ϣⲟⲩϣⲟⲩ ⲙ̀ⲡⲉⲅⲅⲉⲛⲟⲥ.",
+            "ar": "السلام لشفيعة نفوسنا . أنت بالحقيقة فخر جنسنا .",
+            "ar_lat": "Es-salam leshafee'a nofoosena . Anta bel-haqeeqa fakhr gensena ."
+          },
+          {
+            "en": "Intercede on our behalf, O full of grace, before our Savior, Our Lord Jesus Christ.",
+            "cop": "Ⲁⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϫⲱⲛ : ⲱ̀ ⲑⲏⲉⲑⲙⲉϩ ⲛ̀ϩ̀ⲙⲟⲧ : ⲛⲁϩⲣⲉⲛ Ⲡⲉⲛⲥⲱⲧⲏⲣ : Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+            "ar": "اشفعى فينا ياممتلئة نعمة لدى مخلصنا ربنا يسوع المسيح .",
+            "ar_lat": "Eshfa'a feena yamamtle'a ne'ma lada mokhallesena rabbena Yasoo' el-Maseeh ."
+          },
+          {
+            "en": "That He may confirm us, in the upright faith, and grant us the forgiveness, of our sins.",
+            "cop": "Ϩⲟⲡⲱⲥ ⲛ̀ⲧⲉϥⲧⲁϫⲣⲟⲛ : ϧⲉⲛ ⲡⲓⲛⲁϩϯ ⲉⲧⲥⲟⲩⲧⲱⲛ : ⲟⲩⲟϩ ⲛ̀ⲧⲉϥⲉⲣϩ̀ⲙⲟⲧ ⲛⲁⲛ : ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "لكى يثبتنا فى الأيمان المستقيم وينعم لنا بمغفرة خطايانا .",
+            "ar_lat": "Leka yothabbetona fee el-ayman el-mostaqeem wayona'am lana bemaghfera khatayana ."
+          },
+          {
+            "en": "Through the intercessions, of the Mother of God Saint Mary, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ : ⲛ̀ⲧⲉ ϯⲑⲉⲟⲧⲟⲕⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲁⲣⲓⲁ̀: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بشفاعات والدة الإله القديسة مريم يارب انعم لنا بمغفرة خطايانا .",
+            "ar_lat": "Beshafa'at waledat el-elah el-qadeesa maryam ya Rabb en'am lana bemaghfera khatayana ."
+          },
+          {
+            "en": "Thousands of thousands, and myriads of myriads, of archangels, and holy angels.",
+            "cop": "Ϩⲁⲛⲁⲛϣⲟ ⲛ̀ϣⲟ : ⲛⲉⲙ ϩⲁⲛⲑ̀ⲃⲁ ⲛ̀ⲑ̀ⲃⲁ : ⲛ̀ⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ : ⲙ ⲅⲅ",
+            "ar": "الوف الوف وربوات ربوات رؤساء ملائكة وملائكة مقدسين .",
+            "ar_lat": "El-waff el-waff warabawat rabawat ro'asa' mala'eka wamala'eka moqadeseen ."
+          },
+          {
+            "en": "They stand before, the throne, of the Pantocrator, proclaiming and saying.",
+            "cop": "Ⲉⲩⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧⲟⲩ : ⲙ̀ⲡⲉⲙ̀ⲑⲟ ⲙ̀ⲡⲓⲑ̀ⲣⲟⲛⲟⲥ : ⲛ̀ⲧⲉ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ : ⲉⲩⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ.",
+            "ar": "وقوف أمام كرسى ضابط الكل صارخين قائلين :",
+            "ar_lat": "Woqoof amam korsa dabet el-koll sarekheen qa'eleen :"
+          },
+          {
+            "en": "Holy Holy, Holy in truth, the glory and the honor, befit the Trinity.",
+            "cop": "Ϫⲉ ⲭ̀ⲟⲩⲁⲃ ⲭ̀ⲟⲩⲁⲃ : ⲭ̀ⲟⲩⲁⲃ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ : ⲡⲓⲱ̀ⲟⲩ ⲛⲉⲙ ⲡⲓⲧⲁⲓⲟ̀ : ⲉⲣⲡ̀ⲣⲉⲡⲓ ⲛ̀Ϯⲧ̀ⲣⲓⲁⲥ.",
+            "ar": "قدوس قدوس قدوس بالحقيقة المجد والكرامة يليقان بالثالوث .",
+            "ar_lat": "Qoddoos qoddoos qoddoos bel-haqeeqa el-magd wel-karama yaleeqan beth-thalooth ."
+          },
+          {
+            "en": "Through the intercessions, of the whole choir of the angels, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ : ⲛ̀ⲧⲉ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲛⲓⲁⲅⲅⲉⲗⲟⲥ : Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲟⲃⲓ.",
+            "ar": "بشفاعات جميع صفوف الملائكة يارب انعم لنا بمغفرة خطايانا .",
+            "ar_lat": "Beshafa'at gamee' sofoof el-mala'eka ya Rabb en'am lana bemaghfera khatayana ."
+          },
+          {
+            "en": "Our fathers the apostles, preached unto the nations, the Gospel, of Jesus Christ.",
+            "cop": "Ⲛⲉⲛⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ : ⲁⲩϩⲓⲱⲓϣ ϧⲉⲛ ⲛⲓⲉⲑⲛⲟⲥ : ϧⲉⲛ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ : ⲛ̀ⲧⲉ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+            "ar": "آباؤنا الرسل بشروا في الأمم بإنجيل يسوع المسيح .",
+            "ar_lat": "Aba'ona er-rosol bashheroo fee el-omam be'engeel Yasoo' el-Maseeh ."
+          },
+          {
+            "en": "Their voices went forth, into all the earth, and their words have reached, the ends of the world.",
+            "cop": "Ⲁⲡⲟⲩϧ̀ⲣⲱⲟⲩ ϣⲉⲛⲁϥ : ϩⲓϫⲉⲛ ⲡ̀ⲕⲁϩⲓ ⲧⲏⲣϥ : ⲟⲩⲟϩ ⲛⲟⲩⲥⲁϫⲓ ⲁⲩⲫⲟϩ : ϣⲁ ⲁⲩⲣⲏϫⲥ ⲛ̀ϯⲟⲓⲕⲟⲩⲙⲉⲛⲏ.",
+            "ar": "خرجت أصواتهم إلى الارض كلها وبلغ كلامهم إلى أقطار المسكونة .",
+            "ar_lat": "Kharagat aswatohom ela aleard kolleha wabalagh kalamohom ela aqtar el-maskoona ."
+          },
+          {
+            "en": "Through the prayers, of my fathers and the apostles, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ : ⲛ̀ⲧⲉ ⲛⲁϭⲟⲓⲥ ⲛ̀ⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ : Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بصلوات سادتى الآباء الرسل يارب أنعم ...",
+            "ar_lat": "Besalawat sadata el-aba' er-rosol ya Rabb an'em ..."
+          },
+          {
+            "en": "Unfading crowns, the Lord has placed, upon the whole choir, of the martyrs.",
+            "cop": "Ϩⲁⲛⲭ̀ⲗⲟⲙ ⲛ̀ⲁⲧⲗⲱⲙ : ⲁϥⲧⲏⲓⲧⲟⲩ ⲛ̀ϫⲉ Ⲡϭⲟⲓⲥ : ϩⲓϫⲉⲛ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ : ⲛ̀ⲧⲉ ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ.",
+            "ar": "أكاليل غير مضمحلة جعلها الرب على جميع صفوف الشهداء .",
+            "ar_lat": "Akaleel ghayr modmahella ga'alaha er-rabb ala gamee' sofoof esh-shohada' ."
+          },
+          {
+            "en": "He saved and delivered them, because they took refuge in Him, they celebrated with Him, in His Kingdom.",
+            "cop": "Ⲁϥⲧⲟⲩϫⲱⲟⲩ ⲁϥⲛⲁϩⲙⲟⲩ : ϫⲉ ⲁⲩⲫⲱⲧ ϩⲁⲣⲟϥ : ⲁⲩⲉⲣϣⲁⲓ ⲛⲉⲙⲁϥ : ϧⲉⲛ ⲧⲉϥⲙⲉⲧⲟⲩⲣⲟ. .",
+            "ar": "أنقذهم وخلصهم لأنهم التجأوا اليه وعيًّدوا معه فى ملكوته .",
+            "ar_lat": "Anqazahom wakhallasahom la'annahom et-taga'owoa el-yah wa'yyandoo ma'ah fee malakooteh ."
+          },
+          {
+            "en": "Through the prayers, of the whole choir of the martyrs, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ : ⲛ̀ⲧⲉ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ : Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲟⲃ",
+            "ar": "بصلوات جميع صفوف الشهداء يارب أنعم ..",
+            "ar_lat": "Besalawat gamee' sofoof esh-shohada' ya Rabb an'em .."
+          },
+          {
+            "en": "Thy saints bless Thee, and they speak, of the Glory, of thy Kingdom.",
+            "cop": "Ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲁⲕ :ⲉⲩⲉ̀ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ : ⲉ̀ⲩⲉⲥⲁϫⲓ ⲙ̀ⲡ̀ⲱ̀ⲟⲩ : ⲛ̀ⲧⲉ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ.",
+            "ar": "قديسوك يباركونك وينطقون بمجد ملكوت",
+            "ar_lat": "Qadeesook yobarekoonak wayanteqoon bemagd malakoot"
+          },
+          {
+            "en": "Thy kingdom O my God, is an eternal Kingdom, and Thy Lordship, is unto all ages.",
+            "cop": "Ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ Ⲡⲁⲛⲟⲩϯ :ⲟⲩⲙⲉⲧⲟⲩⲣⲟ ⲛ̀ⲉ̀ⲛⲉϩ : ⲟⲩⲟϩ ⲧⲉⲕⲙⲉⲧϭⲟⲓⲥ : ϣⲁ ⲛⲓⲅⲉⲛⲉⲁ̀ ⲧⲏⲣⲟⲩ.",
+            "ar": "ملكوتك ياإلهى ملكوت أبدى وربوبيتك إلى كل الأجيال .",
+            "ar_lat": "Malakootok ya'elahee malakoot abda waroboobeyyatok ela koll el-agyal ."
+          },
+          {
+            "en": "Through the prayers, of the whole choir of the cross-bearers, the righteous and the just, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ : ⲛ̀ⲧⲉ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲛⲓⲥ̀ⲧⲁⲩⲣⲟⲫⲟⲣⲟⲥ : ⲛⲉⲙ ⲛⲓⲑ̀ⲙⲏⲓ ⲛⲉⲙ ⲛⲓⲇⲓⲕⲉⲟⲥ : Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ",
+            "ar": "بصلوات كافة مصاف لابسى الصليب والأبرار والصديقين يارب أنعم",
+            "ar_lat": "Besalawat kaffa masaff labesee es-saleeb wel-abrar wes-seddeeqeen ya Rabb an'am"
+          },
+          {
+            "en": "Hail to Elijah, the prophet of temperance, and Elisha, his elect disciple.",
+            "cop": "Ⲭⲉⲣⲉ Ⲏⲗⲓⲁⲥ : ⲡⲓⲥⲟⲫⲣⲟⲛ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲏⲥ : ⲛⲉⲙ Ⲉⲗⲓⲥⲉⲟⲥ : ⲡⲉϥⲥⲱⲧⲡ ⲙ̀ⲙⲁⲑⲏⲧⲏⲥ.",
+            "ar": "السلام لأيليا النبى واليشع تلميذه المختار .",
+            "ar_lat": "Es-salam le'aylya en-nabee wel-yasha' telmeezoh el-mokhtar ."
+          },
+          {
+            "en": "The great Evangelist, of the land of Egypt, Mark the Apostle, the first prelate.",
+            "cop": "Ⲡⲓⲛⲓϣϯ ⲛ̀ⲣⲉϥϩⲓⲱⲓϣ : ϧⲉⲛ ϯⲭⲱⲣⲁ ⲛ̀ⲧⲉ Ⲭⲏⲙⲓ : Ⲙⲁⲣⲕⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ : ⲡⲉⲥϣⲟⲣⲡ ⲛ̀ⲛⲉϥⲉⲣϩⲉⲙⲓ.",
+            "ar": "المبشر العظيم فى كورة مصر مرقس الرسول مدبرها الاول .",
+            "ar_lat": "El-mobashher el-azeem fee koora mesr morqas er-rasool modaberoha el-ewl ."
+          },
+          {
+            "en": "You are the Mother of God, O Virgin Mary, ask Him on our behalf, to have mercy upon our race.",
+            "cop": "Ⲛⲑⲟ ⲡⲉ ⲑ̀ⲙⲁⲩ ⲙ̀Ⲫϯ : Ⲙⲁⲣⲓⲁ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ : ⲧⲱⲃϩ ⲙ̀ⲙⲟϥ ⲉ̀ϫⲱⲛ : ⲉⲑⲣⲉϥⲛⲁⲓ ϧⲁ ⲡⲉⲛⲅⲉⲛⲟⲥ.",
+            "ar": "انت هى أم الله يامريم العذراء اطلبى منه عنا أن يرحم جنسنا .",
+            "ar_lat": "Anta heya omm Allah yamareem el-azra' etlobee menh anna an yorham gensana ."
+          },
+          {
+            "en": "The great patriarch, our father Abba Severus, whose holy teachings, enlightened our minds.",
+            "cop": "Ⲡⲓⲛⲓϣϯ ⲙ̀ⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ : ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲥⲉⲩⲏ̀ⲣⲟⲥ : ⲫⲏⲉⲧⲁ ⲛⲉϥⲥ̀ⲃⲱⲟⲩⲓ̀ ⲉⲑⲟⲩⲁⲃ : ⲉ̀ⲣⲟⲩⲱⲓⲛⲓ ⲙ̀ⲡⲉⲛⲛⲟⲩⲥ.",
+            "ar": "البطريرك العظيم أبونا أنبا ساويرس الذى أنارت تعاليمه المقدسة عقولنا .",
+            "ar_lat": "El-betreerek el-azeem aboona anba saweeres allazi anarat ta'aleemah el-moqaddasa oqoolona ."
+          },
+          {
+            "en": "Our father the confessor, Abba Dioscorus, defended the faith, against the heretics.",
+            "cop": "Ⲡⲉⲛⲓⲱⲧ ⲛ̀ⲟ̀ⲙⲟⲗⲅⲓⲧⲏⲥ : ⲁⲃⲃⲁ Ⲇⲓⲟⲥⲕⲟⲣⲟⲥ : ⲁϥⲙⲓϣⲓ ⲉ̀ϫⲉⲛ ⲡⲓⲛⲁϩϯ : ⲟⲩⲃⲉ ⲛⲓϩⲉⲣⲉⲧⲓⲕⲟⲥ.",
+            "ar": "أبونا المعترف أنبا ديسقوروس حارب عن الايمان ضد الهراطقة .",
+            "ar_lat": "Aboona el-mo'taref anba deesqooroos harab an el-eyman dedd el-harateqa ."
+          },
+          {
+            "en": "And all of our fathers, who have pleased the Lord, may their Holy Blessings, be a guard unto us.",
+            "cop": "Ⲛⲉⲙ ⲛⲉⲛⲓⲟϯ ⲧⲏⲣⲟⲩ : ⲉ̀ⲧⲁⲩⲣⲁⲛⲁϥ ⲙ̀Ⲡϭⲟⲓⲥ : ⲉ̀ⲣⲉ ⲡⲟⲩⲥ̀ⲙⲟⲩ ⲉⲑⲟⲩⲁⲃ : ϣⲱⲡⲓ ⲛⲁⲛ ⲛ̀ⲟⲩⲣⲉϥⲣⲱⲓⲥ.",
+            "ar": "وكل آبائنا الذين ارضوا الرب بركتهم المقدسة تكون لنا حارساً .",
+            "ar_lat": "Wakoll aba'ena allazeen erdawoa er-rabb barakatahom el-moqaddasa takoon lana haresan ."
+          },
+          {
+            "en": "Through the prayers, O God grant us, the forgiveness of our sins, and give us peace.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲟⲩⲉⲩⲭⲏ : ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ Ⲫϯ : ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ : ⲙⲟⲓ ⲛⲁⲛ ⲛ̀ⲟⲩⲥⲱϯ.",
+            "ar": "بصلواتهم أنعم لنا يال بمغفرة خطايانا وأعطنا سلاماً .",
+            "ar_lat": "Besalawatehem an'em lana yal bemaghfera khatayana wa a'tena salama ."
+          },
+          {
+            "kind": "rubric",
+            "en": "Then the conclusion of the Adam Theotokias (Ⲛⲉⲕⲛⲁⲓ ⲱ̀ Ⲡⲁⲛⲟⲩϯ), ending with “O King of Peace” (Ⲡⲟⲩⲣⲟ ⲛ̀ⲧⲉ ϯϩⲓⲣⲏⲛⲏ).",
+            "ar": "ثم يقال ختام الثيؤطوكيات الآدام (نيك ناي أو بانوتي) ويختم بلحن (إبؤرو).",
+            "ar_lat": "Thomma yoqal khetam eth-theotokeyyat el-adam (Nek nai o Panoti) wa yokhtam belahn (Ep-ouro)."
+          }
         ]
       },
       "ar_lat": "Eed el-meelad el-mageed"
@@ -1606,6 +1951,351 @@
             "cop": "Ⲫⲁⲓ ⲉ̀ⲣⲉ ⲡⲓⲱ̀ⲟⲩ ⲉⲣⲡ̀ⲣⲉⲡⲓ ⲛⲁϥ: ⲛⲉⲙ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ⲓⲥϫⲉⲛ ϯⲛⲟⲩ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ.",
             "ar": "هذا الذي ينبغي له المجد، مع أبيه الصالح، والروح القدس، من الآن وإلى الأبد.",
             "ar_lat": "Haza allazi yanbaghee lah el-magd, ma'a abeeh es-saleh, wer-rooh el-qodos, men el-an wa ela el-abad."
+          }
+        ],
+        "seven": [
+          {
+            "kind": "heading",
+            "cls": "sub",
+            "en": "The Hymn of the Seven Tunes",
+            "ar": "لحن السبع طرائق",
+            "ar_lat": "Lahn es-sab' tara'eq"
+          },
+          {
+            "kind": "rubric",
+            "en": "The rest of the Adam morning doxology, sung in the seven tunes.",
+            "ar": "وهو باقي ذكصولوجية باكر الآدام.",
+            "ar_lat": "Wa howa baqee zoksolojeyyet baker el-adam."
+          },
+          {
+            "en": "O True Light, that gives light, to every man, that comes in the world.",
+            "cop": "Ⲡⲓⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲁⲫⲙⲏⲓ : ⲫⲏⲉⲧⲉⲣⲟⲩⲱⲓⲛⲓ : ⲉ̀ⲣⲱⲙⲓ ⲛⲓⲃⲉⲛ : ⲉⲑⲛⲏⲟⲩ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
+            "ar": "أيها النور الحقيقى الذى يضيء لكل انسان آت إلى العالم .",
+            "ar_lat": "Ayyoha en-noor el-haqeeqee allazi yodee' lekoll ensan at ela el-alam ."
+          },
+          {
+            "en": "Thou came into the world, through Thy Love for man, and all the creation, rejoiced at Thy coming.",
+            "cop": "Ⲁⲕⲓ̀ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ : ϩⲓⲧⲉⲛ ⲧⲉⲕⲙⲉⲧⲙⲁⲓⲣⲱⲙⲓ : ⲁ̀ϯⲕ̀ⲧⲏⲥⲓⲥ ⲧⲏⲣⲥ ⲑⲉⲗⲉⲗ : ϧⲁ ⲡⲉⲕϫⲓⲛⲓ̀.",
+            "ar": "أتيت إلى العالم بمحبتك للبشر وكل الخليقة تهللت بمجيئك .",
+            "ar_lat": "Atayt ela el-alam bemahabbatek lel-bashar wakoll el-khaleeqa tahallalt bemagee'ek ."
+          },
+          {
+            "en": "Thou hast saved Adam, from seduction, and delivered Eve, from the pangs of death.",
+            "cop": "Ⲁⲕⲥⲱϯ ⲛ̀Ⲁⲇⲁⲙ : ⲉ̀ⲃⲟⲗ ϧⲉⲛ ϯⲁⲡⲁⲧⲏ : ⲁⲕⲉⲣ Ⲉⲩⲁ ⲛ̀ⲣⲉⲙϩⲉ : ϧⲉⲛ ⲛⲓⲛⲁⲕϩⲓ ⲛ̀ⲧⲉ ⲫ̀ⲙⲟⲩ.",
+            "ar": "خلصت آدم من الغواية وعتقت حواء من طلقات الموت .",
+            "ar_lat": "Khallasat adam men el-ghawaya wa ataqat hawwa' men talqat el-mawt ."
+          },
+          {
+            "en": "Thou gave unto us, the Spirit of Sonship, we praise and bless Thee, with Thine angels.",
+            "cop": "Ⲁⲕϯ ⲛⲁⲛ ⲙ̀Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ: ⲛ̀ⲧⲉ ϯⲙⲉⲧϣⲏⲣⲓ : ⲉⲛϩⲱⲥ ⲉⲛⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ : ⲛⲉⲙ ⲛⲉⲕⲁⲅⲅⲉⲗⲟⲥ.",
+            "ar": "أعطيتنا روح البنوة نسبحك ونباركك مع ملائكتك .",
+            "ar_lat": "A'taytana rooh en-bonowwa nosabbehok wanobarekok ma'a mala'ekatek ."
+          },
+          {
+            "en": "When the morning hour, comes upon us, O Christ our God, the True Light.",
+            "cop": "Ϧⲉⲛ ⲡ̀ϫⲓⲛⲑ̀ⲣⲉϥⲓ̀ ⲛⲁⲛ : ⲉ̀ϧⲟⲩⲛ ⲛ̀ϫⲉ ⲫ̀ⲙⲁⲩ ⲛ̀ϣⲱⲣⲡ : ⲱ̀ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲛⲟⲩϯ : ⲱⲓⲛⲓ ⲁ̀ⲏ̀ⲓ",
+            "ar": "عندما يدخل وقت باكر الينا أيها المسيح الهنا النور الحقيقى .",
+            "ar_lat": "Endama yadkhol waqt baker el-yana ayyoha el-Maseeh el-hana en-noor el-haqeeqa ."
+          },
+          {
+            "en": "Let the thought of light, shine within us, and let not the darkness, of pain cover us.",
+            "cop": "Ⲙⲁⲣⲟⲩϣⲁⲓ ⲛ̀ϧⲏⲧⲉⲛ : ⲛ̀ϫⲉ ⲛⲓⲗⲟⲅⲓⲥⲙⲟⲥ ⲛ̀ⲧⲉ ⲡⲓⲟⲩⲱⲓⲛⲓ : ⲟⲩⲟϩ ⲙ̀ⲡⲉⲛⲑ̀ⲣⲉϥϩⲟⲃⲥⲧⲉⲛ : ⲛ̀ϫⲉ ⲡ̀ⲭⲁⲕⲓ ⲛ̀ⲓⲡⲁⲑⲟⲥ.",
+            "ar": "فلتشرق فينا حواس النور ولا تغطينا ظلمة الآلام .",
+            "ar_lat": "Faltoshreq feena hawass en-noor wala toghatteena zolma el-alam ."
+          },
+          {
+            "en": "That we may praise Thee, with understanding, proclaiming and saying, with David.",
+            "cop": "Ϩⲓⲛⲁ ⲛ̀ⲧⲉⲛϩⲱⲥ ⲉ̀ⲣⲟⲕ : ⲛ̀ⲛⲟⲏ̀ⲧⲟⲥ ⲛⲉⲙ Ⲇⲁⲩⲓⲇ : ⲉⲛⲱϣ ⲟⲩⲃⲏⲕ : ⲟⲩⲟϩ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ .",
+            "ar": "لكى نسبحك عقلياً مع داود صارخين نحوك قائلين .",
+            "ar_lat": "Laka nosabbehok aqleyyan ma'a dawod sarekheen nahwak qa'eleen ."
+          },
+          {
+            "en": "My eyes have reached, the morning watch, that I might meditate, upon all Thy words.",
+            "cop": "Ϫⲉ ⲁⲩⲉⲣϣⲟⲣⲡ ⲙ̀ⲫⲟϩ : ⲛ̀ϫⲉ ⲛⲁⲃⲁⲗ ⲙ̀ⲫ̀ⲛⲁⲩ ⲛ̀ϣⲱⲣⲡ : ⲉ̀ⲉⲣⲙⲉⲗⲉⲧⲁⲛ : ϧⲉⲛ ⲥⲁϫⲏⲣⲩ.",
+            "ar": "سبق أن بلغت عيناى وقت السحر لأتلو جميع أقوالك .",
+            "ar_lat": "Sabaq an balaghat ayna waqt es-sehar le'atlow gamee' aqwalek ."
+          },
+          {
+            "en": "Hear our voices, according to Thy great mercy, save us O Lord our God, according to Thy compassion.",
+            "cop": "Ⲥⲱⲧⲉⲙ ⲉ̀ⲧⲉⲛⲥ̀ⲙⲏ : ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲛⲁⲓ : ⲛⲁϩⲙⲉⲛ Ⲡϭⲟⲓⲥ Ⲡⲉⲛⲛⲟⲩϯ : ⲕⲁⲧⲁ ⲛⲉⲕⲙⲉⲧϣⲉⲛϩⲏⲧ.",
+            "ar": "اسمع صوتنا كعظيم رحمتك ونجنا أيها الرب إلهنا حسب رأفاتك .",
+            "ar_lat": "Esma' sawtana ka'azeem rahmatek wanaggena ayyoha er-rabb elhana hasab ra'fatek ."
+          },
+          {
+            "en": "O Caring God, the Maker of all good things, who governs well, with His chosen ones.",
+            "cop": "Ⲫϯ ⲡⲓϥⲁⲓⲣⲱⲟⲩϣ : ⲛ̀ⲣⲉϥⲉⲣⲡⲉⲑⲛⲁⲛⲉϥ : ⲡⲓⲣⲉϥⲉⲣⲟⲓⲕⲟⲛⲟⲙⲓⲛ : ⲛ̀ⲛⲉϥⲥⲱⲧⲡ ⲛ̀ⲕⲁⲗⲱⲥ.",
+            "ar": "ياالله المهتم صانع الخيرات مدبر مختاريه حسناً .",
+            "ar_lat": "Yalllah el-mohtamm sane' el-khayrat modabber mokhtareeh hasana ."
+          },
+          {
+            "en": "The strong governor for those, who take refuge in Him, who longs for the salvation, and deliverance of everyone.",
+            "cop": "Ⲡⲓⲣⲉϥⲉⲣϩⲉⲙⲓ ⲉⲧϫⲟⲣ : ⲛ̀ⲛⲏⲉ̀ⲧⲁⲩⲫⲱⲧ ϩⲁⲣⲟϥ : ⲫ̀ⲣⲉϥϭⲓϣϣⲱⲟⲩ ⲛ̀ⲧⲉ ⲟⲩⲟⲛ ⲛⲓⲃⲉⲛ : ⲛⲟϩⲉⲙ ⲛ̀ⲧⲟⲩⲟⲩϫⲁⲓ.",
+            "ar": "المدبر القوى للملتجئين المتشوق لخلاص ونجاة كل أحد .",
+            "ar_lat": "El-modabbar el-qowa lel-moltage'een el-motashawweq lekhalas wanaga koll ahad ."
+          },
+          {
+            "en": "Through Thy goodness, Though provided for us the night, grant us to pass, this day without sin.",
+            "cop": "Ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲭ̀ⲣⲏⲥⲧⲟⲥ : ⲁⲕⲥⲟⲃϯ ⲛⲁⲛ ⲙ̀ⲡⲓⲉ̀ϫⲱⲣϩ : ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲁⲓⲉ̀ϩⲟⲟⲩ : ⲉⲛⲟⲓ ⲛ̀ⲁⲑⲛⲟⲃⲓ.",
+            "ar": "بصلاحك هيأت لنا الليل . انعم لنا بهذا اليوم ونحن بغير خطية .",
+            "ar_lat": "Besalahek hayya't lana el-llayl . En'am lana behaza el-yawm wa nahno beghayr khateyya ."
+          },
+          {
+            "en": "That we may be worthy, to lift up our hands, before Thee without anger, or evil thoughts.",
+            "cop": "Ⲉⲑⲣⲉⲛⲉⲣⲡ̀ⲉⲙⲡ̀ϣⲁ : ⲉ̀ϥⲁⲓ ⲛ̀ⲛⲉⲛϫⲓϫ ⲉ̀ⲡ̀ϣⲱⲓ : ϩⲁⲣⲟⲕ ⲙ̀ⲡⲉⲕⲙ̀ⲑⲟ ⲭⲱⲣⲓⲥ ϫⲱⲛⲧ : ⲛⲉⲙ ⲙⲟⲕⲙⲉⲕ ⲉϥϩⲱⲟⲩ.",
+            "ar": "لنستحق أن نرفع أيدينا اليك أمامك بغير غضب ولا فكر ردئ .",
+            "ar_lat": "Lenastaheqq an narfa' aydeyana El-eek amamak beghayr ghadab wala fekr rade' ."
+          },
+          {
+            "en": "At this dawn, make straight our coming in, and our going out, in the joy T",
+            "cop": "Ϧⲉⲛ ⲧⲁⲓ ϩⲁⲛⲁ̀ⲧⲟⲟⲩⲓ̀ : ⲥⲟⲩⲧⲱⲛ ⲛⲉⲙⲱⲓⲧ ⲉ̀ϧⲟⲩⲛ : ⲛⲉⲙ ⲙⲱⲓⲟ̀",
+            "ar": "فى هذا السحر سًهل طرقنا الداخلية والخارجية بسترك",
+            "ar_lat": "Fee haza es-sehr sahl toroqena ed-dakheleyya wel-kharegeyya besetrek"
+          },
+          {
+            "en": "That we may proclaim, Thy righteousness daily, and praise Thy power, with David the prophet.",
+            "cop": "Ⲉⲑⲣⲉⲛϫⲱ ⲛ̀ⲧⲉⲕⲙⲉⲑⲙⲏⲓ : ⲛ̀ⲉ̀ϩⲟⲟⲩ ⲛⲓⲃⲉⲛ : ⲛ̀ⲧⲉⲛϩⲱⲥ ⲉ̀ⲧⲉⲕϫⲟⲙ : ⲛⲉⲙ Ⲇⲁⲩⲓⲇ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ.",
+            "ar": "لننطق بعدلك كل يوم ونمجد قوتك مع داود النبى .",
+            "ar_lat": "Lenonteq be'adlek koll yawm wanomagged qowwatak ma'a dawod en-nabee ."
+          },
+          {
+            "en": "Saying \"In Thy peace, O Christ our Savior, we slept and arose, for we have hoped in Thee.",
+            "cop": "Ϫⲉ ϧⲉⲛ ⲧⲉⲕϩⲓⲣⲏⲛⲏ : Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲥⲱⲧⲏⲣ: ⲁⲛⲉⲛⲕⲟⲧ ⲁⲛⲧⲱⲟⲩⲛ : ϫⲉ ⲁⲛⲉⲣϩⲉⲗⲡⲓⲥ ⲉ̀ⲣⲟⲕ.",
+            "ar": "قائلين بسلامك أيها المسيح مخلصنا رقدنا وقمنا لاننا توكلنا عليك .",
+            "ar_lat": "Qa'eleen besalamek ayyoha el-Maseeh mokhallesona raqadna waqomna lannana tawakkalna alayk ."
+          },
+          {
+            "en": "Behold how beneficent, and how pleasant, it is for brethren, to dwell together in unity.\"",
+            "cop": "Ϩⲏⲡⲡⲉ ⲟⲩⲡⲉⲑⲛⲁⲛⲉϥ : ⲓⲉ ⲟⲩⲡⲉⲧϩⲟⲗϫ ⲉ̀ⲃⲏⲗ : ⲉ̀ⲡ̀ϯⲙⲁϯ ⲛ̀ϩⲁⲛⲥ̀ⲛⲏⲟⲩ : ⲉⲩϣⲟⲡ ϩⲓ ⲟⲩⲙⲁ.",
+            "ar": "هاما هو الحسن وما هو الحلو الا اتفاق اخوة ساكنين معاً .",
+            "ar_lat": "Hama howa el-hosn wama howa el-holw ala attefaq ekhwa sakeneen ma'an ."
+          },
+          {
+            "en": "United, in the True, evangelic love, like the apostles.",
+            "cop": "Ⲉⲩⲉⲣⲥⲩⲙⲫⲱⲛⲓⲛ : ϧⲉⲛ ⲟⲩⲁⲅⲁⲡⲏ ⲙ̀ⲙⲏⲓ : ⲛ̀ⲉⲩⲁⲅⲅⲉⲗⲓⲕⲏ : ⲕⲁⲧⲁ ⲛⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ.",
+            "ar": "متفقين بمحبة حقيقية انجيلية كمثل الرسل .",
+            "ar_lat": "Mottafeqeen bemahabba haqeeqeyya engeeleyya kamathal er-rosol ."
+          },
+          {
+            "en": "It is like the fragment oil, on the head of Christ, running down the beard, down to the feet.",
+            "cop": "Ⲙⲫ̀ⲣⲏϯ ⲙ̀ⲡⲓⲥⲟϫⲉⲛ : ⲉ̀ϯⲁ̀ⲫⲉ ⲙ̀Ⲡⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲉϥⲛⲏⲟⲩ ⲉ̀ϫⲉⲛ ϯⲙⲟⲣⲧ : ϣⲁ ⲉ̀ϧ̀ⲣⲏⲓ ⲉ̀ⲛⲓϭⲁⲗⲁⲩϫ.",
+            "ar": "مثل الطيب على رأس المسيح النازل على اللحية إلى أسفل الرجلين.",
+            "ar_lat": "Methl et-teeb ala ra's el-Maseeh en-nazel ala el-llehya ela asfal er-reglayn."
+          },
+          {
+            "en": "That anoints ever day, the elders, the children and young men, and the deacons.",
+            "cop": "Ⲉϥⲑⲱϩⲥ ⲙ̀ⲙⲏⲛⲓ ⲛⲓⲃⲉⲛ : ⲛⲓϧⲉⲗⲗⲟⲓ ⲛⲉⲙ ⲛⲓⲁⲗⲱⲟⲩⲓ̀ : ⲛⲉⲙ ⲛⲓϧⲉⲗϣⲓⲣⲓ : ⲛⲉⲙ ⲛⲓⲇⲓⲁ̀ⲕⲟⲛⲓⲥⲧⲏⲥ.",
+            "ar": "يمسح كل يوم الشيوخ والصبيان والفتيان والخدام .",
+            "ar_lat": "Yamsah koll yawm esh-shoyookh wes-sebyan wel-fetyan wel-khoddam ."
+          },
+          {
+            "en": "Those whom the Holy Spirit, has attuned together, as a stringed instrument, always blessing God.",
+            "cop": "Ⲛⲁⲓ ⲉ̀ⲧⲁϥϩⲟⲧⲡⲟⲩ ⲉⲩⲥⲟⲡ : ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ⲟⲩⲕⲩⲑⲁⲣⲁ : ⲉⲩⲥ̀ⲙⲟⲩ ⲉ̀Ⲫϯ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ.",
+            "ar": "هؤلاء الذين ألفهم الروح القدس معاً مثل قيثارة مسبحين الله كل حين .",
+            "ar_lat": "Ha'ola' allazeen alefahom er-rooh el-qodos ma'an methl qeethara mosabbeheen Allah koll heen ."
+          },
+          {
+            "en": "By psalms and hymns, and spiritual songs, by day and by night, with an incessant heart.",
+            "cop": "Ϧⲉⲛ ϩⲁⲛⲯⲁⲗⲙⲟⲥ ⲛⲉⲙ ϩⲁⲛϩⲱⲥ : ⲛⲉⲙ ϩⲁⲛϩⲱⲇⲏ ⲙ̀ⲡ̀ⲛⲉⲩⲙⲁⲧⲓⲕⲟⲛ : ⲙ̀ⲡⲓⲉ̀ϩⲟⲟⲩ ⲛⲉⲙ ⲡⲓⲉ̀ϫⲱⲣϩ : ϧⲉⲛ ⲟⲩϩⲏⲧ ⲛ̀ⲁⲧⲭⲁⲣⲱϥ.",
+            "ar": "بمزامير وتسابيح وترانيم روحية النهار والليل بقلب لايفتر .",
+            "ar_lat": "Bemazameer watasabeeh wataraneem rooheyya en-nahar wel-llayl beqalb layaftar ."
+          },
+          {
+            "en": "You are the Mother of Light, the honored Mother of y",
+            "cop": "Ⲛⲑⲟ ⲑ̀ⲙⲁⲩ ⲙ̀ⲡⲓⲟⲩⲱⲓⲛⲓ : ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ⲙ̀ⲙⲁⲥⲛⲟⲩⲁⲣⲉϥ ϧⲁ ⲓⲗⲟ",
+            "ar": "أنت ياأم النور المكرمة والدة الاله حملت الكلمة",
+            "ar_lat": "Anta ya'om en-noor el-mokarrama waleda el-alh homalat el-kalema"
+          },
+          {
+            "en": "After you gave birth to him, you remained a virgin, with praises and blessings, we magnify you.",
+            "cop": "Ⲙⲉⲛⲉⲛⲥⲁ ⲑ̀ⲣⲉⲙⲁⲥϥ : ⲁ̀ⲣⲉⲟ̀ϩⲓ ⲉ̀ⲣⲉⲟⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ : ϧⲉⲛ ϩⲁⲛϩⲱⲥ ⲛⲉⲙ ϩⲁⲛⲥ̀ⲙⲟⲩ : ⲧⲉⲛϭⲓⲥⲓ ⲙ̀ⲙⲟ.",
+            "ar": "ومن بعد أن ولدته بقيت عذراء . نعظمك بتسابيح وبركات .",
+            "ar_lat": "Wamen ba'd an waladath baqeyat azra' . No'azzemok betasabeeh wabarakat ."
+          },
+          {
+            "en": "For of His own will, and the pleasure of His Father, and the Holy Spirit, He came and saved us.",
+            "cop": "Ϫⲉ ⲛ̀ⲑⲟϥ ϧⲉⲛ ⲡⲉϥⲟⲩⲱϣ : ⲛⲉⲙ ⲡ̀ϯⲙⲁϯ ⲙ̀Ⲡⲉϥⲓⲱⲧ : ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ : ⲁϥⲓ̀ ⲁϥⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+            "ar": "لانه بارادته ومسرة أبيه والروح القدس أتى وخلصنا .",
+            "ar_lat": "Lannah baradatoh wamasarra abeeh wer-rooh el-qodos ata wakhallasna ."
+          },
+          {
+            "en": "And we too, hope to win mercy, trough your intercessions, with the Lover of mankind.",
+            "cop": "Ⲁⲛⲟⲛ ϩⲱⲛ ⲧⲉⲛⲧⲱⲃϩ : ⲉⲑⲣⲉⲛϣⲁϣⲛⲓ ⲉⲩⲛⲁⲓ : ϩⲓⲧⲉⲛ ⲛⲉⲡ̀ⲣⲉⲥⲃⲓⲁ̀: ⲛ̀ⲧⲟⲧϥ ⲙ̀ⲡⲓⲙⲙⲓ.",
+            "ar": "ونحن أيضاً نطلب أن نفوز برحمة بشفاعاتك لدى محب البشر .",
+            "ar_lat": "Wa nahno aydan natlob an nafooz berahma beshafa'atek lada mohebb el-bashar ."
+          },
+          {
+            "en": "The select incense, of your virginity, ascended to the throne, of the father.",
+            "cop": "Ⲁⲡⲓⲥ̀ⲑⲟⲓⲛⲟϥⲓ ⲉⲧⲥⲱⲧⲡ : ⲛ̀ⲧⲉ ⲧⲉⲡⲁⲣⲑⲉⲛⲓⲁ̀ : ⲁϥϣⲉⲛⲁϥ ⲉ̀ⲡ̀ϣⲱⲓ : ϣⲁ ⲡⲓⲑ̀ⲣⲟⲛⲟⲥ ⲙ̀Ⲫⲓⲱⲧ.",
+            "ar": "البخور المختار الذى لبتوليتك صعد إلى كرسى الآب .",
+            "ar_lat": "El-bakhoor el-mokhtar allazi lebatawleyatek sa'ed ela korsee el-ab ."
+          },
+          {
+            "en": "Better than the incense, of the cherubim, and the seraphim, O Virgin Mary.",
+            "cop": "Ⲉϩⲟⲧⲉ ⲡⲓⲥ̀ⲑⲟⲓⲛⲟϥⲓ : ⲛ̀ⲧⲉ Ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ : ⲛⲉⲙ Ⲛⲓⲥⲉⲣⲁⲫⲓⲙ : Ⲙⲁⲣⲓⲁ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+            "ar": "أفضل من بخور الشاروبيم والسارافيم يامريم العذراء .",
+            "ar_lat": "Afdal men bokhoor esh-sharoobeem wes-sarafeem yamareem el-azra' ."
+          },
+          {
+            "en": "Hail to the New heaven, whom the Father has created, and made a place of rest, for His beloved Son.",
+            "cop": "Ⲭⲉⲣⲉ ϯⲫⲉ ⲙ̀ⲃⲉⲣⲓ : ⲑⲏⲉ̀ⲧⲁ ⲫⲓⲱⲧ ⲑⲁⲙⲓⲟⲥ : ⲁϥⲭⲁⲥ ⲛ̀ⲟⲩⲙⲁⲛ̀ⲉⲙⲧⲟⲛ : ⲙ̀Ⲡⲉϥϣⲏⲣⲓ ⲙ̀ⲙⲉⲛⲣⲓⲧ",
+            "ar": "السلام للسماء الجديدة التى صنعها الآب وجعلها موضع راحة لابنه الحبيب.",
+            "ar_lat": "Es-salam les-sama' el-gadeeda allati sana'aha el-ab waga'alaha mawde' raha leabneh el-habeeb."
+          },
+          {
+            "en": "Hail to the Royal throne, of Him who is, carried by, the cherubim.",
+            "cop": "Ⲭⲉⲣⲉ ⲡⲓⲑ̀ⲣⲉⲛⲟⲥ : ⲙ̀ⲃⲁⲥⲓⲗⲓⲕⲟⲛ : ⲙ̀ⲫⲏⲉ̀ⲧⲟⲩϥⲁⲓ ⲙ̀ⲙⲟϥ : ϩⲓϫⲉⲛ Ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ.",
+            "ar": "السلام للكرسى الملوكى الذى للمحمول على الشاروبيم .",
+            "ar_lat": "Es-salam lel-korsee el-molookee allazi lel-mahmool ala esh-sharoobeem ."
+          },
+          {
+            "en": "Hail to the advocate, of our souls, you are indeed, the pride of our race.",
+            "cop": "Ⲭⲉⲣⲉ ϯⲡ̀ⲣⲟⲥⲧⲁⲧⲏⲥ : ⲛ̀ⲧⲉ ⲛⲉⲛⲯⲩⲭⲏ : ⲛ̀ⲑⲟ ⲅⲁⲣ ⲁ̀ⲗⲏⲑⲱⲥ : ⲡⲉ ⲡ̀ϣⲟⲩϣⲟⲩ ⲙ̀ⲡⲉⲅⲅⲉⲛⲟⲥ.",
+            "ar": "السلام لشفيعة نفوسنا . أنت بالحقيقة فخر جنسنا .",
+            "ar_lat": "Es-salam leshafee'a nofoosena . Anta bel-haqeeqa fakhr gensena ."
+          },
+          {
+            "en": "Intercede on our behalf, O full of grace, before our Savior, Our Lord Jesus Christ.",
+            "cop": "Ⲁⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϫⲱⲛ : ⲱ̀ ⲑⲏⲉⲑⲙⲉϩ ⲛ̀ϩ̀ⲙⲟⲧ : ⲛⲁϩⲣⲉⲛ Ⲡⲉⲛⲥⲱⲧⲏⲣ : Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+            "ar": "اشفعى فينا ياممتلئة نعمة لدى مخلصنا ربنا يسوع المسيح .",
+            "ar_lat": "Eshfa'a feena yamamtle'a ne'ma lada mokhallesena rabbena Yasoo' el-Maseeh ."
+          },
+          {
+            "en": "That He may confirm us, in the upright faith, and grant us the forgiveness, of our sins.",
+            "cop": "Ϩⲟⲡⲱⲥ ⲛ̀ⲧⲉϥⲧⲁϫⲣⲟⲛ : ϧⲉⲛ ⲡⲓⲛⲁϩϯ ⲉⲧⲥⲟⲩⲧⲱⲛ : ⲟⲩⲟϩ ⲛ̀ⲧⲉϥⲉⲣϩ̀ⲙⲟⲧ ⲛⲁⲛ : ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "لكى يثبتنا فى الأيمان المستقيم وينعم لنا بمغفرة خطايانا .",
+            "ar_lat": "Leka yothabbetona fee el-ayman el-mostaqeem wayona'am lana bemaghfera khatayana ."
+          },
+          {
+            "en": "Through the intercessions, of the Mother of God Saint Mary, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ : ⲛ̀ⲧⲉ ϯⲑⲉⲟⲧⲟⲕⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲁⲣⲓⲁ̀: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بشفاعات والدة الإله القديسة مريم يارب انعم لنا بمغفرة خطايانا .",
+            "ar_lat": "Beshafa'at waledat el-elah el-qadeesa maryam ya Rabb en'am lana bemaghfera khatayana ."
+          },
+          {
+            "en": "Thousands of thousands, and myriads of myriads, of archangels, and holy angels.",
+            "cop": "Ϩⲁⲛⲁⲛϣⲟ ⲛ̀ϣⲟ : ⲛⲉⲙ ϩⲁⲛⲑ̀ⲃⲁ ⲛ̀ⲑ̀ⲃⲁ : ⲛ̀ⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ : ⲙ ⲅⲅ",
+            "ar": "الوف الوف وربوات ربوات رؤساء ملائكة وملائكة مقدسين .",
+            "ar_lat": "El-waff el-waff warabawat rabawat ro'asa' mala'eka wamala'eka moqadeseen ."
+          },
+          {
+            "en": "They stand before, the throne, of the Pantocrator, proclaiming and saying.",
+            "cop": "Ⲉⲩⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧⲟⲩ : ⲙ̀ⲡⲉⲙ̀ⲑⲟ ⲙ̀ⲡⲓⲑ̀ⲣⲟⲛⲟⲥ : ⲛ̀ⲧⲉ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ : ⲉⲩⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ.",
+            "ar": "وقوف أمام كرسى ضابط الكل صارخين قائلين :",
+            "ar_lat": "Woqoof amam korsa dabet el-koll sarekheen qa'eleen :"
+          },
+          {
+            "en": "Holy Holy, Holy in truth, the glory and the honor, befit the Trinity.",
+            "cop": "Ϫⲉ ⲭ̀ⲟⲩⲁⲃ ⲭ̀ⲟⲩⲁⲃ : ⲭ̀ⲟⲩⲁⲃ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ : ⲡⲓⲱ̀ⲟⲩ ⲛⲉⲙ ⲡⲓⲧⲁⲓⲟ̀ : ⲉⲣⲡ̀ⲣⲉⲡⲓ ⲛ̀Ϯⲧ̀ⲣⲓⲁⲥ.",
+            "ar": "قدوس قدوس قدوس بالحقيقة المجد والكرامة يليقان بالثالوث .",
+            "ar_lat": "Qoddoos qoddoos qoddoos bel-haqeeqa el-magd wel-karama yaleeqan beth-thalooth ."
+          },
+          {
+            "en": "Through the intercessions, of the whole choir of the angels, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ : ⲛ̀ⲧⲉ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲛⲓⲁⲅⲅⲉⲗⲟⲥ : Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲟⲃⲓ.",
+            "ar": "بشفاعات جميع صفوف الملائكة يارب انعم لنا بمغفرة خطايانا .",
+            "ar_lat": "Beshafa'at gamee' sofoof el-mala'eka ya Rabb en'am lana bemaghfera khatayana ."
+          },
+          {
+            "en": "Our fathers the apostles, preached unto the nations, the Gospel, of Jesus Christ.",
+            "cop": "Ⲛⲉⲛⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ : ⲁⲩϩⲓⲱⲓϣ ϧⲉⲛ ⲛⲓⲉⲑⲛⲟⲥ : ϧⲉⲛ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ : ⲛ̀ⲧⲉ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+            "ar": "آباؤنا الرسل بشروا في الأمم بإنجيل يسوع المسيح .",
+            "ar_lat": "Aba'ona er-rosol bashheroo fee el-omam be'engeel Yasoo' el-Maseeh ."
+          },
+          {
+            "en": "Their voices went forth, into all the earth, and their words have reached, the ends of the world.",
+            "cop": "Ⲁⲡⲟⲩϧ̀ⲣⲱⲟⲩ ϣⲉⲛⲁϥ : ϩⲓϫⲉⲛ ⲡ̀ⲕⲁϩⲓ ⲧⲏⲣϥ : ⲟⲩⲟϩ ⲛⲟⲩⲥⲁϫⲓ ⲁⲩⲫⲟϩ : ϣⲁ ⲁⲩⲣⲏϫⲥ ⲛ̀ϯⲟⲓⲕⲟⲩⲙⲉⲛⲏ.",
+            "ar": "خرجت أصواتهم إلى الارض كلها وبلغ كلامهم إلى أقطار المسكونة .",
+            "ar_lat": "Kharagat aswatohom ela aleard kolleha wabalagh kalamohom ela aqtar el-maskoona ."
+          },
+          {
+            "en": "Through the prayers, of my fathers and the apostles, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ : ⲛ̀ⲧⲉ ⲛⲁϭⲟⲓⲥ ⲛ̀ⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ : Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بصلوات سادتى الآباء الرسل يارب أنعم ...",
+            "ar_lat": "Besalawat sadata el-aba' er-rosol ya Rabb an'em ..."
+          },
+          {
+            "en": "Unfading crowns, the Lord has placed, upon the whole choir, of the martyrs.",
+            "cop": "Ϩⲁⲛⲭ̀ⲗⲟⲙ ⲛ̀ⲁⲧⲗⲱⲙ : ⲁϥⲧⲏⲓⲧⲟⲩ ⲛ̀ϫⲉ Ⲡϭⲟⲓⲥ : ϩⲓϫⲉⲛ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ : ⲛ̀ⲧⲉ ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ.",
+            "ar": "أكاليل غير مضمحلة جعلها الرب على جميع صفوف الشهداء .",
+            "ar_lat": "Akaleel ghayr modmahella ga'alaha er-rabb ala gamee' sofoof esh-shohada' ."
+          },
+          {
+            "en": "He saved and delivered them, because they took refuge in Him, they celebrated with Him, in His Kingdom.",
+            "cop": "Ⲁϥⲧⲟⲩϫⲱⲟⲩ ⲁϥⲛⲁϩⲙⲟⲩ : ϫⲉ ⲁⲩⲫⲱⲧ ϩⲁⲣⲟϥ : ⲁⲩⲉⲣϣⲁⲓ ⲛⲉⲙⲁϥ : ϧⲉⲛ ⲧⲉϥⲙⲉⲧⲟⲩⲣⲟ. .",
+            "ar": "أنقذهم وخلصهم لأنهم التجأوا اليه وعيًّدوا معه فى ملكوته .",
+            "ar_lat": "Anqazahom wakhallasahom la'annahom et-taga'owoa el-yah wa'yyandoo ma'ah fee malakooteh ."
+          },
+          {
+            "en": "Through the prayers, of the whole choir of the martyrs, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ : ⲛ̀ⲧⲉ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ : Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲟⲃ",
+            "ar": "بصلوات جميع صفوف الشهداء يارب أنعم ..",
+            "ar_lat": "Besalawat gamee' sofoof esh-shohada' ya Rabb an'em .."
+          },
+          {
+            "en": "Thy saints bless Thee, and they speak, of the Glory, of thy Kingdom.",
+            "cop": "Ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲁⲕ :ⲉⲩⲉ̀ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ : ⲉ̀ⲩⲉⲥⲁϫⲓ ⲙ̀ⲡ̀ⲱ̀ⲟⲩ : ⲛ̀ⲧⲉ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ.",
+            "ar": "قديسوك يباركونك وينطقون بمجد ملكوت",
+            "ar_lat": "Qadeesook yobarekoonak wayanteqoon bemagd malakoot"
+          },
+          {
+            "en": "Thy kingdom O my God, is an eternal Kingdom, and Thy Lordship, is unto all ages.",
+            "cop": "Ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ Ⲡⲁⲛⲟⲩϯ :ⲟⲩⲙⲉⲧⲟⲩⲣⲟ ⲛ̀ⲉ̀ⲛⲉϩ : ⲟⲩⲟϩ ⲧⲉⲕⲙⲉⲧϭⲟⲓⲥ : ϣⲁ ⲛⲓⲅⲉⲛⲉⲁ̀ ⲧⲏⲣⲟⲩ.",
+            "ar": "ملكوتك ياإلهى ملكوت أبدى وربوبيتك إلى كل الأجيال .",
+            "ar_lat": "Malakootok ya'elahee malakoot abda waroboobeyyatok ela koll el-agyal ."
+          },
+          {
+            "en": "Through the prayers, of the whole choir of the cross-bearers, the righteous and the just, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ : ⲛ̀ⲧⲉ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲛⲓⲥ̀ⲧⲁⲩⲣⲟⲫⲟⲣⲟⲥ : ⲛⲉⲙ ⲛⲓⲑ̀ⲙⲏⲓ ⲛⲉⲙ ⲛⲓⲇⲓⲕⲉⲟⲥ : Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ",
+            "ar": "بصلوات كافة مصاف لابسى الصليب والأبرار والصديقين يارب أنعم",
+            "ar_lat": "Besalawat kaffa masaff labesee es-saleeb wel-abrar wes-seddeeqeen ya Rabb an'am"
+          },
+          {
+            "en": "Hail to Elijah, the prophet of temperance, and Elisha, his elect disciple.",
+            "cop": "Ⲭⲉⲣⲉ Ⲏⲗⲓⲁⲥ : ⲡⲓⲥⲟⲫⲣⲟⲛ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲏⲥ : ⲛⲉⲙ Ⲉⲗⲓⲥⲉⲟⲥ : ⲡⲉϥⲥⲱⲧⲡ ⲙ̀ⲙⲁⲑⲏⲧⲏⲥ.",
+            "ar": "السلام لأيليا النبى واليشع تلميذه المختار .",
+            "ar_lat": "Es-salam le'aylya en-nabee wel-yasha' telmeezoh el-mokhtar ."
+          },
+          {
+            "en": "The great Evangelist, of the land of Egypt, Mark the Apostle, the first prelate.",
+            "cop": "Ⲡⲓⲛⲓϣϯ ⲛ̀ⲣⲉϥϩⲓⲱⲓϣ : ϧⲉⲛ ϯⲭⲱⲣⲁ ⲛ̀ⲧⲉ Ⲭⲏⲙⲓ : Ⲙⲁⲣⲕⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ : ⲡⲉⲥϣⲟⲣⲡ ⲛ̀ⲛⲉϥⲉⲣϩⲉⲙⲓ.",
+            "ar": "المبشر العظيم فى كورة مصر مرقس الرسول مدبرها الاول .",
+            "ar_lat": "El-mobashher el-azeem fee koora mesr morqas er-rasool modaberoha el-ewl ."
+          },
+          {
+            "en": "You are the Mother of God, O Virgin Mary, ask Him on our behalf, to have mercy upon our race.",
+            "cop": "Ⲛⲑⲟ ⲡⲉ ⲑ̀ⲙⲁⲩ ⲙ̀Ⲫϯ : Ⲙⲁⲣⲓⲁ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ : ⲧⲱⲃϩ ⲙ̀ⲙⲟϥ ⲉ̀ϫⲱⲛ : ⲉⲑⲣⲉϥⲛⲁⲓ ϧⲁ ⲡⲉⲛⲅⲉⲛⲟⲥ.",
+            "ar": "انت هى أم الله يامريم العذراء اطلبى منه عنا أن يرحم جنسنا .",
+            "ar_lat": "Anta heya omm Allah yamareem el-azra' etlobee menh anna an yorham gensana ."
+          },
+          {
+            "en": "The great patriarch, our father Abba Severus, whose holy teachings, enlightened our minds.",
+            "cop": "Ⲡⲓⲛⲓϣϯ ⲙ̀ⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ : ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲥⲉⲩⲏ̀ⲣⲟⲥ : ⲫⲏⲉⲧⲁ ⲛⲉϥⲥ̀ⲃⲱⲟⲩⲓ̀ ⲉⲑⲟⲩⲁⲃ : ⲉ̀ⲣⲟⲩⲱⲓⲛⲓ ⲙ̀ⲡⲉⲛⲛⲟⲩⲥ.",
+            "ar": "البطريرك العظيم أبونا أنبا ساويرس الذى أنارت تعاليمه المقدسة عقولنا .",
+            "ar_lat": "El-betreerek el-azeem aboona anba saweeres allazi anarat ta'aleemah el-moqaddasa oqoolona ."
+          },
+          {
+            "en": "Our father the confessor, Abba Dioscorus, defended the faith, against the heretics.",
+            "cop": "Ⲡⲉⲛⲓⲱⲧ ⲛ̀ⲟ̀ⲙⲟⲗⲅⲓⲧⲏⲥ : ⲁⲃⲃⲁ Ⲇⲓⲟⲥⲕⲟⲣⲟⲥ : ⲁϥⲙⲓϣⲓ ⲉ̀ϫⲉⲛ ⲡⲓⲛⲁϩϯ : ⲟⲩⲃⲉ ⲛⲓϩⲉⲣⲉⲧⲓⲕⲟⲥ.",
+            "ar": "أبونا المعترف أنبا ديسقوروس حارب عن الايمان ضد الهراطقة .",
+            "ar_lat": "Aboona el-mo'taref anba deesqooroos harab an el-eyman dedd el-harateqa ."
+          },
+          {
+            "en": "And all of our fathers, who have pleased the Lord, may their Holy Blessings, be a guard unto us.",
+            "cop": "Ⲛⲉⲙ ⲛⲉⲛⲓⲟϯ ⲧⲏⲣⲟⲩ : ⲉ̀ⲧⲁⲩⲣⲁⲛⲁϥ ⲙ̀Ⲡϭⲟⲓⲥ : ⲉ̀ⲣⲉ ⲡⲟⲩⲥ̀ⲙⲟⲩ ⲉⲑⲟⲩⲁⲃ : ϣⲱⲡⲓ ⲛⲁⲛ ⲛ̀ⲟⲩⲣⲉϥⲣⲱⲓⲥ.",
+            "ar": "وكل آبائنا الذين ارضوا الرب بركتهم المقدسة تكون لنا حارساً .",
+            "ar_lat": "Wakoll aba'ena allazeen erdawoa er-rabb barakatahom el-moqaddasa takoon lana haresan ."
+          },
+          {
+            "en": "Through the prayers, O God grant us, the forgiveness of our sins, and give us peace.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲟⲩⲉⲩⲭⲏ : ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ Ⲫϯ : ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ : ⲙⲟⲓ ⲛⲁⲛ ⲛ̀ⲟⲩⲥⲱϯ.",
+            "ar": "بصلواتهم أنعم لنا يال بمغفرة خطايانا وأعطنا سلاماً .",
+            "ar_lat": "Besalawatehem an'em lana yal bemaghfera khatayana wa a'tena salama ."
+          },
+          {
+            "kind": "rubric",
+            "en": "Then the conclusion of the Adam Theotokias (Ⲛⲉⲕⲛⲁⲓ ⲱ̀ Ⲡⲁⲛⲟⲩϯ), ending with “O King of Peace” (Ⲡⲟⲩⲣⲟ ⲛ̀ⲧⲉ ϯϩⲓⲣⲏⲛⲏ).",
+            "ar": "ثم يقال ختام الثيؤطوكيات الآدام (نيك ناي أو بانوتي) ويختم بلحن (إبؤرو).",
+            "ar_lat": "Thomma yoqal khetam eth-theotokeyyat el-adam (Nek nai o Panoti) wa yokhtam belahn (Ep-ouro)."
           }
         ]
       },
@@ -3063,6 +3753,351 @@
             "cop": "Ϫⲉ Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭⲣⲓⲥⲧⲟⲥ ⲡⲓϩⲓⲏⲃ ⲙ̀ⲙⲏⲓ: ⲁϥⲧⲱⲛϥ ⲉ̀ⲃⲟⲗϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ.",
             "ar": "لأن ربنا يسوع المسيح الحمل الحقيقي، قام من الأموات.",
             "ar_lat": "Le'ann rabbana Yasoo' el-Maseeh el-heml el-haqeeqeyy, qam men el-amwat."
+          }
+        ],
+        "seven": [
+          {
+            "kind": "heading",
+            "cls": "sub",
+            "en": "The Hymn of the Seven Tunes",
+            "ar": "لحن السبع طرائق",
+            "ar_lat": "Lahn es-sab' tara'eq"
+          },
+          {
+            "kind": "rubric",
+            "en": "The rest of the Adam morning doxology, sung in the seven tunes.",
+            "ar": "وهو باقي ذكصولوجية باكر الآدام.",
+            "ar_lat": "Wa howa baqee zoksolojeyyet baker el-adam."
+          },
+          {
+            "en": "O True Light, that gives light, to every man, that comes in the world.",
+            "cop": "Ⲡⲓⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲁⲫⲙⲏⲓ : ⲫⲏⲉⲧⲉⲣⲟⲩⲱⲓⲛⲓ : ⲉ̀ⲣⲱⲙⲓ ⲛⲓⲃⲉⲛ : ⲉⲑⲛⲏⲟⲩ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
+            "ar": "أيها النور الحقيقى الذى يضيء لكل انسان آت إلى العالم .",
+            "ar_lat": "Ayyoha en-noor el-haqeeqee allazi yodee' lekoll ensan at ela el-alam ."
+          },
+          {
+            "en": "Thou came into the world, through Thy Love for man, and all the creation, rejoiced at Thy coming.",
+            "cop": "Ⲁⲕⲓ̀ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ : ϩⲓⲧⲉⲛ ⲧⲉⲕⲙⲉⲧⲙⲁⲓⲣⲱⲙⲓ : ⲁ̀ϯⲕ̀ⲧⲏⲥⲓⲥ ⲧⲏⲣⲥ ⲑⲉⲗⲉⲗ : ϧⲁ ⲡⲉⲕϫⲓⲛⲓ̀.",
+            "ar": "أتيت إلى العالم بمحبتك للبشر وكل الخليقة تهللت بمجيئك .",
+            "ar_lat": "Atayt ela el-alam bemahabbatek lel-bashar wakoll el-khaleeqa tahallalt bemagee'ek ."
+          },
+          {
+            "en": "Thou hast saved Adam, from seduction, and delivered Eve, from the pangs of death.",
+            "cop": "Ⲁⲕⲥⲱϯ ⲛ̀Ⲁⲇⲁⲙ : ⲉ̀ⲃⲟⲗ ϧⲉⲛ ϯⲁⲡⲁⲧⲏ : ⲁⲕⲉⲣ Ⲉⲩⲁ ⲛ̀ⲣⲉⲙϩⲉ : ϧⲉⲛ ⲛⲓⲛⲁⲕϩⲓ ⲛ̀ⲧⲉ ⲫ̀ⲙⲟⲩ.",
+            "ar": "خلصت آدم من الغواية وعتقت حواء من طلقات الموت .",
+            "ar_lat": "Khallasat adam men el-ghawaya wa ataqat hawwa' men talqat el-mawt ."
+          },
+          {
+            "en": "Thou gave unto us, the Spirit of Sonship, we praise and bless Thee, with Thine angels.",
+            "cop": "Ⲁⲕϯ ⲛⲁⲛ ⲙ̀Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ: ⲛ̀ⲧⲉ ϯⲙⲉⲧϣⲏⲣⲓ : ⲉⲛϩⲱⲥ ⲉⲛⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ : ⲛⲉⲙ ⲛⲉⲕⲁⲅⲅⲉⲗⲟⲥ.",
+            "ar": "أعطيتنا روح البنوة نسبحك ونباركك مع ملائكتك .",
+            "ar_lat": "A'taytana rooh en-bonowwa nosabbehok wanobarekok ma'a mala'ekatek ."
+          },
+          {
+            "en": "When the morning hour, comes upon us, O Christ our God, the True Light.",
+            "cop": "Ϧⲉⲛ ⲡ̀ϫⲓⲛⲑ̀ⲣⲉϥⲓ̀ ⲛⲁⲛ : ⲉ̀ϧⲟⲩⲛ ⲛ̀ϫⲉ ⲫ̀ⲙⲁⲩ ⲛ̀ϣⲱⲣⲡ : ⲱ̀ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲛⲟⲩϯ : ⲱⲓⲛⲓ ⲁ̀ⲏ̀ⲓ",
+            "ar": "عندما يدخل وقت باكر الينا أيها المسيح الهنا النور الحقيقى .",
+            "ar_lat": "Endama yadkhol waqt baker el-yana ayyoha el-Maseeh el-hana en-noor el-haqeeqa ."
+          },
+          {
+            "en": "Let the thought of light, shine within us, and let not the darkness, of pain cover us.",
+            "cop": "Ⲙⲁⲣⲟⲩϣⲁⲓ ⲛ̀ϧⲏⲧⲉⲛ : ⲛ̀ϫⲉ ⲛⲓⲗⲟⲅⲓⲥⲙⲟⲥ ⲛ̀ⲧⲉ ⲡⲓⲟⲩⲱⲓⲛⲓ : ⲟⲩⲟϩ ⲙ̀ⲡⲉⲛⲑ̀ⲣⲉϥϩⲟⲃⲥⲧⲉⲛ : ⲛ̀ϫⲉ ⲡ̀ⲭⲁⲕⲓ ⲛ̀ⲓⲡⲁⲑⲟⲥ.",
+            "ar": "فلتشرق فينا حواس النور ولا تغطينا ظلمة الآلام .",
+            "ar_lat": "Faltoshreq feena hawass en-noor wala toghatteena zolma el-alam ."
+          },
+          {
+            "en": "That we may praise Thee, with understanding, proclaiming and saying, with David.",
+            "cop": "Ϩⲓⲛⲁ ⲛ̀ⲧⲉⲛϩⲱⲥ ⲉ̀ⲣⲟⲕ : ⲛ̀ⲛⲟⲏ̀ⲧⲟⲥ ⲛⲉⲙ Ⲇⲁⲩⲓⲇ : ⲉⲛⲱϣ ⲟⲩⲃⲏⲕ : ⲟⲩⲟϩ ⲉⲛϫⲱ ⲙ̀ⲙⲟⲥ .",
+            "ar": "لكى نسبحك عقلياً مع داود صارخين نحوك قائلين .",
+            "ar_lat": "Laka nosabbehok aqleyyan ma'a dawod sarekheen nahwak qa'eleen ."
+          },
+          {
+            "en": "My eyes have reached, the morning watch, that I might meditate, upon all Thy words.",
+            "cop": "Ϫⲉ ⲁⲩⲉⲣϣⲟⲣⲡ ⲙ̀ⲫⲟϩ : ⲛ̀ϫⲉ ⲛⲁⲃⲁⲗ ⲙ̀ⲫ̀ⲛⲁⲩ ⲛ̀ϣⲱⲣⲡ : ⲉ̀ⲉⲣⲙⲉⲗⲉⲧⲁⲛ : ϧⲉⲛ ⲥⲁϫⲏⲣⲩ.",
+            "ar": "سبق أن بلغت عيناى وقت السحر لأتلو جميع أقوالك .",
+            "ar_lat": "Sabaq an balaghat ayna waqt es-sehar le'atlow gamee' aqwalek ."
+          },
+          {
+            "en": "Hear our voices, according to Thy great mercy, save us O Lord our God, according to Thy compassion.",
+            "cop": "Ⲥⲱⲧⲉⲙ ⲉ̀ⲧⲉⲛⲥ̀ⲙⲏ : ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲛⲁⲓ : ⲛⲁϩⲙⲉⲛ Ⲡϭⲟⲓⲥ Ⲡⲉⲛⲛⲟⲩϯ : ⲕⲁⲧⲁ ⲛⲉⲕⲙⲉⲧϣⲉⲛϩⲏⲧ.",
+            "ar": "اسمع صوتنا كعظيم رحمتك ونجنا أيها الرب إلهنا حسب رأفاتك .",
+            "ar_lat": "Esma' sawtana ka'azeem rahmatek wanaggena ayyoha er-rabb elhana hasab ra'fatek ."
+          },
+          {
+            "en": "O Caring God, the Maker of all good things, who governs well, with His chosen ones.",
+            "cop": "Ⲫϯ ⲡⲓϥⲁⲓⲣⲱⲟⲩϣ : ⲛ̀ⲣⲉϥⲉⲣⲡⲉⲑⲛⲁⲛⲉϥ : ⲡⲓⲣⲉϥⲉⲣⲟⲓⲕⲟⲛⲟⲙⲓⲛ : ⲛ̀ⲛⲉϥⲥⲱⲧⲡ ⲛ̀ⲕⲁⲗⲱⲥ.",
+            "ar": "ياالله المهتم صانع الخيرات مدبر مختاريه حسناً .",
+            "ar_lat": "Yalllah el-mohtamm sane' el-khayrat modabber mokhtareeh hasana ."
+          },
+          {
+            "en": "The strong governor for those, who take refuge in Him, who longs for the salvation, and deliverance of everyone.",
+            "cop": "Ⲡⲓⲣⲉϥⲉⲣϩⲉⲙⲓ ⲉⲧϫⲟⲣ : ⲛ̀ⲛⲏⲉ̀ⲧⲁⲩⲫⲱⲧ ϩⲁⲣⲟϥ : ⲫ̀ⲣⲉϥϭⲓϣϣⲱⲟⲩ ⲛ̀ⲧⲉ ⲟⲩⲟⲛ ⲛⲓⲃⲉⲛ : ⲛⲟϩⲉⲙ ⲛ̀ⲧⲟⲩⲟⲩϫⲁⲓ.",
+            "ar": "المدبر القوى للملتجئين المتشوق لخلاص ونجاة كل أحد .",
+            "ar_lat": "El-modabbar el-qowa lel-moltage'een el-motashawweq lekhalas wanaga koll ahad ."
+          },
+          {
+            "en": "Through Thy goodness, Though provided for us the night, grant us to pass, this day without sin.",
+            "cop": "Ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲭ̀ⲣⲏⲥⲧⲟⲥ : ⲁⲕⲥⲟⲃϯ ⲛⲁⲛ ⲙ̀ⲡⲓⲉ̀ϫⲱⲣϩ : ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲁⲓⲉ̀ϩⲟⲟⲩ : ⲉⲛⲟⲓ ⲛ̀ⲁⲑⲛⲟⲃⲓ.",
+            "ar": "بصلاحك هيأت لنا الليل . انعم لنا بهذا اليوم ونحن بغير خطية .",
+            "ar_lat": "Besalahek hayya't lana el-llayl . En'am lana behaza el-yawm wa nahno beghayr khateyya ."
+          },
+          {
+            "en": "That we may be worthy, to lift up our hands, before Thee without anger, or evil thoughts.",
+            "cop": "Ⲉⲑⲣⲉⲛⲉⲣⲡ̀ⲉⲙⲡ̀ϣⲁ : ⲉ̀ϥⲁⲓ ⲛ̀ⲛⲉⲛϫⲓϫ ⲉ̀ⲡ̀ϣⲱⲓ : ϩⲁⲣⲟⲕ ⲙ̀ⲡⲉⲕⲙ̀ⲑⲟ ⲭⲱⲣⲓⲥ ϫⲱⲛⲧ : ⲛⲉⲙ ⲙⲟⲕⲙⲉⲕ ⲉϥϩⲱⲟⲩ.",
+            "ar": "لنستحق أن نرفع أيدينا اليك أمامك بغير غضب ولا فكر ردئ .",
+            "ar_lat": "Lenastaheqq an narfa' aydeyana El-eek amamak beghayr ghadab wala fekr rade' ."
+          },
+          {
+            "en": "At this dawn, make straight our coming in, and our going out, in the joy T",
+            "cop": "Ϧⲉⲛ ⲧⲁⲓ ϩⲁⲛⲁ̀ⲧⲟⲟⲩⲓ̀ : ⲥⲟⲩⲧⲱⲛ ⲛⲉⲙⲱⲓⲧ ⲉ̀ϧⲟⲩⲛ : ⲛⲉⲙ ⲙⲱⲓⲟ̀",
+            "ar": "فى هذا السحر سًهل طرقنا الداخلية والخارجية بسترك",
+            "ar_lat": "Fee haza es-sehr sahl toroqena ed-dakheleyya wel-kharegeyya besetrek"
+          },
+          {
+            "en": "That we may proclaim, Thy righteousness daily, and praise Thy power, with David the prophet.",
+            "cop": "Ⲉⲑⲣⲉⲛϫⲱ ⲛ̀ⲧⲉⲕⲙⲉⲑⲙⲏⲓ : ⲛ̀ⲉ̀ϩⲟⲟⲩ ⲛⲓⲃⲉⲛ : ⲛ̀ⲧⲉⲛϩⲱⲥ ⲉ̀ⲧⲉⲕϫⲟⲙ : ⲛⲉⲙ Ⲇⲁⲩⲓⲇ ⲡⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ.",
+            "ar": "لننطق بعدلك كل يوم ونمجد قوتك مع داود النبى .",
+            "ar_lat": "Lenonteq be'adlek koll yawm wanomagged qowwatak ma'a dawod en-nabee ."
+          },
+          {
+            "en": "Saying \"In Thy peace, O Christ our Savior, we slept and arose, for we have hoped in Thee.",
+            "cop": "Ϫⲉ ϧⲉⲛ ⲧⲉⲕϩⲓⲣⲏⲛⲏ : Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲥⲱⲧⲏⲣ: ⲁⲛⲉⲛⲕⲟⲧ ⲁⲛⲧⲱⲟⲩⲛ : ϫⲉ ⲁⲛⲉⲣϩⲉⲗⲡⲓⲥ ⲉ̀ⲣⲟⲕ.",
+            "ar": "قائلين بسلامك أيها المسيح مخلصنا رقدنا وقمنا لاننا توكلنا عليك .",
+            "ar_lat": "Qa'eleen besalamek ayyoha el-Maseeh mokhallesona raqadna waqomna lannana tawakkalna alayk ."
+          },
+          {
+            "en": "Behold how beneficent, and how pleasant, it is for brethren, to dwell together in unity.\"",
+            "cop": "Ϩⲏⲡⲡⲉ ⲟⲩⲡⲉⲑⲛⲁⲛⲉϥ : ⲓⲉ ⲟⲩⲡⲉⲧϩⲟⲗϫ ⲉ̀ⲃⲏⲗ : ⲉ̀ⲡ̀ϯⲙⲁϯ ⲛ̀ϩⲁⲛⲥ̀ⲛⲏⲟⲩ : ⲉⲩϣⲟⲡ ϩⲓ ⲟⲩⲙⲁ.",
+            "ar": "هاما هو الحسن وما هو الحلو الا اتفاق اخوة ساكنين معاً .",
+            "ar_lat": "Hama howa el-hosn wama howa el-holw ala attefaq ekhwa sakeneen ma'an ."
+          },
+          {
+            "en": "United, in the True, evangelic love, like the apostles.",
+            "cop": "Ⲉⲩⲉⲣⲥⲩⲙⲫⲱⲛⲓⲛ : ϧⲉⲛ ⲟⲩⲁⲅⲁⲡⲏ ⲙ̀ⲙⲏⲓ : ⲛ̀ⲉⲩⲁⲅⲅⲉⲗⲓⲕⲏ : ⲕⲁⲧⲁ ⲛⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ.",
+            "ar": "متفقين بمحبة حقيقية انجيلية كمثل الرسل .",
+            "ar_lat": "Mottafeqeen bemahabba haqeeqeyya engeeleyya kamathal er-rosol ."
+          },
+          {
+            "en": "It is like the fragment oil, on the head of Christ, running down the beard, down to the feet.",
+            "cop": "Ⲙⲫ̀ⲣⲏϯ ⲙ̀ⲡⲓⲥⲟϫⲉⲛ : ⲉ̀ϯⲁ̀ⲫⲉ ⲙ̀Ⲡⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲉϥⲛⲏⲟⲩ ⲉ̀ϫⲉⲛ ϯⲙⲟⲣⲧ : ϣⲁ ⲉ̀ϧ̀ⲣⲏⲓ ⲉ̀ⲛⲓϭⲁⲗⲁⲩϫ.",
+            "ar": "مثل الطيب على رأس المسيح النازل على اللحية إلى أسفل الرجلين.",
+            "ar_lat": "Methl et-teeb ala ra's el-Maseeh en-nazel ala el-llehya ela asfal er-reglayn."
+          },
+          {
+            "en": "That anoints ever day, the elders, the children and young men, and the deacons.",
+            "cop": "Ⲉϥⲑⲱϩⲥ ⲙ̀ⲙⲏⲛⲓ ⲛⲓⲃⲉⲛ : ⲛⲓϧⲉⲗⲗⲟⲓ ⲛⲉⲙ ⲛⲓⲁⲗⲱⲟⲩⲓ̀ : ⲛⲉⲙ ⲛⲓϧⲉⲗϣⲓⲣⲓ : ⲛⲉⲙ ⲛⲓⲇⲓⲁ̀ⲕⲟⲛⲓⲥⲧⲏⲥ.",
+            "ar": "يمسح كل يوم الشيوخ والصبيان والفتيان والخدام .",
+            "ar_lat": "Yamsah koll yawm esh-shoyookh wes-sebyan wel-fetyan wel-khoddam ."
+          },
+          {
+            "en": "Those whom the Holy Spirit, has attuned together, as a stringed instrument, always blessing God.",
+            "cop": "Ⲛⲁⲓ ⲉ̀ⲧⲁϥϩⲟⲧⲡⲟⲩ ⲉⲩⲥⲟⲡ : ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ⲟⲩⲕⲩⲑⲁⲣⲁ : ⲉⲩⲥ̀ⲙⲟⲩ ⲉ̀Ⲫϯ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ.",
+            "ar": "هؤلاء الذين ألفهم الروح القدس معاً مثل قيثارة مسبحين الله كل حين .",
+            "ar_lat": "Ha'ola' allazeen alefahom er-rooh el-qodos ma'an methl qeethara mosabbeheen Allah koll heen ."
+          },
+          {
+            "en": "By psalms and hymns, and spiritual songs, by day and by night, with an incessant heart.",
+            "cop": "Ϧⲉⲛ ϩⲁⲛⲯⲁⲗⲙⲟⲥ ⲛⲉⲙ ϩⲁⲛϩⲱⲥ : ⲛⲉⲙ ϩⲁⲛϩⲱⲇⲏ ⲙ̀ⲡ̀ⲛⲉⲩⲙⲁⲧⲓⲕⲟⲛ : ⲙ̀ⲡⲓⲉ̀ϩⲟⲟⲩ ⲛⲉⲙ ⲡⲓⲉ̀ϫⲱⲣϩ : ϧⲉⲛ ⲟⲩϩⲏⲧ ⲛ̀ⲁⲧⲭⲁⲣⲱϥ.",
+            "ar": "بمزامير وتسابيح وترانيم روحية النهار والليل بقلب لايفتر .",
+            "ar_lat": "Bemazameer watasabeeh wataraneem rooheyya en-nahar wel-llayl beqalb layaftar ."
+          },
+          {
+            "en": "You are the Mother of Light, the honored Mother of y",
+            "cop": "Ⲛⲑⲟ ⲑ̀ⲙⲁⲩ ⲙ̀ⲡⲓⲟⲩⲱⲓⲛⲓ : ⲉⲧⲧⲁⲓⲏⲟⲩⲧ ⲙ̀ⲙⲁⲥⲛⲟⲩⲁⲣⲉϥ ϧⲁ ⲓⲗⲟ",
+            "ar": "أنت ياأم النور المكرمة والدة الاله حملت الكلمة",
+            "ar_lat": "Anta ya'om en-noor el-mokarrama waleda el-alh homalat el-kalema"
+          },
+          {
+            "en": "After you gave birth to him, you remained a virgin, with praises and blessings, we magnify you.",
+            "cop": "Ⲙⲉⲛⲉⲛⲥⲁ ⲑ̀ⲣⲉⲙⲁⲥϥ : ⲁ̀ⲣⲉⲟ̀ϩⲓ ⲉ̀ⲣⲉⲟⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ : ϧⲉⲛ ϩⲁⲛϩⲱⲥ ⲛⲉⲙ ϩⲁⲛⲥ̀ⲙⲟⲩ : ⲧⲉⲛϭⲓⲥⲓ ⲙ̀ⲙⲟ.",
+            "ar": "ومن بعد أن ولدته بقيت عذراء . نعظمك بتسابيح وبركات .",
+            "ar_lat": "Wamen ba'd an waladath baqeyat azra' . No'azzemok betasabeeh wabarakat ."
+          },
+          {
+            "en": "For of His own will, and the pleasure of His Father, and the Holy Spirit, He came and saved us.",
+            "cop": "Ϫⲉ ⲛ̀ⲑⲟϥ ϧⲉⲛ ⲡⲉϥⲟⲩⲱϣ : ⲛⲉⲙ ⲡ̀ϯⲙⲁϯ ⲙ̀Ⲡⲉϥⲓⲱⲧ : ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ : ⲁϥⲓ̀ ⲁϥⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+            "ar": "لانه بارادته ومسرة أبيه والروح القدس أتى وخلصنا .",
+            "ar_lat": "Lannah baradatoh wamasarra abeeh wer-rooh el-qodos ata wakhallasna ."
+          },
+          {
+            "en": "And we too, hope to win mercy, trough your intercessions, with the Lover of mankind.",
+            "cop": "Ⲁⲛⲟⲛ ϩⲱⲛ ⲧⲉⲛⲧⲱⲃϩ : ⲉⲑⲣⲉⲛϣⲁϣⲛⲓ ⲉⲩⲛⲁⲓ : ϩⲓⲧⲉⲛ ⲛⲉⲡ̀ⲣⲉⲥⲃⲓⲁ̀: ⲛ̀ⲧⲟⲧϥ ⲙ̀ⲡⲓⲙⲙⲓ.",
+            "ar": "ونحن أيضاً نطلب أن نفوز برحمة بشفاعاتك لدى محب البشر .",
+            "ar_lat": "Wa nahno aydan natlob an nafooz berahma beshafa'atek lada mohebb el-bashar ."
+          },
+          {
+            "en": "The select incense, of your virginity, ascended to the throne, of the father.",
+            "cop": "Ⲁⲡⲓⲥ̀ⲑⲟⲓⲛⲟϥⲓ ⲉⲧⲥⲱⲧⲡ : ⲛ̀ⲧⲉ ⲧⲉⲡⲁⲣⲑⲉⲛⲓⲁ̀ : ⲁϥϣⲉⲛⲁϥ ⲉ̀ⲡ̀ϣⲱⲓ : ϣⲁ ⲡⲓⲑ̀ⲣⲟⲛⲟⲥ ⲙ̀Ⲫⲓⲱⲧ.",
+            "ar": "البخور المختار الذى لبتوليتك صعد إلى كرسى الآب .",
+            "ar_lat": "El-bakhoor el-mokhtar allazi lebatawleyatek sa'ed ela korsee el-ab ."
+          },
+          {
+            "en": "Better than the incense, of the cherubim, and the seraphim, O Virgin Mary.",
+            "cop": "Ⲉϩⲟⲧⲉ ⲡⲓⲥ̀ⲑⲟⲓⲛⲟϥⲓ : ⲛ̀ⲧⲉ Ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ : ⲛⲉⲙ Ⲛⲓⲥⲉⲣⲁⲫⲓⲙ : Ⲙⲁⲣⲓⲁ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ.",
+            "ar": "أفضل من بخور الشاروبيم والسارافيم يامريم العذراء .",
+            "ar_lat": "Afdal men bokhoor esh-sharoobeem wes-sarafeem yamareem el-azra' ."
+          },
+          {
+            "en": "Hail to the New heaven, whom the Father has created, and made a place of rest, for His beloved Son.",
+            "cop": "Ⲭⲉⲣⲉ ϯⲫⲉ ⲙ̀ⲃⲉⲣⲓ : ⲑⲏⲉ̀ⲧⲁ ⲫⲓⲱⲧ ⲑⲁⲙⲓⲟⲥ : ⲁϥⲭⲁⲥ ⲛ̀ⲟⲩⲙⲁⲛ̀ⲉⲙⲧⲟⲛ : ⲙ̀Ⲡⲉϥϣⲏⲣⲓ ⲙ̀ⲙⲉⲛⲣⲓⲧ",
+            "ar": "السلام للسماء الجديدة التى صنعها الآب وجعلها موضع راحة لابنه الحبيب.",
+            "ar_lat": "Es-salam les-sama' el-gadeeda allati sana'aha el-ab waga'alaha mawde' raha leabneh el-habeeb."
+          },
+          {
+            "en": "Hail to the Royal throne, of Him who is, carried by, the cherubim.",
+            "cop": "Ⲭⲉⲣⲉ ⲡⲓⲑ̀ⲣⲉⲛⲟⲥ : ⲙ̀ⲃⲁⲥⲓⲗⲓⲕⲟⲛ : ⲙ̀ⲫⲏⲉ̀ⲧⲟⲩϥⲁⲓ ⲙ̀ⲙⲟϥ : ϩⲓϫⲉⲛ Ⲛⲓⲭⲉⲣⲟⲩⲃⲓⲙ.",
+            "ar": "السلام للكرسى الملوكى الذى للمحمول على الشاروبيم .",
+            "ar_lat": "Es-salam lel-korsee el-molookee allazi lel-mahmool ala esh-sharoobeem ."
+          },
+          {
+            "en": "Hail to the advocate, of our souls, you are indeed, the pride of our race.",
+            "cop": "Ⲭⲉⲣⲉ ϯⲡ̀ⲣⲟⲥⲧⲁⲧⲏⲥ : ⲛ̀ⲧⲉ ⲛⲉⲛⲯⲩⲭⲏ : ⲛ̀ⲑⲟ ⲅⲁⲣ ⲁ̀ⲗⲏⲑⲱⲥ : ⲡⲉ ⲡ̀ϣⲟⲩϣⲟⲩ ⲙ̀ⲡⲉⲅⲅⲉⲛⲟⲥ.",
+            "ar": "السلام لشفيعة نفوسنا . أنت بالحقيقة فخر جنسنا .",
+            "ar_lat": "Es-salam leshafee'a nofoosena . Anta bel-haqeeqa fakhr gensena ."
+          },
+          {
+            "en": "Intercede on our behalf, O full of grace, before our Savior, Our Lord Jesus Christ.",
+            "cop": "Ⲁⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϫⲱⲛ : ⲱ̀ ⲑⲏⲉⲑⲙⲉϩ ⲛ̀ϩ̀ⲙⲟⲧ : ⲛⲁϩⲣⲉⲛ Ⲡⲉⲛⲥⲱⲧⲏⲣ : Ⲡⲉⲛϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+            "ar": "اشفعى فينا ياممتلئة نعمة لدى مخلصنا ربنا يسوع المسيح .",
+            "ar_lat": "Eshfa'a feena yamamtle'a ne'ma lada mokhallesena rabbena Yasoo' el-Maseeh ."
+          },
+          {
+            "en": "That He may confirm us, in the upright faith, and grant us the forgiveness, of our sins.",
+            "cop": "Ϩⲟⲡⲱⲥ ⲛ̀ⲧⲉϥⲧⲁϫⲣⲟⲛ : ϧⲉⲛ ⲡⲓⲛⲁϩϯ ⲉⲧⲥⲟⲩⲧⲱⲛ : ⲟⲩⲟϩ ⲛ̀ⲧⲉϥⲉⲣϩ̀ⲙⲟⲧ ⲛⲁⲛ : ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "لكى يثبتنا فى الأيمان المستقيم وينعم لنا بمغفرة خطايانا .",
+            "ar_lat": "Leka yothabbetona fee el-ayman el-mostaqeem wayona'am lana bemaghfera khatayana ."
+          },
+          {
+            "en": "Through the intercessions, of the Mother of God Saint Mary, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ : ⲛ̀ⲧⲉ ϯⲑⲉⲟⲧⲟⲕⲟⲥ ⲉⲑⲟⲩⲁⲃ Ⲙⲁⲣⲓⲁ̀: Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بشفاعات والدة الإله القديسة مريم يارب انعم لنا بمغفرة خطايانا .",
+            "ar_lat": "Beshafa'at waledat el-elah el-qadeesa maryam ya Rabb en'am lana bemaghfera khatayana ."
+          },
+          {
+            "en": "Thousands of thousands, and myriads of myriads, of archangels, and holy angels.",
+            "cop": "Ϩⲁⲛⲁⲛϣⲟ ⲛ̀ϣⲟ : ⲛⲉⲙ ϩⲁⲛⲑ̀ⲃⲁ ⲛ̀ⲑ̀ⲃⲁ : ⲛ̀ⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ : ⲙ ⲅⲅ",
+            "ar": "الوف الوف وربوات ربوات رؤساء ملائكة وملائكة مقدسين .",
+            "ar_lat": "El-waff el-waff warabawat rabawat ro'asa' mala'eka wamala'eka moqadeseen ."
+          },
+          {
+            "en": "They stand before, the throne, of the Pantocrator, proclaiming and saying.",
+            "cop": "Ⲉⲩⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧⲟⲩ : ⲙ̀ⲡⲉⲙ̀ⲑⲟ ⲙ̀ⲡⲓⲑ̀ⲣⲟⲛⲟⲥ : ⲛ̀ⲧⲉ ⲡⲓⲡⲁⲛⲧⲟⲕⲣⲁⲧⲱⲣ : ⲉⲩⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ.",
+            "ar": "وقوف أمام كرسى ضابط الكل صارخين قائلين :",
+            "ar_lat": "Woqoof amam korsa dabet el-koll sarekheen qa'eleen :"
+          },
+          {
+            "en": "Holy Holy, Holy in truth, the glory and the honor, befit the Trinity.",
+            "cop": "Ϫⲉ ⲭ̀ⲟⲩⲁⲃ ⲭ̀ⲟⲩⲁⲃ : ⲭ̀ⲟⲩⲁⲃ ϧⲉⲛ ⲟⲩⲙⲉⲑⲙⲏⲓ : ⲡⲓⲱ̀ⲟⲩ ⲛⲉⲙ ⲡⲓⲧⲁⲓⲟ̀ : ⲉⲣⲡ̀ⲣⲉⲡⲓ ⲛ̀Ϯⲧ̀ⲣⲓⲁⲥ.",
+            "ar": "قدوس قدوس قدوس بالحقيقة المجد والكرامة يليقان بالثالوث .",
+            "ar_lat": "Qoddoos qoddoos qoddoos bel-haqeeqa el-magd wel-karama yaleeqan beth-thalooth ."
+          },
+          {
+            "en": "Through the intercessions, of the whole choir of the angels, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ̀ : ⲛ̀ⲧⲉ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲛⲓⲁⲅⲅⲉⲗⲟⲥ : Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲟⲃⲓ.",
+            "ar": "بشفاعات جميع صفوف الملائكة يارب انعم لنا بمغفرة خطايانا .",
+            "ar_lat": "Beshafa'at gamee' sofoof el-mala'eka ya Rabb en'am lana bemaghfera khatayana ."
+          },
+          {
+            "en": "Our fathers the apostles, preached unto the nations, the Gospel, of Jesus Christ.",
+            "cop": "Ⲛⲉⲛⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ : ⲁⲩϩⲓⲱⲓϣ ϧⲉⲛ ⲛⲓⲉⲑⲛⲟⲥ : ϧⲉⲛ ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ : ⲛ̀ⲧⲉ Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+            "ar": "آباؤنا الرسل بشروا في الأمم بإنجيل يسوع المسيح .",
+            "ar_lat": "Aba'ona er-rosol bashheroo fee el-omam be'engeel Yasoo' el-Maseeh ."
+          },
+          {
+            "en": "Their voices went forth, into all the earth, and their words have reached, the ends of the world.",
+            "cop": "Ⲁⲡⲟⲩϧ̀ⲣⲱⲟⲩ ϣⲉⲛⲁϥ : ϩⲓϫⲉⲛ ⲡ̀ⲕⲁϩⲓ ⲧⲏⲣϥ : ⲟⲩⲟϩ ⲛⲟⲩⲥⲁϫⲓ ⲁⲩⲫⲟϩ : ϣⲁ ⲁⲩⲣⲏϫⲥ ⲛ̀ϯⲟⲓⲕⲟⲩⲙⲉⲛⲏ.",
+            "ar": "خرجت أصواتهم إلى الارض كلها وبلغ كلامهم إلى أقطار المسكونة .",
+            "ar_lat": "Kharagat aswatohom ela aleard kolleha wabalagh kalamohom ela aqtar el-maskoona ."
+          },
+          {
+            "en": "Through the prayers, of my fathers and the apostles, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ : ⲛ̀ⲧⲉ ⲛⲁϭⲟⲓⲥ ⲛ̀ⲓⲟϯ ⲛ̀ⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ : Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "ar": "بصلوات سادتى الآباء الرسل يارب أنعم ...",
+            "ar_lat": "Besalawat sadata el-aba' er-rosol ya Rabb an'em ..."
+          },
+          {
+            "en": "Unfading crowns, the Lord has placed, upon the whole choir, of the martyrs.",
+            "cop": "Ϩⲁⲛⲭ̀ⲗⲟⲙ ⲛ̀ⲁⲧⲗⲱⲙ : ⲁϥⲧⲏⲓⲧⲟⲩ ⲛ̀ϫⲉ Ⲡϭⲟⲓⲥ : ϩⲓϫⲉⲛ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ : ⲛ̀ⲧⲉ ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ.",
+            "ar": "أكاليل غير مضمحلة جعلها الرب على جميع صفوف الشهداء .",
+            "ar_lat": "Akaleel ghayr modmahella ga'alaha er-rabb ala gamee' sofoof esh-shohada' ."
+          },
+          {
+            "en": "He saved and delivered them, because they took refuge in Him, they celebrated with Him, in His Kingdom.",
+            "cop": "Ⲁϥⲧⲟⲩϫⲱⲟⲩ ⲁϥⲛⲁϩⲙⲟⲩ : ϫⲉ ⲁⲩⲫⲱⲧ ϩⲁⲣⲟϥ : ⲁⲩⲉⲣϣⲁⲓ ⲛⲉⲙⲁϥ : ϧⲉⲛ ⲧⲉϥⲙⲉⲧⲟⲩⲣⲟ. .",
+            "ar": "أنقذهم وخلصهم لأنهم التجأوا اليه وعيًّدوا معه فى ملكوته .",
+            "ar_lat": "Anqazahom wakhallasahom la'annahom et-taga'owoa el-yah wa'yyandoo ma'ah fee malakooteh ."
+          },
+          {
+            "en": "Through the prayers, of the whole choir of the martyrs, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ : ⲛ̀ⲧⲉ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲛⲓⲙⲁⲣⲧⲩⲣⲟⲥ : Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲟⲃ",
+            "ar": "بصلوات جميع صفوف الشهداء يارب أنعم ..",
+            "ar_lat": "Besalawat gamee' sofoof esh-shohada' ya Rabb an'em .."
+          },
+          {
+            "en": "Thy saints bless Thee, and they speak, of the Glory, of thy Kingdom.",
+            "cop": "Ⲛⲏⲉⲑⲟⲩⲁⲃ ⲛ̀ⲧⲁⲕ :ⲉⲩⲉ̀ⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ : ⲉ̀ⲩⲉⲥⲁϫⲓ ⲙ̀ⲡ̀ⲱ̀ⲟⲩ : ⲛ̀ⲧⲉ ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ.",
+            "ar": "قديسوك يباركونك وينطقون بمجد ملكوت",
+            "ar_lat": "Qadeesook yobarekoonak wayanteqoon bemagd malakoot"
+          },
+          {
+            "en": "Thy kingdom O my God, is an eternal Kingdom, and Thy Lordship, is unto all ages.",
+            "cop": "Ⲧⲉⲕⲙⲉⲧⲟⲩⲣⲟ Ⲡⲁⲛⲟⲩϯ :ⲟⲩⲙⲉⲧⲟⲩⲣⲟ ⲛ̀ⲉ̀ⲛⲉϩ : ⲟⲩⲟϩ ⲧⲉⲕⲙⲉⲧϭⲟⲓⲥ : ϣⲁ ⲛⲓⲅⲉⲛⲉⲁ̀ ⲧⲏⲣⲟⲩ.",
+            "ar": "ملكوتك ياإلهى ملكوت أبدى وربوبيتك إلى كل الأجيال .",
+            "ar_lat": "Malakootok ya'elahee malakoot abda waroboobeyyatok ela koll el-agyal ."
+          },
+          {
+            "en": "Through the prayers, of the whole choir of the cross-bearers, the righteous and the just, O Lord grant us, the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ : ⲛ̀ⲧⲉ ⲡ̀ⲭⲟⲣⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲛⲓⲥ̀ⲧⲁⲩⲣⲟⲫⲟⲣⲟⲥ : ⲛⲉⲙ ⲛⲓⲑ̀ⲙⲏⲓ ⲛⲉⲙ ⲛⲓⲇⲓⲕⲉⲟⲥ : Ⲡϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ",
+            "ar": "بصلوات كافة مصاف لابسى الصليب والأبرار والصديقين يارب أنعم",
+            "ar_lat": "Besalawat kaffa masaff labesee es-saleeb wel-abrar wes-seddeeqeen ya Rabb an'am"
+          },
+          {
+            "en": "Hail to Elijah, the prophet of temperance, and Elisha, his elect disciple.",
+            "cop": "Ⲭⲉⲣⲉ Ⲏⲗⲓⲁⲥ : ⲡⲓⲥⲟⲫⲣⲟⲛ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲏⲥ : ⲛⲉⲙ Ⲉⲗⲓⲥⲉⲟⲥ : ⲡⲉϥⲥⲱⲧⲡ ⲙ̀ⲙⲁⲑⲏⲧⲏⲥ.",
+            "ar": "السلام لأيليا النبى واليشع تلميذه المختار .",
+            "ar_lat": "Es-salam le'aylya en-nabee wel-yasha' telmeezoh el-mokhtar ."
+          },
+          {
+            "en": "The great Evangelist, of the land of Egypt, Mark the Apostle, the first prelate.",
+            "cop": "Ⲡⲓⲛⲓϣϯ ⲛ̀ⲣⲉϥϩⲓⲱⲓϣ : ϧⲉⲛ ϯⲭⲱⲣⲁ ⲛ̀ⲧⲉ Ⲭⲏⲙⲓ : Ⲙⲁⲣⲕⲟⲥ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ : ⲡⲉⲥϣⲟⲣⲡ ⲛ̀ⲛⲉϥⲉⲣϩⲉⲙⲓ.",
+            "ar": "المبشر العظيم فى كورة مصر مرقس الرسول مدبرها الاول .",
+            "ar_lat": "El-mobashher el-azeem fee koora mesr morqas er-rasool modaberoha el-ewl ."
+          },
+          {
+            "en": "You are the Mother of God, O Virgin Mary, ask Him on our behalf, to have mercy upon our race.",
+            "cop": "Ⲛⲑⲟ ⲡⲉ ⲑ̀ⲙⲁⲩ ⲙ̀Ⲫϯ : Ⲙⲁⲣⲓⲁ̀ ϯⲡⲁⲣⲑⲉⲛⲟⲥ : ⲧⲱⲃϩ ⲙ̀ⲙⲟϥ ⲉ̀ϫⲱⲛ : ⲉⲑⲣⲉϥⲛⲁⲓ ϧⲁ ⲡⲉⲛⲅⲉⲛⲟⲥ.",
+            "ar": "انت هى أم الله يامريم العذراء اطلبى منه عنا أن يرحم جنسنا .",
+            "ar_lat": "Anta heya omm Allah yamareem el-azra' etlobee menh anna an yorham gensana ."
+          },
+          {
+            "en": "The great patriarch, our father Abba Severus, whose holy teachings, enlightened our minds.",
+            "cop": "Ⲡⲓⲛⲓϣϯ ⲙ̀ⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ : ⲡⲉⲛⲓⲱⲧ ⲁⲃⲃⲁ Ⲥⲉⲩⲏ̀ⲣⲟⲥ : ⲫⲏⲉⲧⲁ ⲛⲉϥⲥ̀ⲃⲱⲟⲩⲓ̀ ⲉⲑⲟⲩⲁⲃ : ⲉ̀ⲣⲟⲩⲱⲓⲛⲓ ⲙ̀ⲡⲉⲛⲛⲟⲩⲥ.",
+            "ar": "البطريرك العظيم أبونا أنبا ساويرس الذى أنارت تعاليمه المقدسة عقولنا .",
+            "ar_lat": "El-betreerek el-azeem aboona anba saweeres allazi anarat ta'aleemah el-moqaddasa oqoolona ."
+          },
+          {
+            "en": "Our father the confessor, Abba Dioscorus, defended the faith, against the heretics.",
+            "cop": "Ⲡⲉⲛⲓⲱⲧ ⲛ̀ⲟ̀ⲙⲟⲗⲅⲓⲧⲏⲥ : ⲁⲃⲃⲁ Ⲇⲓⲟⲥⲕⲟⲣⲟⲥ : ⲁϥⲙⲓϣⲓ ⲉ̀ϫⲉⲛ ⲡⲓⲛⲁϩϯ : ⲟⲩⲃⲉ ⲛⲓϩⲉⲣⲉⲧⲓⲕⲟⲥ.",
+            "ar": "أبونا المعترف أنبا ديسقوروس حارب عن الايمان ضد الهراطقة .",
+            "ar_lat": "Aboona el-mo'taref anba deesqooroos harab an el-eyman dedd el-harateqa ."
+          },
+          {
+            "en": "And all of our fathers, who have pleased the Lord, may their Holy Blessings, be a guard unto us.",
+            "cop": "Ⲛⲉⲙ ⲛⲉⲛⲓⲟϯ ⲧⲏⲣⲟⲩ : ⲉ̀ⲧⲁⲩⲣⲁⲛⲁϥ ⲙ̀Ⲡϭⲟⲓⲥ : ⲉ̀ⲣⲉ ⲡⲟⲩⲥ̀ⲙⲟⲩ ⲉⲑⲟⲩⲁⲃ : ϣⲱⲡⲓ ⲛⲁⲛ ⲛ̀ⲟⲩⲣⲉϥⲣⲱⲓⲥ.",
+            "ar": "وكل آبائنا الذين ارضوا الرب بركتهم المقدسة تكون لنا حارساً .",
+            "ar_lat": "Wakoll aba'ena allazeen erdawoa er-rabb barakatahom el-moqaddasa takoon lana haresan ."
+          },
+          {
+            "en": "Through the prayers, O God grant us, the forgiveness of our sins, and give us peace.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲟⲩⲉⲩⲭⲏ : ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ Ⲫϯ : ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ : ⲙⲟⲓ ⲛⲁⲛ ⲛ̀ⲟⲩⲥⲱϯ.",
+            "ar": "بصلواتهم أنعم لنا يال بمغفرة خطايانا وأعطنا سلاماً .",
+            "ar_lat": "Besalawatehem an'em lana yal bemaghfera khatayana wa a'tena salama ."
+          },
+          {
+            "kind": "rubric",
+            "en": "Then the conclusion of the Adam Theotokias (Ⲛⲉⲕⲛⲁⲓ ⲱ̀ Ⲡⲁⲛⲟⲩϯ), ending with “O King of Peace” (Ⲡⲟⲩⲣⲟ ⲛ̀ⲧⲉ ϯϩⲓⲣⲏⲛⲏ).",
+            "ar": "ثم يقال ختام الثيؤطوكيات الآدام (نيك ناي أو بانوتي) ويختم بلحن (إبؤرو).",
+            "ar_lat": "Thomma yoqal khetam eth-theotokeyyat el-adam (Nek nai o Panoti) wa yokhtam belahn (Ep-ouro)."
           }
         ]
       },

@@ -1694,71 +1694,71 @@
           "On Weekdays (except fast days) & when the oblations are not present:"
         ],
         [
-          178,
+          179,
           "THE GLORIA"
         ],
         [
-          179,
+          180,
           "[Morning Incense]"
         ],
         [
-          183,
+          184,
           "[Evening Incense]"
         ],
         [
-          189,
+          190,
           "THE TRISAGION"
         ],
         [
-          197,
+          198,
           "HAIL TO YOU"
         ],
         [
-          200,
+          201,
           "HAIL TO YOU"
         ],
         [
-          204,
+          205,
           "INTRODUCTION TO THE CREED"
         ],
         [
-          228,
+          229,
           "LITANY OF THE GOSPEL"
         ],
         [
-          257,
+          258,
           "THE GOSPEL"
         ],
         [
-          282,
+          283,
           "(Concluding Prayer: Page 97)"
         ],
         [
-          283,
+          284,
           "THE THREE MAJOR LITANIES"
         ],
         [
-          359,
+          360,
           "PRIEST : [Concluding Prayer]"
         ],
         [
-          370,
+          371,
           "CONCLUDING PRAYER"
         ],
         [
-          371,
+          372,
           "Introduction:"
         ],
         [
-          375,
+          376,
           "Standard verse: (For seasonal verses, see page 401)"
         ],
         [
-          377,
+          378,
           "Conclude with:"
         ],
         [
-          379,
+          380,
           "** If a Pope, Metropolitan or Bishop is present, the following verses are sung:"
         ]
       ]
@@ -7913,7 +7913,7 @@
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
       "start": 129,
-      "end": 178,
+      "end": 179,
       "title": {
         "en": "Litanies of the Morning Incense",
         "ar": "أواشي رفع بخور باكر",
@@ -7937,8 +7937,8 @@
     "dc-offering-of-incense-vespers-matins@gloria": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 178,
-      "end": 204,
+      "start": 179,
+      "end": 205,
       "title": {
         "en": "The Gloria, Trisagion & Hail to You",
         "ar": "تسبحة الملائكة والثلاث تقديسات",
@@ -7974,8 +7974,8 @@
     "dc-offering-of-incense-vespers-matins@gospel": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 204,
-      "end": 283,
+      "start": 205,
+      "end": 284,
       "title": {
         "en": "The Creed, Litany of the Gospel & Gospel",
         "ar": "قانون الإيمان والإنجيل",
@@ -8003,8 +8003,8 @@
     "dc-offering-of-incense-vespers-matins@major": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 283,
-      "end": 359,
+      "start": 284,
+      "end": 360,
       "title": {
         "en": "The Three Major Litanies",
         "ar": "الأواشي الكبار",
@@ -8020,7 +8020,7 @@
     "dc-offering-of-incense-vespers-matins@conclusion": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 359,
+      "start": 360,
       "end": null,
       "title": {
         "en": "Concluding Prayer",
@@ -8426,7 +8426,7 @@
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
       "start": 129,
-      "end": 178,
+      "end": 179,
       "title": {
         "en": "Morning Incense Litanies",
         "ar": "أواشي بخور باكر",
@@ -8450,8 +8450,8 @@
     "incense-prayer-sections-145": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 178,
-      "end": 204,
+      "start": 179,
+      "end": 205,
       "title": {
         "en": "Gloria and Trisagion",
         "ar": "الذكصولوجية والثلاث تقديسات",
@@ -8487,8 +8487,8 @@
     "incense-prayer-sections-165": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 204,
-      "end": 228,
+      "start": 205,
+      "end": 229,
       "title": {
         "en": "Introduction to the Creed and Creed",
         "ar": "مقدمة قانون الإيمان",
@@ -8504,8 +8504,8 @@
     "incense-prayer-sections-189": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 228,
-      "end": 257,
+      "start": 229,
+      "end": 258,
       "title": {
         "en": "Litany of the Gospel",
         "ar": "أوشية الإنجيل",
@@ -8521,8 +8521,8 @@
     "incense-prayer-sections-215": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 257,
-      "end": 283,
+      "start": 258,
+      "end": 284,
       "title": {
         "en": "Gospel",
         "ar": "الإنجيل",
@@ -8542,8 +8542,8 @@
     "incense-prayer-sections-240": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 283,
-      "end": 359,
+      "start": 284,
+      "end": 360,
       "title": {
         "en": "Three Major Litanies",
         "ar": "الأواشي الثلاث الكبار",
@@ -8559,8 +8559,8 @@
     "incense-prayer-sections-308": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 370,
-      "end": 408,
+      "start": 371,
+      "end": 409,
       "title": {
         "en": "Concluding Prayer and Hierarch Responses",
         "ar": "صلاة الختام",
@@ -8647,8 +8647,8 @@
     "hierarch-responses-308": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 370,
-      "end": 379,
+      "start": 371,
+      "end": 380,
       "title": {
         "en": "Standard conclusion",
         "ar": "الختام المعتاد",
@@ -8676,8 +8676,8 @@
     "hierarch-responses-316": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 379,
-      "end": 386,
+      "start": 380,
+      "end": 387,
       "title": {
         "en": "When a Pope, Metropolitan or Bishop is present",
         "ar": "بحضور البابا أو المطران أو الأسقف",
@@ -8693,8 +8693,8 @@
     "hierarch-responses-323": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 386,
-      "end": 408,
+      "start": 387,
+      "end": 409,
       "title": {
         "en": "Final priest and congregation prayers",
         "ar": "صلوات الختام",
@@ -8768,8 +8768,8 @@
     "creation-litany-incense": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 316,
-      "end": 330,
+      "start": 317,
+      "end": 331,
       "title": {
         "en": "Litany of creation — Offering of Incense",
         "ar": "أوشية الخليقة — رفع البخور",

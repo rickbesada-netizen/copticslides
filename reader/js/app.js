@@ -136,7 +136,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = '158b014854';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '0f92b18d71';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   // The supplied Al-Asas book is a separate, attributed source. A failed or
   // unavailable source download must not remove any existing prayer text.
