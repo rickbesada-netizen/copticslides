@@ -38,6 +38,9 @@
       else if (c.m === 12 && c.d <= 15) keys.push('maryfast');
       else if (c.d === 29 && ![5, 6, 4, 7].includes(c.m)) keys.push('m29');
     }
+    // St Mary: her feasts (Entrance into the Temple, Dormition, Nativity, her church, Assumption) come first; the 21st of the month after the day's season
+    if ([403, 521, 901, 1021, 1216].includes(md)) keys.unshift('maryfeast');
+    else if (c.d === 21 && !D.pascha && !keys.includes('maryfeast')) keys.push('maryfeast');
     const saintsDay = { 102: 'john', 630: 'john', 1002: 'john', 1020: 'john', 1303: 'raphael', 527: 'souriel' };
     if (saintsDay[md]) keys.push(saintsDay[md]);
     D.keys = keys;
@@ -102,6 +105,7 @@
       case 'evening': return o.ctx !== 'matins';
       case 'actsStd': return !sl.acts || sl.acts.keep;
       case 'gospStd': return !sl.gosp || sl.gosp.keep;
+      case 'incGospStd': return !sl.incGosp;
       case 'trisStd': return !sl.tris;
       case 'adamStd': return !o.adam;
       case 'adamEnd': return !o.adamFull;
@@ -147,7 +151,8 @@
     const out = [], noted = new Set(); let hiddenSaints = 0, ps150 = null, ps150Index = 0;
     const SL = { 'i:mary': 'mary', 'i:angels': 'angels', 'i:apostles': 'apostles', 'i:mark': 'mark', 'i:martyrs': 'martyrs' };
     const LABEL = { fay: ['After the Hymn of the Censer', 'بعد لحن المجمرة'], catholic: ['Before the Catholic Epistle', 'قبل الكاثوليكون'], acts: ['Before the Praxis', 'قبل الإبركسيس'], actsResp: ['Praxis response', 'مرد الإبركسيس'], tris: ['Trisagion', 'الثلاثة تقديسات'],
-      psalm: ['Psalm response', 'مرد المزمور'], gosp: ['Gospel response', 'مرد الإنجيل'], ps150: ['Response between the verses of Psalm 150', 'مرد المزمور ١٥٠'], concl: ['Concluding verse', 'ختام الصلوات'] };
+      psalm: ['Psalm response', 'مرد المزمور'], gosp: ['Gospel response', 'مرد الإنجيل'], ps150: ['Response between the verses of Psalm 150', 'مرد المزمور ١٥٠'], concl: ['Concluding verse', 'ختام الصلوات'],
+      cymb: ['Verses of the cymbals', 'أرباع الناقوس'], cymbEnd: ['The verses of the cymbals end', 'ختام أرباع الناقوس'], doxo: ['Doxologies', 'الذكصولوجيات'], incGosp: ['Gospel response', 'مرد الإنجيل'], dist: ['During the Distribution', 'أثناء التوزيع'] };
     for (const r0 of rows) {
       if (r0.kind === 'slot') {
         if (r0.slot === 'adam') { out.push(...(o.adamRows || [])); continue; }
@@ -157,7 +162,7 @@
         // On the monthly 29th (Al-Asas p. 933) cycle Annunciation, Nativity, Resurrection.
         if (s === 'ps150') { ps150 = v.rows; ps150Index = 0; continue; }
         const times = s === 'tris' ? 3 : 1;
-        for (let k = 0; k < times; k++) for (const x of v.rows) out.push(Object.assign({}, x, { en: (x.en || '').replace(/\s*\(x3\)\s*$/, ''), cls: 'forseason' }));
+        for (let k = 0; k < times; k++) for (const x of v.rows) if (!x.w || said(x.w, D, o)) out.push(Object.assign({}, x, { en: (x.en || '').replace(/\s*\(x3\)\s*$/, ''), cls: x.kind === 'heading' ? 'forseason sub' : 'forseason' }));
         continue;
       }
       // the Paralex (Mohayar) of the season: after the Synaxarium, before the Trisagion
