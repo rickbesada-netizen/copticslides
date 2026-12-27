@@ -1292,6 +1292,13 @@
             "ar_lat": "Wa howa baqee zoksolojeyyet baker el-adam."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "First tune — the festal tune",
+            "ar": "الطريقة الأولى — اللحن الفرايحي",
+            "ar_lat": "Et-taree'a el-oola — el-lahn el-farayhee"
+          },
+          {
             "en": "O True Light, that gives light, to every man, that comes in the world.",
             "cop": "Ⲡⲓⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲁⲫⲙⲏⲓ : ⲫⲏⲉⲧⲉⲣⲟⲩⲱⲓⲛⲓ : ⲉ̀ⲣⲱⲙⲓ ⲛⲓⲃⲉⲛ : ⲉⲑⲛⲏⲟⲩ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
             "ar": "أيها النور الحقيقى الذى يضيء لكل انسان آت إلى العالم .",
@@ -1313,7 +1320,14 @@
             "en": "Thou gave unto us, the Spirit of Sonship, we praise and bless Thee, with Thine angels.",
             "cop": "Ⲁⲕϯ ⲛⲁⲛ ⲙ̀Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ: ⲛ̀ⲧⲉ ϯⲙⲉⲧϣⲏⲣⲓ : ⲉⲛϩⲱⲥ ⲉⲛⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ : ⲛⲉⲙ ⲛⲉⲕⲁⲅⲅⲉⲗⲟⲥ.",
             "ar": "أعطيتنا روح البنوة نسبحك ونباركك مع ملائكتك .",
-            "ar_lat": "A'taytana rooh en-bonowwa nosabbehok wanobarekok ma'a mala'ekatek ."
+            "ar_lat": "A'taytana rooh en-nobowwa nosabbehok wanobarekok ma'a mala'ekatek ."
+          },
+          {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Second tune — to the tune of Ⲡⲓⲱⲓⲕ (Pi-oik)",
+            "ar": "الطريقة الثانية — على وزن لحن بي أويك",
+            "ar_lat": "Et-taree'a eth-thanya — 'ala wazn lahn Pi-oik"
           },
           {
             "en": "When the morning hour, comes upon us, O Christ our God, the True Light.",
@@ -1340,6 +1354,13 @@
             "ar_lat": "Sabaq an balaghat ayna waqt es-sehar le'atlow gamee' aqwalek ."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Third tune — to the tune of “Rejoice, O Mary” (Ⲟⲩⲛⲟϥ ⲙ̀ⲙⲟ)",
+            "ar": "الطريقة الثالثة — على وزن افرحي يا مريم",
+            "ar_lat": "Et-taree'a eth-thaletha — 'ala wazn efrahee ya Maryam"
+          },
+          {
             "en": "Hear our voices, according to Thy great mercy, save us O Lord our God, according to Thy compassion.",
             "cop": "Ⲥⲱⲧⲉⲙ ⲉ̀ⲧⲉⲛⲥ̀ⲙⲏ : ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲛⲁⲓ : ⲛⲁϩⲙⲉⲛ Ⲡϭⲟⲓⲥ Ⲡⲉⲛⲛⲟⲩϯ : ⲕⲁⲧⲁ ⲛⲉⲕⲙⲉⲧϣⲉⲛϩⲏⲧ.",
             "ar": "اسمع صوتنا كعظيم رحمتك ونجنا أيها الرب إلهنا حسب رأفاتك .",
@@ -1362,6 +1383,13 @@
             "cop": "Ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲭ̀ⲣⲏⲥⲧⲟⲥ : ⲁⲕⲥⲟⲃϯ ⲛⲁⲛ ⲙ̀ⲡⲓⲉ̀ϫⲱⲣϩ : ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲁⲓⲉ̀ϩⲟⲟⲩ : ⲉⲛⲟⲓ ⲛ̀ⲁⲑⲛⲟⲃⲓ.",
             "ar": "بصلاحك هيأت لنا الليل . انعم لنا بهذا اليوم ونحن بغير خطية .",
             "ar_lat": "Besalahek hayya't lana el-llayl . En'am lana behaza el-yawm wa nahno beghayr khateyya ."
+          },
+          {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Fourth tune — to the tune of Ⲙⲁⲣⲉⲛⲟⲩⲱⲛϩ ⲉ̀ⲃⲟⲗ (the second Lobsh)",
+            "ar": "الطريقة الرابعة — على وزن مارين أوؤنه (لبش الهوس الثاني)",
+            "ar_lat": "Et-taree'a er-rabe'a — 'ala wazn Maren-ouonh (lobsh el-hoos eth-thanee)"
           },
           {
             "en": "That we may be worthy, to lift up our hands, before Thee without anger, or evil thoughts.",
@@ -1388,6 +1416,13 @@
             "ar_lat": "Qa'eleen besalamek ayyoha el-Maseeh mokhallesona raqadna waqomna lannana tawakkalna alayk ."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Fifth tune — to the tune of Ϧⲉⲛ ⲟⲩϣⲱⲧ (the first Lobsh)",
+            "ar": "الطريقة الخامسة — على وزن خين أوشوت (لبش الهوس الأول)",
+            "ar_lat": "Et-taree'a el-khamesa — 'ala wazn Khen oushot (lobsh el-hoos el-awwal)"
+          },
+          {
             "en": "Behold how beneficent, and how pleasant, it is for brethren, to dwell together in unity.\"",
             "cop": "Ϩⲏⲡⲡⲉ ⲟⲩⲡⲉⲑⲛⲁⲛⲉϥ : ⲓⲉ ⲟⲩⲡⲉⲧϩⲟⲗϫ ⲉ̀ⲃⲏⲗ : ⲉ̀ⲡ̀ϯⲙⲁϯ ⲛ̀ϩⲁⲛⲥ̀ⲛⲏⲟⲩ : ⲉⲩϣⲟⲡ ϩⲓ ⲟⲩⲙⲁ.",
             "ar": "هاما هو الحسن وما هو الحلو الا اتفاق اخوة ساكنين معاً .",
@@ -1412,16 +1447,37 @@
             "ar_lat": "Yamsah koll yawm esh-shoyookh wes-sebyan wel-fetyan wel-khoddam ."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Sixth tune — to the tune of Ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ",
+            "ar": "الطريقة السادسة — على وزن إيفول هيتين",
+            "ar_lat": "Et-taree'a es-sadesa — 'ala wazn Evol-heeten"
+          },
+          {
             "en": "Those whom the Holy Spirit, has attuned together, as a stringed instrument, always blessing God.",
             "cop": "Ⲛⲁⲓ ⲉ̀ⲧⲁϥϩⲟⲧⲡⲟⲩ ⲉⲩⲥⲟⲡ : ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ⲟⲩⲕⲩⲑⲁⲣⲁ : ⲉⲩⲥ̀ⲙⲟⲩ ⲉ̀Ⲫϯ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ.",
             "ar": "هؤلاء الذين ألفهم الروح القدس معاً مثل قيثارة مسبحين الله كل حين .",
             "ar_lat": "Ha'ola' allazeen alefahom er-rooh el-qodos ma'an methl qeethara mosabbeheen Allah koll heen ."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Seventh tune — to the tune of Ⲡⲟⲩⲣⲟ",
+            "ar": "الطريقة السابعة — على وزن بؤرو",
+            "ar_lat": "Et-taree'a es-sabe'a — 'ala wazn Ep-ouro"
+          },
+          {
             "en": "By psalms and hymns, and spiritual songs, by day and by night, with an incessant heart.",
             "cop": "Ϧⲉⲛ ϩⲁⲛⲯⲁⲗⲙⲟⲥ ⲛⲉⲙ ϩⲁⲛϩⲱⲥ : ⲛⲉⲙ ϩⲁⲛϩⲱⲇⲏ ⲙ̀ⲡ̀ⲛⲉⲩⲙⲁⲧⲓⲕⲟⲛ : ⲙ̀ⲡⲓⲉ̀ϩⲟⲟⲩ ⲛⲉⲙ ⲡⲓⲉ̀ϫⲱⲣϩ : ϧⲉⲛ ⲟⲩϩⲏⲧ ⲛ̀ⲁⲧⲭⲁⲣⲱϥ.",
             "ar": "بمزامير وتسابيح وترانيم روحية النهار والليل بقلب لايفتر .",
             "ar_lat": "Bemazameer watasabeeh wataraneem rooheyya en-nahar wel-llayl beqalb layaftar ."
+          },
+          {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "From here to the end in the annual tune",
+            "ar": "ومن هنا إلى النهاية باللحن السنوي",
+            "ar_lat": "Wa men hona ela en-nehaya bel-lahn es-sanawee"
           },
           {
             "en": "You are the Mother of Light, the honored Mother of y",
@@ -1968,6 +2024,13 @@
             "ar_lat": "Wa howa baqee zoksolojeyyet baker el-adam."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "First tune — the festal tune",
+            "ar": "الطريقة الأولى — اللحن الفرايحي",
+            "ar_lat": "Et-taree'a el-oola — el-lahn el-farayhee"
+          },
+          {
             "en": "O True Light, that gives light, to every man, that comes in the world.",
             "cop": "Ⲡⲓⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲁⲫⲙⲏⲓ : ⲫⲏⲉⲧⲉⲣⲟⲩⲱⲓⲛⲓ : ⲉ̀ⲣⲱⲙⲓ ⲛⲓⲃⲉⲛ : ⲉⲑⲛⲏⲟⲩ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
             "ar": "أيها النور الحقيقى الذى يضيء لكل انسان آت إلى العالم .",
@@ -1989,7 +2052,14 @@
             "en": "Thou gave unto us, the Spirit of Sonship, we praise and bless Thee, with Thine angels.",
             "cop": "Ⲁⲕϯ ⲛⲁⲛ ⲙ̀Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ: ⲛ̀ⲧⲉ ϯⲙⲉⲧϣⲏⲣⲓ : ⲉⲛϩⲱⲥ ⲉⲛⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ : ⲛⲉⲙ ⲛⲉⲕⲁⲅⲅⲉⲗⲟⲥ.",
             "ar": "أعطيتنا روح البنوة نسبحك ونباركك مع ملائكتك .",
-            "ar_lat": "A'taytana rooh en-bonowwa nosabbehok wanobarekok ma'a mala'ekatek ."
+            "ar_lat": "A'taytana rooh en-nobowwa nosabbehok wanobarekok ma'a mala'ekatek ."
+          },
+          {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Second tune — to the tune of Ⲡⲓⲱⲓⲕ (Pi-oik)",
+            "ar": "الطريقة الثانية — على وزن لحن بي أويك",
+            "ar_lat": "Et-taree'a eth-thanya — 'ala wazn lahn Pi-oik"
           },
           {
             "en": "When the morning hour, comes upon us, O Christ our God, the True Light.",
@@ -2016,6 +2086,13 @@
             "ar_lat": "Sabaq an balaghat ayna waqt es-sehar le'atlow gamee' aqwalek ."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Third tune — to the tune of “Rejoice, O Mary” (Ⲟⲩⲛⲟϥ ⲙ̀ⲙⲟ)",
+            "ar": "الطريقة الثالثة — على وزن افرحي يا مريم",
+            "ar_lat": "Et-taree'a eth-thaletha — 'ala wazn efrahee ya Maryam"
+          },
+          {
             "en": "Hear our voices, according to Thy great mercy, save us O Lord our God, according to Thy compassion.",
             "cop": "Ⲥⲱⲧⲉⲙ ⲉ̀ⲧⲉⲛⲥ̀ⲙⲏ : ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲛⲁⲓ : ⲛⲁϩⲙⲉⲛ Ⲡϭⲟⲓⲥ Ⲡⲉⲛⲛⲟⲩϯ : ⲕⲁⲧⲁ ⲛⲉⲕⲙⲉⲧϣⲉⲛϩⲏⲧ.",
             "ar": "اسمع صوتنا كعظيم رحمتك ونجنا أيها الرب إلهنا حسب رأفاتك .",
@@ -2038,6 +2115,13 @@
             "cop": "Ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲭ̀ⲣⲏⲥⲧⲟⲥ : ⲁⲕⲥⲟⲃϯ ⲛⲁⲛ ⲙ̀ⲡⲓⲉ̀ϫⲱⲣϩ : ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲁⲓⲉ̀ϩⲟⲟⲩ : ⲉⲛⲟⲓ ⲛ̀ⲁⲑⲛⲟⲃⲓ.",
             "ar": "بصلاحك هيأت لنا الليل . انعم لنا بهذا اليوم ونحن بغير خطية .",
             "ar_lat": "Besalahek hayya't lana el-llayl . En'am lana behaza el-yawm wa nahno beghayr khateyya ."
+          },
+          {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Fourth tune — to the tune of Ⲙⲁⲣⲉⲛⲟⲩⲱⲛϩ ⲉ̀ⲃⲟⲗ (the second Lobsh)",
+            "ar": "الطريقة الرابعة — على وزن مارين أوؤنه (لبش الهوس الثاني)",
+            "ar_lat": "Et-taree'a er-rabe'a — 'ala wazn Maren-ouonh (lobsh el-hoos eth-thanee)"
           },
           {
             "en": "That we may be worthy, to lift up our hands, before Thee without anger, or evil thoughts.",
@@ -2064,6 +2148,13 @@
             "ar_lat": "Qa'eleen besalamek ayyoha el-Maseeh mokhallesona raqadna waqomna lannana tawakkalna alayk ."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Fifth tune — to the tune of Ϧⲉⲛ ⲟⲩϣⲱⲧ (the first Lobsh)",
+            "ar": "الطريقة الخامسة — على وزن خين أوشوت (لبش الهوس الأول)",
+            "ar_lat": "Et-taree'a el-khamesa — 'ala wazn Khen oushot (lobsh el-hoos el-awwal)"
+          },
+          {
             "en": "Behold how beneficent, and how pleasant, it is for brethren, to dwell together in unity.\"",
             "cop": "Ϩⲏⲡⲡⲉ ⲟⲩⲡⲉⲑⲛⲁⲛⲉϥ : ⲓⲉ ⲟⲩⲡⲉⲧϩⲟⲗϫ ⲉ̀ⲃⲏⲗ : ⲉ̀ⲡ̀ϯⲙⲁϯ ⲛ̀ϩⲁⲛⲥ̀ⲛⲏⲟⲩ : ⲉⲩϣⲟⲡ ϩⲓ ⲟⲩⲙⲁ.",
             "ar": "هاما هو الحسن وما هو الحلو الا اتفاق اخوة ساكنين معاً .",
@@ -2088,16 +2179,37 @@
             "ar_lat": "Yamsah koll yawm esh-shoyookh wes-sebyan wel-fetyan wel-khoddam ."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Sixth tune — to the tune of Ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ",
+            "ar": "الطريقة السادسة — على وزن إيفول هيتين",
+            "ar_lat": "Et-taree'a es-sadesa — 'ala wazn Evol-heeten"
+          },
+          {
             "en": "Those whom the Holy Spirit, has attuned together, as a stringed instrument, always blessing God.",
             "cop": "Ⲛⲁⲓ ⲉ̀ⲧⲁϥϩⲟⲧⲡⲟⲩ ⲉⲩⲥⲟⲡ : ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ⲟⲩⲕⲩⲑⲁⲣⲁ : ⲉⲩⲥ̀ⲙⲟⲩ ⲉ̀Ⲫϯ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ.",
             "ar": "هؤلاء الذين ألفهم الروح القدس معاً مثل قيثارة مسبحين الله كل حين .",
             "ar_lat": "Ha'ola' allazeen alefahom er-rooh el-qodos ma'an methl qeethara mosabbeheen Allah koll heen ."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Seventh tune — to the tune of Ⲡⲟⲩⲣⲟ",
+            "ar": "الطريقة السابعة — على وزن بؤرو",
+            "ar_lat": "Et-taree'a es-sabe'a — 'ala wazn Ep-ouro"
+          },
+          {
             "en": "By psalms and hymns, and spiritual songs, by day and by night, with an incessant heart.",
             "cop": "Ϧⲉⲛ ϩⲁⲛⲯⲁⲗⲙⲟⲥ ⲛⲉⲙ ϩⲁⲛϩⲱⲥ : ⲛⲉⲙ ϩⲁⲛϩⲱⲇⲏ ⲙ̀ⲡ̀ⲛⲉⲩⲙⲁⲧⲓⲕⲟⲛ : ⲙ̀ⲡⲓⲉ̀ϩⲟⲟⲩ ⲛⲉⲙ ⲡⲓⲉ̀ϫⲱⲣϩ : ϧⲉⲛ ⲟⲩϩⲏⲧ ⲛ̀ⲁⲧⲭⲁⲣⲱϥ.",
             "ar": "بمزامير وتسابيح وترانيم روحية النهار والليل بقلب لايفتر .",
             "ar_lat": "Bemazameer watasabeeh wataraneem rooheyya en-nahar wel-llayl beqalb layaftar ."
+          },
+          {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "From here to the end in the annual tune",
+            "ar": "ومن هنا إلى النهاية باللحن السنوي",
+            "ar_lat": "Wa men hona ela en-nehaya bel-lahn es-sanawee"
           },
           {
             "en": "You are the Mother of Light, the honored Mother of y",
@@ -3770,6 +3882,13 @@
             "ar_lat": "Wa howa baqee zoksolojeyyet baker el-adam."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "First tune — the festal tune",
+            "ar": "الطريقة الأولى — اللحن الفرايحي",
+            "ar_lat": "Et-taree'a el-oola — el-lahn el-farayhee"
+          },
+          {
             "en": "O True Light, that gives light, to every man, that comes in the world.",
             "cop": "Ⲡⲓⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲁⲫⲙⲏⲓ : ⲫⲏⲉⲧⲉⲣⲟⲩⲱⲓⲛⲓ : ⲉ̀ⲣⲱⲙⲓ ⲛⲓⲃⲉⲛ : ⲉⲑⲛⲏⲟⲩ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ.",
             "ar": "أيها النور الحقيقى الذى يضيء لكل انسان آت إلى العالم .",
@@ -3791,7 +3910,14 @@
             "en": "Thou gave unto us, the Spirit of Sonship, we praise and bless Thee, with Thine angels.",
             "cop": "Ⲁⲕϯ ⲛⲁⲛ ⲙ̀Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ: ⲛ̀ⲧⲉ ϯⲙⲉⲧϣⲏⲣⲓ : ⲉⲛϩⲱⲥ ⲉⲛⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲕ : ⲛⲉⲙ ⲛⲉⲕⲁⲅⲅⲉⲗⲟⲥ.",
             "ar": "أعطيتنا روح البنوة نسبحك ونباركك مع ملائكتك .",
-            "ar_lat": "A'taytana rooh en-bonowwa nosabbehok wanobarekok ma'a mala'ekatek ."
+            "ar_lat": "A'taytana rooh en-nobowwa nosabbehok wanobarekok ma'a mala'ekatek ."
+          },
+          {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Second tune — to the tune of Ⲡⲓⲱⲓⲕ (Pi-oik)",
+            "ar": "الطريقة الثانية — على وزن لحن بي أويك",
+            "ar_lat": "Et-taree'a eth-thanya — 'ala wazn lahn Pi-oik"
           },
           {
             "en": "When the morning hour, comes upon us, O Christ our God, the True Light.",
@@ -3818,6 +3944,13 @@
             "ar_lat": "Sabaq an balaghat ayna waqt es-sehar le'atlow gamee' aqwalek ."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Third tune — to the tune of “Rejoice, O Mary” (Ⲟⲩⲛⲟϥ ⲙ̀ⲙⲟ)",
+            "ar": "الطريقة الثالثة — على وزن افرحي يا مريم",
+            "ar_lat": "Et-taree'a eth-thaletha — 'ala wazn efrahee ya Maryam"
+          },
+          {
             "en": "Hear our voices, according to Thy great mercy, save us O Lord our God, according to Thy compassion.",
             "cop": "Ⲥⲱⲧⲉⲙ ⲉ̀ⲧⲉⲛⲥ̀ⲙⲏ : ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲛⲁⲓ : ⲛⲁϩⲙⲉⲛ Ⲡϭⲟⲓⲥ Ⲡⲉⲛⲛⲟⲩϯ : ⲕⲁⲧⲁ ⲛⲉⲕⲙⲉⲧϣⲉⲛϩⲏⲧ.",
             "ar": "اسمع صوتنا كعظيم رحمتك ونجنا أيها الرب إلهنا حسب رأفاتك .",
@@ -3840,6 +3973,13 @@
             "cop": "Ϧⲉⲛ ⲧⲉⲕⲙⲉⲧⲭ̀ⲣⲏⲥⲧⲟⲥ : ⲁⲕⲥⲟⲃϯ ⲛⲁⲛ ⲙ̀ⲡⲓⲉ̀ϫⲱⲣϩ : ⲁⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲁⲓⲉ̀ϩⲟⲟⲩ : ⲉⲛⲟⲓ ⲛ̀ⲁⲑⲛⲟⲃⲓ.",
             "ar": "بصلاحك هيأت لنا الليل . انعم لنا بهذا اليوم ونحن بغير خطية .",
             "ar_lat": "Besalahek hayya't lana el-llayl . En'am lana behaza el-yawm wa nahno beghayr khateyya ."
+          },
+          {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Fourth tune — to the tune of Ⲙⲁⲣⲉⲛⲟⲩⲱⲛϩ ⲉ̀ⲃⲟⲗ (the second Lobsh)",
+            "ar": "الطريقة الرابعة — على وزن مارين أوؤنه (لبش الهوس الثاني)",
+            "ar_lat": "Et-taree'a er-rabe'a — 'ala wazn Maren-ouonh (lobsh el-hoos eth-thanee)"
           },
           {
             "en": "That we may be worthy, to lift up our hands, before Thee without anger, or evil thoughts.",
@@ -3866,6 +4006,13 @@
             "ar_lat": "Qa'eleen besalamek ayyoha el-Maseeh mokhallesona raqadna waqomna lannana tawakkalna alayk ."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Fifth tune — to the tune of Ϧⲉⲛ ⲟⲩϣⲱⲧ (the first Lobsh)",
+            "ar": "الطريقة الخامسة — على وزن خين أوشوت (لبش الهوس الأول)",
+            "ar_lat": "Et-taree'a el-khamesa — 'ala wazn Khen oushot (lobsh el-hoos el-awwal)"
+          },
+          {
             "en": "Behold how beneficent, and how pleasant, it is for brethren, to dwell together in unity.\"",
             "cop": "Ϩⲏⲡⲡⲉ ⲟⲩⲡⲉⲑⲛⲁⲛⲉϥ : ⲓⲉ ⲟⲩⲡⲉⲧϩⲟⲗϫ ⲉ̀ⲃⲏⲗ : ⲉ̀ⲡ̀ϯⲙⲁϯ ⲛ̀ϩⲁⲛⲥ̀ⲛⲏⲟⲩ : ⲉⲩϣⲟⲡ ϩⲓ ⲟⲩⲙⲁ.",
             "ar": "هاما هو الحسن وما هو الحلو الا اتفاق اخوة ساكنين معاً .",
@@ -3890,16 +4037,37 @@
             "ar_lat": "Yamsah koll yawm esh-shoyookh wes-sebyan wel-fetyan wel-khoddam ."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Sixth tune — to the tune of Ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ",
+            "ar": "الطريقة السادسة — على وزن إيفول هيتين",
+            "ar_lat": "Et-taree'a es-sadesa — 'ala wazn Evol-heeten"
+          },
+          {
             "en": "Those whom the Holy Spirit, has attuned together, as a stringed instrument, always blessing God.",
             "cop": "Ⲛⲁⲓ ⲉ̀ⲧⲁϥϩⲟⲧⲡⲟⲩ ⲉⲩⲥⲟⲡ : ⲛ̀ϫⲉ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ: ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ⲟⲩⲕⲩⲑⲁⲣⲁ : ⲉⲩⲥ̀ⲙⲟⲩ ⲉ̀Ⲫϯ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ.",
             "ar": "هؤلاء الذين ألفهم الروح القدس معاً مثل قيثارة مسبحين الله كل حين .",
             "ar_lat": "Ha'ola' allazeen alefahom er-rooh el-qodos ma'an methl qeethara mosabbeheen Allah koll heen ."
           },
           {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "Seventh tune — to the tune of Ⲡⲟⲩⲣⲟ",
+            "ar": "الطريقة السابعة — على وزن بؤرو",
+            "ar_lat": "Et-taree'a es-sabe'a — 'ala wazn Ep-ouro"
+          },
+          {
             "en": "By psalms and hymns, and spiritual songs, by day and by night, with an incessant heart.",
             "cop": "Ϧⲉⲛ ϩⲁⲛⲯⲁⲗⲙⲟⲥ ⲛⲉⲙ ϩⲁⲛϩⲱⲥ : ⲛⲉⲙ ϩⲁⲛϩⲱⲇⲏ ⲙ̀ⲡ̀ⲛⲉⲩⲙⲁⲧⲓⲕⲟⲛ : ⲙ̀ⲡⲓⲉ̀ϩⲟⲟⲩ ⲛⲉⲙ ⲡⲓⲉ̀ϫⲱⲣϩ : ϧⲉⲛ ⲟⲩϩⲏⲧ ⲛ̀ⲁⲧⲭⲁⲣⲱϥ.",
             "ar": "بمزامير وتسابيح وترانيم روحية النهار والليل بقلب لايفتر .",
             "ar_lat": "Bemazameer watasabeeh wataraneem rooheyya en-nahar wel-llayl beqalb layaftar ."
+          },
+          {
+            "kind": "rubric",
+            "cls": "tune",
+            "en": "From here to the end in the annual tune",
+            "ar": "ومن هنا إلى النهاية باللحن السنوي",
+            "ar_lat": "Wa men hona ela en-nehaya bel-lahn es-sanawee"
           },
           {
             "en": "You are the Mother of Light, the honored Mother of y",

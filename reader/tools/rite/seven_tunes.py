@@ -26,3 +26,24 @@ if not any(r.get('slot') == 'seven' for r in INC):
     json.dump(dea, open(D + 'deacon.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     json.dump(lib, open(D + 'library.json', 'w'), ensure_ascii=False, indent=2)
 print(len(rows), 'rows')
+
+# ---- the tune of each part (St Bishoy Church, Mississauga, "Hymn of the Seven Tunes" hazzat booklet; St George, Nazlet el-Samman hymn library)
+TUNES = [('Ⲡⲓⲟⲩⲱⲓⲛⲓ ⲛ̀ⲧⲁⲫⲙⲏⲓ', 'First tune — the festal tune', 'الطريقة الأولى — اللحن الفرايحي', "Et-taree'a el-oola — el-lahn el-farayhee"),
+         ('Ϧⲉⲛ ⲡ̀ϫⲓⲛⲑ̀ⲣⲉϥⲓ̀', 'Second tune — to the tune of Ⲡⲓⲱⲓⲕ (Pi-oik)', 'الطريقة الثانية — على وزن لحن بي أويك', "Et-taree'a eth-thanya — 'ala wazn lahn Pi-oik"),
+         ('Ⲥⲱⲧⲉⲙ ⲉ̀ⲧⲉⲛⲥ̀ⲙⲏ', 'Third tune — to the tune of “Rejoice, O Mary” (Ⲟⲩⲛⲟϥ ⲙ̀ⲙⲟ)', 'الطريقة الثالثة — على وزن افرحي يا مريم', "Et-taree'a eth-thaletha — 'ala wazn efrahee ya Maryam"),
+         ('Ⲉⲑⲣⲉⲛⲉⲣⲡ̀ⲉⲙⲡ̀ϣⲁ', 'Fourth tune — to the tune of Ⲙⲁⲣⲉⲛⲟⲩⲱⲛϩ ⲉ̀ⲃⲟⲗ (the second Lobsh)', 'الطريقة الرابعة — على وزن مارين أوؤنه (لبش الهوس الثاني)', "Et-taree'a er-rabe'a — 'ala wazn Maren-ouonh (lobsh el-hoos eth-thanee)"),
+         ('Ϩⲏⲡⲡⲉ ⲟⲩⲡⲉⲑⲛⲁⲛⲉϥ', 'Fifth tune — to the tune of Ϧⲉⲛ ⲟⲩϣⲱⲧ (the first Lobsh)', 'الطريقة الخامسة — على وزن خين أوشوت (لبش الهوس الأول)', "Et-taree'a el-khamesa — 'ala wazn Khen oushot (lobsh el-hoos el-awwal)"),
+         ('Ⲛⲁⲓ ⲉ̀ⲧⲁϥϩⲟⲧⲡⲟⲩ', 'Sixth tune — to the tune of Ⲉ̀ⲃⲟⲗϩⲓⲧⲉⲛ', 'الطريقة السادسة — على وزن إيفول هيتين', "Et-taree'a es-sadesa — 'ala wazn Evol-heeten"),
+         ('Ϧⲉⲛ ϩⲁⲛⲯⲁⲗⲙⲟⲥ', 'Seventh tune — to the tune of Ⲡⲟⲩⲣⲟ', 'الطريقة السابعة — على وزن بؤرو', "Et-taree'a es-sabe'a — 'ala wazn Ep-ouro"),
+         ('Ⲛⲑⲟ ⲑ̀ⲙⲁⲩ ⲙ̀ⲡⲓⲟⲩⲱⲓⲛⲓ', 'From here to the end in the annual tune', 'ومن هنا إلى النهاية باللحن السنوي', "Wa men hona ela en-nehaya bel-lahn es-sanawee")]
+def with_tunes(rows):
+    rows = [r for r in rows if r.get('cls') != 'tune']; out = []
+    for r in rows:
+        for start, en, ar, lat in TUNES:
+            if (r.get('cop') or '').replace(' ', '').startswith(start.replace(' ', '')): out.append({'kind': 'rubric', 'cls': 'tune', 'en': en, 'ar': ar, 'ar_lat': lat})
+        out.append(r)
+    return out
+rite = json.load(open(D + 'rite.json'))
+for k in ('nativity', 'theophany', 'resurrection'): rite['seasons'][k]['slots']['seven'] = with_tunes(rite['seasons'][k]['slots']['seven'])
+open(D + 'rite.json', 'w').write(json.dumps(rite, ensure_ascii=False, indent=2) + '\n')
+print('tunes marked', sum(r.get('cls') == 'tune' for r in rite['seasons']['nativity']['slots']['seven']))
