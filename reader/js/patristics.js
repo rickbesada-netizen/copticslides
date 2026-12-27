@@ -56,16 +56,17 @@
     div.append(link(item.url,choose(lang,item.work,item.workAr)),make('small','',format(item,lang)+' · '+item.edition));
     return div;
   }
-  function card(index,item,lang,selectedRef) {
+  function card(index,item,lang,selectedRef,onSave) {
     const a=index.authors[item.author], t=item.topic, article=make('article','fathers-card');
     article.append(make('h3','fathers-topic',choose(lang,t.en,t.ar)),make('div','fathers-author',a.en+' · '+a.ar));
-    const status=make('div','fathers-kind',choose(lang,item.kind==='quote'?'Historical quotation · Arabic translation':item.kind==='description'?'Summary of published video description · not a transcript':'Paraphrase of the cited source',item.kind==='quote'?'اقتباس تاريخي · ترجمة عربية':item.kind==='description'?'تلخيص وصف الفيديو المنشور · ليس تفريغاً للعظة':'تلخيص بالمعنى من المصدر المذكور'));
+    const status=make('div','fathers-kind',choose(lang,item.kind==='historical'?'Historical public-domain English text · indexed verse':item.kind==='quote'?'Historical quotation · Arabic translation':item.kind==='description'?'Summary of published video description · not a transcript':'Paraphrase of the cited source',item.kind==='historical'?'نص تاريخي بالإنجليزية · مفهرس حسب الآية':item.kind==='quote'?'اقتباس تاريخي · ترجمة عربية':item.kind==='description'?'تلخيص وصف الفيديو المنشور · ليس تفريغاً للعظة':'تلخيص بالمعنى من المصدر المذكور'));
     if(selectedRef&&names[selectedRef.relation])status.append(make('span','fathers-relation',choose(lang,...names[selectedRef.relation])));
     article.append(status);
     const texts=make('div','fathers-texts');
-    const en=make(item.kind==='quote'?'blockquote':'p','fathers-en',item.en);en.lang='en';en.dir='ltr';
+    const en=make(item.kind==='quote'||item.kind==='historical'?'blockquote':'p','fathers-en',item.en);en.lang='en';en.dir='ltr';
     const ar=make(item.kind==='quote'?'blockquote':'p','fathers-ar',item.ar);ar.lang='ar';ar.dir='rtl';
-    texts.append(...(lang==='ar'?[ar,en]:[en,ar]));article.append(texts,source(index,item,lang));
+    texts.append(...(lang==='ar'?[...(item.ar?[ar]:[]),en]:[en,...(item.ar?[ar]:[])]));article.append(texts,source(index,item,lang));
+    if(onSave)article.append(saveButton(index,item,lang,onSave));
     const refs=make('div','fathers-refs');
     for(const r of item.refs) {
       const a=link('/reader/#/doc/'+encodeURIComponent('bible:'+r.book+':'+r.start[0])+'?v='+r.start[1],showRange(r,lang,index),false);
@@ -74,7 +75,10 @@
     article.append(refs);
     return article;
   }
-  function reading(index,item,lang,ref) {
+  function saveButton(index,item,lang,onSave) {
+    const b=make('button','study-button study-source-save',choose(lang,'Save source to my notebook','حفظ المرجع في دفتر الدراسة'));b.type='button';b.onclick=()=>{const ok=onSave(item,index.authors[item.author]?.en||'');b.textContent=ok?choose(lang,'✓ Saved on this device','✓ تم الحفظ على الجهاز'):choose(lang,'Storage unavailable','التخزين غير متاح');};return b;
+  }
+  function reading(index,item,lang,ref,onSave) {
     const row=make('div','fathers-reading'), a=index.authors[item.author];
     row.append(make('strong','',choose(lang,a.en,a.ar)),make('small','fathers-kind',scopeLabel(item,lang)),source(index,item,lang));
     if(ref)row.append(make('small','fathers-range',showRange(ref,lang,index)));
@@ -83,24 +87,26 @@
       row.append(make('small','fathers-range',first));
       if(item.refs.length>6){const all=make('details','fathers-allrefs');all.append(make('summary','',choose(lang,'All '+item.refs.length+' references','جميع المراجع ('+item.refs.length+')')),make('p','fathers-range',item.refs.map(r=>showRange(r,lang,index)).join(' · ')));row.append(all);}
     }
+    if(onSave)row.append(saveButton(index,item,lang,onSave));
     return row;
   }
-  function resourceCard(index,item,lang) {
+  function resourceCard(index,item,lang,onSave) {
     const row=make('div','fathers-reading'), a=index.authors[item.author];
     row.append(make('strong','',choose(lang,a.en,a.ar)),source(index,item,lang));
     if(item.books.length)row.append(make('small','fathers-range',choose(lang,'Whole-book resource · not verse-specific','مرجع للسفر بأكمله · ليس تفسيراً لآية بعينها')+' · '+item.books.map(b=>lang==='ar'?index.bookNamesAr?.[b]||b:b).join(' · ')));
     if(item.language)row.append(make('small','fathers-range',item.language==='ar'?'العربية':'English'));
+    if(onSave)row.append(saveButton(index,item,lang,onSave));
     return row;
   }
-  function chapterPanel(index,book,chapter,{lang='en'}={}) {
+  function chapterPanel(index,book,chapter,{lang='en',onSave}={}) {
     const resources=bookResources(index,book,chapter).slice().sort((a,b)=>(a.language===lang?-1:0)-(b.language===lang?-1:0));
     if(!resources.length)return null;
     const box=make('details','fathers-verse fathers-chapter');
     box.append(make('summary','',choose(lang,'Further reading: '+book+' '+chapter,'مراجع إضافية: '+(index.bookNamesAr?.[book]||book)+' '+chapter)),make('p','fathers-help',choose(lang,'Full-book commentaries from the Coptic Orthodox tradition. Open the relevant chapter in the source.','تفاسير للسفر من التقليد القبطي الأرثوذكسي. افتح الأصحاح المطلوب في المصدر.')));
-    for(const item of resources)box.append(resourceCard(index,item,lang));
+    for(const item of resources)box.append(resourceCard(index,item,lang,onSave));
     return box;
   }
-  function versePanel(index,ref,{lang='en'}={}) {
+  function versePanel(index,ref,{lang='en',onSave}={}) {
     const m=match(index,ref.book,ref.chapter,ref.verse);
     if(!m.entries.length&&!m.readings.length)return null;
     const details=make('details','fathers-verse');
@@ -109,7 +115,7 @@
     let built=false;
     function populate() {
       if(built||!details.open)return;built=true;
-      for(const e of m.entries)details.append(card(index,e.item,lang,e.ref));
+      for(const e of m.entries)details.append(card(index,e.item,lang,e.ref,onSave));
       const groups=[
         ['passage','Historical commentary covering this passage','تفاسير تاريخية تتناول هذا المقطع','These ranges may mark the opening verse of a homily.','قد تشير هذه المراجع إلى الآية التي تبدأ بها العظة.'],
         ['citation','Scripture references in historical works','استشهادات كتابية في مؤلفات تاريخية','References are indexed from the historical English edition; the linked work may cite or allude to this verse rather than explain it directly.','مراجع من الطبعة الإنجليزية التاريخية؛ قد يستشهد النص بالآية دون أن يفسّرها مباشرةً.'],
@@ -118,20 +124,20 @@
       for(const [scope,en,ar,helpEn,helpAr] of groups) {
         const matches=m.readings.filter(e=>(e.item.scope||'passage')===scope);if(!matches.length)continue;
         const group=make('div','fathers-readings');group.append(make('h4','',choose(lang,en,ar)),make('p','fathers-help',choose(lang,helpEn,helpAr)));
-        for(const e of matches)group.append(reading(index,e.item,lang,e.ref));details.append(group);
+        for(const e of matches)group.append(reading(index,e.item,lang,e.ref,onSave));details.append(group);
       }
       details.append(link('/reader/#/fathers',choose(lang,'Browse all Fathers’ sayings','تصفّح جميع أقوال الآباء'),false));
     }
     details.addEventListener('toggle',populate);
     return details;
   }
-  function renderLibrary(index,{lang='en'}={}) {
+  function renderLibrary(index,{lang='en',onSave}={}) {
     const box=make('section','fathers-library');box.dir=lang==='ar'?'rtl':'ltr';
     const sub=make('p','fathers-help',choose(lang,'Teachings from the Desert Fathers, Church Fathers and modern Oriental Orthodox writers, with links to books, historical commentaries and sermons. The English and Arabic summaries are study aids, not official translations. Video descriptions are not transcripts.','تعاليم من آباء البرية وآباء الكنيسة وكتّاب الكنائس الأرثوذكسية الشرقية، مع روابط إلى الكتب والتفاسير والعظات. الملخصات بالإنجليزية والعربية للمساعدة على الدراسة وليست ترجمات معتمدة. أوصاف الفيديو ليست تفريغاً للعظات.'));
     box.append(sub);
     const today=new Date(), day=Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())/86400000;
-    const daily=index.entries[((day%index.entries.length)+index.entries.length)%index.entries.length];
-    const dailyBox=make('div','fathers-daily');dailyBox.append(make('h2','',choose(lang,'A saying for today','قول اليوم')),card(index,daily,lang));box.append(dailyBox);
+    const dailyEntries=index.entries.filter(e=>e.kind!=='historical');const daily=dailyEntries[((day%dailyEntries.length)+dailyEntries.length)%dailyEntries.length]||index.entries[0];
+    const dailyBox=make('div','fathers-daily');dailyBox.append(make('h2','',choose(lang,'A saying for today','قول اليوم')),card(index,daily,lang,null,onSave));box.append(dailyBox);
     const controls=make('div','fathers-controls'), q=make('input',''), dropdown=make('select','');
     q.type='search';q.placeholder=choose(lang,'Search sayings, Scripture, topics or authors','ابحث في الأقوال أو الآيات أو المواضيع أو الآباء');q.setAttribute('aria-label',q.placeholder);
     dropdown.setAttribute('aria-label',choose(lang,'Filter by author','تصفية حسب الأب'));
@@ -161,7 +167,7 @@
       list.replaceChildren();
       if(mode==='readings')list.append(make('p','fathers-help',choose(lang,'Read historical sources and watch listed sermons at their original publishers. Citations and homily openings are distinguished from direct verse commentary.','اقرأ المصادر التاريخية وشاهد العظات في مواقع ناشريها. الاستشهادات وبدايات العظات تختلف عن التفسير المباشر للآية.')));
       if(mode==='resources')list.append(make('p','fathers-help',choose(lang,'Full books and reading resources remain at their publishers; select the relevant chapter or section.','الكتب والمراجع الكاملة في مواقع ناشريها؛ اختر الأصحاح أو القسم المطلوب.')));
-      for(const x of results.slice(0,limit))list.append(mode==='entries'?card(index,x,lang):mode==='resources'?resourceCard(index,x,lang):reading(index,x,lang));
+      for(const x of results.slice(0,limit))list.append(mode==='entries'?card(index,x,lang,null,onSave):mode==='resources'?resourceCard(index,x,lang,onSave):reading(index,x,lang,null,onSave));
       if(!results.length)list.append(make('p','fathers-help',choose(lang,'No matching sources yet.','لا توجد مصادر مطابقة حتى الآن.')));
       if(results.length>limit){const more=make('button','fathers-more',choose(lang,'Show more','عرض المزيد'));more.type='button';more.onclick=()=>{limit+=30;update(false);};list.append(more);}
     }
