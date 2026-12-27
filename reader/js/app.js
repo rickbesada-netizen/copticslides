@@ -136,7 +136,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = 'b30752435f';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = 'study1-20261227';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   // The supplied Al-Asas book is a separate, attributed source. A failed or
   // unavailable source download must not remove any existing prayer text.
@@ -1852,6 +1852,53 @@
     LIB.docs[id] = meta;
     return { meta, sec: { id, title, rows } };
   }
+  // Integrated Scripture-study features; all data uses Coptic Slides' own texts
+  // and calendar. Personal notes and collections never go to the director database.
+  async function studyBible(book, language) {
+    if (language === 'ar') return arBibleBook(bibleFile(book));
+    if (language === 'web') {
+      const file='data/bible-en/'+bibleFile(book).replace(/ /g,'_')+'.json';
+      return getJSON(file).catch(()=>null);
+    }
+    return enBibleBook(bibleFile(book));
+  }
+  function studyOptions(fathers) {
+    return { lang:S.ui, arBooks:BIBLE_AR, fathers,
+      getJSON:path=>getJSON(path).catch(e=>{cache.delete(path);throw e;}),
+      loadBible:studyBible,
+      openReading:openStudyReading,
+      async dailyVerse() {
+        const R=await readingsFor(nowJDN()), gospel=R.liturgy?.gospel;
+        if (!gospel||R.pascha||R.missing) return null;
+        const v=verseList(gospel.ref.split(/[&;]/)[0])[0];
+        return v?{book:gospel.book,chapter:v[0],verse:v[1]}:null;
+      }
+    };
+  }
+  // Reverse Katameros lookup: find a date in the selected Coptic year which really
+  // selects that assignment. A fixed date can be overridden by a greater occasion.
+  async function openStudyReading(item) {
+    const cur=nowJDN(), y=CopticCal.jdnToCoptic(cur).y, start=CopticCal.copticToJDN(y,1,1), end=CopticCal.copticToJDN(y+1,1,1);
+    const match=async j=>{const R=await readingsFor(j), p=R[item.service]?.[item.part];return !R.pascha&&!R.missing&&p&&BibleStudy.cleanBook(p.book)===item.book&&p.ref===item.spec;};
+    let j=null;
+    if(item.kind==='fixed'){
+      const [m,d]=item.key.split('-').map(Number), candidate=CopticCal.copticToJDN(y,m,d), c=CopticCal.jdnToCoptic(candidate);
+      if(c.m===m&&c.d===d&&await match(candidate))j=candidate;
+    }else{
+      // Scan the actual date calculation rather than deriving an incorrect Sunday
+      // when the date coincides with a feast, Holy Week or the monthly 29th.
+      const candidates=[];
+      for(let n=start;n<end;n++) if((n+1)%7===0||item.key==='ascension'||item.key.startsWith('feast:'))candidates.push(n);
+      for(const n of candidates) if(await match(n)){j=n;break;}
+    }
+    if(j==null)return false;
+    S.fixedJdn=j;save();go('#/occasion-readings');return true;
+  }
+  async function viewStudyNotebook() {
+    current={id:null,rows:[],cols:[]};setBar('',{});
+    navPage(masthead(true),navPanel(S.ui==='ar'?'دفتر دراسة الكتاب المقدس':'Bible study notebook','#/bible',BibleStudy.notebook(studyOptions(null))));
+  }
+
   async function viewBible(book) {
     await library();
     setBar('', {});
@@ -1861,11 +1908,12 @@
       const own = el('div', { class: 'bibleown' },
         el('p', { class: 'note', style: 'text-align:start' }, S.ui === 'ar' ? 'الإنجليزية: ترجمة الملك جيمس الجديدة (NKJV)، العربية: فاندايك.' : 'New King James Version (NKJV) is the default English Bible for all 66 books and Scripture-based daily readings. The existing Arabic Van Dyck text is unchanged.'),
         el('p',{class:'note',style:'text-align:start'},S.ui==='ar'?'للدراسة الشخصية، استخدم ملاحظات الكتاب المقدس.':'The additional Coptic Orthodox books remain listed; unavailable texts are not substituted.'),
-        el('a',{class:'btn',href:'/bible/native/'},S.ui==='ar'?'ملاحظات الدراسة':'Bible study notes'),
+        el('a',{class:'btn',href:'#/study'},S.ui==='ar'?'دفتر الدراسة':'My study notebook'),
+        el('a',{class:'btn',href:'/bible/native/'},S.ui==='ar'?'ملاحظات الأصحاحات القديمة':'Legacy chapter notes'),
         el('a',{class:'btn',href:'#/fathers'},S.ui==='ar'?'أقوال الآباء وتفاسير الكتاب المقدس':'Fathers’ sayings and Bible commentary'),
         el('p',{class:'note',style:'text-align:start'},NKJV_CREDIT));
       const links = el('div', { class: 'links' }, BIBLE_BOOKS.map(b => el('a', { href: '#/bible/' + encodeURIComponent(b), class: BIBLE_AR[b] && !['Tobit', 'Judith', 'Wisdom', 'Sirach', 'Baruch'].includes(b) ? '' : 'dim' }, S.ui === 'ar' ? BIBLE_AR[b] || b : b)));
-      navPage(masthead(true), navPanel(t('cat_bible'), '#/', el('div', {}, own, el('div', { class: 'plist' }, el('div', { class: 'side' }, el('div', { class: 'art', html: iconOf('bible') })), links))));
+      navPage(masthead(true), navPanel(t('cat_bible'), '#/', el('div', {}, own, BibleStudy.home(studyOptions(null)), el('div', { class: 'plist' }, el('div', { class: 'side' }, el('div', { class: 'art', html: iconOf('bible') })), links))));
       return;
     }
     const items = [];
@@ -1915,7 +1963,7 @@
     try {
       const index = await loadFathers();
       if (!location.hash.startsWith('#/fathers')) return;
-      navPage(masthead(true),navPanel(S.ui==='ar'?'أقوال الآباء':'Sayings of the Fathers','#/',Patristics.renderLibrary(index,{lang:S.ui})));
+      navPage(masthead(true),navPanel(S.ui==='ar'?'أقوال الآباء':'Sayings of the Fathers','#/',Patristics.renderLibrary(index,{lang:S.ui,onSave:(item,author)=>BibleStudy.saveSource(item,author)})));
     } catch (e) {
       console.warn('Fathers catalogue unavailable',e);
       if(location.hash.startsWith('#/fathers')) navPage(masthead(true),navPanel(S.ui==='ar'?'أقوال الآباء':'Sayings of the Fathers','#/',el('p',{class:'empty'},S.ui==='ar'?'تعذر تحميل الأقوال. حاول مرة أخرى عند الاتصال بالإنترنت.':'The catalogue could not be loaded. Please try again when connected.')));
@@ -1942,12 +1990,13 @@
     if (id === 'rd-l-synax') { let skip = false; res.sec.rows = res.sec.rows.filter(r => { if (r.kind === 'heading') skip = /^Paralex\b|Mohayar/i.test(r.en || ''); return !skip; }); }
     if (!isStaticText) await translateRows(res.sec.rows);
     const arr = arrangeSections(id, res.sec.rows);
-    const showFathers = /^(bible:|rd-)/.test(id) && arr.rows.some(r=>r.bibleRef);
+    const showFathers = arr.rows.some(r=>r.bibleRef);
     const fathers = showFathers ? await loadFathers().catch(()=>null) : null;
     current = { id, title: res.sec.title, rows: prepareRows(arr.rows), cols: [], node: nodeOfDoc(id), today: today.info, blocks: arr.blocks.slice(1).map(b => b.k), fathers };
     setBar(tt(res.sec.title), { back: true, doc: true });
     updateBookmarkIcon();
     try { localStorage.setItem('lr.last', '#/doc/' + id); } catch (e) { /* ignore */ }
+    if (/^bible:/.test(id)) BibleStudy.rememberChapter(current.rows.find(r=>r.bibleRef)?.bibleRef);
     renderDoc();
     buildToc();
     if (rowFocus != null) {
@@ -2037,10 +2086,7 @@
         });
         alignHymnLines(row, r, own, stack);
       } else if (!r.img) continue;
-      if (r.bibleRef && current.fathers) {
-        const teaching = Patristics.versePanel(current.fathers,r.bibleRef,{lang:S.ui});
-        if (teaching) row.append(teaching);
-      }
+      if (r.bibleRef) row.append(BibleStudy.verseTools(r,row,studyOptions(current.fathers)));
       frag.append(row);
     }
     list.append(frag);
@@ -2072,7 +2118,8 @@
         const panel=Patristics.chapterPanel(current.fathers,book,chapter,{lang:S.ui});if(panel)studySources.push(panel);
       }
     }
-    view.replaceChildren(head, ...(db ? [db] : []), ...studySources, container, notes.length ? el('p', { class: 'note' }, notes.join(' ')) : '', pager);
+    const studyBar = /^bible:/.test(current.id) ? BibleStudy.chapterToolbar(rows,studyOptions(current.fathers)) : null;
+    view.replaceChildren(head, ...(db ? [db] : []), ...(studyBar?[studyBar]:[]), ...studySources, container, notes.length ? el('p', { class: 'note' }, notes.join(' ')) : '', pager);
     if (/^(?:catalog-)?song-\d+$/.test(current.id)) {
       try {
         const saved=JSON.parse(localStorage.getItem('praise-private-slides') || '{}');
@@ -2284,7 +2331,12 @@
     view.replaceChildren(form, out);
     if (!q) { input.focus(); return; }
     out.append(el('div', { class: 'empty' }, t('loading')));
+    const fatherIndex=await loadFathers().catch(()=>null);
+    if(!view.contains(out))return;
+    const studyResults=BibleStudy.searchPanel(q,studyOptions(fatherIndex));
+    form.after(studyResults);
     const idx = await buildIndex();
+    if(!view.contains(out))return;
     const isAr = /[؀-ۿ]/.test(q), isCop = /[Ⲁ-⳿Ϣ-ϯ]/.test(q);
     const nq = isAr ? normAr(q) : isCop ? normCop(q) : auEnglish(q).toLowerCase();
     const hits = [];
@@ -2295,8 +2347,8 @@
       if (k >= 0) { hits.push([e, k, needle.length]); if (hits.length >= 300) break; }
     }
     out.replaceChildren();
-    if (!hits.length) { out.append(el('div', { class: 'empty' }, t('noResults'))); return; }
-    out.append(el('p', { class: 'note', style: 'text-align:start' }, `${t('resultsFor')} “${q}”: ${hits.length}${hits.length >= 300 ? '+' : ''}`));
+    if (!hits.length) { out.append(el('div', { class: 'empty' }, S.ui==='ar'?'لا توجد نتائج في كتاب الخدمات.':'No matching liturgical texts.')); return; }
+    out.append(el('p', { class: 'note', style: 'text-align:start' }, `${S.ui==='ar'?'نصوص الخدمات':'Liturgical texts'} · ${t('resultsFor')} “${q}”: ${hits.length}${hits.length >= 300 ? '+' : ''}`));
     for (const [e, k, len] of hits) {
       const src = isAr ? e.ar : isCop ? e.cop : e.en;
       const a = Math.max(0, k - 70), z = Math.min(src.length, k + len + 110);
@@ -2615,6 +2667,7 @@
   // ------------------------------------------------------------------ routing
   function go(h) { if (location.hash === h) route(); else location.hash = h; }
   async function route() {
+    BibleStudy.stopSpeech();
     closeAll();
     if ($('#present').classList.contains('on') && !location.hash.startsWith('#/doc/')) presentClose();
     const h = location.hash || '#/';
@@ -2626,6 +2679,7 @@
       else if (p[0] === 'cat') await viewNode(p[1]);
       else if (p[0] === 'bible') await viewBible(p[1] ? decodeURIComponent(p[1]) : null);
       else if (p[0] === 'fathers') await viewFathers();
+      else if (p[0] === 'study') await viewStudyNotebook();
       else if (p[0] === 'doc') { const m = /(?:^|&)r=(\d+)/.exec(query || ''), v = /(?:^|&)v=(\d+)/.exec(query || ''); await viewDoc(decodeURIComponent(p[1]), m ? +m[1] : null, v ? +v[1] : null); }
       else if (p[0] === 'search') await viewSearch(decodeURIComponent(p[1] || ''));
       else if (p[0] === 'date') viewDate();
