@@ -1674,91 +1674,91 @@
           "Then continue with the following:"
         ],
         [
-          70,
+          72,
           "VERSES OF THE CYMBALS"
         ],
         [
-          101,
+          103,
           "EVENING & SATURDAY MORNING INCENSE:"
         ],
         [
-          129,
+          131,
           "MORNING INCENSE"
         ],
         [
-          130,
+          132,
           "(Except Saturdays) PRIEST:"
         ],
         [
-          146,
+          148,
           "On Weekdays (except fast days) & when the oblations are not present:"
         ],
         [
-          179,
+          181,
           "THE GLORIA"
         ],
         [
-          180,
+          182,
           "[Morning Incense]"
         ],
         [
-          184,
+          186,
           "[Evening Incense]"
         ],
         [
-          190,
+          192,
           "THE TRISAGION"
         ],
         [
-          198,
+          200,
           "HAIL TO YOU"
         ],
         [
-          201,
+          203,
           "HAIL TO YOU"
         ],
         [
-          205,
+          211,
           "INTRODUCTION TO THE CREED"
         ],
         [
-          229,
+          235,
           "LITANY OF THE GOSPEL"
         ],
         [
-          258,
+          264,
           "THE GOSPEL"
         ],
         [
-          283,
+          289,
           "(Concluding Prayer: Page 97)"
         ],
         [
-          284,
+          290,
           "THE THREE MAJOR LITANIES"
         ],
         [
-          360,
+          366,
           "PRIEST : [Concluding Prayer]"
         ],
         [
-          371,
+          377,
           "CONCLUDING PRAYER"
         ],
         [
-          372,
+          378,
           "Introduction:"
         ],
         [
-          376,
+          382,
           "Standard verse: (For seasonal verses, see page 401)"
         ],
         [
-          378,
+          384,
           "Conclude with:"
         ],
         [
-          380,
+          386,
           "** If a Pope, Metropolitan or Bishop is present, the following verses are sung:"
         ]
       ]
@@ -1792,123 +1792,123 @@
           "SAINT JOHN THE BELOVED’S DOXOLOGY"
         ],
         [
-          38,
+          40,
           "APOSTLES DOXOLOGY"
         ],
         [
-          45,
+          47,
           "SAINT MARK’S DOXOLOGY"
         ],
         [
-          52,
+          54,
           "SAINT GEORGE’S DOXOLOGY"
         ],
         [
-          65,
+          67,
           "SAINT DEMIANA’S DOXOLOGY"
         ],
         [
-          74,
+          76,
           "SAINT ATHANASIUS’ DOXOLOGY"
         ],
         [
-          83,
+          85,
           "POPE’S COMMEMORATION"
         ],
         [
-          88,
+          90,
           "THE POPE & BISHOP’S DOXOLOGY"
         ],
         [
-          96,
+          98,
           "EXTRA DOXOLOGIES – LAST VERSES ONLY"
         ],
         [
-          97,
+          99,
           "Archangel Michael:"
         ],
         [
-          99,
+          101,
           "Archangel Gabriel:"
         ],
         [
-          101,
+          103,
           "Archangel Rafael:"
         ],
         [
-          104,
+          106,
           "Archangel Souriel:"
         ],
         [
-          107,
+          109,
           "The four incorporeal creatures:"
         ],
         [
-          110,
+          112,
           "The twenty four priests:"
         ],
         [
-          113,
+          115,
           "Saint John the baptist:"
         ],
         [
-          116,
+          118,
           "Saint Peter & Saint Paul:"
         ],
         [
-          119,
+          121,
           "Any apostle:"
         ],
         [
-          121,
+          123,
           "Saint Stephen:"
         ],
         [
-          123,
+          125,
           "Saint Theodore:"
         ],
         [
-          126,
+          128,
           "Saint Philopateer Mercorious:"
         ],
         [
-          129,
+          131,
           "Saint Marina:"
         ],
         [
-          132,
+          134,
           "Saint Anthony & Saint Pavle:"
         ],
         [
-          135,
+          137,
           "Saint Paul the hermit:"
         ],
         [
-          138,
+          140,
           "Saint Shenouda the Archmandrite:"
         ],
         [
-          141,
+          143,
           "Saint Bishoy & Saint Paul of Tammouh:"
         ],
         [
-          144,
+          146,
           "Saint Maximous & Saint Dometious:"
         ],
         [
-          147,
+          149,
           "Saint Samel the Confessor:"
         ],
         [
-          150,
+          152,
           "Saint Takla Himanot:"
         ],
         [
-          153,
+          155,
           "Saint Abraam:"
         ],
         [
-          156,
+          158,
           "DOXOLOGIES CONCLUSION"
         ]
       ]
@@ -7863,7 +7863,7 @@
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
       "start": 0,
-      "end": 101,
+      "end": 103,
       "title": {
         "en": "Prayer of Thanksgiving & Verses of the Cymbals",
         "ar": "صلاة الشكر وأرباع الناقوس",
@@ -7887,7 +7887,7 @@
           "Then continue with the following:"
         ],
         [
-          70,
+          72,
           "VERSES OF THE CYMBALS"
         ]
       ]
@@ -7895,8 +7895,8 @@
     "dc-offering-of-incense-vespers-matins@eve": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 101,
-      "end": 129,
+      "start": 103,
+      "end": 131,
       "title": {
         "en": "Litanies of the Evening Incense",
         "ar": "أواشي رفع بخور عشية",
@@ -7912,8 +7912,8 @@
     "dc-offering-of-incense-vespers-matins@morn": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 129,
-      "end": 179,
+      "start": 131,
+      "end": 181,
       "title": {
         "en": "Litanies of the Morning Incense",
         "ar": "أواشي رفع بخور باكر",
@@ -7937,8 +7937,8 @@
     "dc-offering-of-incense-vespers-matins@gloria": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 179,
-      "end": 205,
+      "start": 181,
+      "end": 211,
       "title": {
         "en": "The Gloria, Trisagion & Hail to You",
         "ar": "تسبحة الملائكة والثلاث تقديسات",
@@ -7974,8 +7974,8 @@
     "dc-offering-of-incense-vespers-matins@gospel": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 205,
-      "end": 284,
+      "start": 211,
+      "end": 290,
       "title": {
         "en": "The Creed, Litany of the Gospel & Gospel",
         "ar": "قانون الإيمان والإنجيل",
@@ -8003,8 +8003,8 @@
     "dc-offering-of-incense-vespers-matins@major": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 284,
-      "end": 360,
+      "start": 290,
+      "end": 366,
       "title": {
         "en": "The Three Major Litanies",
         "ar": "الأواشي الكبار",
@@ -8020,7 +8020,7 @@
     "dc-offering-of-incense-vespers-matins@conclusion": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 360,
+      "start": 366,
       "end": null,
       "title": {
         "en": "Concluding Prayer",
@@ -8233,7 +8233,7 @@
       "file": "deacon.json",
       "parent": "dc-basil-deacon",
       "start": 163,
-      "end": 189,
+      "end": 191,
       "title": {
         "en": "Acts and Saint Commemorations",
         "ar": "الإبركسيس وتذكارات القديسين",
@@ -8241,23 +8241,23 @@
       },
       "heads": [
         [
-          4,
+          6,
           "THE ACTS"
         ],
         [
-          5,
+          7,
           "Introduction:"
         ],
         [
-          9,
+          11,
           "Response:"
         ],
         [
-          13,
+          15,
           "APEKRAN"
         ],
         [
-          17,
+          19,
           "The following Saints/Popes and their titles may be used :"
         ]
       ]
@@ -8265,8 +8265,8 @@
     "basil-reading-sections-161": {
       "file": "deacon.json",
       "parent": "dc-basil-deacon",
-      "start": 189,
-      "end": 195,
+      "start": 191,
+      "end": 197,
       "title": {
         "en": "Trisagion",
         "ar": "الثلاث تقديسات",
@@ -8282,8 +8282,8 @@
     "basil-reading-sections-166": {
       "file": "deacon.json",
       "parent": "dc-basil-deacon",
-      "start": 195,
-      "end": 226,
+      "start": 197,
+      "end": 228,
       "title": {
         "en": "Litany of the Gospel",
         "ar": "أوشية الإنجيل",
@@ -8299,8 +8299,8 @@
     "basil-reading-sections-192": {
       "file": "deacon.json",
       "parent": "dc-basil-deacon",
-      "start": 226,
-      "end": 259,
+      "start": 228,
+      "end": 261,
       "title": {
         "en": "Gospel and Response",
         "ar": "الإنجيل والمرد",
@@ -8320,8 +8320,8 @@
     "basil-reading-sections-223": {
       "file": "deacon.json",
       "parent": "dc-basil-deacon",
-      "start": 259,
-      "end": 334,
+      "start": 261,
+      "end": 336,
       "title": {
         "en": "Three Major Litanies",
         "ar": "الأواشي الثلاث الكبار",
@@ -8376,7 +8376,7 @@
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
       "start": 40,
-      "end": 101,
+      "end": 103,
       "title": {
         "en": "Verses of the Cymbals — Watos and Adam",
         "ar": "أرباع الناقوس",
@@ -8400,7 +8400,7 @@
           "Then continue with the following:"
         ],
         [
-          30,
+          32,
           "VERSES OF THE CYMBALS"
         ]
       ]
@@ -8408,8 +8408,8 @@
     "incense-prayer-sections-89": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 101,
-      "end": 129,
+      "start": 103,
+      "end": 131,
       "title": {
         "en": "Evening and Saturday Morning Litanies",
         "ar": "أواشي العشية وباكر السبت",
@@ -8425,8 +8425,8 @@
     "incense-prayer-sections-108": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 129,
-      "end": 179,
+      "start": 131,
+      "end": 181,
       "title": {
         "en": "Morning Incense Litanies",
         "ar": "أواشي بخور باكر",
@@ -8450,8 +8450,8 @@
     "incense-prayer-sections-145": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 179,
-      "end": 205,
+      "start": 181,
+      "end": 211,
       "title": {
         "en": "Gloria and Trisagion",
         "ar": "الذكصولوجية والثلاث تقديسات",
@@ -8487,8 +8487,8 @@
     "incense-prayer-sections-165": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 205,
-      "end": 229,
+      "start": 211,
+      "end": 235,
       "title": {
         "en": "Introduction to the Creed and Creed",
         "ar": "مقدمة قانون الإيمان",
@@ -8504,8 +8504,8 @@
     "incense-prayer-sections-189": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 229,
-      "end": 258,
+      "start": 235,
+      "end": 264,
       "title": {
         "en": "Litany of the Gospel",
         "ar": "أوشية الإنجيل",
@@ -8521,8 +8521,8 @@
     "incense-prayer-sections-215": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 258,
-      "end": 284,
+      "start": 264,
+      "end": 290,
       "title": {
         "en": "Gospel",
         "ar": "الإنجيل",
@@ -8542,8 +8542,8 @@
     "incense-prayer-sections-240": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 284,
-      "end": 360,
+      "start": 290,
+      "end": 366,
       "title": {
         "en": "Three Major Litanies",
         "ar": "الأواشي الثلاث الكبار",
@@ -8559,8 +8559,8 @@
     "incense-prayer-sections-308": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 371,
-      "end": 409,
+      "start": 377,
+      "end": 415,
       "title": {
         "en": "Concluding Prayer and Hierarch Responses",
         "ar": "صلاة الختام",
@@ -8627,7 +8627,7 @@
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
       "start": 50,
-      "end": 101,
+      "end": 103,
       "title": {
         "en": "Common continuation",
         "ar": "التكملة المشتركة",
@@ -8639,7 +8639,7 @@
           "Then continue with the following:"
         ],
         [
-          20,
+          22,
           "VERSES OF THE CYMBALS"
         ]
       ]
@@ -8647,8 +8647,8 @@
     "hierarch-responses-308": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 371,
-      "end": 380,
+      "start": 377,
+      "end": 386,
       "title": {
         "en": "Standard conclusion",
         "ar": "الختام المعتاد",
@@ -8676,8 +8676,8 @@
     "hierarch-responses-316": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 380,
-      "end": 387,
+      "start": 386,
+      "end": 393,
       "title": {
         "en": "When a Pope, Metropolitan or Bishop is present",
         "ar": "بحضور البابا أو المطران أو الأسقف",
@@ -8693,8 +8693,8 @@
     "hierarch-responses-323": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 387,
-      "end": 409,
+      "start": 393,
+      "end": 415,
       "title": {
         "en": "Final priest and congregation prayers",
         "ar": "صلوات الختام",
@@ -8768,8 +8768,8 @@
     "creation-litany-incense": {
       "file": "deacon.json",
       "parent": "dc-offering-of-incense-vespers-matins",
-      "start": 317,
-      "end": 331,
+      "start": 323,
+      "end": 337,
       "title": {
         "en": "Litany of creation — Offering of Incense",
         "ar": "أوشية الخليقة — رفع البخور",
@@ -8821,7 +8821,12 @@
       "title": {
         "en": "Virgin Mary — Morning"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "THE VIRGIN’S DOXOLOGY (For Morning Incense)"
+        ]
+      ]
     },
     "saint-doxologies-13": {
       "file": "deacon.json",
@@ -8831,7 +8836,12 @@
       "title": {
         "en": "Virgin Mary — Evening"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "THE VIRGIN’S DOXOLOGY (For Evening Incense)"
+        ]
+      ]
     },
     "saint-doxologies-20": {
       "file": "deacon.json",
@@ -8841,307 +8851,462 @@
       "title": {
         "en": "Heavenly Hosts"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "HEAVENLY HOST’S DOXOLOGY"
+        ]
+      ]
     },
     "saint-doxologies-31": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
       "start": 31,
-      "end": 38,
+      "end": 40,
       "title": {
         "en": "St John the Beloved"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "SAINT JOHN THE BELOVED’S DOXOLOGY"
+        ]
+      ]
     },
     "saint-doxologies-38": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 38,
-      "end": 45,
+      "start": 40,
+      "end": 47,
       "title": {
         "en": "Apostles"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "APOSTLES DOXOLOGY"
+        ]
+      ]
     },
     "saint-doxologies-45": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 45,
-      "end": 52,
+      "start": 47,
+      "end": 54,
       "title": {
         "en": "St Mark"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "SAINT MARK’S DOXOLOGY"
+        ]
+      ]
     },
     "saint-doxologies-52": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 52,
-      "end": 65,
+      "start": 54,
+      "end": 67,
       "title": {
         "en": "St George"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "SAINT GEORGE’S DOXOLOGY"
+        ]
+      ]
     },
     "saint-doxologies-65": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 65,
-      "end": 74,
+      "start": 67,
+      "end": 76,
       "title": {
         "en": "St Demiana"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "SAINT DEMIANA’S DOXOLOGY"
+        ]
+      ]
     },
     "saint-doxologies-74": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 74,
-      "end": 83,
+      "start": 76,
+      "end": 85,
       "title": {
         "en": "St Athanasius"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "SAINT ATHANASIUS’ DOXOLOGY"
+        ]
+      ]
     },
     "saint-doxologies-83": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 83,
-      "end": 88,
+      "start": 85,
+      "end": 90,
       "title": {
         "en": "Pope's Commemoration"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "POPE’S COMMEMORATION"
+        ]
+      ]
     },
     "saint-doxologies-88": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 88,
-      "end": 96,
+      "start": 90,
+      "end": 98,
       "title": {
         "en": "Pope and Bishop"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "THE POPE & BISHOP’S DOXOLOGY"
+        ]
+      ]
     },
     "saint-doxologies-97": {
-      "file": "deacon.json",
-      "parent": "dc-doxologies",
-      "start": 97,
-      "end": 99,
-      "title": {
-        "en": "Archangel Michael — final verse"
-      },
-      "heads": []
-    },
-    "saint-doxologies-99": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
       "start": 99,
       "end": 101,
       "title": {
+        "en": "Archangel Michael — final verse"
+      },
+      "heads": [
+        [
+          0,
+          "Archangel Michael:"
+        ]
+      ]
+    },
+    "saint-doxologies-99": {
+      "file": "deacon.json",
+      "parent": "dc-doxologies",
+      "start": 101,
+      "end": 103,
+      "title": {
         "en": "Archangel Gabriel — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Archangel Gabriel:"
+        ]
+      ]
     },
     "saint-doxologies-101": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 101,
-      "end": 104,
+      "start": 103,
+      "end": 106,
       "title": {
         "en": "Archangel Raphael — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Archangel Rafael:"
+        ]
+      ]
     },
     "saint-doxologies-104": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 104,
-      "end": 107,
+      "start": 106,
+      "end": 109,
       "title": {
         "en": "Archangel Souriel — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Archangel Souriel:"
+        ]
+      ]
     },
     "saint-doxologies-107": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 107,
-      "end": 110,
+      "start": 109,
+      "end": 112,
       "title": {
         "en": "Four incorporeal creatures — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "The four incorporeal creatures:"
+        ]
+      ]
     },
     "saint-doxologies-110": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 110,
-      "end": 113,
+      "start": 112,
+      "end": 115,
       "title": {
         "en": "Twenty-four priests — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "The twenty four priests:"
+        ]
+      ]
     },
     "saint-doxologies-113": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 113,
-      "end": 116,
+      "start": 115,
+      "end": 118,
       "title": {
         "en": "St John the Baptist — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint John the baptist:"
+        ]
+      ]
     },
     "saint-doxologies-116": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 116,
-      "end": 119,
+      "start": 118,
+      "end": 121,
       "title": {
         "en": "St Peter and St Paul — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Peter & Saint Paul:"
+        ]
+      ]
     },
     "saint-doxologies-119": {
-      "file": "deacon.json",
-      "parent": "dc-doxologies",
-      "start": 119,
-      "end": 121,
-      "title": {
-        "en": "Any apostle — final verse"
-      },
-      "heads": []
-    },
-    "saint-doxologies-121": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
       "start": 121,
       "end": 123,
       "title": {
+        "en": "Any apostle — final verse"
+      },
+      "heads": [
+        [
+          0,
+          "Any apostle:"
+        ]
+      ]
+    },
+    "saint-doxologies-121": {
+      "file": "deacon.json",
+      "parent": "dc-doxologies",
+      "start": 123,
+      "end": 125,
+      "title": {
         "en": "St Stephen — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Stephen:"
+        ]
+      ]
     },
     "saint-doxologies-123": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 123,
-      "end": 126,
+      "start": 125,
+      "end": 128,
       "title": {
         "en": "St Theodore — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Theodore:"
+        ]
+      ]
     },
     "saint-doxologies-126": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 126,
-      "end": 129,
+      "start": 128,
+      "end": 131,
       "title": {
         "en": "St Philopateer Mercurius — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Philopateer Mercorious:"
+        ]
+      ]
     },
     "saint-doxologies-129": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 129,
-      "end": 132,
+      "start": 131,
+      "end": 134,
       "title": {
         "en": "St Marina — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Marina:"
+        ]
+      ]
     },
     "saint-doxologies-132": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 132,
-      "end": 135,
+      "start": 134,
+      "end": 137,
       "title": {
         "en": "St Anthony and St Pavle — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Anthony & Saint Pavle:"
+        ]
+      ]
     },
     "saint-doxologies-135": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 135,
-      "end": 138,
+      "start": 137,
+      "end": 140,
       "title": {
         "en": "St Paul the Hermit — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Paul the hermit:"
+        ]
+      ]
     },
     "saint-doxologies-138": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 138,
-      "end": 141,
+      "start": 140,
+      "end": 143,
       "title": {
         "en": "St Shenouda — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Shenouda the Archmandrite:"
+        ]
+      ]
     },
     "saint-doxologies-141": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 141,
-      "end": 144,
+      "start": 143,
+      "end": 146,
       "title": {
         "en": "St Bishoy and St Paul of Tammouh — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Bishoy & Saint Paul of Tammouh:"
+        ]
+      ]
     },
     "saint-doxologies-144": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 144,
-      "end": 147,
+      "start": 146,
+      "end": 149,
       "title": {
         "en": "St Maximos and St Domadios — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Maximous & Saint Dometious:"
+        ]
+      ]
     },
     "saint-doxologies-147": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 147,
-      "end": 150,
+      "start": 149,
+      "end": 152,
       "title": {
         "en": "St Samuel the Confessor — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Samel the Confessor:"
+        ]
+      ]
     },
     "saint-doxologies-150": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 150,
-      "end": 153,
+      "start": 152,
+      "end": 155,
       "title": {
         "en": "St Takla Himanot — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Takla Himanot:"
+        ]
+      ]
     },
     "saint-doxologies-153": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 153,
-      "end": 156,
+      "start": 155,
+      "end": 158,
       "title": {
         "en": "St Abraam — final verse"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "Saint Abraam:"
+        ]
+      ]
     },
     "saint-doxologies-156": {
       "file": "deacon.json",
       "parent": "dc-doxologies",
-      "start": 156,
-      "end": 162,
+      "start": 158,
+      "end": 164,
       "title": {
         "en": "Conclusion"
       },
-      "heads": []
+      "heads": [
+        [
+          0,
+          "DOXOLOGIES CONCLUSION"
+        ]
+      ]
     },
     "seasonal-doxology-list-2": {
       "file": "deacon.json",
