@@ -9715,91 +9715,91 @@
       "file": "pascha/last-friday.json",
       "parent": "last-friday-22",
       "start": 0,
-      "end": 54,
+      "end": 253,
       "title": {
-        "en": "First prayer — the sick",
-        "ar": "الصلاة الأولى — المرضى",
-        "ar_lat": "Es-sala el-oola — el-marda"
+        "en": "First prayer — sick",
+        "ar": "الصلاة الأولى — أوشية المرضى",
+        "ar_lat": "Es-sala el-oola — Awsheyat el-marda"
       },
       "heads": []
     },
     "unction-prayer-54": {
       "file": "pascha/last-friday.json",
       "parent": "last-friday-22",
-      "start": 54,
-      "end": 71,
+      "start": 253,
+      "end": 327,
       "title": {
         "en": "Second prayer — travellers",
-        "ar": "الصلاة الثانية — المسافرون",
-        "ar_lat": "Es-sala eth-thaneya — el-mosaferoon"
+        "ar": "الصلاة الثانية — أوشية المسافرين",
+        "ar_lat": "Es-sala eth-thanya — Awsheyat el-mosafereen"
       },
       "heads": []
     },
     "unction-prayer-71": {
       "file": "pascha/last-friday.json",
       "parent": "last-friday-22",
-      "start": 71,
-      "end": 94,
+      "start": 327,
+      "end": 406,
       "title": {
-        "en": "Third prayer — creation",
-        "ar": "الصلاة الثالثة — الخليقة",
-        "ar_lat": "Es-sala eth-thaletha — el-khaleeqa"
+        "en": "Third prayer — fruits of the earth",
+        "ar": "الصلاة الثالثة — أوشية الأثمار",
+        "ar_lat": "Es-sala eth-thaletha — Awsheyat el-athmar"
       },
       "heads": []
     },
     "unction-prayer-94": {
       "file": "pascha/last-friday.json",
       "parent": "last-friday-22",
-      "start": 94,
-      "end": 113,
+      "start": 406,
+      "end": 482,
       "title": {
-        "en": "Fourth prayer — authorities",
-        "ar": "الصلاة الرابعة — الرؤساء",
-        "ar_lat": "Es-sala er-rabe'a — er-ro'asa'"
+        "en": "Fourth prayer — rulers",
+        "ar": "الصلاة الرابعة — أوشية الرؤساء",
+        "ar_lat": "Es-sala er-rabe'a — Awsheyat er-ro'asa'"
       },
       "heads": []
     },
     "unction-prayer-113": {
       "file": "pascha/last-friday.json",
       "parent": "last-friday-22",
-      "start": 113,
-      "end": 137,
+      "start": 482,
+      "end": 561,
       "title": {
         "en": "Fifth prayer — departed",
-        "ar": "الصلاة الخامسة — الراقدون",
-        "ar_lat": "Es-sala el-khamesa — er-raqedoon"
+        "ar": "الصلاة الخامسة — أوشية الراقدين",
+        "ar_lat": "Es-sala el-khamesa — Awsheyat er-raqedeen"
       },
       "heads": []
     },
     "unction-prayer-137": {
       "file": "pascha/last-friday.json",
       "parent": "last-friday-22",
-      "start": 137,
-      "end": 157,
+      "start": 561,
+      "end": 637,
       "title": {
         "en": "Sixth prayer — oblations",
-        "ar": "الصلاة السادسة — القرابين",
-        "ar_lat": "Es-sala es-sadesa — el-qarabeen"
+        "ar": "الصلاة السادسة — أوشية القرابين",
+        "ar_lat": "Es-sala es-sadesa — Awsheyat el-qarabeen"
       },
       "heads": []
     },
     "unction-prayer-157": {
       "file": "pascha/last-friday.json",
       "parent": "last-friday-22",
-      "start": 157,
-      "end": 178,
+      "start": 637,
+      "end": 714,
       "title": {
         "en": "Seventh prayer — catechumens",
-        "ar": "الصلاة السابعة — الموعوظون",
-        "ar_lat": "Es-sala es-sabe'a — el-maw'oozoon"
+        "ar": "الصلاة السابعة — أوشية الموعوظين",
+        "ar_lat": "Es-sala es-sabe'a — Awsheyat el-maw'oozeen"
       },
       "heads": []
     },
     "unction-prayer-178": {
       "file": "pascha/last-friday.json",
       "parent": "last-friday-22",
-      "start": 178,
-      "end": 181,
+      "start": 714,
+      "end": 720,
       "title": {
         "en": "Anointing and conclusion",
         "ar": "المسحة والختام",
@@ -9811,7 +9811,7 @@
       "file": "pascha/last-friday.json",
       "parent": "last-friday-22",
       "start": 0,
-      "end": 181,
+      "end": 720,
       "title": {
         "en": "Unction — seven prayers and anointing",
         "ar": "القنديل — الصلوات السبع والمسحة",
