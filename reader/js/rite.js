@@ -144,7 +144,7 @@
   /* rows -> rows for the day. 'slot' rows become the day's hymns; the Aspasmos slot is left for the caller (o.adamRows). */
   function apply(rows, D, book, o) {
     const slots = slotsFor(D, book); o = Object.assign({ slots }, o);
-    const out = [], noted = new Set(); let hiddenSaints = 0;
+    const out = [], noted = new Set(); let hiddenSaints = 0, ps150 = null, ps150Index = 0;
     const SL = { 'i:mary': 'mary', 'i:angels': 'angels', 'i:apostles': 'apostles', 'i:mark': 'mark', 'i:martyrs': 'martyrs' };
     const LABEL = { fay: ['After the Hymn of the Censer', 'بعد لحن المجمرة'], catholic: ['Before the Catholic Epistle', 'قبل الكاثوليكون'], acts: ['Before the Praxis', 'قبل الإبركسيس'], actsResp: ['Praxis response', 'مرد الإبركسيس'], tris: ['Trisagion', 'الثلاثة تقديسات'],
       psalm: ['Psalm response', 'مرد المزمور'], gosp: ['Gospel response', 'مرد الإنجيل'], ps150: ['Response between the verses of Psalm 150', 'مرد المزمور ١٥٠'], concl: ['Concluding verse', 'ختام الصلوات'] };
@@ -153,6 +153,9 @@
         if (r0.slot === 'adam') { out.push(...(o.adamRows || [])); continue; }
         const s = SL[r0.slot] || r0.slot, v = slots[s]; if (!v) continue;
         if (LABEL[s]) out.push({ kind: 'rubric', cls: 'pick', en: LABEL[s][0] + ' for ' + v.en + ':', ar: LABEL[s][1] + ' — ' + v.ar + ':' });
+        // The Communion refrain is sung after each Psalm verse, not as a single block before it.
+        // On the monthly 29th (Al-Asas p. 933) cycle Annunciation, Nativity, Resurrection.
+        if (s === 'ps150') { ps150 = v.rows; ps150Index = 0; continue; }
         const times = s === 'tris' ? 3 : 1;
         for (let k = 0; k < times; k++) for (const x of v.rows) out.push(Object.assign({}, x, { en: (x.en || '').replace(/\s*\(x3\)\s*$/, ''), cls: 'forseason' }));
         continue;
@@ -165,6 +168,12 @@
         out.push({ kind: 'rubric', cls: 'pick', en: D.pascha ? 'See the order of the day in the Pascha book:' : 'For today (' + why(D) + '):', ar: D.pascha ? 'راجع ترتيب اليوم في كتاب البصخة:' : 'لهذا اليوم (' + why(D, true) + '):' });
       }
       out.push(substitute(r0, D));
+      if (ps150) {
+        if (!r0.kind && /^(?:[+\-]\s*)?(?:Alleluia\.\s*)?(?:Praise\b|Let everything\b|Glory to the Father\b|Now and (?:ever|forever)\b)/i.test(r0.en || '')) {
+          const v = ps150[ps150Index++ % ps150.length];
+          out.push(Object.assign({},v,{cls:'forseason'}));
+        } else if (r0.kind === 'heading' || (!r0.kind && /hear us and have mercy/i.test(r0.en || ''))) ps150 = null;
+      }
     }
     return { rows: out, hiddenSaints, slots };
   }
