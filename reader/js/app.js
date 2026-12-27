@@ -2418,11 +2418,13 @@
     const hours = [[0, t('midnight')], [15, '3:00 PM'], [16, '4:00 PM'], [17, '5:00 PM'], [18, '6:00 PM'], [19, '7:00 PM'], [20, '8:00 PM']];
     body.append(el('div', { class: 'sh' }, t('general')),
       row(t('dayStart'), t('dayStartHint'), el('select', { onchange: e => { S.dayStart = +e.target.value; save(); rerender(); } }, hours.map(([v, l]) => el('option', { value: v, selected: S.dayStart === v ? true : null }, l)))),
-      row(t('selectDate'), (S.fixedJdn ? gregText(S.fixedJdn) : t('live')), el('a', { class: 'btn', href: '#/date', onclick: closeAll }, t('selectOccasion'))),
       row(t('scripture'), null, el('span', { class: 'badge' }, 'NKJV')),
       el('div', { class: 'sr' }, el('button', { class: 'btn', onclick: () => { S = JSON.parse(JSON.stringify(DEFAULTS)); refresh(); } }, t('reset'))));
     saintSettings(body, row);
     directorSettings(body, row);
+    // the day the services are worked out for comes first
+    body.prepend(row(t('selectDate'), (S.fixedJdn ? gregText(S.fixedJdn) : t('live')), el('a', { class: 'btn', href: '#/date', onclick: closeAll }, t('selectOccasion')),
+      S.fixedJdn ? el('button', { class: 'btn', onclick: () => { S.fixedJdn = null; refresh(); } }, S.ui === 'ar' ? 'العودة إلى اليوم' : 'Back to today') : null));
   }
   function rerender() { if (current.id && location.hash.startsWith('#/doc/')) renderDoc(); else route(); }
 
