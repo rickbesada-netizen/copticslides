@@ -149,3 +149,5 @@ for did, d in lib['docs'].items():
 json.dump(dea, open(D + 'deacon.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 json.dump(lib, open(D + 'library.json', 'w'), ensure_ascii=False, indent=2)
 print('ok')
+# Later correction (user): on the Nativity these hymns are sung after the Synaxarium, before the Mohayar, not after the Praxis.
+# Applied to data/rite.json: seasons.nativity.slots.paralex = actsResp + paralex; actsResp removed.

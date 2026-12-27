@@ -985,7 +985,55 @@
             "ar_lat": "Es-salam lebayt lahm madeena el-anbeya' allati woled feeha el-Maseeh adam eth-thanee."
           }
         ],
-        "actsResp": [
+        "tris": [
+          {
+            "en": "Holy God, Holy Mighty, Holy Immortal, who was born of the virgin, have mercy upon us. (x3)",
+            "cop": "Ⲁⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ: ⲁ̀ⲅⲓⲟⲥ ⲓⲥϣⲉⲣⲟⲥ: ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ ⲟ̀ ⲕ̀ⲡⲁⲣ ⲑⲉⲛⲟ ϫⲉⲛⲉⲧⲏⲥ: ⲉ̀ⲗⲉⲓⲥⲱⲛ ⲉ̀ⲙⲁⲥ. (x3)"
+          }
+        ],
+        "psalm": [
+          {
+            "en": "Alleluia (x2) : Jesus Christ the Son of God was born from the virgin in Bethlehem of Judea according to the prophets’ saying : alleluia (x2).",
+            "cop": "Ⲁⲗ̅ ⲁⲗ̅: Ⲓⲏⲥ̅ Ⲡⲭⲥ̅ ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁⲥⲙⲁⲥϥ ⲛ̀ϫⲉ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ⲛ̀ⲧⲉ ϯⲒⲟⲩⲇⲉⲁ̀: ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲙ̀ ⲡ̀ⲣⲟⲫⲏⲧⲓⲕⲟⲛ: ⲁⲗ̅ ⲁⲗ̅.",
+            "ar": "الليلويا الليلويا يسوع المسيح ابن الله ولدته العذراء في بيت لحم اليهودية كالأصوات النبوية. الليلويا الليلويا",
+            "ar_lat": "Alleluia alleluia Yasoo' el-Maseeh ebn Allah waladath el-azra' fee bayt lahm el-yahoodeyya kel-aswat en-nabaweyya. Alleluia alleluia"
+          }
+        ],
+        "gosp": [
+          {
+            "en": "A star rose in the east : and the wise men followed it : till Bethlehem and they kneeled : unto the King of ages.",
+            "cop": "Ⲟⲩⲥⲓⲟ ⲁϥϣⲁⲓ ϧⲉⲛ ⲛⲓⲙⲁⲛϣⲁⲓ: ⲁ̀ⲛⲓ ⲙⲁⲅⲟⲥ ⲙⲟϣⲓ ⲛ̀ⲥⲱϥ: ϣⲁ ⲛ̀ⲧⲉϥ ⲉ̀ⲛⲟⲩ ⲉ Ⲃⲏⲑⲗⲉⲉⲙ: ⲁⲩⲟⲩⲱϣⲧ ⲙ̀ⲡ̀ⲟⲩⲣⲟ ⲛ̀ⲛⲓⲉ̀ⲱⲛ.",
+            "ar": "نجم أشرق في المشارق والمجوس تبعوه حتى أدخلهم بيت لحم وسجدوا لملك الدهور.",
+            "ar_lat": "Nagm ashraq fee el-mashareq wel-magoos tabe'ooh hatta adkhalahom bayt lahm wasagadoo lemalek ed-dohoor."
+          },
+          {
+            "en": "Alleluia (x4) : Jesus Christ the Son of God : was born in Bethlehem.",
+            "cop": "Ⲁⲗ̅ ⲁⲗ̅ ⲁⲗ̅ ⲁⲗ̅: Ⲓⲏⲥ̅ Ⲡⲭⲥ̅ ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲫⲏ ⲉ̀ⲧⲁⲩⲙⲁⲥϥ: ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ.",
+            "ar": "الليلويا (٤) يسوع المسيح ابن الله الذي ولد في بيت لحم.",
+            "ar_lat": "Alleluia (4) Yasoo' el-Maseeh ebn Allah allazi woled fee bayt lahm."
+          },
+          {
+            "en": "This is to whom glory is due : together with His good Father : and the Holy Spirit : now and forevermore.",
+            "cop": "Ⲫⲁⲓ ⲉ̀ⲣⲉ ⲡⲓ ⲱ̀ⲟⲩ ⲉⲣⲡ̀ⲣⲉⲡⲓⲛⲁϥ: ⲛⲉⲙ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ ⲡⲓⲡ̀ⲛⲙ̅ⲁ̅ ⲉⲑ̅ⲩ̅: ⲓⲥϫⲉⲛ ϯⲛⲱ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ.",
+            "ar": "هذا الذى ينبغى له، المجد مع أبيه الصالح، والروح القدس، من الآن وإلى الأبد.",
+            "ar_lat": "Haza allazi yanbaghee lah, el-magd ma'a abeeh es-saleh, wer-rooh el-qodos, men el-an wa ela el-abad."
+          }
+        ],
+        "ps150": [
+          {
+            "en": "Jesus Christ the Son of God : was born in Bethlehem.",
+            "cop": "Ⲁⲗ: Ⲓⲏⲥ̅ Ⲡⲭⲥ̅ ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲫⲏ ⲉ̀ⲧⲁⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ.",
+            "ar": "يسوع المسيح ابن الله ولد في بيت لحم",
+            "ar_lat": "Yasoo' el-Maseeh ebn Allah woled fee bayt lahm"
+          }
+        ],
+        "concl": [
+          {
+            "en": "Who was born in Bethlehem according to the prophecies.",
+            "cop": "Ⲫⲏ ⲉ̀ⲧⲁⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ: ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲛ̀ⲧⲉ ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ."
+          }
+        ],
+        "paralex": [
           {
             "kind": "heading",
             "cls": "sub",
@@ -1111,57 +1159,7 @@
             "cop": "Ⲁⲩⲓ̀ⲛⲓ ⲛⲁϥ ⲛ̀ⲟⲩⲗⲓⲃⲁⲛⲟⲥ ϩⲱⲥ ⲛⲟⲩϯ: ⲛⲉⲙ ⲟⲩⲛⲟⲩⲃ ϩⲱⲥ ⲟⲩⲣⲟ: ⲛⲉⲙ ⲟⲩϣⲁⲗ ⲉϥϯⲙⲏⲓⲛⲓ ⲉ̀ⲡⲉϥⲙⲟⲩ ⲛ̀ⲣⲉϥⲧⲁⲛϧⲟ.",
             "ar": "قدموا له لباناً كإله، وذهباً كملك، ومراً يدل على موته المحيي.",
             "ar_lat": "Qaddamoo lah lobanan ka'elah, wa zahaban kamalek, wa morran yadoll 'ala mawteh el-mohyee."
-          }
-        ],
-        "tris": [
-          {
-            "en": "Holy God, Holy Mighty, Holy Immortal, who was born of the virgin, have mercy upon us. (x3)",
-            "cop": "Ⲁⲅⲓⲟⲥ ⲟ̀ Ⲑⲉⲟⲥ: ⲁ̀ⲅⲓⲟⲥ ⲓⲥϣⲉⲣⲟⲥ: ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲑⲁⲛⲁⲧⲟⲥ ⲟ̀ ⲕ̀ⲡⲁⲣ ⲑⲉⲛⲟ ϫⲉⲛⲉⲧⲏⲥ: ⲉ̀ⲗⲉⲓⲥⲱⲛ ⲉ̀ⲙⲁⲥ. (x3)"
-          }
-        ],
-        "psalm": [
-          {
-            "en": "Alleluia (x2) : Jesus Christ the Son of God was born from the virgin in Bethlehem of Judea according to the prophets’ saying : alleluia (x2).",
-            "cop": "Ⲁⲗ̅ ⲁⲗ̅: Ⲓⲏⲥ̅ Ⲡⲭⲥ̅ ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲁⲥⲙⲁⲥϥ ⲛ̀ϫⲉ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ⲛ̀ⲧⲉ ϯⲒⲟⲩⲇⲉⲁ̀: ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲙ̀ ⲡ̀ⲣⲟⲫⲏⲧⲓⲕⲟⲛ: ⲁⲗ̅ ⲁⲗ̅.",
-            "ar": "الليلويا الليلويا يسوع المسيح ابن الله ولدته العذراء في بيت لحم اليهودية كالأصوات النبوية. الليلويا الليلويا",
-            "ar_lat": "Alleluia alleluia Yasoo' el-Maseeh ebn Allah waladath el-azra' fee bayt lahm el-yahoodeyya kel-aswat en-nabaweyya. Alleluia alleluia"
-          }
-        ],
-        "gosp": [
-          {
-            "en": "A star rose in the east : and the wise men followed it : till Bethlehem and they kneeled : unto the King of ages.",
-            "cop": "Ⲟⲩⲥⲓⲟ ⲁϥϣⲁⲓ ϧⲉⲛ ⲛⲓⲙⲁⲛϣⲁⲓ: ⲁ̀ⲛⲓ ⲙⲁⲅⲟⲥ ⲙⲟϣⲓ ⲛ̀ⲥⲱϥ: ϣⲁ ⲛ̀ⲧⲉϥ ⲉ̀ⲛⲟⲩ ⲉ Ⲃⲏⲑⲗⲉⲉⲙ: ⲁⲩⲟⲩⲱϣⲧ ⲙ̀ⲡ̀ⲟⲩⲣⲟ ⲛ̀ⲛⲓⲉ̀ⲱⲛ.",
-            "ar": "نجم أشرق في المشارق والمجوس تبعوه حتى أدخلهم بيت لحم وسجدوا لملك الدهور.",
-            "ar_lat": "Nagm ashraq fee el-mashareq wel-magoos tabe'ooh hatta adkhalahom bayt lahm wasagadoo lemalek ed-dohoor."
           },
-          {
-            "en": "Alleluia (x4) : Jesus Christ the Son of God : was born in Bethlehem.",
-            "cop": "Ⲁⲗ̅ ⲁⲗ̅ ⲁⲗ̅ ⲁⲗ̅: Ⲓⲏⲥ̅ Ⲡⲭⲥ̅ ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲫⲏ ⲉ̀ⲧⲁⲩⲙⲁⲥϥ: ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ.",
-            "ar": "الليلويا (٤) يسوع المسيح ابن الله الذي ولد في بيت لحم.",
-            "ar_lat": "Alleluia (4) Yasoo' el-Maseeh ebn Allah allazi woled fee bayt lahm."
-          },
-          {
-            "en": "This is to whom glory is due : together with His good Father : and the Holy Spirit : now and forevermore.",
-            "cop": "Ⲫⲁⲓ ⲉ̀ⲣⲉ ⲡⲓ ⲱ̀ⲟⲩ ⲉⲣⲡ̀ⲣⲉⲡⲓⲛⲁϥ: ⲛⲉⲙ Ⲡⲉϥⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ ⲡⲓⲡ̀ⲛⲙ̅ⲁ̅ ⲉⲑ̅ⲩ̅: ⲓⲥϫⲉⲛ ϯⲛⲱ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ.",
-            "ar": "هذا الذى ينبغى له، المجد مع أبيه الصالح، والروح القدس، من الآن وإلى الأبد.",
-            "ar_lat": "Haza allazi yanbaghee lah, el-magd ma'a abeeh es-saleh, wer-rooh el-qodos, men el-an wa ela el-abad."
-          }
-        ],
-        "ps150": [
-          {
-            "en": "Jesus Christ the Son of God : was born in Bethlehem.",
-            "cop": "Ⲁⲗ: Ⲓⲏⲥ̅ Ⲡⲭⲥ̅ ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫϯ: ⲫⲏ ⲉ̀ⲧⲁⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ.",
-            "ar": "يسوع المسيح ابن الله ولد في بيت لحم",
-            "ar_lat": "Yasoo' el-Maseeh ebn Allah woled fee bayt lahm"
-          }
-        ],
-        "concl": [
-          {
-            "en": "Who was born in Bethlehem according to the prophecies.",
-            "cop": "Ⲫⲏ ⲉ̀ⲧⲁⲩⲙⲁⲥϥ ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ: ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲛ̀ⲧⲉ ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ."
-          }
-        ],
-        "paralex": [
           {
             "kind": "heading",
             "en": "Paralex (Mohayar) — Nativity",
