@@ -8087,7 +8087,8 @@
    },
    "when": {
     "keys": [
-     "maryfast"
+     "maryfast",
+     "maryfeast"
     ],
     "md": [
      [
@@ -8191,7 +8192,8 @@
    },
    "when": {
     "keys": [
-     "maryfast"
+     "maryfast",
+     "maryfeast"
     ],
     "md": [
      [
@@ -8714,6 +8716,867 @@
      "en": "“O God Of Virgin Mary, Help us all”",
      "ar": "يا إله العذراء مريم أعنا أجمعين",
      "ar_lat": "Ya elah el-azra' maryam a'anna agma'een"
+    }
+   ]
+  },
+  {
+   "id": "bm-mary-light",
+   "title": {
+    "en": "O Mother of Light: Hymn for the Feasts of Saint Mary",
+    "ar": "يا أم النور: لحن لأعياد العذراء مريم"
+   },
+   "when": {
+    "keys": [
+     "maryfast",
+     "maryfeast"
+    ],
+    "md": [
+     [
+      901,
+      901
+     ],
+     [
+      403,
+      403
+     ],
+     [
+      521,
+      521
+     ],
+     [
+      1216,
+      1216
+     ],
+     [
+      1021,
+      1021
+     ],
+     [
+      724,
+      724
+     ],
+     [
+      121,
+      121
+     ],
+     [
+      221,
+      221
+     ],
+     [
+      321,
+      321
+     ],
+     [
+      421,
+      421
+     ],
+     [
+      521,
+      521
+     ],
+     [
+      621,
+      621
+     ],
+     [
+      721,
+      721
+     ],
+     [
+      821,
+      821
+     ],
+     [
+      921,
+      921
+     ],
+     [
+      1021,
+      1021
+     ],
+     [
+      1121,
+      1121
+     ],
+     [
+      1221,
+      1221
+     ]
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "O Mother of Light",
+     "ar": "يا أم النور",
+     "pg": 575,
+     "ar_lat": "Ya omm en-noor"
+    },
+    {
+     "kind": "rubric",
+     "en": "During the Distribution.",
+     "ar": "أثناء التوزيع",
+     "pg": 575,
+     "ar_lat": "Athna' et-tawzee'"
+    },
+    {
+     "en": "O Mother of Light, the pride of the nations, / the beginning of joy, the treasure of grace, / the source of happiness, the origin of mercy, / O Mary, the daughter of Joachim.",
+     "ar": "يا أم النور، يا فخر الأمة: يا بدء السرور، يا كنز النعمه: يا أصل الحبور، معدن الرحمة: يا مريم، يا ابنة يواقيم.",
+     "pg": 575,
+     "ar_lat": "Ya omm en-noor, ya fakhr el-omma: Ya bad' es-soroor, ya kanz en-ne'amah: Ya asl el-hoboor, ma'den er-rahma: Ya maryam, ya ebna yawaqeem."
+    },
+    {
+     "en": "The exalted, living, and worshipped Lord / honored you with perfection, O daughter of David, / and Gabriel visited you with the promised mystery, / O Mary ....",
+     "ar": "الرب المتعال، الحى المعبود: شرفك بكمال، يا إبنة داود: وأتاك غبريال، بالسر الموعود: يا مريم ...",
+     "pg": 575,
+     "ar_lat": "Er-rabb el-mota'al, el-ha el-ma'bood: Sharafok bekamal, ya ebna dawod: Wa atak ghebreyal, bes-serr el-maw'ood: Ya maryam ..."
+    },
+    {
+     "en": "He granted you blessedness by the descent of grace; / in a wondrous mystery, you gave birth to the Logos, / and He has saved every grievous soul from the bonds of darkness, / O Mary ....",
+     "ar": "وأعطاك التطويب، بحلول النعمة: بسر عجيب، حملت الكلمه: وانقذ كل كئيب، من وثاق الظلمه: يا مريم ...",
+     "pg": 575,
+     "ar_lat": "Wa a'tak et-tatweeb, beholool en-ne'ma: Besr ageeb, hamalt el-kalemah: Wanqoz koll ka'eeb, men wathaq ez-zolmah: Ya maryam ..."
+    },
+    {
+     "en": "Hail to you, O rod of Aaron. / Blessed are you, O daughter of Zion. / The righteous rejoice at your name, / O Mary ....",
+     "ar": "السلام عليك، يا عصا هارون: الطوبى إليك، يا إبنة صهيون: يفرح باسمك، الصديقون: يا مريم...",
+     "pg": 575,
+     "ar_lat": "Es-salam alaykee, ya asa haroon: Et-tooba elaykee, ya ebna sohyawn: Yafrah beasmekee, es-seddeeqoon: Ya maryam..."
+    },
+    {
+     "en": "Rejoice, O Mary, O chosen bride, / O honored seed and dome and tower, / O exalted root of all purity, / O Mary ....",
+     "ar": "افرحى يا مريم، يا عروسا مختارة: يا نسلاً مكرماً، وقبة ومنارة: يا أصلاً معظماً، ذا كل طهارة: يا مريم ...",
+     "pg": 575,
+     "ar_lat": "Efraha ya maryam, ya aroosan mokhtara: Ya naslan makraman, waqobba wamanara: Ya aslan mo'zzaman, za koll tahara: Ya maryam ..."
+    },
+    {
+     "en": "You became a heaven carrying the Holy One; / more honorable than the powers, higher than the angelic ranks, / we beseech your intercession before the Lord Jesus, / O Mary ....",
+     "ar": "صرت كالسموات، حاملة القدوس: أشرف من القوات، عالية عن الطقوس: نرجوك الشفاعة، أمام الرب إيسوس: يا مريم ...",
+     "pg": 575,
+     "ar_lat": "Sert kes-samawat, hamela el-qoddoos: Ashraf men el-qowwat, aleya an et-toqoos: Nargookee esh-shafa'a, amam er-rabb eesoos: Ya maryam ..."
+    },
+    {
+     "en": "We ask you, O Virgin, O crown of Israel, / O joy of the martyrs, O origin of rejoicing, / for intercession and victory before Immanuel, / O Mary ....",
+     "ar": "نسألك يا عذراء، يا تاج إسرائيل: يا فرح الشهداء، يا أصل التهليل: شفاعة ونصراً، أمام عمانوئيل: يا مريم ...",
+     "pg": 575,
+     "ar_lat": "Nas'alokee ya azra', ya tag esra'eel: Ya farah esh-shohada', ya asl et-tahleel: Shafa'a wanasran, amam amanoo'eel: Ya maryam ..."
+    }
+   ]
+  },
+  {
+   "id": "bm-mary-tenstrings",
+   "title": {
+    "en": "Today the Virgin (Ⲁ ⲧⲁⲓⲡⲁⲣⲑⲉⲛⲟⲥ): Hymn of the Ten Strings",
+    "ar": "لحن العشرة أوتار: آ تي بارثينوس"
+   },
+   "when": {
+    "keys": [
+     "maryfast",
+     "maryfeast"
+    ],
+    "md": [
+     [
+      901,
+      901
+     ],
+     [
+      403,
+      403
+     ],
+     [
+      521,
+      521
+     ],
+     [
+      1216,
+      1216
+     ],
+     [
+      1021,
+      1021
+     ],
+     [
+      724,
+      724
+     ],
+     [
+      121,
+      121
+     ],
+     [
+      221,
+      221
+     ],
+     [
+      321,
+      321
+     ],
+     [
+      421,
+      421
+     ],
+     [
+      521,
+      521
+     ],
+     [
+      621,
+      621
+     ],
+     [
+      721,
+      721
+     ],
+     [
+      821,
+      821
+     ],
+     [
+      921,
+      921
+     ],
+     [
+      1021,
+      1021
+     ],
+     [
+      1121,
+      1121
+     ],
+     [
+      1221,
+      1221
+     ]
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Today, the Virgin (Ⲁ ⲧⲁⲓⲡⲁⲣⲑⲉⲛⲟⲥ)",
+     "ar": "Ⲁ ⲧⲁⲓⲡⲁⲣⲑⲉⲛⲟⲥ",
+     "pg": 576
+    },
+    {
+     "kind": "rubric",
+     "en": "During the Distribution.",
+     "ar": "أثناء التوزيع",
+     "pg": 576,
+     "ar_lat": "Athna' et-tawzee'"
+    },
+    {
+     "en": "Today, the Virgin has received honor. / Today, the bride has received glory. / She who is clothed in golden fringes, / embroidered in many colors.",
+     "cop": "Ⲁ ⲧⲁⲓⲡⲁⲣⲑⲉⲛⲟⲥ ϭⲓ ⲛ̀ⲟⲩⲧⲁⲓⲟ ⲙ̀ⲫⲟⲟⲩ: ⲁ̀ ⲧⲁⲓϣⲉⲗⲉⲧ ϭⲓ ⲛ̀ⲟⲩⲱ̀ⲟⲩ ⲙ̀ⲫⲟⲟⲩ: ⲑⲁⲓ ⲉⲧϫⲟⲗϩ ϧⲉⲛ ϩⲁⲛϣ̀ⲧⲁϯ ⲛ̀ⲓⲉⲃ ⲛ̀ⲛⲟⲩⲃ: ⲉⲥⲥⲉⲗⲥⲱⲗ ϧⲉⲛ ⲟⲩⲑⲟ ⲛ̀ⲣⲏϯ.",
+     "ar": "هذه العذراء نالت اليوم كرامة هذه العروس نالت اليوم مجداً هذه الملتحفة بأطراف موشاة بالذهب مزينة بأنواع كثيرة.",
+     "pg": 576,
+     "ar_lat": "Hazehi el-azra' nalat el-yawm karama hazehi el-aroos nalat el-yawm magdan hazehi el-moltahefa be'atraf mowashha bez-zahab mozayyana be'anwa' katheera."
+    },
+    {
+     "en": "Plucking the first string of his harp, / David cried out, saying, / “The Queen did stand / at Your right hand, O King.”",
+     "cop": "Ⲁ Ⲇⲁⲩⲓⲇ ⲕⲓⲙ ⲙ̀ⲡⲓϣⲟⲣⲡ ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩⲑⲁⲣⲁ: ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲁⲥⲟ̀ϩⲓ ⲉ̀ⲣⲁⲧⲥ ⲛ̀ϫⲉ ϯⲟⲩⲣⲱ: ⲥⲁⲟⲩⲓⲛⲁⲙ ⲙ̀ⲙⲟⲕ ⲡ̀ⲟⲩⲣⲟ.",
+     "ar": "داود حرك الوتر الأول من قيثارته صارخاً قائلاً: قامت الملكة عن يمينك أيها الملك.",
+     "pg": 576,
+     "ar_lat": "Dawod harrak el-wetr el-awwal men qeetharateh sarekhan qa'elan: Qamat el-malaka an yameenek ayyoha el-malek."
+    },
+    {
+     "en": "Plucking the second string of his harp, / he cried out, saying, / “Hear, O Daughter, and behold, and incline your ear; / forget your people and all your father’s house.”",
+     "cop": "Ⲁϥⲕⲓⲙ ⲉ̀ⲡⲓⲙⲁϩ ⲥ̀ⲛⲁⲩ ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩⲑⲁⲣⲁ: ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲥⲱⲧⲉⲙ ⲧⲁϣⲉⲣⲓ ⲁ̀ⲛⲁⲩ ⲣⲉⲕ ⲡⲉⲙⲁϣϫ: ⲁ̀ⲣⲓⲡ̀ⲱⲃϣ ⲙ̀ⲡⲉⲗⲁⲟⲥ ⲛⲉⲙ ⲡ̀ⲏⲓ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ⲡⲉⲓⲱⲧ.",
+     "ar": "وحرك الوتر الثاني من قيثارته صارخاً قائلاً: اسمعي يا ابنتي وانظري وأميلي أذنك وأنس شعبك وبيت أبيك.",
+     "pg": 576,
+     "ar_lat": "Waharrek el-wetr eth-thaney men qeetharateh sarekhan qa'ela: Esma'ee ya ebnatee wanzoree wa ameelee ozonak wa ons sha'bek wabayt abeek."
+    },
+    {
+     "en": "Plucking the third string of his harp, / he cried out, saying, / “All the glory of the King’s Daughter is within, / clothed in golden fringes, embroidered in many colors.”",
+     "cop": "Ⲁϥⲕⲓⲙ ⲉ̀ⲡⲓⲙⲁϩ ϣⲟⲙⲧ ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩⲑⲁⲣⲁ: ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲡ̀ⲱ̀ⲟⲩ ⲧⲏⲣϥ ⲛ̀ⲧ̀ϣⲉⲣⲓ ⲙ̀ⲡ̀ⲟⲩⲣⲟ ⲛ̀ⲉ̀ⲥⲉⲃⲱⲛ: ⲉⲥϫⲟⲗϩ ϧⲉⲛ ϩⲁⲛϣ̀ⲧⲁϯ ⲛ̀ⲓⲉⲃ ⲛ̀ⲛⲟⲩⲃ.",
+     "ar": "وحرك الوتر الثالث من قيثارته صارخاً قائلاً: كل مجد ابنة الملك من داخل مشتملة بأطراف موشاة بالذهب.",
+     "pg": 576,
+     "ar_lat": "Waharrak el-wetr eth-thaleth men qeetharateh sarekhan qa'elan: Koll magd ebna el-malek men dakhel moshtamela be'atraf mowashha bez-zahab."
+    },
+    {
+     "en": "Plucking the fourth string of his harp, / he cried out, saying, / “Virgins shall be presented to the King behind her.”",
+     "cop": "Ⲁϥⲕⲓⲙ ⲉ̀ⲡⲓⲙⲁϩ ϥ̀ⲧⲟⲩ ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩⲑⲁⲣⲁ: ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲉⲩⲉ̀ⲓⲛⲓ ⲉ̀ϧⲟⲩⲛ ⲙ̀ⲡⲓⲟⲩⲣⲟ: ⲛ̀ϩⲁⲛⲡⲁⲣⲑⲉⲛⲟⲥ ϩⲓⲫⲁϩⲟⲩ ⲙ̀ⲙⲟⲥ.",
+     "ar": "وحرك الوتر الرابع من قيثارته صارخاً قائلاً: يدخلن الى الملك عذارى خلفها.",
+     "pg": 577,
+     "ar_lat": "Wahorrek el-wetr er-rabe' men qeetharateh sarekhan qa'elan: Yadkholn ala el-malek azara khalfaha."
+    },
+    {
+     "en": "Plucking the fifth string of his harp, / he cried out, saying, / “Great is the Lord, and greatly blessed is He / in the city of our God, upon His holy mountain.”",
+     "cop": "Ⲁϥⲕⲓⲙ ⲉ̀ⲡⲓⲙⲁϩ ⲧ̀ⲓⲟⲩ ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩⲑⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲟⲩⲛⲓϣϯ ⲡⲉ Ⲡ̀ϭⲟⲓⲥ ϥ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲉ̀ⲙⲁϣⲱ: ϧⲉⲛ ⲑ̀ⲃⲁⲕⲓ ⲙ̀Ⲡⲉⲛⲛⲟⲩϯ ϩⲓϫⲉⲛ ⲡⲉϥⲧⲱⲟⲩ ⲉⲑⲟⲩⲁⲃ.",
+     "ar": "وحرك الوتر الخامس من قيثارته صارخاً قائلاً: عظيم هو الرب ومسبح جداً في مدينة الهنا على جبله المقدس.",
+     "pg": 577,
+     "ar_lat": "Waharrak el-wetr el-khames men qeetharateh sarekhan qa'elan: Azeem howa er-rabb wamosabbeh geddan fee madeena el-hana ala gabaleh el-moqaddas."
+    },
+    {
+     "en": "Plucking the sixth string of his harp, / he cried out, saying, / “Wings of a dove covered with silver embroidery, / and her neck with garlands of gold.”",
+     "cop": "Ⲁϥⲕⲓⲙ ⲉ̀ⲡⲓⲙⲁϩ ⲥⲟⲟⲩ ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩⲑⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ϩⲁⲛⲧⲉⲛϩ ⲛ̀ϭⲣⲟⲙⲡⲓ ⲉⲩⲟϣϫ ⲛ̀ⲓⲉⲃ ⲛ̀ϩⲁⲧ ⲟⲩⲟϩ ⲛⲉⲥⲕⲉⲙⲟϯ ϧⲉⲛ ⲟⲩⲟⲧⲟⲩⲉⲧ ⲛ̀ⲧⲉ ⲟⲩⲛⲟⲩⲃ.",
+     "ar": "وحرك الوتر السادس من قيثارته صارخاً قائلاً: أجنحة حمامة مغشاة بفضة ومنكباها بصفرة الذهب.",
+     "pg": 577,
+     "ar_lat": "Wahorrek el-wetr es-sades men qeetharateh sarekhan qa'elan: Agneha hamama moghashha befedda wamankebaha besofra ez-zahab."
+    },
+    {
+     "en": "Plucking the seventh string of his harp, / he cried out, saying, / “The mountain of God, the mountain enriched; / the mountain congealed, the mountain enriched.”",
+     "cop": "Ⲁϥⲕⲓⲙ ⲉ̀ⲡⲓⲙⲁϩ ϣⲁϣϥ ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩⲑⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲡⲓⲧⲱⲟⲩ ⲛ̀ⲧⲉ Ⲫ̀ⲛⲟⲩϯ ⲡⲓⲧⲱⲟⲩ ⲉⲧⲕⲉⲛⲓⲱ̀ⲟⲩⲧ ⲡⲓⲧⲱⲟⲩ ⲉⲧϭⲏⲥ ⲡⲓⲧⲱⲟⲩ ⲉⲧⲕⲉⲛⲓⲱ̀ⲟⲩⲧ.",
+     "ar": "وحرك الوتر السابع من قيثارته صارخاً قائلاً: جبل الله الجبل الدسم الجبل المجبن الجبل الدسم.",
+     "pg": 577,
+     "ar_lat": "Wahorrek el-wetr es-sabe' men qeetharateh sarekhan qa'elan: Gabal Allah el-gabal ed-dasam el-gabal el-mogban el-gabal ed-dasem."
+    },
+    {
+     "en": "Plucking the eighth string of his harp, / he cried out, saying, / “His foundations are in the holy mountains; / the Lord loves the gates of Zion.”",
+     "cop": "Ⲁϥⲕⲓⲙ ⲉ̀ⲡⲓⲙⲁϩ ϣ̀ⲙⲏⲛ ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩⲑⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲛⲉϥⲥⲉⲛϯ ϧⲉⲛ ⲛⲓⲧⲱⲟⲩ ⲉⲑⲟⲩⲁⲃ ⲁ̀ Ⲡ̀ϭⲟⲓⲥ ⲙⲉⲓ ⲛ̀ⲛⲓⲡⲩⲗⲏ ⲛ̀ⲧⲉ Ⲥⲓⲱⲛ.",
+     "ar": "وحرك الوتر الثامن من قيثارته صارخاً قائلاً: أساساته في الجبال المقدسة احب الرب أبواب صهيون.",
+     "pg": 577,
+     "ar_lat": "Waharrak el-wetr eth-thamen men qeetharateh sarekhan qa'elan: Asasatoh fee el-gebal el-moqaddasa ehb er-rabb abwab sohyawn."
+    },
+    {
+     "en": "Plucking the ninth string of his harp, / he cried out, saying, / “Glorious things have been spoken of you, / O city of God.”",
+     "cop": "Ⲁϥⲕⲓⲙ ⲉ̀ⲡⲓⲙⲁϩ ⲯⲓⲧ ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩⲑⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲁⲩⲥⲁϫⲓ ⲉⲑⲃⲏϯ ⲛ̀ϩⲁⲛϩ̀ⲃⲏⲟⲩⲓ ⲉⲩⲧⲁⲓⲟⲩⲧ ϯⲃⲁⲕⲓ ⲛ̀ⲧⲉ Ⲫ̀ⲛⲟⲩϯ.",
+     "ar": "وحرك الوتر التاسع من قيثارته صارخاً قائلاً: تكلموا من أجلك بأعمال كريمة يا مدينة الله.",
+     "pg": 578,
+     "ar_lat": "Waharrak el-wetr et-tase' men qeetharateh sarekhan qa'elan: Takallamoo men aglekee be'a'mal kareema ya madeena Allah."
+    },
+    {
+     "en": "Plucking the tenth string of his harp, / he cried out, saying, / “The Lord has chosen Zion; / He has adopted her for a dwelling for Himself.”",
+     "cop": "Ⲁϥⲕⲓⲙ ⲉ̀ⲡⲓⲙⲁϩ ⲙⲏⲧ ⲛ̀ⲕⲁⲡ ⲛ̀ⲧⲉ ⲧⲉϥⲕⲩⲑⲁⲣⲁ ⲉϥⲱϣ ⲉ̀ⲃⲟⲗ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲁ̀ Ⲡ̀ϭⲟⲓⲥ ⲥⲱⲧⲡ ⲛ̀Ⲥⲓⲱⲛ ⲁϥⲥⲱⲧⲡ ⲙ̀ⲙⲟⲥ ⲉ̀ⲟⲩⲙⲁⲛ̀ϣⲱⲡⲓ ⲛⲁϥ.",
+     "ar": "وحرك الوتر العاشر من قيثارته صارخاً قائلاً: الرب اختار صهيون ورضيها مسكناً له.",
+     "pg": 578,
+     "ar_lat": "Waharrak el-wetr el-asher men qeetharateh sarekhan qa'elan: Er-rabb ekhtar sohyawn waradeyaha maskanan lah."
+    }
+   ]
+  },
+  {
+   "id": "bm-mary-anoknim",
+   "title": {
+    "en": "Who Am I (Ⲁⲛⲟⲕ ⲛⲓⲙ): Hymn for the Feasts of Saint Mary",
+    "ar": "أنوك نيم: لحن لأعياد العذراء"
+   },
+   "when": {
+    "keys": [
+     "maryfast",
+     "maryfeast"
+    ],
+    "md": [
+     [
+      901,
+      901
+     ],
+     [
+      403,
+      403
+     ],
+     [
+      521,
+      521
+     ],
+     [
+      1216,
+      1216
+     ],
+     [
+      1021,
+      1021
+     ],
+     [
+      724,
+      724
+     ],
+     [
+      121,
+      121
+     ],
+     [
+      221,
+      221
+     ],
+     [
+      321,
+      321
+     ],
+     [
+      421,
+      421
+     ],
+     [
+      521,
+      521
+     ],
+     [
+      621,
+      621
+     ],
+     [
+      721,
+      721
+     ],
+     [
+      821,
+      821
+     ],
+     [
+      921,
+      921
+     ],
+     [
+      1021,
+      1021
+     ],
+     [
+      1121,
+      1121
+     ],
+     [
+      1221,
+      1221
+     ]
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Who Am I (Ⲁⲛⲟⲕ ⲛⲓⲙ)",
+     "ar": "Ⲁⲛⲟⲕ ⲛⲓⲙ",
+     "pg": 573
+    },
+    {
+     "kind": "rubric",
+     "en": "During the Distribution.",
+     "ar": "أثناء التوزيع",
+     "pg": 573,
+     "ar_lat": "Athna' et-tawzee'"
+    },
+    {
+     "en": "Who am I, / the weakest of all those upon the earth, / to speak of your honor, / O Mary, daughter of Joachim?",
+     "cop": "Ⲁⲛⲟⲕ ⲛⲓⲙ ϧⲁ ⲡⲓⲉ̀ⲃⲓⲏⲛ: ⲡⲁⲣⲁ ⲟⲩⲟⲛ ⲛⲓⲃⲉⲛ ⲉⲧ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ: ⲉⲑⲣⲓⲥⲁϫⲓ ⲙ̀ⲡⲉⲧⲁⲓⲟ̀: Ⲙⲁⲣⲓⲁ ⲧ̀ϣⲉⲣⲓ ⲛ̀Ⲓⲱⲁⲕⲓⲙ.",
+     "ar": "من أنا الضعيف، أكثر من كل من الأرض، لكي أنطق بكرامتك، يامريم إبنة يواقيم.",
+     "pg": 573,
+     "ar_lat": "Men ana ed-da'eef, akthar men koll men el-ard, lekay anteq bekaramatek, yamareem ebna yawaqeem."
+    },
+    {
+     "en": "The Logos, the Creator, has come; / He was incarnate of you, / and you gave birth to Him / while remaining a virgin, / O Mary ....",
+     "cop": "Ⲁ ⲡⲓⲗⲟⲅⲟⲥ ⲡⲓⲇⲏⲙⲓⲟⲩⲣⲅⲟⲥ: ⲓ̀ ⲁϥϭⲓⲥⲁⲣⲝ ⲉ̀ⲃⲟⲗ ⲛ̀ϧⲏϯ: ⲁ̀ⲣⲉⲙⲓⲥⲓ ⲙ̀ⲙⲟϥ ⲉ̀ⲣⲉⲟⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ: Ⲙⲁⲣⲓⲁ...",
+     "ar": "الكلمة الخالق أتى وتجسد منك، ولدتيه وأنت باقية عذراء يامريم...",
+     "pg": 573,
+     "ar_lat": "El-kalema el-khaleq ata watagassad menk, waladateeh wa ant baqeya azra' yamarym..."
+    },
+    {
+     "en": "Barachiah has spoken of you, / saying, “O true East / from whence Christ has shined upon us,” / O Mary ....",
+     "cop": "Ⲃⲁⲣⲁⲭⲓⲁⲥ ⲁϥⲙⲟⲩϯ ⲉ̀ⲣⲟ: ϫⲉ ⲁ̀ⲛⲁⲧⲟⲗⲏ ⲙ̀ⲙⲏⲓ: ⲉ̀ⲧⲁ Ⲡⲓⲭⲣⲓⲥⲧⲟⲥ ϣⲁⲓ ⲛⲁⲛ ⲛ̀ϧⲏϯ: Ⲙⲁⲣⲓⲁ...",
+     "ar": "براشيا دعاك الشرق الحقيقي الذي أشرق لنا المسيح منك يامريم...",
+     "pg": 573,
+     "ar_lat": "Barasheyyan da'ak esh-sharq el-haqeeqeyy allazi ashraq lana el-Maseeh menk yamreem..."
+    },
+    {
+     "en": "The rod that blossomed / without planting or watering / has become a type of the Virgin, / O Mary ....",
+     "cop": "Ⲃⲁⲕⲧⲏⲣⲓⲁ̀ ⲁⲥⲫⲓⲣⲓ ⲉ̀ⲃⲟⲗ: ⲭⲱⲣⲓⲥ ϭⲟ ⲛⲉⲙ ⲧ̀ⲥⲟ: ⲁⲥϣⲱⲡⲓ ⲛ̀ⲧⲩⲡⲟⲥ ⲛ̀ϯⲡⲁⲣⲑⲉⲛⲟⲥ: Ⲙⲁⲣⲓⲁ...",
+     "ar": "قضيب أزهر بغير غرس ولا سقى، صار مثالاً للعذراء، يامريم...",
+     "pg": 573,
+     "ar_lat": "Qadeeb azhar beghayr ghars wala saqan, sar methalan lel-azra', yamareem..."
+    },
+    {
+     "en": "All races of mankind / and the orders on high — / you have been raised much higher than all of them, O Mary....",
+     "cop": "Ⲅⲉⲛⲟⲥ ⲧⲏⲣϥ ⲛ̀ⲧⲉ ϯⲙⲉⲧⲣⲱⲙⲓ: ⲛⲉⲙ ⲛⲓⲧⲁⲅⲙⲁ ⲛ̀ⲧⲉ ⲡ̀ϭⲓⲥⲓ: ⲁ̀ⲣⲉϭⲓⲥⲓ ⲛ̀ⲑⲟ ⲉ̀ϩⲟⲧⲉ ⲣⲱⲟⲩ ⲧⲏⲣⲟⲩ: Ⲙⲁⲣⲓⲁ...",
+     "ar": "كل جنس البشرية وطغمات العلاء، ارتفعت أنت أكثر منهم جميعاً يامريم...",
+     "pg": 574,
+     "ar_lat": "Koll gens el-bashareyya wataghamat el-ala', ertafa't anta akthar menhom gamee'an yamareem..."
+    },
+    {
+     "en": "For the Lord who has no beginning / has chosen you to be His throne, / a bride imbued with paradox, / O Mary ....",
+     "cop": "Ⲅⲉ ⲅⲁⲣ Ⲡ̀ϭⲟⲓⲥ ⲡⲓⲁ̀ⲛⲁⲣⲭⲟⲥ: ⲁϥⲥⲱⲧⲡ ⲙ̀ⲙⲟ ⲛ̀ⲟⲩⲑ̀ⲣⲟⲛⲟⲥ ⲛⲁϥ: ⲱ̀ ϯϣⲉⲗⲉⲧ ⲙ̀ⲡⲁⲣⲁⲇⲟⲝⲟⲛ: Ⲙⲁⲣⲓⲁ...",
+     "ar": "لأن الرب الذي بلا بداية أختارك له كرسياً أيتها العروس العجيبة يامريم...",
+     "pg": 574,
+     "ar_lat": "La'ann er-rabb allazi bela bedaya akhtarokee lah korseyyan ayyatoha el-aroos el-ageeba yamoreem..."
+    },
+    {
+     "en": "David has said, “The Lord God chose Zion / to be His dwelling,” / for Zion is the Virgin, / O Mary ....",
+     "cop": "Ⲇⲁⲩⲓⲇ ⲡⲉϫⲁϥ ϫⲉ: ⲁ̀ Ⲡ̀ϭⲟⲓⲥ Ⲫ̀ⲛⲟⲩϯ: ⲥⲱⲧⲡ ⲛ̀Ⲥⲓⲱⲛ ⲛⲁϥ ⲙ̀ⲙⲁⲛϣⲱⲡⲓ: Ⲥⲓⲱⲛ ⲅⲁⲣ ⲧⲉ ϯⲡⲁⲣⲑⲉⲛⲟⲥ: Ⲙⲁⲣⲓⲁ...",
+     "ar": "داود قال أن الرب الإله اختار صهيون له مسكناً، لأن صهيون هي العذراء يامريم...",
+     "pg": 574,
+     "ar_lat": "Dawod qal ann er-rabb el-elah ekhtar sohyawn lah maskanan, la'ann sohyawn heya el-azra' yamareem..."
+    },
+    {
+     "en": "Daniel has spoken of you, saying, / “O conceptual mountain, you are the established mountain,” O Mary ....",
+     "cop": "Ⲇⲁⲛⲓⲏⲗ ⲁϥⲙⲟⲩϯ ⲉ̀ⲣⲟ: ϫⲉ ⲡⲓⲧⲱⲟⲩ ⲛ̀ⲛⲟⲏ̀ⲧⲟⲛ: ⲛ̀ⲑⲟ ⲡⲉ ⲡⲓⲧⲱⲟⲩ ⲉⲧⲧⲁϫⲣⲏⲟⲩⲧ: Ⲙⲁⲣⲓⲁ...",
+     "ar": "دانيال دعاك الجبل العقلي، أنت هي الجبل الثابت، يامريم...",
+     "pg": 574,
+     "ar_lat": "Danyal da'ak el-gabal el-aqleyy, anta heya el-gabal eth-thabet, yamrym..."
+    },
+    {
+     "en": "Adam’s high status / and his ancient estate, / Christ has restored to him / by you, O Mary ....",
+     "cop": "Ⲉⲡⲓⲁⲝⲓⲱ̀ⲙⲁ ⲛ̀ⲧⲉ Ⲁⲇⲁⲙ: ⲛⲉⲙ ⲡⲉϥⲙⲁⲛϣⲱⲡⲓ ⲛ̀ⲁⲣⲭⲉⲟⲥ: ⲁ̀ Ⲡⲓⲭⲣⲓⲥⲧⲟⲥ ⲧⲁⲥⲑⲱⲟⲩ ⲛⲁϥ ⲉⲑⲃⲏϯ: Ⲙⲁⲣⲓⲁ...",
+     "ar": "رتبة آدم ومسكنه الأول، المسيح ردهما له من أجلك، يامريم...",
+     "pg": 574,
+     "ar_lat": "Rotba adam wamaskanoh el-awwal, el-Maseeh raddahoma lah men aglek, yamareem..."
+    },
+    {
+     "en": "Who among the wise, / the intelligent, and the faithful / do not speak of your blessedness, / O Mary ...?",
+     "cop": "Ⲉⲣⲉ ⲛⲓⲙ ϧⲉⲛ ⲛⲓⲥⲟⲫⲟⲥ: ⲛⲓⲕⲁⲧϩⲏⲧ ⲛⲉⲙ ⲛⲓⲡⲓⲥⲧⲟⲥ: ⲉ̀ⲧⲉ ⲙ̀ⲡⲟⲩϫⲱ ⲛ̀ⲛⲉⲙⲁⲕⲁⲣⲓⲥⲙⲟⲥ: Ⲙⲁⲣⲓⲁ...",
+     "ar": "من في الحكماء الفهماء والمؤمنين لم يقل بطوباويتك يامريم ابنه يواقيم.",
+     "pg": 574,
+     "ar_lat": "Man fee el-hokama' el-fohama' wel-mo'meneen lam yaqol betoobaweyyatek yamreem ebnoh yawaqeem."
+    }
+   ]
+  },
+  {
+   "id": "bm-mary-intercede",
+   "title": {
+    "en": "Intercede for Us, O Mary: Distribution Melody for the Feasts of Saint Mary",
+    "ar": "اشفعي فينا يا مريم: مديح لتوزيع سائر أعياد العذراء"
+   },
+   "when": {
+    "keys": [
+     "maryfast",
+     "maryfeast"
+    ],
+    "md": [
+     [
+      901,
+      901
+     ],
+     [
+      403,
+      403
+     ],
+     [
+      521,
+      521
+     ],
+     [
+      1216,
+      1216
+     ],
+     [
+      1021,
+      1021
+     ],
+     [
+      724,
+      724
+     ],
+     [
+      121,
+      121
+     ],
+     [
+      221,
+      221
+     ],
+     [
+      321,
+      321
+     ],
+     [
+      421,
+      421
+     ],
+     [
+      521,
+      521
+     ],
+     [
+      621,
+      621
+     ],
+     [
+      721,
+      721
+     ],
+     [
+      821,
+      821
+     ],
+     [
+      921,
+      921
+     ],
+     [
+      1021,
+      1021
+     ],
+     [
+      1121,
+      1121
+     ],
+     [
+      1221,
+      1221
+     ]
+    ]
+   },
+   "rows": [
+    {
+     "kind": "heading",
+     "en": "Intercede for Us, O Mary: Distribution Melody for the Feasts of Saint Mary",
+     "ar": "اشفعي فينا يا مريم: مديح لتوزيع سائر أعياد العذراء"
+    },
+    {
+     "kind": "rubric",
+     "en": "Sung during the Distribution, in the annual tune.",
+     "ar": "يقال أثناء التوزيع باللحن السنوي"
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "أول ما أبدي أسبح الإله\nتعالى لا ربَّ سواه\nوأمدح مريم البكر الفتاة",
+     "en": "First I begin by praising God,\nthe Most High; there is no Lord but Him;\nand I praise Mary, the virgin maiden."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "السلام لكِ يا بدء السرور\nيا من اشتملتِ ببهي النور\nوحملتِ الحي غير المنظور",
+     "en": "Peace to you, O beginning of joy,\nyou who were clothed in radiant light\nand carried the Living One, the Unseen."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "بتول نقية شريفة النسب\nمن سبط نقي طاهر منتخب\nشفاعتكِ قوية تزيل الغضب",
+     "en": "A pure virgin of noble descent,\nfrom a pure and chosen tribe;\nyour strong intercession takes away wrath."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "تهللتِ بفرح جزيل\nوحملتِ في أحشاكِ سر جليل\nيا مرهم شافي لكل عليل",
+     "en": "You rejoiced with great joy\nand carried in your womb a great mystery,\nO healing balm for everyone who is sick."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "جميع الألسن بالتفريح\nيطوبونكِ يا أم المسيح\nوأنا الخاطئ أصرخ وأصيح",
+     "en": "All tongues, with gladness,\ncall you blessed, O Mother of Christ,\nand I, the sinner, cry out aloud."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "جئتكِ حباً وأنتِ تعلمي بي\nأكثر من ناسي وأهلي وأحبابي\nوإن ضربوا القرعة أنتِ منابي",
+     "en": "I come to you in love, and you know me\nbetter than my people, my family and my loved ones;\nif lots are cast, you are my portion."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "خاطري طول عمري وحياتي\nأكون مادحكِ كل أوقاتي\nلتكوني عوني عند مماتي",
+     "en": "My heart's wish, all my life long,\nis to praise you at all times,\nthat you may help me when I die."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "درة ثمينة واسمكِ غالي\nيا خدراً طاهراً يتلالى\nأنتِ ربحي ورأس مالي",
+     "en": "A precious pearl, and your name is dear,\nO pure bridal chamber shining bright;\nyou are my gain and all my wealth."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "روايحكِ زكية تفوق الأطياب\nوعصيركِ أحلى من كل شراب\nيروي ويزيل جميع الأتعاب",
+     "en": "Your fragrance is sweet above all perfumes,\nyour wine is sweeter than any drink;\nit refreshes and takes away all weariness."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "زدتي وصفاً وشرفاً جليل\nعن كل نساء آل إسرائيل\nيا ويل من جحدكِ يصير ذليل",
+     "en": "You surpassed in praise and great honour\nall the women of the house of Israel;\nwoe to the one who denies you: he is brought low."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "سماء ثانية جسدانية\nسميتي يا بكر نقية\nلأنكِ حملتِ رب البرية",
+     "en": "A second heaven in the flesh\nyou were named, O pure virgin,\nfor you carried the Lord of creation."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "شرح فيكِ داود البار\nومدح فيكِ بصوت المزمار\nوالرب اشتهى حسنكِ واختار",
+     "en": "David the righteous spoke of you\nand praised you with the sound of the psaltery:\nthe Lord desired your beauty and chose you."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "سبباً صرتِ لخلاص آدم\nبعد أن كان مأسور نادم\nصار وارث ملكوت دايم",
+     "en": "You became the cause of Adam's salvation:\nafter he had been a captive, full of regret,\nhe became heir of the everlasting kingdom."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "اصطفاكِ إله عظيم معبود\nله التمجيد مع السجود\nوأوفانا الوعد الموعود",
+     "en": "The great God, who is worshipped, chose you;\nto Him be glory and worship;\nHe kept for us the promise He had made."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "طوباكِ في كل الأجيال\nيا والدة الملك المتعال\nقد تشرف قدركِ بالكمال",
+     "en": "Blessed are you in all generations,\nO Mother of the King most high;\nyour worth was honoured to the full."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "ظفرتِ بنعمة من عند الله\nكقول غبريال في بشراه\nوجدتِ دالة دون أصفياه",
+     "en": "You won grace from God,\nas Gabriel said in his good news;\nyou found favour above the chosen ones."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "عليكِ شهدت جميع الآباء\nكل منهم قدم بإجابة\nوقد دعوكِ قبة وسحابة",
+     "en": "All the fathers bore witness to you,\neach of them giving his answer,\nand they called you a dome and a cloud."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "غابت فيكِ كل الأفهام\nولا أمكنهم أن يصفوكِ بكلام\nحملتِ الإله كشبه غلام",
+     "en": "All understanding is lost in you;\nno one could describe you in words;\nyou carried God as a little child."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "فقتِ مراتب كل الأبرار\nوتفضلتِ فوق المقدار\nطوباكِ يا أطهر الأطهار",
+     "en": "You surpassed the ranks of all the righteous\nand were raised beyond measure;\nblessed are you, purest of the pure."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "قد صرتِ القصر البهي\nوحملتِ الإله غير المحوي\nومنكِ ظهر السر الخفي",
+     "en": "You became the radiant palace\nand carried God, whom nothing can contain;\nfrom you the hidden mystery appeared."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "كملت أقوال الأنبياء\nوكل شهادات نبوية\nعن حبلكِ يا بكر نقية",
+     "en": "The words of the prophets were fulfilled,\nand every prophetic witness,\nabout your conceiving, O pure virgin."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "لكِ يليق كل التعظيم\nيا مريم يا ابنة يواقيم\nتشبهتِ بخيمة إبراهيم",
+     "en": "All honour is fitting for you,\nO Mary, daughter of Joachim;\nyou were likened to Abraham's tent."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "ماذا أدعوكِ يا مريم\nمنبر طاهر وعرش معظم\nوإن قلت الكرسي أنتِ أعظم",
+     "en": "What shall I call you, O Mary?\nA pure pulpit and an honoured throne;\nand if I say the seat, you are greater."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "نعظمكِ مدى الأعمار\nنطوبكِ بفرح ووقار\nوبكِ صرنا أحرار",
+     "en": "We magnify you through all ages;\nwe call you blessed with joy and reverence;\nthrough you we were set free."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "هدوءاً بطول الدوام\nيُعطى شعب البيعة بتمام\nليكونوا محفوظين بسلام",
+     "en": "May calm all life long\nbe given fully to the people of the Church,\nthat they may be kept in peace."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "ويقرأ سلامه إليكِ يا بكر بتول\nمادحكِ المادح هذا القول\nجيريه لكي يكون مقبول",
+     "en": "Your servant who sings these words\nsends you his greeting, O virgin maiden;\nhelp him, that he may be accepted."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "لاحظيني بشفاعتكِ يا عذراء\nيوم القيامة في الحشرة\nحتى أكون فايز بالنصرة",
+     "en": "Watch over me with your intercession, O Virgin,\non the day of resurrection, at the gathering,\nthat I may win the victory."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "يا من قد أسموكِ الألباب\nسماء ثانية لرب الأرباب\nجيريني من نار وعذاب",
+     "en": "O you whom the wise have named\na second heaven of the Lord of lords,\nsave me from fire and torment."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
+    },
+    {
+     "ar": "والسلام لكِ يا أم الرحمة\nيا والدة الابن الكلمة\nطوباكِ يا مملوءة نعمة",
+     "en": "And peace to you, O Mother of mercy,\nO Mother of the Son, the Word;\nblessed are you, O full of grace."
+    },
+    {
+     "cls": "refrain",
+     "ar": "اشفعي فينا يا مريم",
+     "en": "Intercede for us, O Mary."
     }
    ]
   }

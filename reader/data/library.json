@@ -16236,6 +16236,14 @@
         "ar": "عيد الرسل الأطهار (٥ أبيب): للقديس بولس الرسول"
       },
       "heads": []
+    },
+    "bm-mary-intercede": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Intercede for Us, O Mary: Distribution Melody for the Feasts of Saint Mary",
+        "ar": "اشفعي فينا يا مريم: مديح لتوزيع سائر أعياد العذراء"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18914,7 +18922,11 @@
       },
       "icon": "melodies",
       "view": "list",
-      "items": []
+      "items": [
+        {
+          "doc": "bm-mary-intercede"
+        }
+      ]
     },
     "book-melodies": {
       "id": "book-melodies",
