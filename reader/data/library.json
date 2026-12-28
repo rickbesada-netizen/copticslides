@@ -16244,6 +16244,134 @@
         "ar": "اشفعي فينا يا مريم: مديح لتوزيع سائر أعياد العذراء"
       },
       "heads": []
+    },
+    "bm-michael": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Archangel Michael (12th of every Coptic month)",
+        "ar": "رئيس الملائكة ميخائيل (١٢ من كل شهر قبطي)"
+      },
+      "heads": []
+    },
+    "bm-raphael": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Archangel Raphael (13 Kiahk, 3 Nasi)",
+        "ar": "رئيس الملائكة رافائيل (١٣ كيهك، ٣ نسي)"
+      },
+      "heads": []
+    },
+    "bm-mark": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Saint Mark the Evangelist (30 Parmoute, 30 Paope, 17 Paona)",
+        "ar": "الشهيد العظيم مارمرقس الإنجيلي (٣٠ برمودة، ٣٠ بابة، ١٧ بؤونة)"
+      },
+      "heads": []
+    },
+    "bm-george": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Saint George the Roman (23 Parmoute, 3 Paona)",
+        "ar": "الشهيد العظيم مارجرجس الروماني (٢٣ برمودة، ٣ بؤونة)"
+      },
+      "heads": []
+    },
+    "bm-mercurius": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Great Martyr Philopater Mercurius of the Two Swords (25 Hathor)",
+        "ar": "الشهيد العظيم فيلوباتير مرقوريوس أبي سيفين (٢٥ هاتور)"
+      },
+      "heads": []
+    },
+    "bm-mina": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Saint Mina the Wonder-Worker (15 Hathor, 15 Paona)",
+        "ar": "الشهيد العظيم مارمينا العجائبي (١٥ هاتور، ١٥ بؤونة)"
+      },
+      "heads": []
+    },
+    "bm-apanoub": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Saint Apanoub the Martyr of Nehissa (24 Epep)",
+        "ar": "القديس الشهيد أبانوب النهيسي (٢٤ أبيب)"
+      },
+      "heads": []
+    },
+    "bm-moses": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Great Saint Moses the Strong (24 Paona)",
+        "ar": "القديس العظيم الأنبا موسى القوي (٢٤ بؤونة)"
+      },
+      "heads": []
+    },
+    "bm-demiana": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Great Martyr Saint Demiana (13 Tobe, 12 Pashons)",
+        "ar": "الشهيدة العظيمة القديسة دميانة (١٣ طوبة، ١٢ بشنس)"
+      },
+      "heads": []
+    },
+    "bm-samuel": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Great Saint Samuel the Confessor (8 Kiahk)",
+        "ar": "القديس العظيم الأنبا صموئيل المعترف (٨ كيهك)"
+      },
+      "heads": []
+    },
+    "bm-antony": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Great Saint Abba Antony, Father of Monks (22 Tobe)",
+        "ar": "القديس العظيم أنطونيوس أفا أنطونيوس أب الرهبان (٢٢ طوبة)"
+      },
+      "heads": []
+    },
+    "bm-pavle": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Great Saint Abba Pavle (Paul), the First Anchorite (2 Meshir)",
+        "ar": "القديس العظيم أفا بافلي أول السواح (٢ أمشير)"
+      },
+      "heads": []
+    },
+    "bm-pishoy": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Great Saint Abba Pishoy, Beloved of Christ (8 Epep)",
+        "ar": "القديس العظيم أفا بيشوي حبيب المسيح (٨ أبيب)"
+      },
+      "heads": []
+    },
+    "bm-shenouda": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "The Great Saint Abba Shenouda the Archimandrite (1 Kiahk, 7 Epep)",
+        "ar": "القديس العظيم آفا شنوده رئيس المتوحدين (١ كيهك، ٧ أبيب)"
+      },
+      "heads": []
+    },
+    "bm-abdelmessih": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "Father Abdelmessih El-Makari (El-Manahri) (6 Parmoute)",
+        "ar": "أبونا عبد المسيح المقاري (المناهري) (٦ برمودة)"
+      },
+      "heads": []
+    },
+    "bm-kyrillos6": {
+      "file": "book-melodies.json",
+      "title": {
+        "en": "His Holiness Pope Kyrillos VI (30 Meshir)",
+        "ar": "البابا كيرلس السادس (٣٠ أمشير)"
+      },
+      "heads": []
     }
   },
   "nodes": {
@@ -18928,6 +19056,65 @@
         }
       ]
     },
+    "bm-ch-saints": {
+      "id": "bm-ch-saints",
+      "title": {
+        "en": "The Feasts of the Saints",
+        "ar": "أعياد القديسين"
+      },
+      "icon": "melodies",
+      "view": "list",
+      "items": [
+        {
+          "doc": "bm-michael"
+        },
+        {
+          "doc": "bm-raphael"
+        },
+        {
+          "doc": "bm-mark"
+        },
+        {
+          "doc": "bm-george"
+        },
+        {
+          "doc": "bm-mercurius"
+        },
+        {
+          "doc": "bm-mina"
+        },
+        {
+          "doc": "bm-apanoub"
+        },
+        {
+          "doc": "bm-moses"
+        },
+        {
+          "doc": "bm-demiana"
+        },
+        {
+          "doc": "bm-samuel"
+        },
+        {
+          "doc": "bm-antony"
+        },
+        {
+          "doc": "bm-pavle"
+        },
+        {
+          "doc": "bm-pishoy"
+        },
+        {
+          "doc": "bm-shenouda"
+        },
+        {
+          "doc": "bm-abdelmessih"
+        },
+        {
+          "doc": "bm-kyrillos6"
+        }
+      ]
+    },
     "book-melodies": {
       "id": "book-melodies",
       "title": {
@@ -18957,6 +19144,9 @@
         },
         {
           "node": "bm-ch-mary"
+        },
+        {
+          "node": "bm-ch-saints"
         }
       ]
     }
