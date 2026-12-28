@@ -72,7 +72,7 @@
   const DEFAULTS = {
     ui: (navigator.language || 'en').slice(0, 2) === 'ar' ? 'ar' : 'en', theme: 'book', mode: 'scroll', fs: 20, layout: 'auto',
     languageSlots: { english:['en'], coptic:['cop'], arabic:['ar'] }, extra: 'auto', roles: { PRIEST: true, DEACON: true, PEOPLE: true, READER: true, ALL: true, BISHOP: true },
-    comments: true, smart: true, saintVerses: false, saintAsp: true, prelate: false, silent: false, bookPhon: true, copScan: true, slides: true, dayStart: 0, fixedJdn: null
+    comments: true, smart: true, saintVerses: false, saintAsp: true, prelate: false, silent: false, bookPhon: true, copScan: true, slides: true, tv: false, dayStart: 0, fixedJdn: null
   };
   let S;
   function loadSettings() {
@@ -2371,7 +2371,9 @@
       row(S.ui === 'ar' ? 'اختيار الألحان حسب اليوم' : 'Choose hymns by the date', S.ui === 'ar' ? 'يختار التطبيق ما يقال في التاريخ والمناسبة، مثل لحن المجمرة ومردات الموسم.' : 'Shows only what is said on the selected date: the right Hymn of the Censer, the season’s responses, the litany of the waters, seeds or air.',
         ...[['smart', S.ui === 'ar' ? 'اختر ألحان اليوم' : 'Choose for me'], ['saintVerses', S.ui === 'ar' ? 'أظهر أرباع القديسين في مرد الإنجيل' : 'Add saints’ verses to the Gospel response'], ['saintAsp', S.ui === 'ar' ? 'أظهر قديس اليوم في الأسبسمس الآدام والواطس' : 'Show today’s saint in the Aspasmos Adam and Watos'], ['prelate', S.ui === 'ar' ? 'بحضور الأب الأسقف أو المطران أو البابا' : 'A bishop, metropolitan or the Pope is present'], ['silent', S.ui === 'ar' ? 'أظهر صلوات الكاهن السرية' : 'Show the prayers the priest says silently']]
           .map(([k, label]) => el('label', { class: 'chk' }, el('input', { type: 'checkbox', checked: !!S[k], onchange: e => { S[k] = e.target.checked; save(); if (current.id && location.hash.startsWith('#/doc/')) viewDoc(current.id); } }), label))));
-    body.append(el('div', { class: 'sh' }, t('presentMode')), row(t('presentMode'), t('pmHint'), seg([['scroll', t('pm_scroll')], ['slides', t('pm_slides')]], S.mode, v => S.mode = v)));
+    body.append(el('div', { class: 'sh' }, t('presentMode')), row(t('presentMode'), t('pmHint'), seg([['scroll', t('pm_scroll')], ['slides', t('pm_slides')]], S.mode, v => S.mode = v)),
+      row(S.ui === 'ar' ? 'وضع التلفزيون' : 'TV mode', S.ui === 'ar' ? 'لعرض شاشة الآيباد على تلفزيون عريض: تبقى الشرائح في شريط عريض 16:9 وسط الشاشة. ثم اختر Zoom من إعدادات أبعاد الصورة في التلفزيون لتختفي الأشرطة السوداء الجانبية.' : 'For an iPad shown on a widescreen TV. Slides stay in a 16:9 strip across the middle of the iPad. Then set the TV’s Aspect Ratio to Zoom, and the black side bars go.',
+        chk(S.ui === 'ar' ? 'شرائح عريضة للتلفزيون (16:9)' : 'Widescreen slides for the TV (16:9)', S.tv, v => S.tv = v)));
     body.append(el('div', { class: 'sh' }, t('scrollOpts')),
       row(t('docTheme'), null, seg([['book', t('th_book')], ['night', t('th_night')], ['light', t('th_light')], ['sepia', t('th_sepia')]], S.theme, v => S.theme = v)),
       row(t('textSize') + ' [' + S.fs + ']', null, el('input', { type: 'range', min: 12, max: 44, value: S.fs, oninput: e => { S.fs = +e.target.value; applyTheme(); save(); e.target.parentNode.firstChild.textContent = t('textSize') + ' [' + S.fs + ']'; } })),
@@ -2541,7 +2543,22 @@
     const h = el('div', { class: 'p-hint' }, S.ui === 'ar' ? 'اضغط للتالي، واضغط يسار الشاشة للرجوع. اسحب لأسفل للخروج.' : 'Tap for the next slide. Tap the left side to go back. Swipe down to close.');
     $('#present').append(h); setTimeout(() => h.remove(), 4500);
   }
+  // TV mode: a mirrored iPad (4:3) leaves black bars at the sides of a 16:9 TV. Keep the slide in a 16:9
+  // strip, so the TV's Zoom can enlarge it to the full width and cut off only the empty top and bottom.
+  // The strip is centred on the whole screen, not the window: the iPad's status bar sits above the window.
+  function tvFrame() {
+    const p = $('#present'), W = window.innerWidth, H = window.innerHeight;
+    const long = Math.max(screen.width, screen.height), short = Math.min(screen.width, screen.height);   // iPads always report upright
+    const whole = Math.abs(W - long) < 2 && short >= H && short - H < 140;
+    const screenH = whole ? short : H, above = screenH - H, spare = (screenH - W * 9 / 16) / 2;
+    const on = !!S.tv && W > H && spare > 1;
+    p.classList.toggle('tv', on);
+    p.style.setProperty('--tv-top', (on ? Math.max(0, spare - above) : 0) + 'px');
+    p.style.setProperty('--tv-bottom', (on ? spare : 0) + 'px');
+    p.style.setProperty('--tv-h', W * 9 / 16 + 'px');
+  }
   function presentShow() {
+    tvFrame();
     const stage = $('#presentStage');
     stage.replaceChildren();
     let r = pRows[pIdx];

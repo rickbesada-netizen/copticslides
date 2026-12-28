@@ -428,3 +428,7 @@ body.over-slides .drawer { z-index: 70; } body.over-slides .scrim { z-index: 65;
 .present-stage .cell, .present-stage .cell.grp > .cell { overflow-wrap: normal; word-break: normal; hyphens: manual; -webkit-hyphens: manual; }
 .present-stage { inset: 0 0 calc(26px + env(safe-area-inset-bottom, 0px)) 0; }
 .present { background-position: 0 calc(100% - env(safe-area-inset-bottom, 0px)); }
+/* TV mode (see tvFrame in app.js): the slide and its band stay inside a 16:9 strip */
+.present.tv { background-position: 0 calc(100% - var(--tv-bottom)); }
+.present.tv .present-stage { top: var(--tv-top); bottom: calc(var(--tv-bottom) + 26px); }
+.present.tv .slideimg img { max-height: calc(var(--tv-h) * .82); }
