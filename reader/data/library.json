@@ -7383,7 +7383,7 @@
       "file": "deacon.json",
       "parent": "dc-liturgy-of-st-basil",
       "start": 450,
-      "end": 1185,
+      "end": 1186,
       "title": {
         "en": "Liturgy of the Faithful",
         "ar": "قداس المؤمنين",
@@ -7471,23 +7471,23 @@
           "The Prayer of the Fraction"
         ],
         [
-          630,
+          631,
           "The Prayer after “Our Father” Addressed to the Father"
         ],
         [
-          641,
+          642,
           "The Prayer of Submission Addressed to the Father"
         ],
         [
-          655,
+          656,
           "The Prayer of Absolution Addressed to the Father"
         ],
         [
-          694,
+          695,
           "The Confession"
         ],
         [
-          722,
+          723,
           "Prayers before the Distribution of the Holy Mysteries"
         ]
       ]
@@ -7495,7 +7495,7 @@
     "dc-liturgy-of-st-basil@dist": {
       "file": "deacon.json",
       "parent": "dc-liturgy-of-st-basil",
-      "start": 1185,
+      "start": 1186,
       "end": null,
       "title": {
         "en": "Distribution",
