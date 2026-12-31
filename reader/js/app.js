@@ -136,7 +136,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = 'ba21764000';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '46c4d73ca4';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   // The supplied Al-Asas book is a separate, attributed source. A failed or
   // unavailable source download must not remove any existing prayer text.
@@ -1408,7 +1408,17 @@
     rows = await withSaintServiceResponses(id, rows);
     const has = SMART_DOC(id) && rows.some(r => r.w || r.kind === 'slot' || r.sub) || (/^rd-l-(acts|pg|synax)$/.test(id));
     const info = { on: has, hiddenSaints: 0 };
-    if (!has || !S.smart) { rows = await withAspasmos(id, rows.filter(r => r.kind !== 'slot')); return { rows, info }; }
+    if (!has) { rows = await withAspasmos(id, rows.filter(r => r.kind !== 'slot')); return { rows, info }; }
+    if (!S.smart) {   // every option shown: keep the whole book text, and still put in today's seasonal hymns (marked) where they go
+      const D0 = Rite.day(nowJDN()), sl = Rite.slotsFor(D0, await getJSON('data/rite.json')), out = [];
+      for (const r of rows) {
+        if (r.kind !== 'slot') { out.push(r); continue; }
+        const v = r.slot === 'adam' || (r.slot === 'seven' && !D0.seven) ? null : sl[r.slot]; if (!v) continue;
+        out.push({ kind: 'rubric', cls: 'pick', en: 'For today (' + v.en + '):', ar: 'لهذا اليوم (' + v.ar + '):' });
+        for (const x of v.rows) out.push(Object.assign({}, x, { cls: x.kind === 'heading' ? 'forseason sub' : 'forseason' }));
+      }
+      rows = await withAspasmos(id, out); return { rows, info };
+    }
     const D = Rite.day(nowJDN()), book = await getJSON('data/rite.json');
     const ctx = (nodeOfDoc(id) || {}).id;
     let asp = { adam: [], watos: [] };
