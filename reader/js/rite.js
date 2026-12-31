@@ -29,7 +29,8 @@
     D.feast = major || keys.some(k => k !== 'nativity') || D.cross || md === 101 || md === 1105;
     if (D.cross) keys.push('cross');
     if (g.m === 1 && g.d === 6 && !natDay) keys.push('natparamoun');
-    if (md === 510) keys.push('theoparamoun');   // the Paramoun of Theophany, 10 Tobi (hazzat.com, tasbeha.org)
+    if (md === 510) keys.push('theoparamoun');
+    if (toE === -66) keys.push('jonahfeast');   // Jonah's Passover, the Thursday after the fast   // the Paramoun of Theophany, 10 Tobi (hazzat.com, tasbeha.org)
     // a feast inside a season keeps the season's hymns underneath it (Entry into Egypt in the Fifty Days or the Apostles' Fast, Transfiguration in St Mary's Fast, the Cross or the Annunciation in Lent)
     if (!keys.length || keys.every(k => ['egypt', 'transfiguration', 'cross', 'annunciation', 'temple'].includes(k))) {
       if (D.fifty) keys.push(diff < 39 ? 'resurrection' : diff < 49 ? 'ascension' : 'pentecost');
@@ -84,6 +85,8 @@
   // is a tagged row said on this day?  o: { prelate, saints, ctx, adam, adamFull, watos, slots }
   function said(w, D, o) {
     const alt = (v, want) => v === 'any' || v === want, sl = o.slots || {};
+    if (w && w.includes('&')) return w.split('&').every(x => said(x, D, o));   // all of them
+    if (w && w.startsWith('wd:')) return D.wd === +w.slice(3);                 // weekday, 0 = Sunday
     switch (w) {
       case undefined: case '': return true;
       case 'never': return false;
