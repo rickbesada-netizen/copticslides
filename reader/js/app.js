@@ -127,9 +127,20 @@
     if (S.fixedJdn) return S.fixedJdn;
     const d = new Date();
     let j = CopticCal.todayJDN(d);
-    if (S.dayStart && d.getHours() >= S.dayStart) j += 1;
+    const st = dayStartMin();
+    if (st && d.getHours() * 60 + d.getMinutes() >= st) j += 1;
     return j;
   }
+  // when the liturgical day turns over: minutes after midnight (0 = midnight). Old settings kept whole hours.
+  function dayStartMin() {
+    const v = S.dayStart;
+    if (typeof v === 'number') return v > 0 && v < 24 ? v * 60 : 0;
+    const m = /^(\d{1,2}):(\d{2})$/.exec(v || ''); return m ? (+m[1] * 60 + +m[2]) % 1440 : 0;
+  }
+  const hhmm = n => String(Math.floor(n / 60)).padStart(2, '0') + ':' + String(n % 60).padStart(2, '0');
+  // move to the next day by itself while the app stays open
+  let lastDay = null;
+  setInterval(() => { if (S.fixedJdn) return; const j = nowJDN(); if (lastDay !== null && j !== lastDay) { try { route(); } catch (e) {} } lastDay = j; }, 30000);
   const gregText = j => { const g = CopticCal.jdnToGreg(j); return new Date(g.y, g.m - 1, g.d).toLocaleDateString(locale(), { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' }); };
   const copText = j => CopticCal.formatCoptic(j, S.ui === 'ar' ? 'ar' : 'en');
 
@@ -2219,7 +2230,7 @@
     const j = nowJDN();
     const pick = el('input', { type: 'date', value: (() => { const g = CopticCal.jdnToGreg(j); return `${g.y}-${String(g.m).padStart(2, '0')}-${String(g.d).padStart(2, '0')}`; })(),
       onchange: e => { const [y, m, d] = e.target.value.split('-').map(Number); if (y) { S.fixedJdn = CopticCal.gregToJDN(y, m, d); save(); go('#/'); } } });
-    const live = el('a', { class: 'li', href: '#/', onclick: () => { S.fixedJdn = null; save(); } }, el('span', { class: 't' }, (S.fixedJdn ? '' : '✓ ') + t('live')), el('span', { class: 'a' }, gregText(CopticCal.todayJDN())));
+    const live = el('a', { class: 'li', href: '#/', onclick: () => { S.fixedJdn = null; save(); } }, el('span', { class: 't' }, (S.fixedJdn ? '' : '✓ ') + t('live')), el('span', { class: 'a' }, gregText(liveJDN())));
     const occ = CopticCal.occasions(j).map(o => el('a', { class: 'li', href: '#/', onclick: () => { S.fixedJdn = o.jdn; save(); } },
       el('span', { class: 't' }, (S.fixedJdn === o.jdn ? '✓ ' : '') + (S.ui === 'ar' ? o.ar : o.en)), el('span', { class: 'a', style: 'direction:ltr;font-family:var(--ui);font-size:13px' }, gregText(o.jdn) + ' · ' + copText(o.jdn))));
     view.replaceChildren(el('h2', { class: 'ctitle' }, t('selectDate')), el('div', { class: 'list' }, live, el('div', { class: 'li' }, el('span', { class: 't' }, t('selectDate')), pick)),
@@ -2452,9 +2463,16 @@
     body.append(row(t('layout'), null, seg([['auto', t('lay_auto')], ['side', t('lay_side')], ['stack', t('lay_stack')]], S.layout, v => S.layout = v)));
     body.append(el('div', { class: 'sh' }, t('phonetics')),
       row(t('phonetics'), t('phonApprox'), chk(t('useBookPhon'), S.bookPhon, v => S.bookPhon = v), chk(t('copScan'), S.copScan, v => S.copScan = v)));
-    const hours = [[0, t('midnight')], [15, '3:00 PM'], [16, '4:00 PM'], [17, '5:00 PM'], [18, '6:00 PM'], [19, '7:00 PM'], [20, '8:00 PM']];
+    const arD = S.ui === 'ar', cur = dayStartMin();
+    const niceT = n => new Date(2000, 0, 1, Math.floor(n / 60), n % 60).toLocaleTimeString(locale(), { hour: 'numeric', minute: '2-digit' });
+    const setStart = v => { S.dayStart = v; save(); rerender(); renderSettings(); openDrawer('settings'); };
+    const tin = el('input', { type: 'time', value: hhmm(cur), step: 60, style: 'font-size:16px;padding:4px 6px', onchange: e => { if (e.target.value) setStart(e.target.value === '00:00' ? 0 : e.target.value); } });
+    const presets = [[0, t('midnight')], ['16:00', '4:00 PM'], ['17:00', '5:00 PM'], ['18:00', '6:00 PM'], ['19:00', '7:00 PM']];
+    const dayCtl = el('div', { style: 'display:flex;flex-wrap:wrap;gap:6px;align-items:center' }, tin,
+      ...presets.map(([v, l]) => el('button', { class: 'btn', style: (v === 0 ? cur === 0 : hhmm(cur) === v) ? 'outline:3px solid #d4a017;outline-offset:1px' : null, 'aria-pressed': String(v === 0 ? cur === 0 : hhmm(cur) === v), onclick: () => setStart(v) }, l)),
+      el('span', { style: 'font-size:13px;opacity:.8;width:100%' }, cur ? (arD ? 'من الساعة ' + niceT(cur) + ' يعرض التطبيق اليوم التالي' : 'From ' + niceT(cur) + ' the app shows the next day') : (arD ? 'يتغير اليوم عند منتصف الليل' : 'The day changes at midnight')));
     body.append(el('div', { class: 'sh' }, t('general')),
-      row(t('dayStart'), t('dayStartHint'), el('select', { onchange: e => { S.dayStart = +e.target.value; save(); rerender(); } }, hours.map(([v, l]) => el('option', { value: v, selected: S.dayStart === v ? true : null }, l)))),
+      row(t('dayStart'), t('dayStartHint'), dayCtl),
       row(t('scripture'), null, el('span', { class: 'badge' }, 'NKJV')),
       el('div', { class: 'sr' }, el('button', { class: 'btn', onclick: () => { S = JSON.parse(JSON.stringify(DEFAULTS)); refresh(); } }, t('reset'))));
     saintSettings(body, row);
