@@ -136,7 +136,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = '66bec3e7c1';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = 'ac23118703';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   // The supplied Al-Asas book is a separate, attributed source. A failed or
   // unavailable source download must not remove any existing prayer text.
@@ -733,10 +733,9 @@
     };
     let seasonKey = null;
     if (c.m === 4 && c.d <= 27) {
-      let n = 0; for (let x = CopticCal.copticToJDN(c.y, 4, 1); x <= j; x++) { const g = CopticCal.jdnToGreg(x); if (new Date(g.y, g.m - 1, g.d).getDay() === 0) n++; }
-      n = Math.min(Math.max(n, 1), 4);
+      const n = Rite.day(j).kiahkWeek || 1;   // same week count as the Kiahk hymns (week 1 from 1 Kiahk, next week each Sunday)
       const ord = ['First', 'Second', 'Third', 'Fourth'][n - 1], aord = ['الأول', 'الثاني', 'الثالث', 'الرابع'][n - 1];
-      split(cp(A.kiahk[n]), `Kiahk, ${ord} Sunday`, `كيهك، الأحد ${aord}`, 'Keyahk, el-ahad ' + ['el-awwal', 'eth-thani', 'eth-thaleth', 'er-rabe\''][n - 1]);
+      split(cp(A.kiahk[n]), `Kiahk, ${ord} Week`, `كيهك، الأسبوع ${aord}`, 'Keyahk, el-esbooa\' ' + ['el-awwal', 'eth-thani', 'eth-thaleth', 'er-rabe\''][n - 1]);
     } else {
       if (c.m === 1 && c.d <= 16) seasonKey = 'nayrouz';
       else if ((c.m === 1 && c.d >= 17 && c.d <= 19) || (c.m === 7 && c.d === 10 && se.key !== 'lent')) seasonKey = 'cross';
