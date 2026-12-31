@@ -2160,203 +2160,203 @@
           "The Hymn of the Blessing"
         ],
         [
-          25,
+          71,
           "The Prayer of Preparation"
         ],
         [
-          37,
+          83,
           "The Prayer after Preparation"
         ],
         [
-          63,
+          109,
           "The Procession of the Lamb"
         ],
         [
-          103,
+          149,
           "One is the Holy Father"
         ],
         [
-          132,
+          178,
           "The Prayer of Thanksgiving"
         ],
         [
-          170,
+          216,
           "The Prayer of the Prothesis"
         ],
         [
-          195,
+          241,
           "The Absolution of the Servants"
         ],
         [
-          204,
+          250,
           "The Liturgy of the Word"
         ],
         [
-          205,
+          251,
           "The Prayer of Incense For the Pauline Epistle"
         ],
         [
-          220,
+          266,
           "The Hymn of the Virgin (The Censer)"
         ],
         [
-          233,
+          279,
           "The Hymn of the Intercessions"
         ],
         [
-          251,
+          297,
           "The Pauline Epistle"
         ],
         [
-          283,
+          329,
           "The Catholic Epistle"
         ],
         [
-          327,
+          373,
           "The Praxis"
         ],
         [
-          349,
+          395,
           "The Synaxarion"
         ],
         [
-          352,
+          398,
           "The Trisagion"
         ],
         [
-          369,
+          415,
           "The Litany for the Gospel to the Son"
         ],
         [
-          384,
+          430,
           "The Gospel"
         ],
         [
-          460,
+          506,
           "The Liturgy of the Faithful"
         ],
         [
-          462,
+          508,
           "The Prayer of the Veil"
         ],
         [
-          478,
+          524,
           "The Three Long Litanies"
         ],
         [
-          487,
+          533,
           "The Litany for the Peace"
         ],
         [
-          506,
+          552,
           "The Litany for the Fathers"
         ],
         [
-          534,
+          580,
           "The Litany for the Assemblies"
         ],
         [
-          570,
+          616,
           "The Orthodox Creed"
         ],
         [
-          601,
+          647,
           "The Prayer of Reconciliation"
         ],
         [
-          617,
+          663,
           "The Aspasmos Adam"
         ],
         [
-          634,
+          680,
           "Greet One Another"
         ],
         [
-          648,
+          694,
           "Another Prayer of Reconciliation to the Father"
         ],
         [
-          671,
+          717,
           "The Anaphora"
         ],
         [
-          747,
+          793,
           "The Institution Narrative"
         ],
         [
-          833,
+          879,
           "The Epiclesis"
         ],
         [
-          865,
+          911,
           "The Seven Short Litanies"
         ],
         [
-          954,
+          1000,
           "The Commemoration of the Saints"
         ],
         [
-          973,
+          1019,
           "The Commemoration of the Departed"
         ],
         [
-          1004,
+          1050,
           "Through the Prayers"
         ],
         [
-          1034,
+          1080,
           "Preface to the Fraction"
         ],
         [
-          1062,
+          1108,
           "The Prayer of the Fraction"
         ],
         [
-          1080,
+          1126,
           "The Prayer after “Our Father” Addressed to the Father"
         ],
         [
-          1091,
+          1137,
           "The Prayer of Submission Addressed to the Father"
         ],
         [
-          1105,
+          1151,
           "The Prayer of Absolution Addressed to the Father"
         ],
         [
-          1144,
+          1190,
           "The Confession"
         ],
         [
-          1172,
+          1218,
           "Prayers before the Distribution of the Holy Mysteries"
         ],
         [
-          1195,
+          1241,
           "The Distribution of the Holy Mysteries"
         ],
         [
-          1210,
+          1256,
           "Psalm 150"
         ],
         [
-          1247,
+          1293,
           "A Prayer of Thanksgiving"
         ],
         [
-          1258,
+          1304,
           "The Prayer of the Laying-on of the Hands After the Distribution of the Holy Mysteries"
         ],
         [
-          1271,
+          1317,
           "The Dismissal"
         ],
         [
-          1273,
+          1319,
           "The General Canon"
         ],
         [
-          1283,
+          1329,
           "The Short Blessing"
         ]
       ]
@@ -7273,7 +7273,7 @@
       "file": "deacon.json",
       "parent": "dc-liturgy-of-st-basil",
       "start": 0,
-      "end": 204,
+      "end": 250,
       "title": {
         "en": "Offering of the Lamb",
         "ar": "تقديم الحمل",
@@ -7293,31 +7293,31 @@
           "The Hymn of the Blessing"
         ],
         [
-          25,
+          71,
           "The Prayer of Preparation"
         ],
         [
-          37,
+          83,
           "The Prayer after Preparation"
         ],
         [
-          63,
+          109,
           "The Procession of the Lamb"
         ],
         [
-          103,
+          149,
           "One is the Holy Father"
         ],
         [
-          132,
+          178,
           "The Prayer of Thanksgiving"
         ],
         [
-          170,
+          216,
           "The Prayer of the Prothesis"
         ],
         [
-          195,
+          241,
           "The Absolution of the Servants"
         ]
       ]
@@ -7325,8 +7325,8 @@
     "dc-liturgy-of-st-basil@word": {
       "file": "deacon.json",
       "parent": "dc-liturgy-of-st-basil",
-      "start": 204,
-      "end": 450,
+      "start": 250,
+      "end": 496,
       "title": {
         "en": "Liturgy of the Word",
         "ar": "قداس الكلمة",
@@ -7382,8 +7382,8 @@
     "dc-liturgy-of-st-basil@faithful": {
       "file": "deacon.json",
       "parent": "dc-liturgy-of-st-basil",
-      "start": 450,
-      "end": 1187,
+      "start": 496,
+      "end": 1233,
       "title": {
         "en": "Liturgy of the Faithful",
         "ar": "قداس المؤمنين",
@@ -7495,7 +7495,7 @@
     "dc-liturgy-of-st-basil@dist": {
       "file": "deacon.json",
       "parent": "dc-liturgy-of-st-basil",
-      "start": 1186,
+      "start": 1232,
       "end": null,
       "title": {
         "en": "Distribution",
@@ -8337,8 +8337,8 @@
     "basil-reading-sections-428": {
       "file": "deacon.json",
       "parent": "dc-liturgy-of-st-basil",
-      "start": 855,
-      "end": 944,
+      "start": 901,
+      "end": 990,
       "title": {
         "en": "Seven Minor Litanies and Commemoration",
         "ar": "الأواشي السبع والتذكار",
@@ -8354,8 +8354,8 @@
     "basil-reading-sections-491": {
       "file": "deacon.json",
       "parent": "dc-liturgy-of-st-basil",
-      "start": 962,
-      "end": 1024,
+      "start": 1008,
+      "end": 1070,
       "title": {
         "en": "Prayer of the Departed",
         "ar": "صلاة الراقدين",
@@ -8780,8 +8780,8 @@
     "creation-litany-basil": {
       "file": "deacon.json",
       "parent": "dc-liturgy-of-st-basil",
-      "start": 898,
-      "end": 937,
+      "start": 944,
+      "end": 983,
       "title": {
         "en": "Litany of creation — St Basil",
         "ar": "أوشية الخليقة — القداس الباسيلي",

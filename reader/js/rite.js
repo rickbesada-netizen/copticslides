@@ -96,6 +96,7 @@
       case 'lent': return alt(D.offertory, 'lent');
       case 'cAnnual': return alt(D.censer, 'annual');
       case 'cFast': return alt(D.censer, 'fast');
+      case 'cNotAnnual': return D.censer === 'any' || D.censer !== 'annual';   // the golden censer days (fasts and the Great Fast)
       case 'prelate': return !!o.prelate;
       case 'notPrelate': return !o.prelate;
       case 'saints': return !!o.saints;
