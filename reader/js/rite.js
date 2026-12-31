@@ -29,8 +29,9 @@
     D.feast = major || keys.some(k => k !== 'nativity') || D.cross || md === 101 || md === 1105;
     if (D.cross) keys.push('cross');
     if (g.m === 1 && g.d === 6 && !natDay) keys.push('natparamoun');
-    if (md === 510) keys.push('theoparamoun');
-    if (toE === -66) keys.push('jonahfeast');   // Jonah's Passover, the Thursday after the fast   // the Paramoun of Theophany, 10 Tobi (hazzat.com, tasbeha.org)
+    if (md === 510) keys.push('theoparamoun');   // the Paramoun of Theophany, 10 Tobi (hazzat.com, tasbeha.org)
+    if (D.lazarus) keys.push('lazarus');         // after the feast flag: Lazarus Saturday stays inside the Fast
+    if (toE === -66) keys.push('jonahfeast');   // Jonah's Passover, the Thursday after the fast
     // a feast inside a season keeps the season's hymns underneath it (Entry into Egypt in the Fifty Days or the Apostles' Fast, Transfiguration in St Mary's Fast, the Cross or the Annunciation in Lent)
     if (!keys.length || keys.every(k => ['egypt', 'transfiguration', 'cross', 'annunciation', 'temple'].includes(k))) {
       if (D.fifty) keys.push(diff < 39 ? 'resurrection' : diff < 49 ? 'ascension' : 'pentecost');

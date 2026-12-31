@@ -8470,6 +8470,128 @@
           }
         ]
       }
+    },
+    "lazarus": {
+      "en": "Lazarus Saturday",
+      "ar": "سبت لعازر",
+      "ar_lat": "Sabt la'azar",
+      "slots": {
+        "acts": [
+          {
+            "en": "Hail to Lazarus, whom He raised : after four days : raise my heart, O my Lord Jesus : which the evil one has slain.",
+            "cop": "Ⲭⲉⲣⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲫⲏⲉ̀ⲧⲁϥⲧⲟⲩⲛⲟⲥϥ: ⲙⲉⲛⲉⲛⲥⲁ ϥ̀ⲧⲟⲟⲩ ⲛ̀ⲉ̀ϩⲟⲟⲩ: ⲙⲁⲧⲟⲩⲛⲟⲥ ⲡⲁϩⲏⲧ Ⲡⲁϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ: ⲫⲏⲉ̀ⲧⲁϥϧⲟⲑⲃⲉϥ ⲛ̀ϫⲉ ⲡⲓⲡⲉⲧϩⲱⲟⲩ.",
+            "cop_lat": "Shere Lazaros fee-etaftounosf: menensa eftoou enehoou: matounos paheet Pashois Ieesous: fee-etafkhothvef enje pipethoou.",
+            "ar": "السلام للعازر الذي أقامه، بعد أربعة أيام، أقم قلبي يا ربي يسوع، الذي قتله الشرير.",
+            "ar_lat": "Es-salam lel'azar allazi aqamah, ba'd arba'at ayyam, aqem qalby ya rabby yasoo', allazi qatalaho esh-shereer."
+          }
+        ],
+        "gosp": [
+          {
+            "en": "Hail to Lazarus, whom He raised : after four days : raise my heart, O my Lord Jesus : which the evil one has slain.",
+            "cop": "Ⲭⲉⲣⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲫⲏⲉ̀ⲧⲁϥⲧⲟⲩⲛⲟⲥϥ: ⲙⲉⲛⲉⲛⲥⲁ ϥ̀ⲧⲟⲟⲩ ⲛ̀ⲉ̀ϩⲟⲟⲩ: ⲙⲁⲧⲟⲩⲛⲟⲥ ⲡⲁϩⲏⲧ Ⲡⲁϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ: ⲫⲏⲉ̀ⲧⲁϥϧⲟⲑⲃⲉϥ ⲛ̀ϫⲉ ⲡⲓⲡⲉⲧϩⲱⲟⲩ.",
+            "cop_lat": "Shere Lazaros fee-etaftounosf: menensa eftoou enehoou: matounos paheet Pashois Ieesous: fee-etafkhothvef enje pipethoou.",
+            "ar": "السلام للعازر الذي أقامه، بعد أربعة أيام، أقم قلبي يا ربي يسوع، الذي قتله الشرير.",
+            "ar_lat": "Es-salam lel'azar allazi aqamah, ba'd arba'at ayyam, aqem qalby ya rabby yasoo', allazi qatalaho esh-shereer."
+          },
+          {
+            "en": "Pray to the Lord on our behalf : O shepherd of Christ : Lazarus the bishop : that He may forgive us our sins.",
+            "cop": "Ⲧⲱⲃϩ ⲙ̀Ⲡ̀ϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲙⲁⲛⲉ̀ⲥⲱⲟⲩ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: Ⲗⲁⲍⲁⲣⲟⲥ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+            "cop_lat": "Tovh emepshois e-ehree egon: o pimanesoou ente Pi-ekhristos: Lazaros pi-episkopos: entefka nennovi nan evol.",
+            "ar": "أطلب من الرب عنا، أيها الراعي الذي للمسيح، لعازر الأسقف، ليغفر لنا خطايانا.",
+            "ar_lat": "Otlob men er-rabb anna, ayyoha er-ra'y allazi lel-maseeh, la'azar el-osqof, leyaghfer lana khatayana."
+          }
+        ],
+        "incGosp": [
+          {
+            "en": "Many are the wonders : that He has done : I believe in His might : for He is the King of glory.",
+            "cop": "Ⲍⲉⲱϣ ⲛ̀ⲧⲉ ϩⲁⲛϣ̀ⲫⲏⲣⲓ: ⲛⲏⲉ̀ⲧⲁⲩⲓ̀ⲣⲓ ⲙ̀ⲙⲱⲟⲩ: ϯⲛⲁϩϯ ⲉ̀ⲧⲁϥⲙⲉⲧϫⲱⲣⲓ: ϫⲉ ⲛ̀ⲑⲟϥ ⲡⲉ Ⲡ̀ⲟⲩⲣⲟ ⲛ̀ⲧⲉ ⲡ̀ⲱ̀ⲟⲩ.",
+            "cop_lat": "Zeosh ente haneshfeeri: nee-etaviri emmoou: tinahti etafmetgori: je enthof pe epouro ente epoou.",
+            "ar": "كثيرة الأعاجيب، التي صنعها، أؤمن بجبروته، لأنه هو الملك المجد.",
+            "ar_lat": "Katheera el-a'ageeb, allati sana'aha, o'men begabarooteh, le'annaho howa malek el-magd."
+          },
+          {
+            "en": "Pray to the Lord on our behalf : O shepherd of Christ : Lazarus the bishop : that He may forgive us our sins.",
+            "cop": "Ⲧⲱⲃϩ ⲙ̀Ⲡ̀ϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲙⲁⲛⲉ̀ⲥⲱⲟⲩ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: Ⲗⲁⲍⲁⲣⲟⲥ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+            "cop_lat": "Tovh emepshois e-ehree egon: o pimanesoou ente Pi-ekhristos: Lazaros pi-episkopos: entefka nennovi nan evol.",
+            "ar": "أطلب من الرب عنا، أيها الراعي الذي للمسيح، لعازر الأسقف، ليغفر لنا خطايانا.",
+            "ar_lat": "Otlob men er-rabb anna, ayyoha er-ra'y allazi lel-maseeh, la'azar el-osqof, leyaghfer lana khatayana."
+          }
+        ],
+        "cymb": [
+          {
+            "en": "Hail to Lazarus, whom He raised : after four days : raise my heart, O my Lord Jesus : which the evil one has slain.",
+            "cop": "Ⲭⲉⲣⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲫⲏⲉ̀ⲧⲁϥⲧⲟⲩⲛⲟⲥϥ: ⲙⲉⲛⲉⲛⲥⲁ ϥ̀ⲧⲟⲟⲩ ⲛ̀ⲉ̀ϩⲟⲟⲩ: ⲙⲁⲧⲟⲩⲛⲟⲥ ⲡⲁϩⲏⲧ Ⲡⲁϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ: ⲫⲏⲉ̀ⲧⲁϥϧⲟⲑⲃⲉϥ ⲛ̀ϫⲉ ⲡⲓⲡⲉⲧϩⲱⲟⲩ.",
+            "cop_lat": "Shere Lazaros fee-etaftounosf: menensa eftoou enehoou: matounos paheet Pashois Ieesous: fee-etafkhothvef enje pipethoou.",
+            "ar": "السلام للعازر الذي أقامه، بعد أربعة أيام، أقم قلبي يا ربي يسوع، الذي قتله الشرير.",
+            "ar_lat": "Es-salam lel'azar allazi aqamah, ba'd arba'at ayyam, aqem qalby ya rabby yasoo', allazi qatalaho esh-shereer."
+          }
+        ],
+        "martyrs": [
+          {
+            "en": "Through the prayers : of our holy and righteous father : Abba Lazarus the bishop : O Lord, grant us the forgiveness of our sins.",
+            "cop": "Ϩⲓⲧⲉⲛ ⲛⲓⲉⲩⲭⲏ: ⲛ̀ⲧⲉ ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ ⲛ̀ⲇⲓⲕⲉⲟⲥ: ⲁⲃⲃⲁ Ⲗⲁⲍⲁⲣⲟⲥ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ: Ⲡ̀ϭⲟⲓⲥ ⲁ̀ⲣⲓϩ̀ⲙⲟⲧ ⲛⲁⲛ ⲙ̀ⲡⲓⲭⲱ ⲉ̀ⲃⲟⲗ ⲛ̀ⲧⲉ ⲛⲉⲛⲛⲟⲃⲓ.",
+            "cop_lat": "Hiten nievshee: ente peniot ethowab enthikeos: abba Lazaros pi-episkopos: Epshois ari-ehmot nan empiko evol ente nennovi.",
+            "ar": "بصلوات، أبينا القديس البار، أنبا لعازر الأسقف، يا رب أنعم لنا بمغفرة خطايانا.",
+            "ar_lat": "Besalawat, abeena el-qeddees el-barr, anba la'azar el-osqof, ya rabb an'em lana bemaghferat khatayana."
+          }
+        ],
+        "doxo": [
+          {
+            "kind": "heading",
+            "cls": "sub",
+            "en": "The Doxology of Lazarus Saturday",
+            "ar": "ذكصولوجية سبت لعازر",
+            "ar_lat": "Zooksooloogeyyet sabt la'azar"
+          },
+          {
+            "kind": "rubric",
+            "en": "Said before the doxologies of the martyrs.",
+            "ar": "(تُقال قبل ذكصولوجيات الشهداء)"
+          },
+          {
+            "en": "Lazarus the bishop : the beloved of Christ : Whom He raised from the dead : after four days.",
+            "cop": "Ⲗⲁⲍⲁⲣⲟⲥ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ: ⲡⲓⲙⲉⲛⲣⲓⲧ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: ⲫⲏⲉ̀ⲧⲁϥⲧⲟⲩⲛⲟⲥϥ ϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ: ⲙⲉⲛⲉⲛⲥⲁ ⲡⲓϥ̀ⲧⲟⲟⲩ ⲛ̀ⲉ̀ϩⲟⲟⲩ.",
+            "cop_lat": "Lazaros pi-episkopos: pimenrit ente Pi-ekhristos: fee-etaftounosf khen nee-ethmoout: menensa pi-eftoou enehoou.",
+            "ar": "لعازر الأسقف، حبيب المسيح، الذي أقامه من الأموات، بعد أربعة أيام.",
+            "ar_lat": "La'azar el-osqof, habeeb el-maseeh, allazi aqamaho men el-amwat, ba'd arba'at ayyam."
+          },
+          {
+            "en": "And he lived forty years : and became a bishop : upon the throne of Cyprus, and shepherded the flock of Christ.",
+            "cop": "Ⲟⲩⲟϩ ⲁϥⲱⲛϧ ⲛ̀ϩ̀ⲙⲉ ⲛ̀ⲣⲟⲙⲡⲓ: ⲟⲩⲟϩ ⲁϥϣⲱⲡⲓ ⲛ̀ⲟⲩⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ: ϩⲓϫⲉⲛ ⲡⲓⲑ̀ⲣⲟⲛⲟⲥ ⲛ̀ⲧⲉ Ⲕⲁϥⲁ̀ⲙⲟⲛⲓ ⲛⲓⲟ̀ϩⲓ ⲛ̀ⲧⲉ Ⲡⲭ̅ⲥ̅.",
+            "cop_lat": "O-woh afonkh enehme enrompi: o-woh afshopi enowepiskopos: hijen pi-ethronos ente Kafamoni ni-ohi ente Pi-ekhristos.",
+            "ar": "وعاش أربعين سنة، وصار أسقفاً، علي كرسي قبرص، ورعى قطيع للمسيح.",
+            "ar_lat": "Wa 'aash arba'een sana, wa saar osqofan, ala korsy qobros, wa ra'a qatee'an lel-maseeh."
+          },
+          {
+            "en": "Blessed are you, our holy father : Lazarus the bishop : for you were found worthy of the voice of Jesus : the God of the living and the dead.",
+            "cop": "Ⲱ̀ⲟⲩⲛⲓⲁⲧⲕ ⲡⲉⲛⲓⲱⲧ ⲉⲑⲟⲩⲁⲃ: Ⲗⲁⲍⲁⲣⲟⲥ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ: ϫⲉ ⲁⲕⲉⲣⲡ̀ⲉⲙⲡ̀ϣⲁ ⲛ̀ⲧ̀ⲥ̀ⲙⲏ ⲛ̀ⲧⲉ Ⲓⲏⲥⲟⲩⲥ: Ⲫ̀ⲛⲟⲩϯ ⲛ̀ⲛⲏⲉⲧⲟⲛϧ ⲛⲉⲙ ⲛⲓⲣⲉϥⲙⲱⲟⲩⲧ.",
+            "cop_lat": "Oouniatk peniot ethowab: Lazaros pi-episkopos: je akerepemepsha enetesmee ente Ieesous: Efnoti ennee-etonkh nem nirefmoout.",
+            "ar": "طوباك يا أبانا القديس، لعازر الأسقف، لأنك إستحققت صوت يسوع، إله الأحياء والأموات.",
+            "ar_lat": "Toobak ya abana el-qeddees, la'azar el-osqof, le'annak estahaqqayt sawt yasoo', elah el-ahyaa wel-amwat."
+          },
+          {
+            "en": "Rejoice, Lazarus the beloved : for you were found worthy of the episcopate : you shepherded the sheep : O great shepherd.",
+            "cop": "Ⲣⲁϣⲓ Ⲗⲁⲍⲁⲣⲟⲥ ⲡⲓⲙⲉⲛⲣⲓⲧ: ϫⲉ ⲁⲕⲉⲙⲡ̀ϣⲁ ⲛ̀ϯⲙⲉⲧⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ: ⲁⲕⲁ̀ⲙⲟⲛⲓ ⲛ̀ⲛⲓⲉ̀ⲥⲱⲟⲩ: ⲱ̀ ⲡⲓⲛⲓϣϯ ⲙ̀ⲙⲁⲛⲉ̀ⲥⲱⲟⲩ.",
+            "cop_lat": "Rashi Lazaros pimenrit: je akemepsha entimetepiskopos: akamoni enni-esoou: o pinishti emmanesoou.",
+            "ar": "إفرح يا لعازر الحبيب، لأنك إستحققت الأسقفية، ورعيت الخراف، أيها الراعي العظيم.",
+            "ar_lat": "Efrah ya la'azar el-habeeb, le'annak estahaqqayt el-osqofeyya, wa ra'ayt el-khiraf, ayyoha er-ra'y el-'azeem."
+          },
+          {
+            "en": "We ask you, O our father : to intercede for us : before Christ Who loved you : and raised you from the dead.",
+            "cop": "Ⲧⲉⲛⲧⲱⲃϩ ⲙ̀ⲙⲟⲕ ⲱ̀ ⲡⲁⲧⲏⲣ ⲩ̀ⲙⲱⲛ: ⲛ̀ⲧⲉⲕⲉⲣⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϫⲱⲛ: ⲛⲁϩⲣⲉⲛ Ⲡⲭ̅ⲥ̅ ⲫⲏⲉ̀ⲧⲁϥⲙⲉⲛⲣⲓⲧⲕ: ⲟⲩⲟϩ ⲁϥⲧⲟⲩⲛⲟⲥⲕ ϧⲉⲛ ⲛⲏⲉⲑⲙⲱⲟⲩⲧ.",
+            "cop_lat": "Tentovh emmok o pateer imon: entekerepresvevin egon: nahren Pi-ekhristos fee-etafmenritk: o-woh aftounosk khen nee-ethmoout.",
+            "ar": "نطلب إليك يا أبانا، لكي تشفع فينا، أمام المسيح الذي أحبك، وأقامك من الأموات.",
+            "ar_lat": "Natlob elayk ya abana, lekay tashfa' feena, amam el-maseeh allazi ahabbak, wa aqamak men el-amwat."
+          },
+          {
+            "en": "Pray to the Lord on our behalf : O shepherd of Christ : Lazarus the bishop : that He may forgive us our sins.",
+            "cop": "Ⲧⲱⲃϩ ⲙ̀Ⲡ̀ϭⲟⲓⲥ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲡⲓⲙⲁⲛⲉ̀ⲥⲱⲟⲩ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ: Ⲗⲁⲍⲁⲣⲟⲥ ⲡⲓⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+            "cop_lat": "Tovh emepshois e-ehree egon: o pimanesoou ente Pi-ekhristos: Lazaros pi-episkopos: entefka nennovi nan evol.",
+            "ar": "أطلب من الرب عنا، أيها الراعي الذي للمسيح، لعازر الأسقف، ليغفر لنا خطايانا.",
+            "ar_lat": "Otlob men er-rabb anna, ayyoha er-ra'y allazi lel-maseeh, la'azar el-osqof, leyaghfer lana khatayana."
+          }
+        ]
+      }
     }
   },
   "kiahkWeeks": {

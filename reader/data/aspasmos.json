@@ -647,6 +647,32 @@
 "ar": "هلليلويا، هلليلويا، هلليلويا. يسوع المسيح إبن الله، بارك المياه فصيرها خمراً. خلصنا وارحمنا.",
 "ar_lat": "Hallelooya, hallelooya, hallelooya. Yasoo' el-maseeh ebn allah, barak el-meyah fasayyaraha khamran. Khallesna warhamna."
 }
+],
+"lazarus": [
+{
+"kind": "heading",
+"en": "Aspasmos Adam — Lazarus Saturday",
+"ar": "الأسبسمس الآدام — سبت لعازر"
+},
+{
+"en": "Who among the gods : is like You, O Lord : You are the true God : Who works wonders.",
+"cop": "Ⲛⲓⲙ ⲅⲁⲣ ϧⲉⲛ ⲛⲓⲛⲟⲩϯ: ⲉⲧⲟ̀ⲛⲓ ⲙ̀ⲙⲟⲕ Ⲡ̀ϭⲟⲓⲥ: ⲛ̀ⲑⲟⲕ ⲡⲉ Ⲫ̀ⲛⲟⲩϯ ⲙ̀ⲙⲏⲓ: ⲉⲧⲓ̀ⲣⲓ ⲛ̀ϩⲁⲛϣ̀ⲫⲏⲣⲓ.",
+"cop_lat": "Nim ghar khen ninoti: etoni emmok Epshois: enthok pe Efnoti emmee: etiri enhaneshfeeri.",
+"ar": "مَنْ في الآلهة، يشبهك يا رب، أنت هو الإله الحقيقي، الصانع العجائب.",
+"ar_lat": "Man fee el-aleha, yoshbehak ya rabb, anta howa el-elah el-haqeeqy, es-sane' el-'aga'eb."
+},
+{
+"en": "Blessed are You indeed : O my Lord Jesus : with Your good Father : and the Holy Spirit.",
+"cop": "Ⲕ̀ⲥ̀ⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ: ⲱ̀ Ⲡⲁϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ: ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ Ⲉⲑⲟⲩⲁⲃ.",
+"cop_lat": "Ekesmaroout aleethos: o Pashois Ieesous: nem Pekiot enaghathos: nem Pi-epnevma Ethowab.",
+"ar": "مبارك أنت بالحقيقة، يا ربي يسوع، مع أبيك الصالح، والروح القدس.",
+"ar_lat": "Mobarak anta bel-haqeeqa, ya rabby yasoo', ma'a abeek es-saleh, wer-rooh el-qodos."
+},
+{
+"kind": "rubric",
+"en": "Then: “That we may praise You…”",
+"ar": "ثم: لكي نسبحك..."
+}
 ]
 },
 "common": {
