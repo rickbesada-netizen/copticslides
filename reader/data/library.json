@@ -7383,7 +7383,7 @@
       "file": "deacon.json",
       "parent": "dc-liturgy-of-st-basil",
       "start": 450,
-      "end": 1186,
+      "end": 1187,
       "title": {
         "en": "Liturgy of the Faithful",
         "ar": "قداس المؤمنين",
@@ -7483,11 +7483,11 @@
           "The Prayer of Absolution Addressed to the Father"
         ],
         [
-          695,
+          696,
           "The Confession"
         ],
         [
-          723,
+          724,
           "Prayers before the Distribution of the Holy Mysteries"
         ]
       ]
