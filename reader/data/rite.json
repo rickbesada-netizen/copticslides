@@ -1010,6 +1010,83 @@
         ],
         "doxo": [
           {
+            "kind": "heading",
+            "cls": "sub",
+            "en": "The Doxology of the Paramoun",
+            "ar": "ذكصولوجية البرامون",
+            "ar_lat": "Zooksooloogeyyet el-baramoon"
+          },
+          {
+            "en": "I saw all creation today : shining with a great light : because of the great vision of God : that was revealed to us.",
+            "cop": "Ⲁⲓⲛⲁⲩ ⲉ̀ϯⲕ̀ⲧⲏⲥⲓⲥ ⲧⲏⲣⲥ ⲙ̀ⲫⲟⲟ̀ⲩ: ⲥ̀ⲉⲣⲗⲁⲙⲡⲓⲛ ϧⲉⲛ ⲟ̀ⲩⲛⲓϣϯ ⲛ̀ⲟ̀ⲩⲱ̀ⲓⲛⲓ: ⲉⲑⲃⲉ ϯⲛⲓϣϯ ⲛ̀ⲑⲉⲱ̀ⲣⲓⲁ: ⲉ̀ⲧⲁⲩⲟ̀ⲩⲱ̀ⲛϩ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+            "cop_lat": "Ainav eti-ekteesis teers emfo-ou: eserlampin khen ounishti enowoini: ethve tinishti enthe-oria: etavowonh nan evol.",
+            "ar": "رأيت الخليقة كلها اليوم مضيئة بلمعان عظيم، من اجل الظهور الإلهى، الذى اعلن لنا.",
+            "ar_lat": "Ra'ayt el-khaleeqa kollaha el-yawm modee'a beloma'an azeem, men agl ez-zohoor el-elahy, allazi o'len lana."
+          },
+          {
+            "en": "For the One without flesh took flesh : the Virgin gave birth to Him : as every one is born : being God and being man.",
+            "cop": "Ϫⲉ ⲡⲓⲁ̀ⲧⲥⲁⲣⲍ ⲁϥϭⲓⲥⲁⲣⲝ: ⲁⲥⲙⲁⲥϥ ⲛ̀ϫⲉ ϯⲠⲁⲣⲑⲉⲛⲟⲥ: ⲙ̀ⲫ̀ⲣⲏϯ ⲛ̀ⲟ̀ⲩⲟ̀ⲛ ⲛⲓⲃⲉⲛ: ⲉϥⲟ̀ⲓ ⲛ̀ⲛⲟⲩϯ ⲉϥⲟ̀ⲓ ⲛ̀ⲣⲱⲙⲓ.",
+            "cop_lat": "Je pi-atsarz afchisarks: asmasf enje tiparthenos: emefreeti enowon niven: efoi ennoti efoi enromi.",
+            "ar": "لأن غير المتجسد تجسد، ولدته العذراء، مثل كل احد، إلهاً وانسانا.",
+            "ar_lat": "Le'anna ghayr el-motagassed tagassad, waladat-ho el-azraa, mesl koll ahad, elahan wa ensanan."
+          },
+          {
+            "en": "Bethlehem, the city of David : boasts with rejoicing : for she carried in the body : Him Who is upon the Cherubim.",
+            "cop": "Ⲃⲏⲑⲗⲉⲉⲙ ⲑ̀ⲃ̀ⲁⲕⲓ ⲛ̀Ⲇⲁⲩⲓⲇ: ϣⲟⲩϣⲟⲩ ⲙ̀ⲙⲟⲥ ϧⲉⲛ ⲟ̀ⲩⲑⲉⲗⲏⲗ: ϫⲉ ⲁⲥϥⲁⲓ ⲥⲱⲙⲁⲧⲓⲕⲟⲥ: ϧⲁ ⲫⲏⲉ̀ⲧϩⲓϫⲉⲛ ⲛⲓⲬⲉⲣⲟⲩⲃⲓⲙ.",
+            "cop_lat": "Veethle-em ethevaki endavid: shoushou emmos khen outheleel: je asfai somatikos: kha fee-ethijen nisherouvim.",
+            "ar": "بيت لحم مدينة داود، تفتخر بتهليل، لأنها حملت جسديا، الذى على الشاروبيم.",
+            "ar_lat": "Bayt lahm madeenat dawood, taftakher betahleel, le'anaha hamalat gasadeyyan, allazi ala esh-sharoobeem."
+          },
+          {
+            "en": "He Who is and Who was : the only Creator : Who breaks the bonds of sin : was wrapped in swaddling cloths.",
+            "cop": "Ⲫⲏⲉ̀ⲧϣⲟⲡ ⲫⲏⲉ̀ⲛⲁϥϣⲟⲡ: ⲟⲩⲟϩ ⲡⲓⲢⲉϥⲥⲱⲛⲧ ⲙ̀ⲙⲁⲩⲁⲧϥ: ⲫⲏⲉ̀ⲧⲥⲱⲗⲡ ⲛ̀ⲥ̀ⲛⲁⲩϩ ⲛ̀ⲧⲉ ⲫ̀ⲛⲟⲃⲓ: ⲁⲩⲕⲟⲩⲗⲱⲗϥ ⲛ̀ϩⲁⲛⲧⲱⲓⲥⲓ.",
+            "cop_lat": "Fee-etshop fee-enafshop: o-woh pirefsont emmavatf: fee-etsolp enesnavh ente efnovi: avkoulolf enhantoisi.",
+            "ar": "الكائن الذى كان، والمبدع وحده، القاطع رباط الخطية، لُف بخرق.",
+            "ar_lat": "El-ka'en allazi kan, wel-mobde' wahdah, el-qate' rebat el-khatee'a, loffa bekhereq."
+          },
+          {
+            "en": "The Virgin Mary : with Joseph and Salome : marvelled greatly : at what they saw.",
+            "cop": "ϮⲠⲁⲣⲑⲉⲛⲟⲥ Ⲙⲁⲣⲓⲁⲙ: ⲛⲉⲙ Ⲓⲱⲥⲏⲫ ⲛⲉⲙ Ⲥⲁⲗⲱⲙⲓ: ⲁⲩⲉ̀ⲣϣ̀ⲫⲏⲣⲓ ⲉ̀ⲙⲁϣⲱ: ⲉⲑⲃⲉ ⲛⲏⲉ̀ⲧⲁⲩⲛⲁⲩ ⲉ̀ⲣⲱⲟ̀ⲩ.",
+            "cop_lat": "Tiparthenos Mariam: nem Yoseef nem Salomi: avereshfeeri emasho: ethve nee-etavnav ero-ou.",
+            "ar": "العذراء مريم، ويوسف وسالومى، تعجبوا جداً، ممن رأوه.",
+            "ar_lat": "El-azraa maryam, wa yoosef wa saloomy, ta'aggabo geddan, memman ra'awh."
+          },
+          {
+            "en": "The armies of the heavens : sing praise upon the earth : chanting this holy hymn : crying out and saying,",
+            "cop": "Ⲛⲓⲥ̀ⲧⲣⲁⲧⲓⲁ ⲛ̀ⲧⲉ ⲛⲓⲫⲏⲟⲩⲓ̀: ⲉⲩⲉ̀ⲣϩⲩⲙⲛⲟⲥ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ: ⲉⲩϫⲱ ⲛ̀ⲧⲁⲓ ϩⲩⲙⲛⲟⲥ ⲉ̅ⲑ̅ⲩ̅: ⲉⲩⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ.",
+            "cop_lat": "Ni-estratia ente nifeeoui: everhimnos hijen pikahi: evgo entai himnos ethowab: evosh evol evgo emmos.",
+            "ar": "العساكر السماوية، تسبح على الأرض منشده، بهذا التسبيح المقدس، صارخه قائلة.",
+            "ar_lat": "El-asaker es-samaweyya, tosabbeh ala el-ard monsheda, behaza et-tasbeeh el-moqaddas, sarekha qa'ela."
+          },
+          {
+            "en": "“Glory to God in the highest : and peace upon the earth : and good will among men : for He has come and saved us.”",
+            "cop": "Ϫⲉ ⲟ̀ⲩⲱ̀ⲟ̀ⲩ ϧⲉⲛ ⲛⲏⲉ̀ⲧϭⲟⲥⲓ ⲙ̀Ⲫϯ: ⲛⲉⲙ ⲟ̀ⲩϩⲓⲣⲏⲛⲏ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ: ⲛⲉⲙ ⲟ̀ⲩϯⲙⲁϯ ϧⲉⲛ ⲛⲓⲣⲱⲙⲓ: ϫⲉ ⲁϥⲓ̀ ⲟⲩⲟϩ ⲁϥⲥⲱϯ ⲙ̀ⲙⲟⲛ.",
+            "cop_lat": "Je o-o-ou khen nee-etchosi emefnoti: nem ouhireenee hijen pikahi: nem outimati khen niromi: je afi o-woh afsoti emmon.",
+            "ar": "المجد لله فى الأعالى، وعلى الأرض السلام، وفى الناس المسرة، لأنه اتى وخلصنا.",
+            "ar_lat": "El-magd lellah fee el-a'aly, wa ala el-ard es-salam, wa fee en-nas el-masarra, le'annaho ata wa khallasana."
+          },
+          {
+            "en": "The shepherds in the field : came and worshipped Him : we too worship Him : and bear witness to Him.",
+            "cop": "Ⲛⲓⲙⲁⲛⲉ̀ⲥⲱⲟ̀ⲩ ⲉⲧϧⲉⲛ ⲧ̀ⲕⲟⲓ: ⲁⲩⲓ̀ ⲟⲩⲟϩ ⲁⲩⲟ̀ⲩⲱ̀ϣⲧ ⲙ̀ⲙⲟϥ: ⲁ̀ⲛⲟⲛ ϩⲱⲛ ⲧⲉⲛⲟ̀ⲩⲱ̀ϣⲧ ⲙ̀ⲙⲟϥ: ⲟⲩⲟϩ ⲛ̀ⲧⲉⲛⲉ̀ⲣⲙⲉⲑⲣⲉ ϧⲁⲣⲟϥ.",
+            "cop_lat": "Nimaneso-ou etkhen etkoi: avi o-woh avowosht emmof: anon hon tenowosht emmof: o-woh entenermethre kharof.",
+            "ar": "الرعاة الذين فى الحقل، اتوا وسجدوا له، ونحن ايضاً نسجد له، ونشهد له.",
+            "ar_lat": "Er-ro'ah allazeen fee el-haql, ataw wa sagado lah, wa nahno aydan nasgod lah, wa nash-had lah."
+          },
+          {
+            "en": "For He came into the world : was born of the Virgin : and saved our race : from the wicked devil.",
+            "cop": "Ϫⲉ ⲛ̀ⲑⲟϥ ⲁϥⲓ̀ ⲉ̀ⲡⲓⲕⲟⲥⲙⲟⲥ: ⲁϥⲙⲁⲥϥ ⲉ̀ⲃⲟⲗ ϧⲉⲛ ϯⲠⲁⲣⲑⲉⲛⲟⲥ: ⲟⲩⲟϩ ⲁϥⲥⲱϯ ⲙ̀ⲡⲉⲛⲅⲉⲛⲟⲥ: ⲉ̀ⲃⲟⲗ ϩⲁ ⲡⲓⲇⲓⲁⲃⲟⲗⲟⲥ ⲉⲧϩⲱⲟ̀ⲩ.",
+            "cop_lat": "Je enthof afi epikosmos: afmasf evol khen tiparthenos: o-woh afsoti empengenos: evol ha pithiavolos etho-ou.",
+            "ar": "انه اتى الى العالم، ووُلد من العذراء، وخلص جنسنا، من إبليس الشرير.",
+            "ar_lat": "Ennaho ata ela el-'alam, wa wolid men el-azraa, wa khallas gensana, men eblees esh-shereer."
+          },
+          {
+            "en": "We praise Him and glorify Him : and exalt Him above all : as the Good One and Lover of mankind : have mercy on us according to Your great mercy.",
+            "cop": "Ⲧⲉⲛϩⲱⲥ ⲉ̀ⲣⲟϥ ⲧⲉⲛϯⲱ̀ⲟ̀ⲩ ⲛⲁϥ: ⲧⲉⲛⲉ̀ⲣϩⲟⲩⲟ̀ ϭⲓⲥⲓ ⲙ̀ⲙⲟϥ: ϩⲱⲥ ⲁ̀ⲅⲁⲑⲟⲥ ⲟⲩⲟϩ ⲙ̀ⲙⲁⲓⲣⲱⲙⲓ: ⲛⲁⲓ ⲛⲁⲛ ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲛⲁⲓ.",
+            "cop_lat": "Tenhos erof tenti-o-ou naf: tenerhowo chisi emmof: hos aghathos o-woh emmairomi: nai nan kata peknishti ennai.",
+            "ar": "نسبحه ونمجده، ونزيده علواً، كصالح ومحب البشر، ارحمنا كعظيم رحمتك.",
+            "ar_lat": "Nosabbehoh wa nomaggedoh, wa nazeedoh oloowan, kasaleh wa moheb el-bashar, erhamna ka'azeem rahmatak."
+          },
+          {
             "en": "The Doxologies During the Month of Koiahk: 1. For the Virgin",
             "ar": "ذوكصولوجيات شهر كيهك: (١) للسيدة العذراء",
             "ar_lat": "Zooksooloogeyyat shahr keehek: (1) les-sayyeda el-azra'",
@@ -1193,6 +1270,22 @@
             "ar": "لكي بقلبٍ طاهرٍ، نسبحَك معه مع الروحِ القدس، الثالوثِ القدوسِ المساوي، ونرفعَ أعينَنا إلى فوق، إليك أيها الآبُ القدوسُ الذي في السمواتِ ونقول:",
             "pg": 421,
             "ar_lat": "Lekay beqalb taher, nosabbehok ma'ah ma'a er-rooh el-qodos, eth-thalooth el-qoddoos el-mosawee, wanarfa' a'yonana ela fawq, elayk ayyoha el-ab el-qoddoos allazi fee es-samawat wanaqool:"
+          }
+        ],
+        "cymb": [
+          {
+            "en": "Hail to Gabriel : the great archangel : hail to him who brought the good news : to Mary the Virgin.",
+            "cop": "Ⲭⲉⲣⲉ Ⲅⲁⲃⲣⲓⲏⲗ: ⲡⲓⲛⲓϣϯ ⲛ̀ⲁ̀ⲣⲭⲏⲁ̀ⲅⲅⲉⲗⲟⲥ: ⲭⲉⲣⲉ ⲫⲏⲉ̀ⲧⲁϥϩⲓϣⲉⲛⲛⲟⲩϥⲓ: ⲙ̀Ⲙⲁⲣⲓⲁ ϯⲠⲁⲣⲑⲉⲛⲟⲥ.",
+            "cop_lat": "Shere Ghabrieel: pinishti enarshee-angelos: shere fee-etafhishennoufi: emmaria tiparthenos.",
+            "ar": "السلام لغبريال رئيس الملائكة العظيم السلام للذي بشَّر مريم العذراء.",
+            "ar_lat": "Es-salam leghebreyal ra'ees el-mala'eka el-azeem, es-salam lellazi bashshar maryam el-azraa."
+          },
+          {
+            "en": "O the divine birth pangs : that are marvelled at : of the Theotokos Mary : the ever-virgin.",
+            "cop": "Ⲱ̀ ⲛⲓⲛⲁⲕϩⲓ ⲛ̀ⲛⲟⲩϯ: ⲟⲩⲟϩ ⲛ̀ϣⲟⲩⲉⲣ ϣ̀ⲫⲏⲣⲓ ⲙ̀ⲙⲱⲟⲩ: ⲛ̀ⲧⲉ Ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ Ⲙⲁⲣⲓⲁ: ⲉⲧⲟⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲟⲥ ⲛ̀ⲥⲏⲟⲩ ⲛⲓⲃⲉⲛ.",
+            "cop_lat": "O ninakhi ennoti: o-woh enshower eshfeeri emmoou: ente Tithe-otokos Maria: etoi emparthenos enseeou niven.",
+            "ar": "يا للطلقات الإلهية، المتعجب منها، التي لوالدة الإله مريم، العذراء كل حين.",
+            "ar_lat": "Ya lel-talaqat el-elaheyya, el-mota'aggab menha, allati lewaledat el-elah maryam, el-azraa koll heen."
           }
         ]
       },
@@ -1419,6 +1512,34 @@
             "cop": "Ⲉⲩⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲩϫⲱ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲟⲩⲱ̀ⲟⲩ ⲙ̀Ⲫ̀ⲛⲟⲩϯ ϧⲉⲛ ⲛⲏⲉⲧϭⲟⲥⲓ: ⲛⲉⲙ ⲟⲩϩⲓⲣⲏⲛⲏ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ: ⲛⲉⲙ ⲟⲩϯⲙⲁϯ ϧⲉⲛ ⲛⲓⲣⲱⲙⲓ.",
             "ar": "صارخين قائلين المجد. لله في الأعالي وعلى الأرض السلام وفي الناس المسرة.",
             "ar_lat": "Sarekheen qa'eleen el-magd. Lellah fee el-a'alee wa ala el-ard es-salam wafee en-nas el-masarra."
+          },
+          {
+            "kind": "heading",
+            "cls": "sub",
+            "en": "Our Lord Jesus Christ (Ⲁⲡⲉⲛⲟ̅ⲥ̅ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅)",
+            "ar": "أبين شويس",
+            "ar_lat": "Apen-shois"
+          },
+          {
+            "en": "Our Lord Jesus Christ : Whom the Virgin bore : in Bethlehem of Judea : as the prophetic voices foretold.",
+            "cop": "Ⲁⲡⲉⲛⲟ̅ⲥ̅ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅: ⲫⲏⲉ̀ⲧⲁⲥ ⲙⲁⲥϥ ⲛ̀ϫⲉ ϯⲠⲁⲣⲑⲉⲛⲟⲥ: ϧⲉⲛ Ⲃⲏⲑⲗⲉⲉⲙ ⲛ̀ⲧⲉ ϯⲒⲟⲩⲇⲉⲁ̀: ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲓⲕⲟⲛ",
+            "cop_lat": "Apenshois Ieesous Pi-ekhristos: fee-etas masf enje tiparthenos: khen Veethle-em ente ti-ioude-a: kata ni-esmee emeprofeetikon",
+            "ar": "يا ربنا يسوع المسيح، الذي ولدته العذراء، فى بيت لحم اليهودية، كالأصوات النبوية.",
+            "ar_lat": "Ya rabbena yasoo' el-maseeh, allazi waladat-ho el-azraa, fee bayt lahm el-yahoodeyya, kal-aswat en-nabaweyya."
+          },
+          {
+            "en": "The Cherubim and the Seraphim : the angels and the archangels : the hosts and the authorities : the thrones, dominions and powers",
+            "cop": "ⲚⲓⲬⲉⲣⲟⲩⲃⲓⲙ ⲛⲉⲙ ⲛⲓⲤⲉⲣⲁⲫⲓⲙ: ⲛⲓⲁ̀ⲅⲅⲉⲗⲟⲥ ⲛⲉⲙ ⲛⲓⲁ̀ⲣⲭⲏⲁ̀ⲅⲅⲉⲗⲟⲥ: ⲛⲓⲥ̀ⲧⲣⲁⲧⲓⲁ ⲛⲉⲙ ⲛⲓⲉ̀ⲝⲟⲩⲥⲓⲁ: ⲛⲓⲑ̀ⲣⲟⲛⲟⲥ ⲛⲓⲙⲉⲧⲟ̅ⲥ̅ ⲛⲓϫⲟⲙ.",
+            "cop_lat": "Nisherouvim nem niserafim: ni-angelos nem ni-arshee-angelos: ni-estratia nem ni-eksousia: ni-ethronos nimetshois nigom.",
+            "ar": "الشاروبيم والسيرافيم، الملائكة ورؤساء الملائكة، والعساكر والسلاطين، والكراسى والأرباب.",
+            "ar_lat": "Esh-sharoobeem wes-serafeem, el-mala'eka wa ro'asaa el-mala'eka, wel-asaker wes-salateen, wel-karasy wel-arbab."
+          },
+          {
+            "en": "cry out, saying : “Glory to God in the highest : and peace upon the earth : and good will among men.”",
+            "cop": "Ⲉⲩⲱϣ ⲉ̀ⲃⲟⲗ ⲉⲩϫⲟ ⲙ̀ⲙⲟⲥ: ϫⲉ ⲟ̀ⲩⲱ̀ⲟ̀ⲩ ⲙ̀Ⲫϯ ϧⲉⲛ ⲛⲏⲉ̀ⲧϭⲟⲥⲓ: ⲛⲉⲙ ⲟⲩϩⲓⲣⲏⲛⲏ ϩⲓϫⲉⲛ ⲡⲓⲕⲁϩⲓ: ⲛⲉⲙ ⲟⲩϯⲙⲁϯ ϧⲉⲛ ⲛⲓⲣⲱⲙⲓ.",
+            "cop_lat": "Evosh evol evgo emmos: je o-o-ou emefnoti khen nee-etchosi: nem ouhireenee hijen pikahi: nem outimati khen niromi.",
+            "ar": "صارخين قائلين، المجد لله في الأعالي، وعلي الارض السلام، وفى الناس المسرة.",
+            "ar_lat": "Sarekheen qa'eleen, el-magd lellah fee el-a'aly, wa ala el-ard es-salam, wa fee en-nas el-masarra."
           }
         ],
         "doxo": [
@@ -1957,6 +2078,68 @@
             "pg": 421,
             "ar_lat": "Lekay beqalb taher, nosabbehok ma'ah ma'a er-rooh el-qodos, eth-thalooth el-qoddoos el-mosawee, wanarfa' a'yonana ela fawq, elayk ayyoha el-ab el-qoddoos allazi fee es-samawat wanaqool:"
           }
+        ],
+        "cymb": [
+          {
+            "en": "A virgin birth : and spiritual birth pangs : a wonder beyond understanding : as the prophetic voices foretold.",
+            "cop": "Ⲡⲓϫⲓⲛⲙⲓⲥⲓ ⲙ̀ⲡⲁⲣⲑⲉⲛⲓⲕⲟⲛ: ⲟⲩⲟϩ ⲛⲓⲛⲁⲕϩⲓ ⲙ̀ⲡ̀ⲛⲉⲩⲙⲁⲧⲓⲕⲟⲛ: ⲟⲩϣ̀ⲫⲏⲣⲓ ⲙ̀ⲡⲁⲣⲁⲇⲟⲝⲟⲛ: ⲕⲁⲧⲁ ⲛⲓⲥ̀ⲙⲏ ⲙ̀ⲡ̀ⲣⲟⲫⲏⲧⲓⲕⲟⲛ.",
+            "cop_lat": "Pijinmisi emparthenikon: o-woh ninakhi emepnevmatikon: ou-eshfeeri emparathokson: kata ni-esmee emeprofeetikon.",
+            "ar": "ميلاد بتولي و طلق روحي عجيب ممجد حسب الأخبار النبوية.",
+            "ar_lat": "Meelad batooly wa talq roohy, 'ageeb momaggad, hasab el-akhbar en-nabaweyya."
+          },
+          {
+            "en": "Hail to Bethlehem : the city of the prophets : in which Christ was born : the second Adam.",
+            "cop": "Ⲭⲉⲣⲉ Ⲃⲏⲑⲗⲉⲉⲙ: ⲧ̀ⲡⲟⲗⲓⲥ ⲛ̀ⲛⲓⲡ̀ⲣⲟⲫⲏⲧⲏⲥ: ⲑⲏⲉ̀ⲧⲁⲩⲙⲉⲥ Ⲡⲭ̅ⲥ̅ ⲛ̀ϧⲏⲧⲥ: ⲡⲓⲙⲁϩⲥ̀ⲛⲁⲩ ⲛ̀Ⲁⲇⲁⲙ.",
+            "cop_lat": "Shere Veethle-em: etpolis enni-eprofeetees: thee-etavmes Pi-ekhristos enkheets: pimahesnav enadam.",
+            "ar": "السلام لبيت لحم مدينة الأنبياء التي ولد فيها المسيح أدم الثاني.",
+            "ar_lat": "Es-salam lebayt lahm madeenat el-anbiyaa, allati wolid feeha el-maseeh adam et-tany."
+          },
+          {
+            "en": "Hail to you, O martyr : hail to the evangelist : hail to the apostle : Abba Mark, the beholder of God.",
+            "cop": "Ⲭⲉⲣⲉ ⲛⲁⲕ ⲱ̀ ⲡⲓⲙⲁⲣⲧⲩⲣⲟⲥ: ⲭⲉⲣⲉ ⲡⲓⲉ̀ⲩⲁ̀ⲅⲅⲉⲗⲓⲥⲧⲏⲥ: ⲭⲉⲣⲉ ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ: ⲁⲃⲃⲁ Ⲙⲁⲣⲕⲟⲥ ⲡⲓⲑⲉⲱ̀ⲣⲓⲙⲟⲥ.",
+            "cop_lat": "Shere nak o pimartiros: shere pi-evangelistees: shere pi-apostolos: abba Markos pithe-orimos.",
+            "ar": "السلام لك أيها الشهيد السلام للانجيلى السلام للرسول مرقس ناظر الإله.",
+            "ar_lat": "Es-salam lak ayyoha esh-shaheed, es-salam lel-engeely, es-salam ler-rasool marqos nazer el-elah."
+          }
+        ],
+        "cymbEnd": [
+          {
+            "en": "Jesus Christ is the same yesterday, today, and for ever, in one Person, we worship and glorify Him.",
+            "cop": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭⲣⲓⲥⲧⲟⲥ: ⲛ̀ⲥⲁϥ ⲛⲉⲙ ⲫⲟⲟⲩ: ⲛ̀ⲑⲟϥ ⲛ̀ⲑⲟϥ ⲡⲉ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ: ϧⲉⲛ ⲟⲩϩⲩⲡⲟⲥⲧⲁⲥⲓⲥ ⲛ̀ⲟⲩⲱⲧ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟϥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁϥ.",
+            "ar": "يسوع المسيح هو هو أمس واليوم وإلى الأبد. بأقنومٍ واحدٍ. نسجد له ونمجده.",
+            "ar_lat": "Yasoo' el-Maseeh howa howa ams wel-yawm wa ela el-abad. Be'oqnoom wahed. Nasgod lah wanomaggedoh."
+          },
+          {
+            "en": "O King of peace, grant us Your peace, establish for us Your peace, and forgive us our sins.",
+            "cop": "Ⲡⲟⲩⲣⲟ ⲛ̀ⲧⲉ ϯϩⲓⲣⲏⲛⲏ: ⲙⲟⲓ ⲛⲁⲛ ⲛ̀ⲧⲉⲕϩⲓⲣⲏⲛⲏ: ⲥⲉⲙⲛⲓ ⲛⲁⲛ ⲛ̀ⲧⲉⲕϩⲓⲣⲏⲛⲏ: ⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+            "ar": "يا ملكَ السلام، أعطنا سلامك، قرر لنا سلامك واغفر لنا خطايانا.",
+            "ar_lat": "Ya malk es-salam, a'tena salamak, qarrer lana salamak waghfer lana khatayana."
+          },
+          {
+            "en": "Disperse the enemies of the Church, fortify her, that she may not be shaken for ever.",
+            "cop": "Ϫⲱⲣ ⲉ̀ⲃⲟⲗ ⲛ̀ⲛⲓϫⲁϫⲓ: ⲛ̀ⲧⲉ ϯⲉⲕⲕ̀ⲗⲏⲥⲓⲁ: ⲁ̀ⲣⲓⲥⲟⲃⲧ ⲉ̀ⲣⲟⲥ: ⲛ̀ⲛⲉⲥⲕⲓⲙ ϣⲁ ⲉ̀ⲛⲉϩ.",
+            "ar": "فرق أعداءَ الكنيسةِ وحصنها فلا تتزعزع إلى الأبد.",
+            "ar_lat": "Faraq a'da' el-kaneesa wahesnoha fala tataza'za' ela el-abad."
+          },
+          {
+            "en": "Immanuel our God is now in our midst, with the glory of His Father and the Holy Spirit.",
+            "cop": "Ⲉⲙⲙⲁⲛⲟⲩⲏⲗ Ⲡⲉⲛⲛⲟⲩϯ: ϧⲉⲛ ⲧⲉⲛⲙⲏϯ ϯⲛⲟⲩ: ϧⲉⲛ ⲡ̀ⲱ̀ⲟⲩ ⲛ̀ⲧⲉ Ⲡⲉϥⲓⲱⲧ: ⲛⲉⲙ Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ.",
+            "ar": "عمانوئيل إلهنا في وسطنا الآن، بمجدِ أبيه والروحِ القدس.",
+            "ar_lat": "Amanoo'eel elahena fee wastena el-an, bemagd abeeh wer-rooh el-qodos."
+          },
+          {
+            "en": "May He bless us all and purify our hearts, and heal the sicknesses of our souls and bodies.",
+            "cop": "Ⲛ̀ⲧⲉϥⲥ̀ⲙⲟⲩ ⲉ̀ⲣⲟⲛ ⲧⲏⲣⲉⲛ: ⲛ̀ⲧⲉϥⲧⲟⲩⲃⲟ ⲛ̀ⲛⲉⲛϩⲏⲧ: ⲛ̀ⲧⲉϥⲧⲁⲗϭⲟ ⲛ̀ⲛⲓϣⲱⲛⲓ: ⲛ̀ⲧⲉ ⲛⲉⲛⲯⲩⲭⲏ ⲛⲉⲙ ⲛⲉⲛⲥⲱⲙⲁ.",
+            "ar": "ليباركنا كلَّنا ويطهر قلوبَنا، ويشفي أمراضَ نفوسِنا وأجسادِنا.",
+            "ar_lat": "Leyobarekana kollona wayotahher qoloobana, wayashfey amrad nofoosena wa agsadana."
+          },
+          {
+            "en": "We worship You, O Christ, with Your good Father and the Holy Spirit, for You were born and saved us. (Have mercy on us.)",
+            "cop": "Ⲧⲉⲛⲟ̀ⲩⲱ̀ϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ Ⲡⲭ̅ⲥ̅ ⲛⲉⲙ Ⲡⲉⲕⲓⲱⲧ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲛⲉⲙ ⲡⲓⲠ̀ⲛⲉⲩⲙⲁ ⲉ̅ⲑ̅ⲩ̅: ϫⲉ ⲁⲩⲙⲁⲥⲕ ⲁⲕⲥⲱϯ ⲙ̀ⲙⲟⲛ. (Ⲛⲁⲓ ⲛⲁⲛ)",
+            "cop_lat": "Tenowosht emmok o Pi-ekhristos nem Pekiot enaghathos: nem pi-epnevma ethowab: je avmask aksoti emmon. (Nai nan)",
+            "ar": "نسجد لك ايها المسيح مع ابيك الصالح والروح القدس لأنك ولدت وخلصتنا. (ارحمنا)",
+            "ar_lat": "Nasgod lak ayyoha el-maseeh ma'a abeek es-saleh wer-rooh el-qodos, le'annak wolidt wa khallastana. (Erhamna)"
+          }
         ]
       },
       "ar_lat": "Eed el-meelad el-mageed"
@@ -2160,6 +2343,89 @@
             "ar": "الذي علَّمَ خواصَّه التلاميذَ ورسلَه القديسين قائلاً: “إذا صليتم فاطلبوا هكذا وقولوا:",
             "pg": 419,
             "ar_lat": "Allazi allam khawassah et-talameez warosolah el-qeddeeseen qa'elan: “eza sallaytom fatloboo hakaza waqooloo:"
+          }
+        ],
+        "acts": [
+          {
+            "en": "Rejoice today : all you nations, with gladness : for Christ accepted : circumcision for our sake.",
+            "cop": "Ⲑⲉⲗⲏⲗ ⲙ̀ⲙⲱⲧⲉⲛ ⲙ̀ⲫⲟⲟ̀ⲩ: ⲛⲏⲉ̀ⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ϧⲉⲛ ⲟ̀ⲩⲣⲁϣⲓ: ϫⲉ Ⲡⲭ̅ⲥ̅ ⲁϥϣⲱⲡ ⲉ̀ⲣⲟϥ: ⲙ̀ⲡⲓⲥⲉⲃⲓ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ.",
+            "cop_lat": "Theleel emmoten emfo-ou: nee-ethnos teerou khen ourashi: je Pi-ekhristos afshop erof: empisevi e-ehree egon.",
+            "ar": "تهللوا اليوم بفرح يا جميع الأمم لان المسيح قبل إليه الختان عنا.",
+            "ar_lat": "Tahallalo el-yawm befarah ya gamee' el-omam, le'anna el-maseeh qabel elayh el-khetan anna."
+          }
+        ],
+        "cymb": [
+          {
+            "en": "On the eighth day : of His wondrous birth : He accepted circumcision : according to the custom of the Law.",
+            "cop": "Ϧⲉⲛ ⲡⲓⲙⲁϩ ϣ̀ⲙⲏⲛ ⲛ̀ⲉ̀ϩⲟⲟ̀ⲩ: ⲛ̀ⲧⲉ ⲡⲉϥϫⲓⲛⲙⲓⲥⲓ ⲙ̀ⲡⲁⲣⲁⲇⲟⲝⲟⲛ: ⲁϥϣⲱⲡ ⲉ̀ⲣⲟϥ ⲙ̀ⲡⲓⲥⲉⲃⲓ: ⲕⲁⲧⲁ ⲡⲉⲧⲥ̀ϣⲉ ⲙ̀ⲡⲓⲛⲟⲙⲟⲥ.",
+            "cop_lat": "Khen pimah eshmeen eneho-ou: ente pefjinmisi emparathokson: afshop erof empisevi: kata petesshe empinomos.",
+            "ar": "في اليوم الثامن لميلاده المجيد قبل إليه الختان كعاده الناموس.",
+            "ar_lat": "Fee el-yawm et-tamen lemeelado el-mageed, qabel elayh el-khetan, ka'adat en-namoos."
+          }
+        ],
+        "doxo": [
+          {
+            "kind": "heading",
+            "cls": "sub",
+            "en": "The Doxology of the Circumcision",
+            "ar": "ذكصولوجية عيد الختان",
+            "ar_lat": "Zooksooloogeyyet eid el-khetan"
+          },
+          {
+            "en": "Our Lord Jesus Christ : the true Son of God : Who took flesh of the Virgin : she bore Him as the Good One.",
+            "cop": "Ⲁⲡⲉⲛⲟ̅ⲥ̅ Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅: ⲡ̀Ϣⲏⲣⲓ ⲙ̀Ⲫ̀ϯ ⲁ̀ⲗⲏⲑⲱⲥ: ⲫⲏⲉ̀ⲧⲁϥϭⲓⲥⲁⲣⲝ ϧⲉⲛ ϯⲠⲁⲣⲑⲉⲛⲟⲥ: ⲁⲥⲙⲓⲥⲓ ⲙ̀ⲙⲟϥ ϩⲱⲥ ⲁ̀ⲅⲁⲑⲟⲥ.",
+            "cop_lat": "Apenshois Ieesous Pi-ekhristos: epsheeri emefnoti aleethos: fee-etafchisarks khen tiparthenos: asmisi emmof hos aghathos.",
+            "ar": "ربنا يسوع المسيح ابن الله الحقيقي الذي تجسد من العذراء ولدته كصالح.",
+            "ar_lat": "Rabbena yasoo' el-maseeh ebn allah el-haqeeqy, allazi tagassad men el-azraa, waladat-ho kasaleh."
+          },
+          {
+            "en": "On the eighth day : of His wondrous birth : He accepted circumcision : according to the custom of the Law.",
+            "cop": "Ϧⲉⲛ ⲡⲓⲙⲁϩ ϣ̀ⲙⲏⲛ ⲛ̀ⲉ̀ϩⲟⲟ̀ⲩ: ⲛ̀ⲧⲉ ⲡⲉϥϫⲓⲛⲙⲓⲥⲓ ⲙ̀ⲡⲁⲣⲁⲇⲟⲝⲟⲛ: ⲁϥϣⲱⲡ ⲉ̀ⲣⲟϥ ⲙ̀ⲡⲓⲥⲉⲃⲓ: ⲕⲁⲧⲁ ⲡⲉⲧⲥ̀ϣⲉ ⲙ̀ⲡⲓⲛⲟⲙⲟⲥ.",
+            "cop_lat": "Khen pimah eshmeen eneho-ou: ente pefjinmisi emparathokson: afshop erof empisevi: kata petesshe empinomos.",
+            "ar": "في اليوم الثامن لميلاده المجيد قبل إليه الختان كعاده الناموس.",
+            "ar_lat": "Fee el-yawm et-tamen lemeelado el-mageed, qabel elayh el-khetan, ka'adat en-namoos."
+          },
+          {
+            "en": "Come, let us worship Him : for He is God in truth : and let us glorify the Virgin : who bore Him in the body.",
+            "cop": "Ⲁⲙⲱⲓⲛⲓ ⲛ̀ⲧⲉⲛⲟ̀ⲩⲱ̀ϣⲧ ⲙ̀ⲙⲟϥ: ϫⲉ ⲛ̀ⲑⲟϥ ⲡⲉ Ⲫϯ ϧⲉⲛ ⲟ̀ⲩⲙⲉⲑⲙⲏⲓ: ⲛ̀ⲧⲉⲛϯⲱ̀ⲟ̀ⲩ ⲛ̀ϯⲠⲁⲣⲑⲉⲛⲟⲥ: ⲑⲏⲉ̀ⲧⲁⲥϫ̀ⲫⲉ ⲥⲱⲙⲁⲧⲓⲕⲟⲥ.",
+            "cop_lat": "Amoini entenowosht emmof: je enthof pe Efnoti khen oumethmee: ententi-o-ou entiparthenos: thee-etasegfe somatikos.",
+            "ar": "تعالوا لنسجد له لأنه الإله الحقيقي فلنمجد العذراء التي ولدته جسدياً.",
+            "ar_lat": "Ta'alaw lenasgod lah le'annaho el-elah el-haqeeqy, falnomaggid el-azraa allati waladat-ho gasadeyyan."
+          },
+          {
+            "en": "Rejoice today : all you nations, with gladness : for Christ accepted : circumcision for our sake.",
+            "cop": "Ⲑⲉⲗⲏⲗ ⲙ̀ⲙⲱⲧⲉⲛ ⲙ̀ⲫⲟⲟ̀ⲩ: ⲛⲏⲉ̀ⲑⲛⲟⲥ ⲧⲏⲣⲟⲩ ϧⲉⲛ ⲟ̀ⲩⲣⲁϣⲓ: ϫⲉ Ⲡⲭ̅ⲥ̅ ⲁϥϣⲱⲡ ⲉ̀ⲣⲟϥ: ⲙ̀ⲡⲓⲥⲉⲃⲓ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ.",
+            "cop_lat": "Theleel emmoten emfo-ou: nee-ethnos teerou khen ourashi: je Pi-ekhristos afshop erof: empisevi e-ehree egon.",
+            "ar": "تهللوا اليوم بفرح يا جميع الأمم لان المسيح قبل إليه الختان عنا.",
+            "ar_lat": "Tahallalo el-yawm befarah ya gamee' el-omam, le'anna el-maseeh qabel elayh el-khetan anna."
+          },
+          {
+            "en": "That He might make us free : from the circumcision of the flesh : and give us His Holy Spirit : in fullness.",
+            "cop": "Ϩⲓⲛⲁ ⲛ̀ⲧⲉϥⲁ̀ⲓⲧⲉⲛ ⲛ̀ⲣⲉⲙϩⲉ: ⲉ̀ⲃⲟⲗϩⲁ ⲡ̀ⲥⲉⲃⲓ ⲛ̀ⲧⲉ ϯⲥⲁⲣⲝ: ⲛ̀ⲧⲉϥϯ ⲛⲁⲛ ⲙ̀ⲠⲉϥⲠ̀ⲛⲉⲩⲙⲁ ⲉ̅ⲑ̅ⲩ̅: ϩⲓⲧⲉⲛ ⲡⲓϫⲱⲕ ⲉ̀ⲃⲟⲗ.",
+            "cop_lat": "Hina entefaiten enremhe: evolha epsevi ente tisarks: entefti nan empefepnevma ethowab: hiten pigok evol.",
+            "ar": "لكي يصيرنا أحراراً من ختان الجسد ولكي يعطينا روحه القدوس بالكمال.",
+            "ar_lat": "Lekay yosayyerana ahraran men khetan el-gasad, wa lekay yo'teena rooho el-qoddoos bel-kamal."
+          },
+          {
+            "en": "Let all the unclean heretics : be shamed and disgraced : as they hear Paul say, : “I was circumcised on the eighth day.”",
+            "cop": "Ⲙⲁⲣⲟⲩϭⲓϣⲓⲡⲓ ⲛ̀ⲥⲉϭⲓϣⲱϣ: ⲛ̀ϫⲉ ⲛⲓϩⲉⲣⲉⲥⲓⲥ ⲧⲏⲣⲟⲩ ⲉⲧⲥⲱϥ: ⲉⲩⲥⲱⲧⲉⲙ ⲙ̀Ⲡⲁⲩⲗⲟⲥ: ϫⲉ ⲁ̀ⲛⲟⲕ ⲟ̀ⲩⲥⲉⲃⲓ ϧⲉⲛ ⲡⲓⲙⲁϩ ϣ̀ⲙⲏⲛ ⲛ̀ⲉ̀ϩⲟⲟ̀ⲩ.",
+            "cop_lat": "Marouchishipi ensechishosh: enje niheresis teerou etsof: evsotem empavlos: je anok ousevi khen pimah eshmeen eneho-ou.",
+            "ar": "ليخزي وليفتضح كل الهراطقة الأنجاس وليسمعوا بولس قائلاً أنا المختون في اليوم الثامن.",
+            "ar_lat": "Leyakhza wa leyaftadeh koll el-harateqa el-angas, wa leyasma'o boolos qa'elan ana el-makhtoon fee el-yawm et-tamen."
+          },
+          {
+            "en": "He shows us concerning Christ : that He accepted circumcision : on the eighth day : according to the Law of Moses.",
+            "cop": "Ⲉϥϯⲙⲏⲓⲛⲓ ⲛⲁⲛ ⲉ̀ϫⲉⲛ Ⲡⲭ̅ⲥ̅: ϫⲉ ⲁϥϣⲱⲡ ⲉ̀ⲣⲟϥ ⲙ̀ⲡⲓⲥⲉⲃⲓ: ϧⲉⲛ ⲡⲓⲙⲁϩ ϣ̀ⲙⲏⲛ ⲛ̀ⲉ̀ϩⲟⲟ̀ⲩ: ⲕⲁⲧⲁ ⲫ̀ⲛⲟⲙⲟⲥ ⲙ̀Ⲙⲱⲩ̀ⲥⲏⲥ.",
+            "cop_lat": "Eftimeeini nan ejen Pi-ekhristos: je afshop erof empisevi: khen pimah eshmeen eneho-ou: kata efnomos emmo-isees.",
+            "ar": "ويدلنا علي المسيح أنه قبل الختان في اليوم الثامن كناموس موسي.",
+            "ar_lat": "Wa yadollona ala el-maseeh, annaho qabel el-khetan fee el-yawm et-tamen, kanamoos moosa."
+          },
+          {
+            "en": "Alleluia, alleluia : alleluia, alleluia : Jesus Christ, the Son of God : accepted circumcision.",
+            "cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁ̅ⲗ̅: ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁ̅ⲗ̅: Ⲓⲏ̅ⲥ̅ Ⲡⲭ̅ⲥ̅ ⲡ̀Ϣⲏⲣⲓ ⲙ̀Ⲫ̀ϯ: ⲁϥϣⲱⲡ ⲉ̀ⲣⲟϥ ⲙ̀ⲡⲓⲥⲉⲃⲓ.",
+            "cop_lat": "Alleelouia alleelouia: alleelouia alleelouia: Ieesous Pi-ekhristos epsheeri emefnoti: afshop erof empisevi.",
+            "ar": "هلليلويا هلليلويا هلليلويا هلليلويا يسو ع المسيح ابن الله قبل إليه الختان كما ينبغي بالناموس.",
+            "ar_lat": "Hallelooya hallelooya hallelooya hallelooya, yasoo' el-maseeh ebn allah qabel elayh el-khetan kama yanbaghy ben-namoos."
           }
         ]
       },
