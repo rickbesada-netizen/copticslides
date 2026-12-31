@@ -122,6 +122,7 @@
     });
   }
 
+  document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('.row.otherday-tog'); if (t) document.body.classList.toggle('show-otherdays'); });
   // ------------------------------------------------------------------ dates
   function nowJDN() {
     if (S.fixedJdn) return S.fixedJdn;
@@ -1367,7 +1368,7 @@
       for (let k = i + 1; k < rows.length && k < i + 8; k++) {
         const x = rows[k];
         if (x.kind === 'heading') break;
-        if (x.kind) continue;
+        if (x.kind || /otherday/.test(x.cls || '')) continue;   // a folded version for other days does not name the hymn
         if (!(x.cop || '').trim()) {
           // an Arabic hymn (madeeh): its first line, in English letters
           const l = (x.ar_lat || '').split('\n')[0].replace(/[,.:;]+$/, '').trim();
@@ -1425,8 +1426,21 @@
     if (!has) { rows = await withAspasmos(id, rows.filter(r => r.kind !== 'slot')); return { rows, info }; }
     if (!S.smart) {   // every option shown: keep the whole book text, and still put in today's seasonal hymns (marked) where they go
       const D0 = Rite.day(nowJDN()), sl = Rite.slotsFor(D0, await getJSON('data/rite.json')), out = [];
+      // a version that belongs to other days (another censer hymn, another offertory, Adam/Watos...) is folded away: today's shows as usual
+      const DAYW = new Set(['annual', 'fast', 'lent', 'cAnnual', 'cFast', 'cNotAnnual', 'covenant', 'notCovenant', 'sunday', 'notSaturday', 'notSunFeast', 'adam', 'watos', 'waters', 'seeds', 'air', 'feastish', 'feastfast']);
+      const other = r => r.w && r.w.split('&').some(x => DAYW.has(x)) && !Rite.said(r.w, D0, { slots: sl });
       for (const r of rows) {
-        if (r.kind !== 'slot') { out.push(r); continue; }
+        if (r.kind !== 'slot') {
+          if (other(r)) {
+            // the rubric (and role line) just above that only introduces this version folds with it
+            let k = out.length; while (k > 0 && (out[k - 1].kind === 'role' || (out[k - 1].kind === 'rubric' && out[k - 1].w === 'never')) && !/otherday/.test(out[k - 1].cls || '')) k--;
+            if (k > 0 && /otherday-tog/.test(out[k - 1].cls || '')) k = out.length;
+            const tail = out.splice(k).map(x => x.kind === 'rubric' && x.w === 'never' ? Object.assign({}, x, { cls: ((x.cls || '') + ' otherday').trim() }) : x);
+            if (!(out.length && /otherday/.test(out[out.length - 1].cls || ''))) out.push({ kind: 'rubric', cls: 'otherday-tog', en: '▸ A version for other days (tap to show or hide)', ar: '▸ نص لأيام أخرى (اضغط للإظهار أو الإخفاء)' });
+            out.push(...tail, Object.assign({}, r, { cls: ((r.cls || '') + ' otherday').trim() }));
+          } else out.push(r);
+          continue;
+        }
         const v = r.slot === 'adam' || (r.slot === 'seven' && !D0.seven) ? null : sl[r.slot]; if (!v) continue;
         out.push({ kind: 'rubric', cls: 'pick', en: 'For today (' + v.en + '):', ar: 'لهذا اليوم (' + v.ar + '):' });
         for (const x of v.rows) out.push(Object.assign({}, x, { cls: x.kind === 'heading' ? 'forseason sub' : 'forseason' }));

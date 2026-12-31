@@ -433,3 +433,8 @@ body.over-slides .drawer { z-index: 70; } body.over-slides .scrim { z-index: 65;
 .present.tv { background-position: 0 calc(100% - var(--tv-bottom)); }
 .present.tv .present-stage { top: var(--tv-top); bottom: calc(var(--tv-bottom) + 26px); }
 .present.tv .slideimg img { max-height: calc(var(--tv-h) * .82); }
+
+/* "Show every option": versions for other days are folded until asked for */
+.row.otherday { display: none !important; }
+body.show-otherdays .row.otherday { display: grid !important; opacity: .6; }
+.row.otherday-tog { cursor: pointer; font-size: .85em; opacity: .75; text-decoration: underline dotted; }
