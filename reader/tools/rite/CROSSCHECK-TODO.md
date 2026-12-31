@@ -8,26 +8,18 @@ Checked on 01/01/2027. All 2,760 tasbeha.org hymn-library pages and all 607 hazz
 - **Batch 1:** Nativity Paramoun cymbals and doxology; Apen-shois; Circumcision Praxis response, cymbals and doxology.
 - **Batch 2:** Paramoun of Theophany (new `theoparamoun` season on 10 Tobi: cymbals verse, doxology, gospel response, communion hymn); Pa-shois for Theophany.
 - **Batch 3:** Jonah's Fast gospel responses per weekday (`wd:N` row condition); Jonah's Passover (new `jonahfeast` season).
+- **Batch 4:** Cana: Nikhora (paralex) and a Cana Aspasmos on 13 Tobi.
+- **Batch 5:** Lent: weekday Somatos canon (new `canon` slot, `canonStd`), third doxology, second Aspasmos Watos.
+- **Batch 6:** Lazarus Saturday (new `lazarus` season and Aspasmos).
+- **Batch 7:** Palm Sunday Aspasmos (Adam and Watos), Vespers and Matins gospel responses.
 
 ## Still missing (tasbeha ids), in date order
-- **Wedding of Cana (13 Tobi):**
-  - 1649 Nikhora
-  - 1650 Psalm response (different text from the app's)
-  - 1657 Aspasmos Watos
-  - 930 Watos Psali
+- **Wedding of Cana:** 930 Watos Psali
 - **Great Lent:**
-  - 43 Somatos canon
-  - 273 Aspasmos Watos 2
-  - 683 Doxology 3
   - Midnight psalis 703, 715–722
-- **Lazarus Saturday:**
-  - 1680 cymbals
-  - 1681 doxology
-  - 1684 Praxis response
-  - 1783, 938 psalis
-  - 62, 63 gospel responses
+- **Lazarus Saturday:** 1783, 938 psalis; 2642 conclusion response
 - **Palm Sunday:**
-  - 283 Aspasmos Watos
+  - 2574, 2575 doxologies; 2299 Vespers & Matins concluding canon
   - Psalis 795–800
   - Hazzat: Matins gospel response, Trisagion
 - **Holy Week / Good Friday:**
