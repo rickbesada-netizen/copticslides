@@ -29,6 +29,7 @@
     D.feast = major || keys.some(k => k !== 'nativity') || D.cross || md === 101 || md === 1105;
     if (D.cross) keys.push('cross');
     if (g.m === 1 && g.d === 6 && !natDay) keys.push('natparamoun');
+    if (md === 510) keys.push('theoparamoun');   // the Paramoun of Theophany, 10 Tobi (hazzat.com, tasbeha.org)
     // a feast inside a season keeps the season's hymns underneath it (Entry into Egypt in the Fifty Days or the Apostles' Fast, Transfiguration in St Mary's Fast, the Cross or the Annunciation in Lent)
     if (!keys.length || keys.every(k => ['egypt', 'transfiguration', 'cross', 'annunciation', 'temple'].includes(k))) {
       if (D.fifty) keys.push(diff < 39 ? 'resurrection' : diff < 49 ? 'ascension' : 'pentecost');
