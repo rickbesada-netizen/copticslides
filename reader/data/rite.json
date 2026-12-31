@@ -3304,6 +3304,63 @@
             "pg": 419,
             "ar_lat": "Allazi allam khawassah et-talameez warosolah el-qeddeeseen qa'elan: “eza sallaytom fatloboo hakaza waqooloo:"
           }
+        ],
+        "paralex": [
+          {
+            "kind": "heading",
+            "cls": "sub",
+            "en": "All the regions (Ⲛⲓⲭⲱⲣⲁ ⲧⲏⲣⲟⲩ)",
+            "ar": "نيخورا",
+            "ar_lat": "Nikhora"
+          },
+          {
+            "en": "All you regions of Jericho : the Mount of Olives and Jerusalem : come and see this great wonder : that happened at the wedding of Cana of Galilee.",
+            "cop": "Ⲛⲓⲭⲱⲣⲁ ⲧⲏⲣⲟⲩ ⲛ̀ⲧⲉ Ⲓⲉⲣⲓⲭⲱ: ⲛⲉⲙ ⲡ̀ⲧⲱⲟⲩ ⲛ̀ⲧⲉ ⲛⲓϫⲱⲓⲧ ⲛⲉⲙ Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ: ⲁ̀ⲙⲱⲓⲛⲓ ⲁ̀ⲛⲁⲩ ⲉ̀ⲧⲁⲓⲛⲓϣϯ ⲛ̀ϣ̀ⲫⲏⲣⲓ: ⲑⲏⲉ̀ⲧⲁⲥϣⲱⲡⲓ ϧⲉⲛ ⲡ̀ϩⲟⲡ ⲛ̀Ⲧ̀ⲕⲁⲛⲁ ⲛ̀ⲧⲉ Ϯⲅⲁⲗⲓⲗⲉⲁ̀.",
+            "cop_lat": "Nikhora teerou ente Yerikho: nem eptoou ente nigoit nem Yerousaleem: amoini anav etainishti eneshfeeri: thee-etasshopi khen ephop enetkana ente Tighalile-a.",
+            "ar": "يا كل كور إريحا، وجبل الزيتون وأورشليم، تعالوا انظروا هذه الأُعجوبة العظيمة، التي صارت فى عرس قانا الجليل.",
+            "ar_lat": "Ya koll kowar areeha, wa gabal ez-zaytoon wa orshaleem, ta'alaw onzoro hazehi el-o'gooba el-'azeema, allati saarat fee 'ors qana el-galeel."
+          },
+          {
+            "kind": "rubric",
+            "en": "Paralex:",
+            "ar": "برلكس:",
+            "ar_lat": "Parleks:"
+          },
+          {
+            "en": "This is the first sign : which our good Saviour : did before His disciples : and they believed in Him, that He is the Christ.",
+            "cop": "Ⲫⲁⲓ ⲡⲉ ⲡⲓϩⲟⲩⲓⲧ ⲙ̀ⲙⲏⲛⲓ: ⲉ̀ⲧⲁ Ⲡⲉⲛⲥⲱⲧⲏⲣ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ: ⲁⲓϥ ⲙ̀ⲡⲉⲙ̀ⲑⲟ ⲛ̀ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ: ⲁⲩⲛⲁϩϯ ⲉ̀ⲣⲟϥ ϫⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ.",
+            "cop_lat": "Fai pe pihouit emmeeni: eta Pensoteer enaghathos: aif empe-emtho ennefmatheetees: avnahti erof je Pi-ekhristos.",
+            "ar": "هذه هي الأية الأولى، التي صنعها مخلصنا الصالح، أمام تلاميذه، وآمنوا به أنه المسيح.",
+            "ar_lat": "Hazehi heya el-aya el-oola, allati sana'aha mokhallesena es-saleh, amam talameezeh, wa amano beh annaho el-maseeh."
+          },
+          {
+            "en": "Jesus of Nazareth : blessed the water and made it wine : no one had seen a wonder like this : from Adam until today.",
+            "cop": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲣⲉⲙⲛⲁⲍⲁⲣⲉⲑ: ⲁϥⲥ̀ⲙⲟⲩ ⲉ̀ⲛⲓⲙⲱⲟⲩ ⲁϥⲁⲓⲧⲟⲩ ⲛ̀ⲏⲣⲡ: ⲙ̀ⲡⲉϩ̀ⲗⲓ ⲛⲁⲩ ⲉ̀ⲟⲩϣ̀ⲫⲏⲣⲓ ⲉⲥⲟ̀ⲛⲓ ⲛ̀ⲑⲁⲓ: ⲓⲥϫⲉⲛ Ⲁ̀ⲇⲁⲙ ϣⲁ ⲉ̀ϧⲟⲩⲛ ⲙ̀ⲫⲟⲟⲩ.",
+            "cop_lat": "Ieesous Piremnazareth: afesmou enimoou afaitou eneerp: empe-ehli nav eou-eshfeeri esoni enthai: isjen Adam sha ekhoun emfoou.",
+            "ar": "يسوع الناصري، بارك المياه فصيرها خمراً، ما نظر أحد أعجوبة مثل هذه، منذ أدام إلى اليوم.",
+            "ar_lat": "Yasoo' en-nasery, barak el-meyah fasayyaraha khamran, ma nazar ahad o'gooba mesl hazehi, monz adam ela el-yawm."
+          },
+          {
+            "en": "Six jars of water : You turned into choice wine : by Your great glory : at the wedding of Cana of Galilee.",
+            "cop": "Ⲥⲟⲟⲩ ⲛ̀ϩⲩⲇⲣⲓⲁ ⲙ̀ⲙⲱⲟⲩ: ⲟⲩⲏⲣⲡ ⲉϥⲥⲱⲧⲡ ⲁⲕⲟⲩⲱ̀ⲧⲉⲃ ⲙ̀ⲙⲱⲟⲩ: ⲉ̀ⲃⲟⲗϧⲉⲛ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲱ̀ⲟⲩ: ϧⲉⲛ ⲡ̀ϩⲟⲡ ⲛ̀Ⲧ̀ⲕⲁⲛⲁ ⲛ̀ⲧⲉ Ϯⲅⲁⲗⲓⲗⲉⲁ̀.",
+            "cop_lat": "Soou enhithria emmoou: o-eerp efsotp akowoteb emmoou: evolkhen peknishti enoou: khen ephop enetkana ente Tighalile-a.",
+            "ar": "ستة أجران ماء، حولتها إلى خمر مختار، من قِبَل مجدك العظيم، فى عرس قانا الجليل.",
+            "ar_lat": "Setta agran maa', hawwaltaha ela khamr mokhtar, men qebal magdak el-'azeem, fee 'ors qana el-galeel."
+          },
+          {
+            "en": "Jesus Christ is the same yesterday : today and forever : in one hypostasis : we worship Him and glorify Him.",
+            "cop": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲛ̀ⲥⲁϥ ⲛⲉⲙ ⲫⲟⲟⲩ: ⲛ̀ⲑⲟϥ ⲛ̀ⲑⲟϥ ⲡⲉ ⲛⲉⲙ ϣⲁ ⲉ̀ⲛⲉϩ: ϧⲉⲛ ⲟⲩϩⲩⲡⲟⲥⲧⲁⲥⲓⲥ ⲛ̀ⲟⲩⲱⲧ: ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟϥ ⲧⲉⲛϯⲱ̀ⲟⲩ ⲛⲁϥ.",
+            "cop_lat": "Ieesous Pi-ekhristos ensaf nem foou: enthof enthof pe nem sha eneh: khen ouhipostasis enowot: tenowosht emmof tenti-oou naf.",
+            "ar": "يسوع المسيح هو هو أمس، واليوم وإلى الأبد، بأُقنوم واحد، نسجد له ونمجده.",
+            "ar_lat": "Yasoo' el-maseeh howa howa ams, wel-yawm wa ela el-abad, be'oqnoom wahed, nasgod lah wa nomaggedoh."
+          },
+          {
+            "en": "Intercede on our behalf : O our Lady, the Lady of us all, the Theotokos : Mary, the Mother of our Saviour : that He may forgive us our sins.",
+            "cop": "Ⲁ̀ⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲱ̀ ⲧⲉⲛϭⲟⲓⲥ ⲛ̀ⲛⲏⲃ ⲧⲏⲣⲉⲛ Ϯⲑⲉⲟ̀ⲧⲟⲕⲟⲥ: Ⲙⲁⲣⲓⲁ Ⲑ̀ⲙⲁⲩ ⲙ̀Ⲡⲉⲛⲥⲱⲧⲏⲣ: ⲛ̀ⲧⲉϥⲭⲁ ⲛⲉⲛⲛⲟⲃⲓ ⲛⲁⲛ ⲉ̀ⲃⲟⲗ.",
+            "cop_lat": "Ari-epresvevin e-ehree egon: o tenshois enneeb teeren Tithe-otokos: Maria Ethmav empensoteer: entefka nennovi nan evol.",
+            "ar": "إشفعي فينا، يا سيدتنا كلنا السيدة والدة الإله، مريم أُم مخلصنا، ليغفر لنا خطايانا.",
+            "ar_lat": "Eshfa'ee feena, ya sayyedatana kollena es-sayyeda waledat el-elah, maryam omm mokhallesena, leyaghfer lana khatayana."
+          }
         ]
       },
       "ar_lat": "Ers qana el-galeel"

@@ -591,6 +591,36 @@
 "ar": "من أنا الضعيف أكثر من كل من على الأرض لكى أنطق بكرامتك يامريم إبنة يواقيم.",
 "ar_lat": "Men ana ed-da'eef akthar men koll man ala el-ard laka anteq bekaramatek yamareem ebna yawaqeem."
 }
+],
+"cana": [
+{
+"kind": "heading",
+"en": "Aspasmos Adam — the Wedding of Cana",
+"ar": "الأسبسمس الآدام — عرس قانا الجليل"
+},
+{
+"en": "Six jars of water : You turned into good wine : with Your great glory : we praise You three times.",
+"cop": "Ⲥⲟⲟ ⲛ̀ϩⲩⲇⲣⲓⲁ̀ ⲙ̀ⲙⲱⲟⲩ: ⲁⲕⲁⲓⲧⲟ ⲛ̀ⲏⲣⲡ ⲉϥⲥⲱⲧⲡ: ϩⲓⲧⲉⲛ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲱ̀ⲟⲩ: ⲧⲉⲛϩⲱⲥ ⲛⲁⲕ ϣⲟⲙⲧ ⲛ̀ⲥⲟⲡ."
+},
+{
+"kind": "heading",
+"en": "Aspasmos Watos — the Wedding of Cana",
+"ar": "الأسبسمس الواطس — عرس قانا الجليل"
+},
+{
+"en": "Jesus of Nazareth : blessed the water and made it wine : no one had seen a wonder like this : from Adam until today.",
+"cop": "Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲣⲉⲙⲛⲁⲍⲁⲣⲉⲑ: ⲁϥⲥ̀ⲙⲟⲩ ⲉ̀ⲛⲓⲙⲱⲟⲩ ⲁϥⲁⲓⲧⲟⲩ ⲛ̀ⲏⲣⲡ: ⲙ̀ⲡⲉϩ̀ⲗⲓ ⲛⲁⲩ ⲉ̀ⲟⲩϣ̀ⲫⲏⲣⲓ ⲉⲥⲟ̀ⲛⲓ ⲛ̀ⲑⲁⲓ: ⲓⲥϫⲉⲛ Ⲁ̀ⲇⲁⲙ ϣⲁ ⲉ̀ϧⲟⲩⲛ ⲙ̀ⲫⲟⲟⲩ.",
+"cop_lat": "Ieesous Piremnazareth: afesmou enimoou afaitou eneerp: empe-ehli nav eou-eshfeeri esoni enthai: isjen Adam sha ekhoun emfoou.",
+"ar": "يسوع الناصري، بارك المياه فصيرها خمراً، ما نظر أحد أعجوبة مثل هذه، منذ أدام إلى اليوم.",
+"ar_lat": "Yasoo' en-nasery, barak el-meyah fasayyaraha khamran, ma nazar ahad o'gooba mesl hazehi, monz adam ela el-yawm."
+},
+{
+"en": "Alleluia, alleluia, alleluia. Jesus Christ, the Son of God, blessed the water and made it wine. Save us and have mercy on us.",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁ̅ⲗ̅ ⲁ̅ⲗ̅. Ⲓⲏⲥⲟⲩⲥ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡ̀ϣⲏⲣⲓ ⲙ̀Ⲫ̀ⲛⲟⲩϯ: ⲁϥⲥ̀ⲙⲟⲩ ⲉ̀ⲛⲓⲙⲱⲟⲩ ⲁϥⲁⲓⲧⲟⲩ ⲛ̀ⲏⲣⲡ. Ⲥⲱϯ ⲙ̀ⲙⲟⲛ ⲟⲩⲟϩ ⲛⲁⲓ ⲛⲁⲛ.",
+"cop_lat": "Alleelouia alleelouia alleelouia. Ieesous Pi-ekhristos Epsheeri emefnoti: afesmou enimoou afaitou eneerp. Soti emmon o-woh nai nan.",
+"ar": "هلليلويا، هلليلويا، هلليلويا. يسوع المسيح إبن الله، بارك المياه فصيرها خمراً. خلصنا وارحمنا.",
+"ar_lat": "Hallelooya, hallelooya, hallelooya. Yasoo' el-maseeh ebn allah, barak el-meyah fasayyaraha khamran. Khallesna warhamna."
+}
 ]
 },
 "common": {
