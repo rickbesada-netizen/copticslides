@@ -1,0 +1,108 @@
+# Tasbeha.org / Hazzat.com cross-check: what's left
+
+Checked on 01/01/2027. All 2,760 tasbeha.org hymn-library pages and all 607 hazzat.com seasonal hymns were compared with the app's data.
+- **Hazzat:** almost every hymn's text is already in the app.
+- **Tasbeha:** 429 pages are less than half covered. Some of these are readings, not hymns.
+
+## Done
+- **Batch 1:** Nativity Paramoun cymbals and doxology; Apen-shois; Circumcision Praxis response, cymbals and doxology.
+- **Batch 2:** Paramoun of Theophany (new `theoparamoun` season on 10 Tobi: cymbals verse, doxology, gospel response, communion hymn); Pa-shois for Theophany.
+- **Batch 3:** Jonah's Fast gospel responses per weekday (`wd:N` row condition); Jonah's Passover (new `jonahfeast` season).
+
+## Still missing (tasbeha ids), in date order
+- **Wedding of Cana (13 Tobi):**
+  - 1649 Nikhora
+  - 1650 Psalm response (different text from the app's)
+  - 1657 Aspasmos Watos
+  - 930 Watos Psali
+- **Great Lent:**
+  - 43 Somatos canon
+  - 273 Aspasmos Watos 2
+  - 683 Doxology 3
+  - Midnight psalis 703, 715–722
+- **Lazarus Saturday:**
+  - 1680 cymbals
+  - 1681 doxology
+  - 1684 Praxis response
+  - 1783, 938 psalis
+  - 62, 63 gospel responses
+- **Palm Sunday:**
+  - 283 Aspasmos Watos
+  - Psalis 795–800
+  - Hazzat: Matins gospel response, Trisagion
+- **Holy Week / Good Friday:**
+  - 149 Omonogenis
+  - 209 Golgotha
+  - 1678 Lamentations
+  - 6th- and 9th-hour refrains
+  - 17 Pek-ethronos
+  - 56 Ke Eperto
+  - 385 Avechinon
+- **Bright Saturday:**
+  - 91 Psalm 151
+  - 947 Watos psali
+  - Revelation responses (Hazzat: chapters 7 and 21)
+  - 963 gospel response
+- **Resurrection:**
+  - 167 Teen Anastaseen
+  - 810–818 Great Hoos and psalis
+  - 368
+- **Ascension:**
+  - 171 concluding canon
+  - 403 Psalm response
+  - 831 psali
+- **Pentecost:**
+  - 414 Psalm response
+  - 834 Watos psali
+- **Apostles:**
+  - 393 Praxis response
+  - 1095, 1096 psalis
+  - 2535 gospel response
+  - Hazzat apostles-feast cymbals and doxology
+- **Entry into Egypt:**
+  - 840
+  - 2453 cymbals
+  - 2534 doxology
+  - 2567, 2568
+- **Transfiguration:**
+  - 842
+  - 1183 doxology
+  - 1192, 1193 Praxis responses
+- **Nayrouz:**
+  - 59 doxology
+  - 410 Psalm response
+  - 497 psali
+  - 501 Aspasmos Watos
+- **Cross:**
+  - 158 Hymn of King Constantine
+  - 164 concluding canon
+- **Kiahk:**
+  - Vespers praises 101, 507–513 (Roumi / Moakap)
+  - 132 3rd Doxology, 134 5th Doxology
+  - 1402 conclusion canon
+  - 2712 Adam psali
+- **Theophany midnight psalis:**
+  - 1054, 1230–1265
+  - 2182, 2185, 2190
+- **Saints:**
+  - Doxologies 1276, 1867–1875
+  - Intercessors 1089–1533
+  - Martyrs' special hymns 1397, 1567–1594
+  - 697 Fai Peplemen
+  - 1202 Entigenes
+- **Papal hymns:**
+  - 1338
+  - 1350
+  - 1351 Kalos Aki
+- **Weddings (Hazzat):**
+  - Tee Estolee
+  - Unfading Crowns
+
+## How to check
+- **Hazzat data:** static JSON under `https://d1zhmhuei1bwco.cloudfront.net/v6/releases/<release>/`.
+  - `metadata/seasons.json`
+  - `seasons/<id>/services/<svc>.json`
+  - `content/<uuid>.json`
+  - The Coptic is in the old CS font. Decode `&lt;` before mapping: `<` → Ⲭ, `[` → ϭ, `]` → ϯ, `;` → ⲑ, `` ` `` → jinkim, `=` → overline.
+- **App data for comparing:** `/reader/data/*` is served with `Access-Control-Allow-Origin: *`, so a page on either site can fetch it.
+- **Check the fixed blocks first:** before adding a slot, check deacon.json for a block with the same `w:` condition. The incense doc already has a fixed Nativity cymbals block.
