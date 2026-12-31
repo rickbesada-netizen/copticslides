@@ -59,7 +59,8 @@
     D.censer = D.cross ? 'fast' : D.offertory;
     if (D.pascha) D.offertory = D.censer = 'any';
     D.creation = md >= 1012 || md <= 209 ? 'waters' : md <= 510 ? 'seeds' : 'air';
-    if (c.m === 4) { let n = 0; const s = Cal.copticToJDN(c.y, 4, 1); for (let x = s; x <= j; x++) if (weekday(x) === 0) n++; D.kiahkWeek = Math.min(4, Math.max(1, n)); }
+    // Kiahk hymn weeks start on 1 Kiahk (week 1, even mid-week) and move up each Sunday after it
+    if (c.m === 4) { let n = 1; const s = Cal.copticToJDN(c.y, 4, 1); for (let x = s + 1; x <= j; x++) if (weekday(x) === 0) n++; D.kiahkWeek = Math.min(4, n); }
     return D;
   }
   function why(D, ar) {
