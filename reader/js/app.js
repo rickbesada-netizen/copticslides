@@ -136,7 +136,7 @@
   // ------------------------------------------------------------------ data
   let LIB = null;
   const cache = new Map();
-  const DATA_V = 'c90d4b46a1';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
+  const DATA_V = '588f409b8e';   // stamped by tools/build-offline-manifest.py so phones never reuse old data
   const getJSON = url => { if (!cache.has(url)) cache.set(url, fetch(/^data\//.test(url) ? url + (url.includes('?') ? '&' : '?') + 'v=' + DATA_V : url, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); })); return cache.get(url); };
   // The supplied Al-Asas book is a separate, attributed source. A failed or
   // unavailable source download must not remove any existing prayer text.
@@ -746,13 +746,14 @@
       else if (natEve || (c.m === 5 && c.d <= 6)) seasonKey = 'nativity';
       else if (se.key === 'lent' || (d >= -55 && d < -9)) seasonKey = 'lent';
       else if (d === -8) seasonKey = 'lazarus';
+      else if (d === -7) seasonKey = 'palm';
       else if (d >= 0 && d < 39) seasonKey = 'resurrection';
       else if (d >= 39 && d < 49) seasonKey = 'ascension';
       else if (d === 49) seasonKey = 'pentecost';
       else if (se.key === 'apostles-fast') seasonKey = 'apostles-fast';
       else if (c.m === 11 && c.d === 5) seasonKey = 'apostles';
-      const names = { nayrouz: ['the Nayrouz', 'النيروز'], cross: ['the Feast of the Cross', 'عيد الصليب'], theophany: ['Theophany', 'الغطاس'], cana: ['the Wedding of Cana', 'عرس قانا الجليل'], lazarus: ['Lazarus Saturday', 'سبت لعازر'], mary: ['Saint Mary', 'السيدة العذراء'], nativity: ['Nativity', 'الميلاد'], lent: ['Great Lent', 'الصوم الكبير'], resurrection: ['the Holy Fifty Days', 'الخماسين المقدسة'], ascension: ['the Ascension', 'الصعود'], pentecost: ['Pentecost', 'العنصرة'], 'apostles-fast': ['the Apostles’ Fast', 'صوم الرسل'], apostles: ['the Feast of the Apostles', 'عيد الرسل'] };
-      const lats = { nayrouz: 'en-nayrooz', cross: 'eed es-saleeb', theophany: 'el-ghetas', cana: "'ors qana el-galeel", lazarus: "sabt la'azar", mary: 'es-sayyeda el-azra\'', nativity: 'el-meelad', lent: 'es-som el-kebeer', resurrection: 'el-khamaseen el-moqaddasa', ascension: 'es-so\'ood', pentecost: 'el-ansara', 'apostles-fast': 'som er-rosol', apostles: 'eed er-rosol' };
+      const names = { nayrouz: ['the Nayrouz', 'النيروز'], cross: ['the Feast of the Cross', 'عيد الصليب'], theophany: ['Theophany', 'الغطاس'], cana: ['the Wedding of Cana', 'عرس قانا الجليل'], lazarus: ['Lazarus Saturday', 'سبت لعازر'], palm: ['Palm Sunday', 'أحد الشعانين'], mary: ['Saint Mary', 'السيدة العذراء'], nativity: ['Nativity', 'الميلاد'], lent: ['Great Lent', 'الصوم الكبير'], resurrection: ['the Holy Fifty Days', 'الخماسين المقدسة'], ascension: ['the Ascension', 'الصعود'], pentecost: ['Pentecost', 'العنصرة'], 'apostles-fast': ['the Apostles’ Fast', 'صوم الرسل'], apostles: ['the Feast of the Apostles', 'عيد الرسل'] };
+      const lats = { nayrouz: 'en-nayrooz', cross: 'eed es-saleeb', theophany: 'el-ghetas', cana: "'ors qana el-galeel", lazarus: "sabt la'azar", palm: 'ahad esh-sha\'aneen', mary: 'es-sayyeda el-azra\'', nativity: 'el-meelad', lent: 'es-som el-kebeer', resurrection: 'el-khamaseen el-moqaddasa', ascension: 'es-so\'ood', pentecost: 'el-ansara', 'apostles-fast': 'som er-rosol', apostles: 'eed er-rosol' };
       if (seasonKey && A.seasons[seasonKey]) split(cp(A.seasons[seasonKey]), ...names[seasonKey], lats[seasonKey]);
     }
     const md = c.m * 100 + c.d;

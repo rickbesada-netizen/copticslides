@@ -5115,6 +5115,32 @@
             "pg": 432,
             "ar_lat": "Lekay na'taref lak, wanasrokh nahwak ayyoha el-ab el-qoddoos allazi fee es-samawat, wanaqool:"
           }
+        ],
+        "incGosp": [
+          {
+            "en": "Hail to Lazarus, whom He raised : after four days : raise my heart, O my Lord Jesus : which the evil one has slain.",
+            "cop": "Ⲭⲉⲣⲉ Ⲗⲁⲍⲁⲣⲟⲥ ⲫⲏⲉ̀ⲧⲁϥⲧⲟⲩⲛⲟⲥϥ: ⲙⲉⲛⲉⲛⲥⲁ ϥ̀ⲧⲟⲟⲩ ⲛ̀ⲉ̀ϩⲟⲟⲩ: ⲙⲁⲧⲟⲩⲛⲟⲥ ⲡⲁϩⲏⲧ Ⲡⲁϭⲟⲓⲥ Ⲓⲏⲥⲟⲩⲥ: ⲫⲏⲉ̀ⲧⲁϥϧⲟⲑⲃⲉϥ ⲛ̀ϫⲉ ⲡⲓⲡⲉⲧϩⲱⲟⲩ.",
+            "cop_lat": "Shere Lazaros fee-etaftounosf: menensa eftoou enehoou: matounos paheet Pashois Ieesous: fee-etafkhothvef enje pipethoou.",
+            "ar": "السلام للعازر الذي أقامه، بعد أربعة أيام، أقم قلبي يا ربي يسوع، الذي قتله الشرير.",
+            "ar_lat": "Es-salam lel'azar allazi aqamah, ba'd arba'at ayyam, aqem qalby ya rabby yasoo', allazi qatalaho esh-shereer.",
+            "w": "evening"
+          },
+          {
+            "en": "“Half of my goods,” : Zacchaeus said to his Lord, : “I will give, O Master, : to the poor, with care.”",
+            "cop": "Ⲧ̀ⲫⲁϣⲓ ⲛ̀ⲛⲓϩⲩⲡⲁⲣⲭⲱⲛⲧⲁ: ⲡⲉϫⲉ Ⲍⲁⲕⲕⲉⲟⲥ ⲙ̀Ⲡⲉϥϭⲟⲓⲥ: ϯⲛⲁⲧⲏⲓϥ ⲱ̀ Ⲇⲉⲥⲡⲟⲧⲁ: ⲛ̀ⲛⲓϩⲏⲕⲓ ϧⲉⲛ ϣ̀ⲣⲱⲓⲥ.",
+            "cop_lat": "Etfashi ennihiparkhonta: peje Zakkeos empefshois: tinateeif o Thespota: enniheeki khen eshrois.",
+            "ar": "فقال زكا لربه، \"نصف أموالي، أعطيها يا سيدي، للمساكين بحرص.\"",
+            "ar_lat": "Faqal zakka lerabbeh, \"nesf amwaly, o'teeha ya sayyedy, lel-masakeen behers.\"",
+            "w": "morning"
+          },
+          {
+            "en": "“Behold, salvation has come to you,” : said the Lord God of hosts : “for today you too : are a son of Abraham.”",
+            "cop": "Ⲓⲥ ⲡⲓⲟⲩϫⲁⲓ ⲁϥϣⲱⲡⲓ ⲛⲁⲕ: ⲡⲉ ϫⲉ Ⲡ̀ϭⲟⲓⲥ Ⲫ̀ⲛⲟⲩϯ ⲛ̀ⲧⲉ ⲛⲓϫⲟⲙ: ⲙ̀ⲫⲟⲟⲩ ⲅⲁⲣ ϫⲉ ⲛ̀ⲑⲟⲕ ϩⲱⲕ: ⲟⲩϣⲏⲣⲓ ⲛ̀ⲧⲉ Ⲁⲃⲣⲁⲁⲙ.",
+            "cop_lat": "Is piougai afshopi nak: pe je Epshois Efnoti ente nigom: emfoou ghar je enthok hok: ousheeri ente Abra-am.",
+            "ar": "أجاب الرب إله القوات، \"هوذا الخلاص قد وجب لك اليوم، لأنك أنت أيضاً، إبن إبراهيم.\"",
+            "ar_lat": "Agab er-rabb elah el-qowwat, \"howaza el-khalas qad wagab lak el-yawm, le'annak anta aydan, ebn ebraheem.\"",
+            "w": "morning"
+          }
         ]
       },
       "ar_lat": "Ahad esh-sha'anayn"
