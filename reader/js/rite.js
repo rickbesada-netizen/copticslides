@@ -8,7 +8,8 @@
     const c = Cal.jdnToCoptic(j), g = Cal.jdnToGreg(j), wd = weekday(j);
     const E = Cal.easterJDN(g.y), diff = j - E, md = c.m * 100 + c.d;
     const nextE = diff > 0 ? Cal.easterJDN(g.y + 1) : E, toE = j - nextE;   // days relative to the coming Easter (for Jonah and Lent)
-    const natDay = [29, 28].includes(c.d) && c.m === 4 && (c.d === 29 || Cal.season(j).feast === 'nativity');
+    // the Nativity is 7 January (29 Kiahk, or 28 Kiahk in the year after a Coptic leap year, when 29 Kiahk on 8 January is kept too); the Paramoun is 6 January
+    const natDay = (g.m === 1 && g.d === 7) || (c.m === 4 && c.d === 29);
     const D = { j, c, wd, diff, md, sunday: wd === 0, saturday: wd === 6 };
     D.fifty = diff >= 0 && diff <= 49;
     D.lentPeriod = toE >= -55 && toE <= -9;
@@ -27,12 +28,13 @@
     const major = natDay || md === 430 || [511, 512].includes(md) || D.palm || diff === 0 || diff === 39 || diff === 49;
     D.feast = major || keys.some(k => k !== 'nativity') || D.cross || md === 101 || md === 1105;
     if (D.cross) keys.push('cross');
-    if (c.m === 4 && c.d === 28 && !natDay) keys.push('natparamoun');
-    if (!keys.length) {
+    if (g.m === 1 && g.d === 6 && !natDay) keys.push('natparamoun');
+    // a feast inside a season keeps the season's hymns underneath it (Entry into Egypt in the Fifty Days or the Apostles' Fast, Transfiguration in St Mary's Fast, the Cross or the Annunciation in Lent)
+    if (!keys.length || keys.every(k => ['egypt', 'transfiguration', 'cross', 'annunciation', 'temple'].includes(k))) {
       if (D.fifty) keys.push(diff < 39 ? 'resurrection' : diff < 49 ? 'ascension' : 'pentecost');
       else if (D.lentPeriod) keys.push(D.sunday || D.saturday ? 'lentss' : 'lentwk');
       else if (D.jonah) keys.push('jonah');
-      else if (c.m === 4) keys.push('kiahk');
+      else if (c.m === 4 || (c.m === 3 && c.d >= 16)) keys.push('kiahk');   // Kiahk hymns from the start of the Nativity Fast (16 Hathor)
       else if (c.m === 1 && c.d <= 16) keys.push('nayrouz');
       else if (diff >= 50 && c.m >= 8 && (c.m < 11 || (c.m === 11 && c.d <= 5))) keys.push('apostlesfast');
       else if (c.m === 12 && c.d <= 15) keys.push('maryfast');
@@ -45,7 +47,7 @@
     if (saintsDay[md]) keys.push(saintsDay[md]);
     D.keys = keys;
     D.seven = natDay || md === 511 || diff === 0;   // the Hymn of the Seven Tunes: Matins of the Nativity, Theophany and Resurrection only
-    const paramoun = (c.m === 4 && c.d === 28 && !natDay) || md === 510;
+    const paramoun = (g.m === 1 && g.d === 6 && !natDay) || md === 510;
     const longFast = (md >= 316 && c.m <= 4 && !natDay && md < 430) || (diff >= 50 && md < 1105 && c.m >= 8) || (c.m === 12 && c.d <= 15) || paramoun;
     const wedFri = (wd === 3 || wd === 5) && !D.fifty;
     D.lentWeekday = (D.lentPeriod && !D.sunday && !D.saturday) || D.jonah;
@@ -60,6 +62,7 @@
     if (D.pascha) D.offertory = D.censer = 'any';
     D.creation = md >= 1012 || md <= 209 ? 'waters' : md <= 510 ? 'seeds' : 'air';
     // Kiahk hymn weeks start on 1 Kiahk (week 1, even mid-week) and move up each Sunday after it
+    if (c.m === 3 && c.d >= 16) D.kiahkWeek = 1;   // Nativity Fast before Kiahk: first week's hymns
     if (c.m === 4) { let n = 1; const s = Cal.copticToJDN(c.y, 4, 1); for (let x = s + 1; x <= j; x++) if (weekday(x) === 0) n++; D.kiahkWeek = Math.min(4, n); }
     return D;
   }

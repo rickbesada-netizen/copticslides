@@ -732,7 +732,8 @@
       if (w.some(r => !r.kind)) watos.push({ kind: 'heading', en: 'Aspasmos Watos for today — ' + en, ar: 'الأسبسمس الواطس لليوم — ' + ar, ar_lat: 'El-asbasmos el-watos lel-yom — ' + lat, cls: 'asp' }, ...w.filter(r => !(r.kind === 'heading' && /Watos/i.test(r.en || ''))));
     };
     let seasonKey = null;
-    if (c.m === 4 && c.d <= 27) {
+    const gg = CopticCal.jdnToGreg(j), natEve = gg.m === 1 && gg.d >= 6 && c.m === 4;   // from the Paramoun (6 January) the Nativity Aspasmos
+    if ((c.m === 4 && !natEve) || (c.m === 3 && c.d >= 16)) {
       const n = Rite.day(j).kiahkWeek || 1;   // same week count as the Kiahk hymns (week 1 from 1 Kiahk, next week each Sunday)
       const ord = ['First', 'Second', 'Third', 'Fourth'][n - 1], aord = ['الأول', 'الثاني', 'الثالث', 'الرابع'][n - 1];
       split(cp(A.kiahk[n]), `Kiahk, ${ord} Week`, `كيهك، الأسبوع ${aord}`, 'Keyahk, el-esbooa\' ' + ['el-awwal', 'eth-thani', 'eth-thaleth', 'er-rabe\''][n - 1]);
@@ -741,7 +742,7 @@
       else if ((c.m === 1 && c.d >= 17 && c.d <= 19) || (c.m === 7 && c.d === 10 && se.key !== 'lent')) seasonKey = 'cross';
       else if (c.m === 5 && c.d >= 11 && c.d <= 13) seasonKey = 'theophany';
       else if (c.m === 12 && c.d <= 16) seasonKey = 'mary';
-      else if ((c.m === 4 && c.d >= 28) || (c.m === 5 && c.d <= 6)) seasonKey = 'nativity';
+      else if (natEve || (c.m === 5 && c.d <= 6)) seasonKey = 'nativity';
       else if (se.key === 'lent' || (d >= -55 && d < -9)) seasonKey = 'lent';
       else if (d >= 0 && d < 39) seasonKey = 'resurrection';
       else if (d >= 39 && d < 49) seasonKey = 'ascension';

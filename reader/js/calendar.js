@@ -55,7 +55,7 @@
     else out.season = 'ordinary';
     // Nativity fast / Nativity (29 Koiak), Theophany (11 Tobi)
     const c = jdnToCoptic(j);
-    if ((c.m === 4 && c.d === 29) || (c.m === 4 && c.d === 28 && (c.y + 1) % 4 === 0)) out.feast = 'nativity';
+    if ((c.m === 4 && c.d === 29) || (c.m === 4 && c.d === 28 && c.y % 4 === 0)) out.feast = 'nativity';   // 28 Kiahk is 7 January when the Coptic year is divisible by 4
     if (c.m === 5 && c.d === 11) out.feast = 'theophany';
     return out;
   }
