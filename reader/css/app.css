@@ -78,6 +78,7 @@ body.nav .bar { display: none; }
 .season .lbl { font: 500 15px var(--ui); color: #f2c263; }
 .season .nm { font: 800 clamp(26px, 4.4vw, 46px)/1.1 var(--ui); letter-spacing: -.01em; color: #fff; margin: 4px 0 6px; }
 .season .ar { display: inline; font-family: var(--ar); } .season .cd { display: inline; margin-inline-start: 10px; }
+.season { transition: transform .15s; } .season .daynav { display: flex; gap: 8px; margin-top: 10px; } .season .dnav { min-width: 44px; height: 40px; padding: 0 12px; background: rgba(255,255,255,.12); color: #fff; border: 1px solid rgba(255,255,255,.25); font: 600 20px/1 var(--ui); cursor: pointer; } .season .dnav:hover { background: rgba(255,255,255,.22); }
 .season .tbtn { display: inline-block; margin-top: 12px; padding: 10px 16px; background: var(--saffron); color: #260f27; font: 600 15px var(--ui); text-decoration: none; }
 
 .libpanel { padding: 40px 36px 0; }

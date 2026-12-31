@@ -1642,6 +1642,26 @@
 
   // day of the Coptic month in Coptic numerals
   const copNum = d => (d > 9 ? 'ⲓⲕⲗ'[Math.floor(d / 10) - 1] : '') + (d % 10 ? 'ⲁⲃⲅⲇⲉⲋⲍⲏⲑ'[d % 10 - 1] : '');
+  // Change the day from the home card: arrows, a Today button, or swipe the card left (next day) / right (previous day)
+  const liveJDN = () => { const f = S.fixedJdn; S.fixedJdn = null; const x = nowJDN(); S.fixedJdn = f; return x; };
+  function shiftDay(j, n) { const to = j + n; S.fixedJdn = to === liveJDN() ? null : to; save(); route(); }
+  function dayNav(j) {
+    const ar = S.ui === 'ar', b = (txt, lbl, f) => el('button', { class: 'dnav', 'aria-label': lbl, onclick: e => { e.stopPropagation(); f(); } }, txt);
+    return el('div', { class: 'daynav', dir: 'ltr' },
+      b('‹', ar ? 'اليوم السابق' : 'Previous day', () => shiftDay(j, -1)),
+      S.fixedJdn ? b(ar ? 'اليوم' : 'Today', ar ? 'العودة إلى اليوم' : 'Back to today', () => { S.fixedJdn = null; save(); route(); }) : null,
+      b('›', ar ? 'اليوم التالي' : 'Next day', () => shiftDay(j, 1)));
+  }
+  function swipeDays(card, j) {
+    let s = null, moved = false;
+    card.addEventListener('touchstart', e => { s = e.touches.length === 1 ? { x: e.touches[0].clientX, y: e.touches[0].clientY } : null; moved = false; }, { passive: true });
+    card.addEventListener('touchmove', e => { if (!s) return; const dx = e.touches[0].clientX - s.x, dy = e.touches[0].clientY - s.y;
+      if (Math.abs(dx) > 12 && Math.abs(dx) > Math.abs(dy) * 1.3) { moved = true; card.style.transform = `translateX(${dx * 0.35}px)`; if (e.cancelable) e.preventDefault(); } }, { passive: false });
+    const end = e => { if (!s) return; const p = (e.changedTouches || [])[0], dx = p ? p.clientX - s.x : 0, dy = p ? p.clientY - s.y : 0; s = null; card.style.transform = '';
+      if (moved && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.3) { card.dataset.swiped = '1'; setTimeout(() => delete card.dataset.swiped, 400); shiftDay(j, (dx < 0 ? 1 : -1) * (S.ui === 'ar' ? -1 : 1)); } };
+    card.addEventListener('touchend', end); card.addEventListener('touchcancel', end);
+    card.addEventListener('click', e => { if (card.dataset.swiped) { e.stopImmediatePropagation(); e.preventDefault(); } }, true);
+  }
   async function viewHome() {
     setBar('', {});
     const lib = await library();
@@ -1657,7 +1677,9 @@
         el('div', { class: 'cd' }, '(' + copText(j) + ')'),
         el('div', { class: 'gd' }, gregText(j)),
         S.fixedJdn ? el('div', { class: 'gd', style: 'font-size:13px;opacity:.85' }, '⟲ ' + t('selectDate')) : null,
+        dayNav(j),
         todayButtons(holy)));
+    swipeDays(card, j);
     const homeKeys = lib.home.map(itemKey);
     const tiles = el('div', { class: 'tiles' }, arrange('home', lib.home, itemKey).map(it => {
       const tl = it.special ? tileFor({ href: '#/' + it.special, title: { en: t('cat_' + it.special), ar: (it.title || {}).ar }, icon: it.icon })
@@ -2465,7 +2487,7 @@
     let g = null;
     document.addEventListener('touchstart', e => {
       g = null;
-      if (e.touches.length !== 1 || $('#present').classList.contains('on') || $('#modal').classList.contains('on') || e.target.closest('input, select, textarea')) return;
+      if (e.touches.length !== 1 || $('#present').classList.contains('on') || $('#modal').classList.contains('on') || e.target.closest('input, select, textarea, .season')) return;
       const p = e.touches[0], open = document.querySelector('.drawer.open'), W = window.innerWidth;
       let can;
       if (open) can = open.scrollHeight - open.scrollTop - open.clientHeight > 2 && open.id === 'top' ? [] : [open.id];   // a tall panel (phone on its side) scrolls first
