@@ -117,6 +117,8 @@
       case 'gospStd': return !sl.gosp || sl.gosp.keep;
       case 'fracStd': return !sl.frac;
       case 'canonStd': return !sl.canon;
+      case 'conclStd': return !sl.concl;          // the year's "bless the air / waters / seeds" line
+      case 'conclSeason': return !!sl.concl;      // a season's own line takes its place
       case 'incGospStd': return !sl.incGosp;
       case 'trisStd': return !sl.tris;
       case 'adamStd': return !o.adam;
@@ -167,6 +169,7 @@
       cymb: ['Verses of the cymbals', 'أرباع الناقوس'], cymbEnd: ['The verses of the cymbals end', 'ختام أرباع الناقوس'], doxo: ['Doxologies', 'الذكصولوجيات'], incGosp: ['Gospel response', 'مرد الإنجيل'], dist: ['During the Distribution', 'أثناء التوزيع'], frac: ['The Prayer of the Fraction', 'القسمة'], canon: ['The concluding canon', 'الختام'], seven: ['After the morning litanies', 'بعد أواشي باكر'] };
     for (const r0 of rows) {
       if (r0.kind === 'slot') {
+        if (r0.w && !said(r0.w, D, o)) continue;
         if (r0.slot === 'adam') { out.push(...(o.adamRows || [])); continue; }
         const s = SL[r0.slot] || r0.slot, v = slots[s]; if (!v) continue;
         if (s === 'seven' && (!D.seven || !said(r0.w, D, o))) continue;
