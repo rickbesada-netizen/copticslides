@@ -22,3 +22,9 @@
   for = "/reader/offline.json"
   [headers.values]
     Cache-Control = "no-cache"
+
+# the hymn data is public; let other sites read it (used to cross-check against other hymn libraries)
+[[headers]]
+  for = "/reader/data/*"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
