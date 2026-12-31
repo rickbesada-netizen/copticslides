@@ -230,6 +230,32 @@
 "ar_lat": "Alleluia. Alleluia. Alleluia. El-Maseeh sam anna, arba'een yawman wa arba'een layla, erhamna ka'azeem rahmatek."
 },
 {
+"kind": "heading",
+"en": "Or the second one — Great Lent",
+"ar": "أو الثاني — الصوم الكبير"
+},
+{
+"en": "Our good Saviour fasted for us : forty days and forty nights : until He saved us from the devil.",
+"cop": "ⲠⲉⲛⲤⲱⲧⲏⲣ ⲛ̀ⲁ̀ⲅⲁⲑⲟⲥ ⲁϥⲉ̀ⲣⲛⲏⲥⲧⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲛ̀ϩ̀ⲙⲉ ⲛ̀ⲉ̀ϩⲟⲟ̀ⲩ ⲛⲉⲙ ϩ̀ⲙⲉ ⲛ̀ⲉ̀ϫⲱⲣϩ: ϣⲁ ⲛ̀ⲧⲉϥⲥⲟⲧⲧⲉⲛ ⲉ̀ⲃⲟⲗϩⲁ ⲡⲓⲆⲓⲁⲃⲟⲗⲟⲥ.",
+"cop_lat": "Pensoteer enaghathos aferneestevin e-ehree egon: enehme eneho-ou nem ehme enegorh: sha entefsotten evolha pithiavolos.",
+"ar": "مخلصنا الصالح، صام عنا، أربعين يوماً وأربعين ليلة، حتي خلصنا من إبليس.",
+"ar_lat": "Mokhallesena es-saleh, sam anna, arba'een yawman wa arba'een layla, hatta khallasana men eblees."
+},
+{
+"en": "Let us pray and fast : in purity and righteousness : and He will give us a good reward in the kingdom of heaven.",
+"cop": "Ⲙⲁⲣⲉⲛ ϣ̀ⲗⲏⲗ ⲛ̀ⲧⲉⲛⲉ̀ⲣⲛⲓⲥⲧⲉⲩⲓⲛ: ϧⲉⲛ ⲟ̀ⲩⲧⲟⲩⲃⲟ ⲛⲉⲙ ⲟ̀ⲩⲙⲉⲑⲙⲏⲓ: ⲟⲩⲟϩ ⲛ̀ⲧⲉϥϯ ⲛⲁⲛ ⲛ̀ⲟ̀ⲩⲃⲉⲭⲉ ⲛ̀ⲁ̀ⲛⲉϥ ϧⲉⲛ ⲑ̀ⲙⲉⲧⲟ̀ⲩⲣⲟ ⲛ̀ⲛⲓⲫⲏⲟ̀ⲩⲓ̀.",
+"cop_lat": "Maren eshleel entenernistevin: khen outouvo nem oumethmee: o-woh entefti nan enouveke enanef khen ethmetouro ennifee-oui.",
+"ar": "فلنصلي ونصوم، بطهارة وبر، فيعطينا أجراً صالحاً، في ملكوت السماوات.",
+"ar_lat": "Falnosally wa nasoom, betahara wa berr, faya'teena agran salehan, fee malakoot es-samawat."
+},
+{
+"en": "Alleluia, alleluia, alleluia : Christ fasted for us : forty days and forty nights. Have mercy on us according to Your great mercy.",
+"cop": "Ⲁⲗⲗⲏⲗⲟⲩⲓⲁ ⲁ̅ⲗ̅ ⲁ̅ⲗ̅: Ⲡⲭ̅ⲥ̅ ⲁϥⲉ̀ⲣⲛⲏⲥⲧⲉⲩⲓⲛ ⲉ̀ϩ̀ⲣⲏⲓ ⲉ̀ϫⲱⲛ: ⲛ̀ϩ̀ⲙⲉ ⲛ̀ⲉ̀ϩⲟⲟ̀ⲩ ⲛⲉⲙ ϩ̀ⲙⲉ ⲛ̀ⲉ̀ϫⲱⲣϩ. Ⲛⲁⲓ ⲛⲁⲛ ⲕⲁⲧⲁ ⲡⲉⲕⲛⲓϣϯ ⲛ̀ⲛⲁⲓ.",
+"cop_lat": "Alleelouia alleelouia alleelouia: Pi-ekhristos aferneestevin e-ehree egon: enehme eneho-ou nem ehme enegorh. Nai nan kata peknishti ennai.",
+"ar": "هلليلويا هلليلويا هلليلويا، المسيح صام عنا، أربعين يوماً وأربعين ليلة. ارحمنا كعظيم رحمتك.",
+"ar_lat": "Hallelooya hallelooya hallelooya, el-maseeh sam anna, arba'een yawman wa arba'een layla. Erhamna ka'azeem rahmatak."
+},
+{
 "cop": "Ϫⲉ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ ⲁ̀ⲅⲓⲟⲥ: Ⲕⲩⲣⲓⲟⲥ ⲥⲁⲃⲁⲱⲑ: ⲡ̀ⲗⲏⲣⲏⲥ ⲟ̀ ⲟⲩⲣⲁⲛⲟⲥ ⲕⲉ ⲏ̀ ⲅⲏ ⲧⲏⲥ ⲁ̀ⲅⲓⲁⲥ ⲥⲟⲩ ⲇⲟⲝⲏⲥ.",
 "en": "Holy, Holy, Holy: Lord of Hosts: Heaven and earth are full of Your holy glory.",
 "ar": "قدوس قدوس قدوس. رب الصباؤوت. السماء والأرض مملوءتان. من مجدك الأقدس."

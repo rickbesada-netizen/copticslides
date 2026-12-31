@@ -115,6 +115,7 @@
       case 'actsStd': return !sl.acts || sl.acts.keep;
       case 'gospStd': return !sl.gosp || sl.gosp.keep;
       case 'fracStd': return !sl.frac;
+      case 'canonStd': return !sl.canon;
       case 'incGospStd': return !sl.incGosp;
       case 'trisStd': return !sl.tris;
       case 'adamStd': return !o.adam;
@@ -162,7 +163,7 @@
     const SL = { 'i:mary': 'mary', 'i:angels': 'angels', 'i:apostles': 'apostles', 'i:mark': 'mark', 'i:martyrs': 'martyrs' };
     const LABEL = { fay: ['After the Hymn of the Censer', 'بعد لحن المجمرة'], catholic: ['Before the Catholic Epistle', 'قبل الكاثوليكون'], acts: ['Before the Praxis', 'قبل الإبركسيس'], actsResp: ['Praxis response', 'مرد الإبركسيس'], tris: ['Trisagion', 'الثلاثة تقديسات'],
       psalm: ['Psalm response', 'مرد المزمور'], gosp: ['Gospel response', 'مرد الإنجيل'], ps150: ['Response between the verses of Psalm 150', 'مرد المزمور ١٥٠'], concl: ['Concluding verse', 'ختام الصلوات'],
-      cymb: ['Verses of the cymbals', 'أرباع الناقوس'], cymbEnd: ['The verses of the cymbals end', 'ختام أرباع الناقوس'], doxo: ['Doxologies', 'الذكصولوجيات'], incGosp: ['Gospel response', 'مرد الإنجيل'], dist: ['During the Distribution', 'أثناء التوزيع'], frac: ['The Prayer of the Fraction', 'القسمة'], seven: ['After the morning litanies', 'بعد أواشي باكر'] };
+      cymb: ['Verses of the cymbals', 'أرباع الناقوس'], cymbEnd: ['The verses of the cymbals end', 'ختام أرباع الناقوس'], doxo: ['Doxologies', 'الذكصولوجيات'], incGosp: ['Gospel response', 'مرد الإنجيل'], dist: ['During the Distribution', 'أثناء التوزيع'], frac: ['The Prayer of the Fraction', 'القسمة'], canon: ['The concluding canon', 'الختام'], seven: ['After the morning litanies', 'بعد أواشي باكر'] };
     for (const r0 of rows) {
       if (r0.kind === 'slot') {
         if (r0.slot === 'adam') { out.push(...(o.adamRows || [])); continue; }
